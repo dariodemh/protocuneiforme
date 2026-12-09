@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proto-Cuneiform Accounting Audit · Uruk IV/III</title>
+  <style>
+    :root {
+      --bg: #12100e;
+      --surface: #1b1714;
+      --surface-2: #241f1a;
+      --border: #362e26;
+      --text: #efe7db;
+      --muted: #a69888;
+      --accent: #d99b43;
+      --ok: #5fb878;
+      --warn: #e06c55;
+      --mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+      --sans: "Inter", system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      background: linear-gradient(180deg, #1d1814 0%, #12100e 100%);
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+    h1 { margin: 0 0 0.4rem; font-size: 1.85rem; letter-spacing: -0.02em; }
+    .subtitle { color: var(--muted); margin: 0; font-size: 0.98rem; }
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-family: var(--mono);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+    main { padding: 1.75rem 0 4rem; }
+    .grid-kpi {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.15rem 1.25rem;
+    }
+    .kpi-label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .kpi-val { font-size: 1.65rem; font-weight: 700; font-family: var(--mono); margin-top: 0.25rem; color: var(--accent); }
+    .kpi-sub { font-size: 0.82rem; color: var(--muted); margin-top: 0.2rem; }
+    .tabs { display: flex; gap: 0.5rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
+    .tab-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .tab-btn.active { background: var(--accent); color: #12100e; border-color: var(--accent); font-weight: 600; }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    input, select {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.55rem 0.75rem;
+      border-radius: 6px;
+      font-family: var(--mono);
+      font-size: 0.9rem;
+    }
+    .controls { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { text-align: left; padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; font-size: 0.78rem; text-transform: uppercase; }
+    tr:hover { background: var(--surface-2); }
+    .mono { font-family: var(--mono); }
+    .pill-ok { color: var(--ok); font-weight: 600; }
+    .pill-warn { color: var(--warn); font-weight: 600; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .tablet-detail {
+      margin-top: 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1rem;
+    }
+    .face-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+    }
+    .face-title { font-family: var(--mono); font-size: 0.82rem; color: var(--accent); margin-bottom: 0.6rem; }
+    .entry-line { font-family: var(--mono); font-size: 0.84rem; padding: 0.25rem 0; border-bottom: 1px dashed #2e2720; }
+    footer { border-top: 1px solid var(--border); padding: 1.5rem 0; color: var(--muted); font-size: 0.84rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="badge">URUK IV–III · ~3350–3000 BCE · CDLI OPEN CORPUS</div>
+      <h1>Auditoría Contable Computacional del Proto-Cuneiforme</h1>
+      <p class="subtitle">
+        Verificación aritmética exacta (metrológica de Englund), cadenas de consolidación entre tablillas con modelos nulos y lector serverless.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid-kpi" id="kpi-grid">
+      <div class="card">
+        <div class="kpi-label">Tablillas en Corpus</div>
+        <div class="kpi-val" id="kpi-total">—</div>
+        <div class="kpi-sub" id="kpi-updated">Esperando ejecución del pipeline</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">P01 · Coincidencia Exacta</div>
+        <div class="kpi-val" id="kpi-p01">—</div>
+        <div class="kpi-sub" id="kpi-p01-sub">Anverso == Reverso (N=1000 nulo)</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">P02 · Cadenas Consolidación</div>
+        <div class="kpi-val" id="kpi-p02">—</div>
+        <div class="kpi-sub" id="kpi-p02-sub">Enlaces &ge; 10 con signos compartidos</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">P03 · Signos Replicados</div>
+        <div class="kpi-val" id="kpi-p03">—</div>
+        <div class="kpi-sub">Asimetría posicional (z &gt; 3, held-out)</div>
+      </div>
+    </section>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="reader">Lector de Tablillas</button>
+      <button class="tab-btn" data-tab="converter">Conversor Metrológico (Englund)</button>
+      <button class="tab-btn" data-tab="chains">Cadenas P02</button>
+    </div>
+
+    <section class="panel active card" id="panel-reader">
+      <div class="controls">
+        <input id="search-input" type="text" placeholder="Buscar P-number (ej. P000001) o signo..." style="min-width: 280px;" />
+        <select id="status-filter">
+          <option value="all">Todos los estados</option>
+          <option value="exact_match">Exact Match (P01)</option>
+          <option value="discrepancy">Discrepancia / Errata</option>
+        </select>
+      </div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>P-Number</th>
+              <th>Periodo</th>
+              <th>Proveniencia</th>
+              <th>Estado P01</th>
+              <th>Sistema</th>
+              <th>Anverso / Reverso</th>
+            </tr>
+          </thead>
+          <tbody id="tablets-tbody">
+            <tr><td colspan="6" style="color:var(--muted);">Ejecuta <code>python run_pipeline.py --step all</code> para poblar <code>docs/data/</code>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="tablet-inspector" class="tablet-detail" style="display:none;"></div>
+    </section>
+
+    <section class="panel card" id="panel-converter">
+      <p style="margin-top:0;color:var(--muted);">
+        Ingresa numerales en sintaxis ATF del CDLI (ejemplo: <code>2(N34) 3(N14) 5(N01)</code> o <code>1(N14) 2(N01) 1(N39B)</code>) para evaluar su valor exacto en todos los sistemas de Englund.
+      </p>
+      <div class="controls">
+        <input id="conv-input" type="text" value="1(N34) 2(N14) 3(N01)" style="min-width:340px;" />
+      </div>
+      <table>
+        <thead>
+          <tr><th>Sistema</th><th>Descripción</th><th>Valor Exacto (unidades N01)</th><th>Decimal</th></tr>
+        </thead>
+        <tbody id="conv-tbody"></tbody>
+      </table>
+    </section>
+
+    <section class="panel card" id="panel-chains">
+      <p style="margin-top:0;color:var(--muted);">
+        Enlaces candidatos donde el total del reverso de una tablilla reaparece como entrada en el anverso de otra de la misma proveniencia compartiendo signos no triviales.
+      </p>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr><th>Origen (Reverso)</th><th>Destino (Anverso)</th><th>Proveniencia</th><th>Valor</th><th>Signos Compartidos</th></tr>
+          </thead>
+          <tbody id="chains-tbody">
+            <tr><td colspan="5" style="color:var(--muted);">Sin cadenas cargadas todavía.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Datos fuente: <a href="https://github.com/cdli-gh/data" target="_blank" rel="noopener">CDLI Open Data</a> &middot;
+      Lista de signos: <a href="https://github.com/cdli-gh/proto-cuneiform_signs" target="_blank" rel="noopener">Englund / CDLI (CC BY 4.0)</a> &middot;
+      Código MIT.
+    </div>
+  </footer>
+
+  <script>
+    // Tablas exactas de Englund expresadas como [numerador, denominador]
+    const SYSTEMS = {
+      S:    { label: "Sexagesimal (conteo general)", map: { N01:[1,1], N14:[10,1], N34:[60,1], N48:[600,1], N45:[3600,1], N54:[36000,1] } },
+      B:    { label: "Bisexagesimal (raciones)",     map: { N01:[1,1], N14:[10,1], N34:[60,1], N51:[120,1], N56:[1200,1], N46:[7200,1] } },
+      SE:   { label: "Capacidad / Cebada (SE)",      map: { N30C:[1,30], N29A:[1,20], N24:[1,10], N39B:[1,5], N01:[1,1], N14:[6,1], N45:[60,1], N48:[180,1] } },
+      GAN2: { label: "Área / Campos (GAN2)",         map: { N08:[1,4], N01:[1,1], N14:[6,1], N34:[18,1], N48:[180,1], N45:[1080,1] } },
+      U4:   { label: "Calendario / Tiempo (U4)",     map: { N01:[1,1], N14:[10,1], N34:[30,1] } }
+    };
+
+    function gcd(a, b) { return b === 0 ? Math.abs(a) : gcd(b, a % b); }
+    function addFrac([n1, d1], [n2, d2]) {
+      const n = n1 * d2 + n2 * d1, d = d1 * d2, g = gcd(n, d);
+      return [n / g, d / g];
+    }
+
+    function updateConverter() {
+      const raw = document.getElementById("conv-input").value.trim();
+      const tokens = [...raw.matchAll(/(\d+)\(([A-Z]\d+[A-Z0-9~]*)\)/g)].map(m => ({ count: parseInt(m[1], 10), sign: m[2] }));
+      const tbody = document.getElementById("conv-tbody");
+      tbody.innerHTML = "";
+      for (const [code, info] of Object.entries(SYSTEMS)) {
+        let valid = tokens.length > 0;
+        let acc = [0, 1];
+        for (const t of tokens) {
+          if (!info.map[t.sign]) { valid = false; break; }
+          const [n, d] = info.map[t.sign];
+          acc = addFrac(acc, [n * t.count, d]);
+        }
+        const tr = document.createElement("tr");
+        const exactStr = valid ? (acc[1] === 1 ? `${acc[0]}` : `${acc[0]}/${acc[1]}`) : "Incompatible";
+        const decStr = valid ? (acc[0] / acc[1]).toFixed(4).replace(/\.?0+$/, "") : "—";
+        tr.innerHTML = `<td class="mono"><strong>${code}</strong></td><td>${info.label}</td><td class="mono">${exactStr}</td><td class="mono">${decStr}</td>`;
+        tbody.appendChild(tr);
+      }
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(`panel-${btn.dataset.tab}`).classList.add("active");
+      });
+    });
+
+    document.getElementById("conv-input").addEventListener("input", updateConverter);
+    updateConverter();
+
+    let allTablets = [];
+
+    function renderTabletInspector(tab) {
+      const box = document.getElementById("tablet-inspector");
+      box.style.display = "grid";
+      const obvHtml = (tab.obverse || []).map(e => `<div class="entry-line"><strong>${e.line_id}.</strong> ${e.raw_text}</div>`).join("") || "<div class='entry-line'>Sin entradas</div>";
+      const revHtml = (tab.reverse || []).map(e => `<div class="entry-line"><strong>${e.line_id}.</strong> ${e.raw_text}</div>`).join("") || "<div class='entry-line'>Sin entradas</div>";
+      box.innerHTML = `
+        <div class="face-box">
+          <div class="face-title">ANVERSO · ${tab.p_number} (${tab.designation || "CDLI"})</div>
+          ${obvHtml}
+        </div>
+        <div class="face-box">
+          <div class="face-title">REVERSO · <a href="${tab.cdli_url}" target="_blank" rel="noopener">Ver en CDLI &rarr;</a></div>
+          ${revHtml}
+        </div>`;
+    }
+
+    function renderTabletsTable() {
+      const q = document.getElementById("search-input").value.trim().toLowerCase();
+      const st = document.getElementById("status-filter").value;
+      const tbody = document.getElementById("tablets-tbody");
+      const filtered = allTablets.filter(t => {
+        if (st !== "all" && t.audit_status !== st) return false;
+        if (!q) return true;
+        const text = `${t.p_number} ${t.designation} ${t.provenience} ${JSON.stringify(t.obverse)} ${JSON.stringify(t.reverse)}`.toLowerCase();
+        return text.includes(q);
+      }).slice(0, 80);
+
+      if (!filtered.length) {
+        tbody.innerHTML = `<tr><td colspan="6" style="color:var(--muted);">No hay tablillas que coincidan con el filtro actual.</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = "";
+      for (const tab of filtered) {
+        const tr = document.createElement("tr");
+        tr.style.cursor = "pointer";
+        const cls = tab.audit_status === "exact_match" ? "pill-ok" : (tab.audit_status === "discrepancy" ? "pill-warn" : "");
+        tr.innerHTML = `
+          <td class="mono"><a href="${tab.cdli_url}" target="_blank" rel="noopener">${tab.p_number}</a></td>
+          <td>${tab.period}</td>
+          <td>${tab.provenience}</td>
+          <td class="mono ${cls}">${tab.audit_status}</td>
+          <td class="mono">${tab.primary_system || "—"}</td>
+          <td class="mono">${tab.obverse_sum || "—"} / ${tab.reverse_sum || "—"}</td>`;
+        tr.addEventListener("click", () => renderTabletInspector(tab));
+        tbody.appendChild(tr);
+      }
+    }
+
+    document.getElementById("search-input").addEventListener("input", renderTabletsTable);
+    document.getElementById("status-filter").addEventListener("change", renderTabletsTable);
+
+    async function loadData() {
+      try {
+        const summary = await (await fetch("data/corpus_summary.json")).json();
+        document.getElementById("kpi-total").textContent = summary.total_tablets ?? 0;
+        document.getElementById("kpi-updated").textContent = summary.generated_at_utc ? `Actualizado: ${summary.generated_at_utc.slice(0, 10)}` : "Placeholder inicial";
+        const p01 = summary.p01_audit || {};
+        document.getElementById("kpi-p01").textContent = p01.auditable_complete ? `${(p01.observed_match_rate * 100).toFixed(1)}%` : "0%";
+        document.getElementById("kpi-p01-sub").textContent = `${p01.exact_matches || 0}/${p01.auditable_complete || 0} exactas (p=${p01.p_value ?? "—"})`;
+        const p02 = summary.p02_consolidation || {};
+        document.getElementById("kpi-p02").textContent = p02.total_observed_links ?? 0;
+        const p03 = summary.p03_networks || {};
+        document.getElementById("kpi-p03").textContent = p03.replicated_significant_signs ?? 0;
+      } catch (e) { /* placeholder */ }
+
+      try {
+        const tabs = await (await fetch("data/tablets_sample.json")).json();
+        if (Array.isArray(tabs) && tabs.length) {
+          allTablets = tabs;
+          renderTabletsTable();
+        }
+      } catch (e) { /* aún no generado */ }
+
+      try {
+        const chains = await (await fetch("data/chains.json")).json();
+        if (Array.isArray(chains) && chains.length) {
+          const tbody = document.getElementById("chains-tbody");
+          tbody.innerHTML = chains.slice(0, 100).map(c => `
+            <tr>
+              <td class="mono"><a href="${c.source_url}" target="_blank" rel="noopener">${c.source_p_number}</a></td>
+              <td class="mono"><a href="${c.target_url}" target="_blank" rel="noopener">${c.target_p_number}</a></td>
+              <td>${c.provenience}</td>
+              <td class="mono">${c.value}</td>
+              <td class="mono">${(c.shared_signs || []).join(", ")}</td>
+            </tr>`).join("");
+        }
+      } catch (e) { /* aún no generado */ }
+    }
+    loadData();
+  </script>
+</body>
+</html>

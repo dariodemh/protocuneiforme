@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "project": "proto_cuneiforme_audit",
+  "random_seed": 20261208,
+  "protocols": [
+    {
+      "id": "P01",
+      "name": "Auditoria_Aritmetica_Interna",
+      "hypothesis": "Las tablillas administrativas completas con entradas en anverso y totales en reverso satisfacen la suma exacta bajo uno de los sistemas metrologicos de Englund (S, B, SE, GAN2), permitiendo aislar errores de escriba vs. posibles erratas del CDLI.",
+      "null_model": "Permutacion aleatoria de valores numericos del reverso entre tablillas del mismo sistema metrologico (N=1000).",
+      "pass_criterion": "Tasa de coincidencia exacta en datos reales supera el percentil 99.9 del modelo nulo."
+    },
+    {
+      "id": "P02",
+      "name": "Cadenas_Consolidacion_Entre_Tablillas",
+      "hypothesis": "Los totales del reverso de tablillas de Uruk IV/III reaparecen como entradas en el anverso de otras tablillas de la misma proveniencia compartiendo signos de producto/institucion a una tasa superior al azar.",
+      "null_model": "Permutacion tablilla-por-tablilla preservando la distribucion marginal de magnitudes (>=10) y signos por proveniencia (N=1000, correccion Benjamini-Hochberg FDR q<0.05).",
+      "pass_criterion": "Exceso estadisticamente significativo (q<0.05) de enlaces con valor >=10 y signos compartidos no triviales."
+    },
+    {
+      "id": "P03",
+      "name": "Diferenciacion_Estructural_Signos",
+      "hypothesis": "La posicion relativa respecto a los numerales y la red bipartita tablilla-signo separan estadisticamente signos de cabecera/institucion de signos de producto.",
+      "null_model": "Aleatorizacion de posicion de signos dentro de cada caso preservando longitud de entrada (N=1000).",
+      "pass_criterion": "Asimetria posicional significativa (z > 3.0 tras FDR) replicada en particion held-out (20% de tablillas)."
+    }
+  ]
+}

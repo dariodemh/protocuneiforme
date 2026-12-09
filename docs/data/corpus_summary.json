@@ -1,0 +1,26 @@
+{
+  "generated_at_utc": null,
+  "total_tablets": 0,
+  "periods": {},
+  "proveniences": {},
+  "p01_audit": {
+    "auditable_complete": 0,
+    "exact_matches": 0,
+    "discrepancies": 0,
+    "observed_match_rate": 0.0,
+    "null_mean_match_rate": 0.0,
+    "p_value": 1.0,
+    "passes_protocol": false
+  },
+  "p02_consolidation": {
+    "total_observed_links": 0,
+    "passes_protocol": false,
+    "provenience_summary": []
+  },
+  "p03_networks": {
+    "signs_evaluated": 0,
+    "replicated_significant_signs": 0,
+    "passes_protocol": false,
+    "top_positional_signs": []
+  }
+}
