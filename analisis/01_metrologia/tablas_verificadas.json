@@ -1,0 +1,3561 @@
+{
+  "version": "ronda1-verificada",
+  "snapshot_sha256": {
+    "cdli_uruk_raw.atf": "cb27acd33d63c5fbd1ded96aedcf171ac7538fe893ef76f9df1f7e41b2bf022a",
+    "cdli_uruk_cat.csv": "dd086d159414dc0c9762b900856113fc2ba4da3d5d45948596fe693f3cf15548"
+  },
+  "convencion": "valor exacto en unidades base del sistema ('num/den'); factor = valor / valor del signo inmediatamente inferior en el mismo subsistema",
+  "advertencia_bibliografica": "H0 = recuerdo de Damerow & Englund (1987) y Englund (1998), NO leído en la fuente en esta ronda (sin acceso web). 'estado' refleja SOLO evidencia del corpus CDLI.",
+  "familias_de_computo": {
+    "SB": "S y B fusionados para el cálculo (N01/N14/N34 idénticos)",
+    "SE": "ŠE, ŠE′, ŠE″, ŠE* agrupados (se totalizan juntos, unidades 1:1)"
+  },
+  "sistemas": {
+    "SB": {
+      "etiqueta": "S/B — sexagesimal (S) y bisexagesimal (B)",
+      "unidad_base": "N01",
+      "signos": {
+        "N01": {
+          "valor": "1",
+          "subsistema": "SB",
+          "estado": "unidad_base",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": null,
+          "perfil_top5": [],
+          "conteo_max_en_notaciones_exclusivas": 8,
+          "histograma_conteos": {
+            "2": 1,
+            "5": 2,
+            "7": 1,
+            "8": 3
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P001492",
+            "P003234",
+            "P004163",
+            "P006146",
+            "P006268",
+            "P006277",
+            "P325347",
+            "P325357"
+          ],
+          "valor_h0": "1",
+          "valor_v01": "1"
+        },
+        "N14": {
+          "valor": "10",
+          "subsistema": "SB",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 243,
+          "cuadran_con_este_valor": 115,
+          "mejor_alternativa": {
+            "valor": "8",
+            "cuadran": 32
+          },
+          "perfil_top5": [
+            {
+              "valor": "10",
+              "cuadran": 115
+            },
+            {
+              "valor": "8",
+              "cuadran": 32
+            },
+            {
+              "valor": "5",
+              "cuadran": 32
+            },
+            {
+              "valor": "20",
+              "cuadran": 32
+            },
+            {
+              "valor": "50",
+              "cuadran": 32
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 5,
+          "histograma_conteos": {
+            "1": 4,
+            "2": 3,
+            "3": 6,
+            "4": 2,
+            "5": 1
+          },
+          "anterior_en_cadena": "N01",
+          "factor_desde_anterior": "10",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P001492",
+            "P003234",
+            "P004163",
+            "P005314",
+            "P006146",
+            "P006268",
+            "P006277",
+            "P325347"
+          ],
+          "valor_h0": "10",
+          "valor_v01": "10"
+        },
+        "N34": {
+          "valor": "60",
+          "subsistema": "SB",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 74,
+          "cuadran_con_este_valor": 30,
+          "mejor_alternativa": {
+            "valor": "20",
+            "cuadran": 17
+          },
+          "perfil_top5": [
+            {
+              "valor": "60",
+              "cuadran": 30
+            },
+            {
+              "valor": "20",
+              "cuadran": 17
+            },
+            {
+              "valor": "100",
+              "cuadran": 15
+            },
+            {
+              "valor": "12",
+              "cuadran": 15
+            },
+            {
+              "valor": "4",
+              "cuadran": 15
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 10
+          },
+          "anterior_en_cadena": "N14",
+          "factor_desde_anterior": "6",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P001492",
+            "P003199",
+            "P003234",
+            "P004163",
+            "P005314",
+            "P006146",
+            "P006268",
+            "P006277"
+          ],
+          "valor_h0": "60",
+          "valor_v01": "60"
+        },
+        "N51": {
+          "valor": "120",
+          "subsistema": "B",
+          "estado": "empate_en_sumas",
+          "casos_que_tocan": 8,
+          "cuadran_con_este_valor": 1,
+          "mejor_alternativa": {
+            "valor": "100",
+            "cuadran": 1
+          },
+          "perfil_top5": [
+            {
+              "valor": "120",
+              "cuadran": 1
+            },
+            {
+              "valor": "100",
+              "cuadran": 1
+            },
+            {
+              "valor": "150",
+              "cuadran": 1
+            },
+            {
+              "valor": "80",
+              "cuadran": 1
+            },
+            {
+              "valor": "60",
+              "cuadran": 1
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 8,
+          "histograma_conteos": {
+            "1": 47,
+            "2": 17,
+            "3": 9,
+            "4": 1,
+            "5": 6,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "anterior_en_cadena": "N34",
+          "factor_desde_anterior": "2",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005314"
+          ],
+          "valor_h0": "120",
+          "valor_v01": "120"
+        },
+        "N48": {
+          "valor": "600",
+          "subsistema": "S",
+          "estado": "decidido_por_duelo_S",
+          "casos_que_tocan": 7,
+          "cuadran_con_este_valor": 3,
+          "mejor_alternativa": {
+            "valor": "480",
+            "cuadran": 3
+          },
+          "perfil_top5": [
+            {
+              "valor": "600",
+              "cuadran": 3
+            },
+            {
+              "valor": "480",
+              "cuadran": 3
+            },
+            {
+              "valor": "720",
+              "cuadran": 3
+            },
+            {
+              "valor": "360",
+              "cuadran": 3
+            },
+            {
+              "valor": "300",
+              "cuadran": 3
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": null,
+          "histograma_conteos": {},
+          "duelo_S": {
+            "N45=600, N48=3600 (H0, recuerdo de Englund)": [],
+            "N48=600, N45=3600 (v0.1 + orden de escritura)": [
+              "P002821",
+              "P003199",
+              "P003499"
+            ]
+          },
+          "anterior_en_cadena": "N34",
+          "factor_desde_anterior": "10",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P003199",
+            "P002821 (1.a)",
+            "P003499 (1.a)"
+          ],
+          "valor_h0": "3600",
+          "valor_v01": "600"
+        },
+        "N54": {
+          "valor": "1200",
+          "subsistema": "B",
+          "estado": "sin_evidencia_de_sumas",
+          "casos_que_tocan": 1,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "960",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1200",
+              "cuadran": 0
+            },
+            {
+              "valor": "960",
+              "cuadran": 0
+            },
+            {
+              "valor": "1440",
+              "cuadran": 0
+            },
+            {
+              "valor": "900",
+              "cuadran": 0
+            },
+            {
+              "valor": "720",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 5,
+          "histograma_conteos": {
+            "1": 6,
+            "2": 1,
+            "3": 1,
+            "5": 1
+          },
+          "anterior_en_cadena": "N51",
+          "factor_desde_anterior": "10",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1200",
+          "valor_v01": "36000"
+        },
+        "N45": {
+          "valor": "3600",
+          "subsistema": "S",
+          "estado": "decidido_por_duelo_S",
+          "casos_que_tocan": 32,
+          "cuadran_con_este_valor": 19,
+          "mejor_alternativa": {
+            "valor": "15",
+            "cuadran": 20
+          },
+          "perfil_top5": [
+            {
+              "valor": "15",
+              "cuadran": 20
+            },
+            {
+              "valor": "3600",
+              "cuadran": 19
+            },
+            {
+              "valor": "3000",
+              "cuadran": 19
+            },
+            {
+              "valor": "2400",
+              "cuadran": 19
+            },
+            {
+              "valor": "4800",
+              "cuadran": 19
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": null,
+          "histograma_conteos": {},
+          "duelo_S": {
+            "N45=600, N48=3600 (H0, recuerdo de Englund)": [],
+            "N48=600, N45=3600 (v0.1 + orden de escritura)": [
+              "P002821",
+              "P003199",
+              "P003499"
+            ]
+          },
+          "anterior_en_cadena": "N48",
+          "factor_desde_anterior": "6",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "600",
+          "valor_v01": "3600"
+        },
+        "N56": {
+          "valor": "7200",
+          "subsistema": "B",
+          "estado": "sin_evidencia_de_sumas",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "6000",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "7200",
+              "cuadran": 0
+            },
+            {
+              "valor": "6000",
+              "cuadran": 0
+            },
+            {
+              "valor": "9000",
+              "cuadran": 0
+            },
+            {
+              "valor": "4800",
+              "cuadran": 0
+            },
+            {
+              "valor": "9600",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 2,
+          "histograma_conteos": {
+            "2": 1
+          },
+          "anterior_en_cadena": "N54",
+          "factor_desde_anterior": "6",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "7200",
+          "valor_v01": "1200"
+        },
+        "N50": {
+          "valor": "36000",
+          "subsistema": "S",
+          "estado": "empate_en_sumas",
+          "casos_que_tocan": 5,
+          "cuadran_con_este_valor": 1,
+          "mejor_alternativa": {
+            "valor": "28800",
+            "cuadran": 1
+          },
+          "perfil_top5": [
+            {
+              "valor": "36000",
+              "cuadran": 1
+            },
+            {
+              "valor": "28800",
+              "cuadran": 1
+            },
+            {
+              "valor": "43200",
+              "cuadran": 1
+            },
+            {
+              "valor": "24000",
+              "cuadran": 1
+            },
+            {
+              "valor": "21600",
+              "cuadran": 1
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": null,
+          "histograma_conteos": {},
+          "anterior_en_cadena": "N45",
+          "factor_desde_anterior": "10",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "36000",
+          "valor_v01": null
+        }
+      },
+      "orden_de_escritura": {
+        "orden_ascendente": [
+          "N01",
+          "N14",
+          "N34",
+          "N51",
+          "N48",
+          "N54",
+          "N45",
+          "N56",
+          "N50"
+        ],
+        "violaciones": []
+      }
+    },
+    "S'": {
+      "etiqueta": "S′ — sexagesimal derivado (N02/N15/N35)",
+      "unidad_base": "N02",
+      "signos": {
+        "N02": {
+          "valor": "1",
+          "subsistema": "S'",
+          "estado": "unidad_base",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": null,
+          "perfil_top5": [],
+          "conteo_max_en_notaciones_exclusivas": 9,
+          "histograma_conteos": {
+            "1": 85,
+            "2": 67,
+            "3": 30,
+            "4": 16,
+            "5": 14,
+            "6": 7,
+            "7": 3,
+            "8": 2,
+            "9": 3
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1",
+          "valor_v01": null
+        },
+        "N15": {
+          "valor": "10",
+          "subsistema": "S'",
+          "estado": "apoyo_debil_por_sumas",
+          "casos_que_tocan": 1,
+          "cuadran_con_este_valor": 1,
+          "mejor_alternativa": {
+            "valor": "8",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "10",
+              "cuadran": 1
+            },
+            {
+              "valor": "8",
+              "cuadran": 0
+            },
+            {
+              "valor": "12",
+              "cuadran": 0
+            },
+            {
+              "valor": "6",
+              "cuadran": 0
+            },
+            {
+              "valor": "5",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 5,
+          "histograma_conteos": {
+            "1": 7,
+            "2": 2,
+            "3": 2,
+            "5": 2
+          },
+          "anterior_en_cadena": "N02",
+          "factor_desde_anterior": "10",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "10",
+          "valor_v01": null
+        },
+        "N35": {
+          "valor": "60",
+          "subsistema": "S'",
+          "estado": "sin_evidencia_de_sumas",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "50",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "60",
+              "cuadran": 0
+            },
+            {
+              "valor": "50",
+              "cuadran": 0
+            },
+            {
+              "valor": "40",
+              "cuadran": 0
+            },
+            {
+              "valor": "80",
+              "cuadran": 0
+            },
+            {
+              "valor": "30",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 5,
+          "histograma_conteos": {
+            "1": 2,
+            "2": 1,
+            "5": 1
+          },
+          "anterior_en_cadena": "N15",
+          "factor_desde_anterior": "6",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "60",
+          "valor_v01": null
+        }
+      },
+      "orden_de_escritura": {
+        "orden_ascendente": [
+          "N02",
+          "N15",
+          "N35"
+        ],
+        "violaciones": []
+      }
+    },
+    "B*": {
+      "etiqueta": "B* — cúmulo N21/N38/N52/N60 (etiqueta tentativa)",
+      "unidad_base": "N21",
+      "signos": {
+        "N21": {
+          "valor": "1",
+          "subsistema": "B*",
+          "estado": "unidad_base",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": null,
+          "perfil_top5": [],
+          "conteo_max_en_notaciones_exclusivas": 5,
+          "histograma_conteos": {
+            "2": 3,
+            "3": 6,
+            "4": 3,
+            "5": 1
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1",
+          "valor_v01": null
+        },
+        "N38": {
+          "valor": "6",
+          "subsistema": "B*",
+          "estado": "no_evaluable_por_sumas",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "5",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "6",
+              "cuadran": 0
+            },
+            {
+              "valor": "5",
+              "cuadran": 0
+            },
+            {
+              "valor": "4",
+              "cuadran": 0
+            },
+            {
+              "valor": "8",
+              "cuadran": 0
+            },
+            {
+              "valor": "3",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 24
+          },
+          "anterior_en_cadena": "N21",
+          "factor_desde_anterior": "6",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "6",
+          "valor_v01": null
+        },
+        "N52": {
+          "valor": "12",
+          "subsistema": "B*",
+          "estado": "no_evaluable_por_sumas",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "10",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "12",
+              "cuadran": 0
+            },
+            {
+              "valor": "10",
+              "cuadran": 0
+            },
+            {
+              "valor": "15",
+              "cuadran": 0
+            },
+            {
+              "valor": "8",
+              "cuadran": 0
+            },
+            {
+              "valor": "6",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 3,
+          "histograma_conteos": {
+            "1": 13,
+            "2": 6,
+            "3": 3
+          },
+          "anterior_en_cadena": "N38",
+          "factor_desde_anterior": "2",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "12",
+          "valor_v01": null
+        },
+        "N60": {
+          "valor": "120",
+          "subsistema": "B*",
+          "estado": "no_evaluable_por_sumas",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "96",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "120",
+              "cuadran": 0
+            },
+            {
+              "valor": "96",
+              "cuadran": 0
+            },
+            {
+              "valor": "144",
+              "cuadran": 0
+            },
+            {
+              "valor": "90",
+              "cuadran": 0
+            },
+            {
+              "valor": "72",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 1
+          },
+          "anterior_en_cadena": "N52",
+          "factor_desde_anterior": "10",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "120",
+          "valor_v01": null
+        }
+      },
+      "orden_de_escritura": {
+        "orden_ascendente": [
+          "N21",
+          "N38",
+          "N52",
+          "N60"
+        ],
+        "violaciones": []
+      }
+    },
+    "SE": {
+      "etiqueta": "ŠE — capacidad (ŠE, ŠE′, ŠE″, ŠE* agrupados)",
+      "unidad_base": "N01",
+      "signos": {
+        "N16": {
+          "valor": "1/120",
+          "subsistema": "ŠE",
+          "estado": "empate_en_sumas",
+          "casos_que_tocan": 1,
+          "cuadran_con_este_valor": 1,
+          "mejor_alternativa": {
+            "valor": "1/180",
+            "cuadran": 1
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/120",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/180",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/90",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/240",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/80",
+              "cuadran": 1
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 4
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/120",
+          "ejemplos_P_informativos": [
+            "P283918 (2.a)"
+          ],
+          "valor_h0": "1/120",
+          "valor_v01": null
+        },
+        "N30~a": {
+          "valor": "1/120",
+          "subsistema": "ŠE",
+          "estado": "sin_evidencia_de_sumas",
+          "casos_que_tocan": 5,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "1/180",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/120",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/180",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/90",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/240",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/80",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 25
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/120",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/120",
+          "valor_v01": null
+        },
+        "N30~c": {
+          "valor": "1/120",
+          "subsistema": "ŠE″",
+          "estado": "empate_en_sumas",
+          "casos_que_tocan": 3,
+          "cuadran_con_este_valor": 1,
+          "mejor_alternativa": {
+            "valor": "1/180",
+            "cuadran": 1
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/120",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/180",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/90",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/240",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/80",
+              "cuadran": 1
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 26
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/120",
+          "ejemplos_P_informativos": [
+            "P325224 (1.a)"
+          ],
+          "valor_h0": "1/120",
+          "valor_v01": "1/30"
+        },
+        "N26": {
+          "valor": "1/60",
+          "subsistema": "ŠE",
+          "estado": "sin_evidencia_de_sumas",
+          "casos_que_tocan": 2,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "1/72",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/60",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/72",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/80",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/48",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/90",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 13
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/60",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/60",
+          "valor_v01": null
+        },
+        "N29~a": {
+          "valor": "1/60",
+          "subsistema": "ŠE",
+          "estado": "empate_en_sumas",
+          "casos_que_tocan": 7,
+          "cuadran_con_este_valor": 1,
+          "mejor_alternativa": {
+            "valor": "1/72",
+            "cuadran": 1
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/60",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/72",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/80",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/48",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/90",
+              "cuadran": 1
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 29
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/60",
+          "ejemplos_P_informativos": [
+            "P283918 (2.a)"
+          ],
+          "valor_h0": "1/60",
+          "valor_v01": "1/20"
+        },
+        "N29~b": {
+          "valor": "1/60",
+          "subsistema": "ŠE′",
+          "estado": "sin_evidencia_de_sumas",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "1/72",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/60",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/72",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/80",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/48",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/90",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 2,
+          "histograma_conteos": {
+            "1": 3,
+            "2": 2
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/60",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/60",
+          "valor_v01": null
+        },
+        "N29~c": {
+          "valor": "1/60",
+          "subsistema": "ŠE″",
+          "estado": "empate_en_sumas",
+          "casos_que_tocan": 1,
+          "cuadran_con_este_valor": 1,
+          "mejor_alternativa": {
+            "valor": "1/72",
+            "cuadran": 1
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/60",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/72",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/80",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/48",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/90",
+              "cuadran": 1
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 2
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/60",
+          "ejemplos_P_informativos": [
+            "P325224 (1.a)"
+          ],
+          "valor_h0": "1/60",
+          "valor_v01": null
+        },
+        "N27": {
+          "valor": "1/60",
+          "subsistema": "ŠE″",
+          "estado": "sin_evidencia_de_sumas",
+          "casos_que_tocan": 2,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "1/72",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/60",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/72",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/80",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/48",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/90",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 10
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/60",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/60",
+          "valor_v01": null
+        },
+        "N28": {
+          "valor": "1/30",
+          "subsistema": "ŠE",
+          "estado": "apoyo_debil_por_sumas",
+          "casos_que_tocan": 7,
+          "cuadran_con_este_valor": 1,
+          "mejor_alternativa": {
+            "valor": "1/32",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/30",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/32",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/40",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/24",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/45",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 32
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/30",
+          "ejemplos_P_informativos": [
+            "P005366"
+          ],
+          "valor_h0": "1/30",
+          "valor_v01": null
+        },
+        "N28~b": {
+          "valor": "1/30",
+          "subsistema": "ŠE′",
+          "estado": "sin_evidencia_de_sumas",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "1/32",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/30",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/32",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/40",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/24",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/45",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": null,
+          "histograma_conteos": {},
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/30",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/30",
+          "valor_v01": null
+        },
+        "N28~c": {
+          "valor": "1/30",
+          "subsistema": "ŠE″",
+          "estado": "apoyo_debil_por_sumas",
+          "casos_que_tocan": 5,
+          "cuadran_con_este_valor": 2,
+          "mejor_alternativa": {
+            "valor": "1/32",
+            "cuadran": 1
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/30",
+              "cuadran": 2
+            },
+            {
+              "valor": "1/32",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/40",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/24",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/45",
+              "cuadran": 1
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 20
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/30",
+          "ejemplos_P_informativos": [
+            "P005366",
+            "P325224 (1.a)"
+          ],
+          "valor_h0": "1/30",
+          "valor_v01": null
+        },
+        "N24": {
+          "valor": "1/10",
+          "subsistema": "ŠE",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 27,
+          "cuadran_con_este_valor": 3,
+          "mejor_alternativa": {
+            "valor": "1/12",
+            "cuadran": 1
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/10",
+              "cuadran": 3
+            },
+            {
+              "valor": "1/12",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/8",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/15",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/16",
+              "cuadran": 1
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 169
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/10",
+          "ejemplos_P_informativos": [
+            "P283918 (2.a)",
+            "P325193 (1.a)"
+          ],
+          "valor_h0": "1/10",
+          "valor_v01": "1/10"
+        },
+        "N24~b": {
+          "valor": "1/10",
+          "subsistema": "ŠE′",
+          "estado": "sin_evidencia_de_sumas",
+          "casos_que_tocan": 1,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "1/12",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/10",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/12",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/8",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/15",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/16",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 10
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/10",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/10",
+          "valor_v01": null
+        },
+        "N25": {
+          "valor": "1/10",
+          "subsistema": "ŠE″",
+          "estado": "apoyo_debil_por_sumas",
+          "casos_que_tocan": 25,
+          "cuadran_con_este_valor": 4,
+          "mejor_alternativa": {
+            "valor": "1/12",
+            "cuadran": 3
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/10",
+              "cuadran": 4
+            },
+            {
+              "valor": "1/12",
+              "cuadran": 3
+            },
+            {
+              "valor": "1/8",
+              "cuadran": 3
+            },
+            {
+              "valor": "1/15",
+              "cuadran": 3
+            },
+            {
+              "valor": "1/16",
+              "cuadran": 3
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 91
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/10",
+          "ejemplos_P_informativos": [
+            "P005314",
+            "P006384 (1.a)",
+            "P283919 (1.a)",
+            "P325224 (1.a)"
+          ],
+          "valor_h0": "1/10",
+          "valor_v01": null
+        },
+        "N24~a": {
+          "valor": "1/10",
+          "subsistema": "ŠE*",
+          "estado": "apoyo_debil_por_sumas",
+          "casos_que_tocan": 4,
+          "cuadran_con_este_valor": 1,
+          "mejor_alternativa": {
+            "valor": "1/12",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/10",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/12",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/8",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/15",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/16",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 19
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/10",
+          "ejemplos_P_informativos": [
+            "P005325"
+          ],
+          "valor_h0": "1/10",
+          "valor_v01": null
+        },
+        "N39~a": {
+          "valor": "1/5",
+          "subsistema": "ŠE",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 49,
+          "cuadran_con_este_valor": 12,
+          "mejor_alternativa": {
+            "valor": "1/4",
+            "cuadran": 6
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/5",
+              "cuadran": 12
+            },
+            {
+              "valor": "1/4",
+              "cuadran": 6
+            },
+            {
+              "valor": "1/6",
+              "cuadran": 5
+            },
+            {
+              "valor": "1/8",
+              "cuadran": 5
+            },
+            {
+              "valor": "1/10",
+              "cuadran": 5
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 4,
+          "histograma_conteos": {
+            "1": 125,
+            "2": 116,
+            "3": 55,
+            "4": 36
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/5",
+          "ejemplos_P_informativos": [
+            "P005116",
+            "P005189",
+            "P005335",
+            "P005372",
+            "P005373",
+            "P005362 (1.a)",
+            "P231788 (2.a)",
+            "P283918 (2.a)"
+          ],
+          "valor_h0": "1/5",
+          "valor_v01": null
+        },
+        "N39~b": {
+          "valor": "1/5",
+          "subsistema": "ŠE",
+          "estado": "sin_evidencia_de_sumas",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "1/6",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/5",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/6",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/4",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/8",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/10",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 4,
+          "histograma_conteos": {
+            "1": 1,
+            "2": 4,
+            "3": 2,
+            "4": 3
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/5",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/5",
+          "valor_v01": "1/5"
+        },
+        "N41": {
+          "valor": "1/5",
+          "subsistema": "ŠE′",
+          "estado": "apoyo_debil_por_sumas",
+          "casos_que_tocan": 7,
+          "cuadran_con_este_valor": 2,
+          "mejor_alternativa": {
+            "valor": "1/6",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/5",
+              "cuadran": 2
+            },
+            {
+              "valor": "1/6",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/4",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/8",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/10",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 4,
+          "histograma_conteos": {
+            "1": 13,
+            "2": 19,
+            "3": 13,
+            "4": 8
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/5",
+          "ejemplos_P_informativos": [
+            "P005116",
+            "P231788 (3.a)"
+          ],
+          "valor_h0": "1/5",
+          "valor_v01": null
+        },
+        "N42~a": {
+          "valor": "1/5",
+          "subsistema": "ŠE″",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 36,
+          "cuadran_con_este_valor": 10,
+          "mejor_alternativa": {
+            "valor": "1/6",
+            "cuadran": 3
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/5",
+              "cuadran": 10
+            },
+            {
+              "valor": "1/6",
+              "cuadran": 3
+            },
+            {
+              "valor": "1/4",
+              "cuadran": 3
+            },
+            {
+              "valor": "1/8",
+              "cuadran": 3
+            },
+            {
+              "valor": "1/10",
+              "cuadran": 3
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 4,
+          "histograma_conteos": {
+            "1": 93,
+            "2": 54,
+            "3": 34,
+            "4": 18
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/5",
+          "ejemplos_P_informativos": [
+            "P005314",
+            "P005362 (1.a)",
+            "P005363 (1.a)",
+            "P006328 (1.a)",
+            "P006328 (2.a)",
+            "P006378 (1.a)",
+            "P006384 (1.a)",
+            "P283919 (1.a)"
+          ],
+          "valor_h0": "1/5",
+          "valor_v01": null
+        },
+        "N42~b": {
+          "valor": "1/5",
+          "subsistema": "ŠE″",
+          "estado": "sin_evidencia_de_sumas",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "1/6",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/5",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/6",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/4",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/8",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/10",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 2,
+          "histograma_conteos": {
+            "2": 1
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/5",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/5",
+          "valor_v01": null
+        },
+        "N40": {
+          "valor": "1/5",
+          "subsistema": "ŠE*",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 25,
+          "cuadran_con_este_valor": 8,
+          "mejor_alternativa": {
+            "valor": "1/6",
+            "cuadran": 1
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/5",
+              "cuadran": 8
+            },
+            {
+              "valor": "1/6",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/4",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/8",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/10",
+              "cuadran": 1
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 4,
+          "histograma_conteos": {
+            "1": 30,
+            "2": 25,
+            "3": 20,
+            "4": 13
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/5",
+          "ejemplos_P_informativos": [
+            "P005325",
+            "P005331",
+            "P005366",
+            "P004908 (2.a)",
+            "P004908 (3.a)",
+            "P005362 (1.a)",
+            "P005363 (1.a)",
+            "P325454 (1.a)"
+          ],
+          "valor_h0": "1/5",
+          "valor_v01": null
+        },
+        "N01": {
+          "valor": "1",
+          "subsistema": "ŠE",
+          "estado": "unidad_base",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": null,
+          "perfil_top5": [],
+          "conteo_max_en_notaciones_exclusivas": 5,
+          "histograma_conteos": {
+            "1": 75,
+            "2": 34,
+            "3": 23,
+            "4": 25,
+            "5": 14
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005094",
+            "P005105",
+            "P005116",
+            "P005189",
+            "P005283",
+            "P005335",
+            "P005339",
+            "P005360"
+          ],
+          "valor_h0": "1",
+          "valor_v01": "1"
+        },
+        "N04": {
+          "valor": "1",
+          "subsistema": "ŠE′",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 27,
+          "cuadran_con_este_valor": 12,
+          "mejor_alternativa": {
+            "valor": "2",
+            "cuadran": 2
+          },
+          "perfil_top5": [
+            {
+              "valor": "1",
+              "cuadran": 12
+            },
+            {
+              "valor": "2",
+              "cuadran": 2
+            },
+            {
+              "valor": "3",
+              "cuadran": 2
+            },
+            {
+              "valor": "4",
+              "cuadran": 2
+            },
+            {
+              "valor": "5",
+              "cuadran": 2
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 5,
+          "histograma_conteos": {
+            "1": 54,
+            "2": 42,
+            "3": 36,
+            "4": 21,
+            "5": 16
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005105",
+            "P005116",
+            "P005450",
+            "P005384 (1.a)",
+            "P005445 (1.a)",
+            "P231788 (3.a)",
+            "P325232 (2.a)",
+            "P325232 (1.a)"
+          ],
+          "valor_h0": "1",
+          "valor_v01": null
+        },
+        "N05": {
+          "valor": "1",
+          "subsistema": "ŠE″",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 37,
+          "cuadran_con_este_valor": 14,
+          "mejor_alternativa": {
+            "valor": "3",
+            "cuadran": 3
+          },
+          "perfil_top5": [
+            {
+              "valor": "1",
+              "cuadran": 14
+            },
+            {
+              "valor": "3",
+              "cuadran": 3
+            },
+            {
+              "valor": "2",
+              "cuadran": 2
+            },
+            {
+              "valor": "4",
+              "cuadran": 2
+            },
+            {
+              "valor": "5",
+              "cuadran": 2
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 5,
+          "histograma_conteos": {
+            "1": 64,
+            "2": 36,
+            "3": 26,
+            "4": 30,
+            "5": 20
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005283",
+            "P005314",
+            "P006374",
+            "P005156 (1.a)",
+            "P005162 (1.a)",
+            "P005362 (1.a)",
+            "P005363 (1.a)",
+            "P006328 (1.a)"
+          ],
+          "valor_h0": "1",
+          "valor_v01": null
+        },
+        "N03": {
+          "valor": "1",
+          "subsistema": "ŠE*",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 26,
+          "cuadran_con_este_valor": 10,
+          "mejor_alternativa": {
+            "valor": "3",
+            "cuadran": 2
+          },
+          "perfil_top5": [
+            {
+              "valor": "1",
+              "cuadran": 10
+            },
+            {
+              "valor": "3",
+              "cuadran": 2
+            },
+            {
+              "valor": "5",
+              "cuadran": 2
+            },
+            {
+              "valor": "2",
+              "cuadran": 1
+            },
+            {
+              "valor": "4",
+              "cuadran": 1
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 5,
+          "histograma_conteos": {
+            "1": 44,
+            "2": 28,
+            "3": 27,
+            "4": 17,
+            "5": 3
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005283",
+            "P005325",
+            "P005326",
+            "P005331",
+            "P005366",
+            "P004908 (2.a)",
+            "P004908 (3.a)",
+            "P005362 (1.a)"
+          ],
+          "valor_h0": "1",
+          "valor_v01": null
+        },
+        "N14": {
+          "valor": "6",
+          "subsistema": "ŠE",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 300,
+          "cuadran_con_este_valor": 133,
+          "mejor_alternativa": {
+            "valor": "8",
+            "cuadran": 90
+          },
+          "perfil_top5": [
+            {
+              "valor": "6",
+              "cuadran": 133
+            },
+            {
+              "valor": "8",
+              "cuadran": 90
+            },
+            {
+              "valor": "5",
+              "cuadran": 89
+            },
+            {
+              "valor": "2",
+              "cuadran": 89
+            },
+            {
+              "valor": "10",
+              "cuadran": 89
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 9,
+          "histograma_conteos": {
+            "1": 29,
+            "2": 21,
+            "3": 14,
+            "4": 8,
+            "5": 9,
+            "6": 10,
+            "7": 7,
+            "8": 6,
+            "9": 6
+          },
+          "anterior_en_cadena": "N01",
+          "factor_desde_anterior": "6",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005094",
+            "P005105",
+            "P005116",
+            "P005189",
+            "P005283",
+            "P005335",
+            "P005339",
+            "P005353"
+          ],
+          "valor_h0": "6",
+          "valor_v01": "6"
+        },
+        "N19": {
+          "valor": "6",
+          "subsistema": "ŠE′",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 40,
+          "cuadran_con_este_valor": 22,
+          "mejor_alternativa": {
+            "valor": "24",
+            "cuadran": 1
+          },
+          "perfil_top5": [
+            {
+              "valor": "6",
+              "cuadran": 22
+            },
+            {
+              "valor": "24",
+              "cuadran": 1
+            },
+            {
+              "valor": "36",
+              "cuadran": 1
+            },
+            {
+              "valor": "5",
+              "cuadran": 0
+            },
+            {
+              "valor": "4",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 9,
+          "histograma_conteos": {
+            "1": 50,
+            "2": 47,
+            "3": 38,
+            "4": 21,
+            "5": 17,
+            "6": 13,
+            "7": 14,
+            "8": 12,
+            "9": 4
+          },
+          "anterior_en_cadena": "N04",
+          "factor_desde_anterior": "6",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005105",
+            "P005116",
+            "P005353",
+            "P005379",
+            "P005402",
+            "P005450",
+            "P005453",
+            "P006064"
+          ],
+          "valor_h0": "6",
+          "valor_v01": null
+        },
+        "N20": {
+          "valor": "6",
+          "subsistema": "ŠE″",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 25,
+          "cuadran_con_este_valor": 15,
+          "mejor_alternativa": {
+            "valor": "24",
+            "cuadran": 1
+          },
+          "perfil_top5": [
+            {
+              "valor": "6",
+              "cuadran": 15
+            },
+            {
+              "valor": "24",
+              "cuadran": 1
+            },
+            {
+              "valor": "5",
+              "cuadran": 0
+            },
+            {
+              "valor": "4",
+              "cuadran": 0
+            },
+            {
+              "valor": "8",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 9,
+          "histograma_conteos": {
+            "1": 42,
+            "2": 28,
+            "3": 13,
+            "4": 11,
+            "5": 8,
+            "6": 4,
+            "7": 3,
+            "8": 5,
+            "9": 4
+          },
+          "anterior_en_cadena": "N05",
+          "factor_desde_anterior": "6",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005283",
+            "P005314",
+            "P005366",
+            "P006374",
+            "P519296",
+            "P005156 (1.a)",
+            "P005162 (1.a)",
+            "P005362 (1.a)"
+          ],
+          "valor_h0": "6",
+          "valor_v01": null
+        },
+        "N18": {
+          "valor": "6",
+          "subsistema": "ŠE*",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 13,
+          "cuadran_con_este_valor": 7,
+          "mejor_alternativa": {
+            "valor": "4",
+            "cuadran": 3
+          },
+          "perfil_top5": [
+            {
+              "valor": "6",
+              "cuadran": 7
+            },
+            {
+              "valor": "4",
+              "cuadran": 3
+            },
+            {
+              "valor": "1",
+              "cuadran": 3
+            },
+            {
+              "valor": "5",
+              "cuadran": 2
+            },
+            {
+              "valor": "8",
+              "cuadran": 2
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 9,
+          "histograma_conteos": {
+            "1": 13,
+            "2": 10,
+            "3": 5,
+            "5": 3,
+            "7": 1,
+            "8": 2,
+            "9": 2
+          },
+          "anterior_en_cadena": "N03",
+          "factor_desde_anterior": "6",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005325",
+            "P005326",
+            "P005331",
+            "P005366",
+            "P005362 (1.a)",
+            "P005363 (1.a)",
+            "P325454 (1.a)"
+          ],
+          "valor_h0": "6",
+          "valor_v01": null
+        },
+        "N45": {
+          "valor": "60",
+          "subsistema": "ŠE",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 54,
+          "cuadran_con_este_valor": 30,
+          "mejor_alternativa": {
+            "valor": "4",
+            "cuadran": 1
+          },
+          "perfil_top5": [
+            {
+              "valor": "60",
+              "cuadran": 30
+            },
+            {
+              "valor": "4",
+              "cuadran": 1
+            },
+            {
+              "valor": "48",
+              "cuadran": 0
+            },
+            {
+              "valor": "72",
+              "cuadran": 0
+            },
+            {
+              "valor": "36",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 2,
+          "histograma_conteos": {
+            "1": 20,
+            "2": 11
+          },
+          "anterior_en_cadena": "N14",
+          "factor_desde_anterior": "10",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005094",
+            "P005189",
+            "P005283",
+            "P005335",
+            "P005339",
+            "P005353",
+            "P005360",
+            "P005372"
+          ],
+          "valor_h0": "60",
+          "valor_v01": "60"
+        },
+        "N46": {
+          "valor": "60",
+          "subsistema": "ŠE′",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 28,
+          "cuadran_con_este_valor": 17,
+          "mejor_alternativa": {
+            "valor": "48",
+            "cuadran": 3
+          },
+          "perfil_top5": [
+            {
+              "valor": "60",
+              "cuadran": 17
+            },
+            {
+              "valor": "48",
+              "cuadran": 3
+            },
+            {
+              "valor": "90",
+              "cuadran": 3
+            },
+            {
+              "valor": "5",
+              "cuadran": 3
+            },
+            {
+              "valor": "3",
+              "cuadran": 3
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 2,
+          "histograma_conteos": {
+            "1": 64,
+            "2": 19
+          },
+          "anterior_en_cadena": "N19",
+          "factor_desde_anterior": "10",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005116",
+            "P005353",
+            "P005450",
+            "P005453",
+            "P006064",
+            "P005353 (2.a)",
+            "P005353 (1.a)",
+            "P005384 (1.a)"
+          ],
+          "valor_h0": "60",
+          "valor_v01": null
+        },
+        "N47": {
+          "valor": "60",
+          "subsistema": "ŠE″",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 7,
+          "cuadran_con_este_valor": 4,
+          "mejor_alternativa": {
+            "valor": "48",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "60",
+              "cuadran": 4
+            },
+            {
+              "valor": "48",
+              "cuadran": 0
+            },
+            {
+              "valor": "72",
+              "cuadran": 0
+            },
+            {
+              "valor": "36",
+              "cuadran": 0
+            },
+            {
+              "valor": "30",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 5,
+          "histograma_conteos": {
+            "1": 8,
+            "2": 7,
+            "5": 1
+          },
+          "anterior_en_cadena": "N20",
+          "factor_desde_anterior": "10",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P006374",
+            "P519296",
+            "P005363 (1.a)",
+            "P325454 (1.a)"
+          ],
+          "valor_h0": "60",
+          "valor_v01": null
+        },
+        "N34": {
+          "valor": "180",
+          "subsistema": "ŠE",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 88,
+          "cuadran_con_este_valor": 34,
+          "mejor_alternativa": {
+            "valor": "240",
+            "cuadran": 24
+          },
+          "perfil_top5": [
+            {
+              "valor": "180",
+              "cuadran": 34
+            },
+            {
+              "valor": "240",
+              "cuadran": 24
+            },
+            {
+              "valor": "72",
+              "cuadran": 24
+            },
+            {
+              "valor": "24",
+              "cuadran": 24
+            },
+            {
+              "valor": "8",
+              "cuadran": 24
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 7,
+          "histograma_conteos": {
+            "1": 9,
+            "2": 3,
+            "3": 2,
+            "4": 3,
+            "6": 2,
+            "7": 1
+          },
+          "anterior_en_cadena": "N45",
+          "factor_desde_anterior": "3",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005189",
+            "P005335",
+            "P005339",
+            "P005360",
+            "P005372",
+            "P005373",
+            "P005375",
+            "P005450"
+          ],
+          "valor_h0": "180",
+          "valor_v01": null
+        },
+        "N36": {
+          "valor": "180",
+          "subsistema": "ŠE′",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 10,
+          "cuadran_con_este_valor": 6,
+          "mejor_alternativa": {
+            "valor": "120",
+            "cuadran": 2
+          },
+          "perfil_top5": [
+            {
+              "valor": "180",
+              "cuadran": 6
+            },
+            {
+              "valor": "120",
+              "cuadran": 2
+            },
+            {
+              "valor": "240",
+              "cuadran": 2
+            },
+            {
+              "valor": "90",
+              "cuadran": 1
+            },
+            {
+              "valor": "72",
+              "cuadran": 1
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 9,
+          "histograma_conteos": {
+            "1": 13,
+            "2": 5,
+            "3": 3,
+            "4": 1,
+            "9": 2
+          },
+          "anterior_en_cadena": "N46",
+          "factor_desde_anterior": "3",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005450",
+            "P005453",
+            "P005445 (1.a)",
+            "P325232 (2.a)",
+            "P325232 (1.a)",
+            "P464273 (2.a)"
+          ],
+          "valor_h0": "180",
+          "valor_v01": null
+        },
+        "N37": {
+          "valor": "180",
+          "subsistema": "ŠE″",
+          "estado": "sin_evidencia_de_sumas",
+          "casos_que_tocan": 2,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "120",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "180",
+              "cuadran": 0
+            },
+            {
+              "valor": "120",
+              "cuadran": 0
+            },
+            {
+              "valor": "240",
+              "cuadran": 0
+            },
+            {
+              "valor": "90",
+              "cuadran": 0
+            },
+            {
+              "valor": "72",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 2,
+          "histograma_conteos": {
+            "1": 4,
+            "2": 1
+          },
+          "anterior_en_cadena": "N47",
+          "factor_desde_anterior": "3",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "180",
+          "valor_v01": null
+        },
+        "N48": {
+          "valor": "1800",
+          "subsistema": "ŠE",
+          "estado": "apoyo_debil_por_sumas",
+          "casos_que_tocan": 10,
+          "cuadran_con_este_valor": 5,
+          "mejor_alternativa": {
+            "valor": "1440",
+            "cuadran": 4
+          },
+          "perfil_top5": [
+            {
+              "valor": "1800",
+              "cuadran": 5
+            },
+            {
+              "valor": "1440",
+              "cuadran": 4
+            },
+            {
+              "valor": "2160",
+              "cuadran": 4
+            },
+            {
+              "valor": "1200",
+              "cuadran": 4
+            },
+            {
+              "valor": "1080",
+              "cuadran": 4
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 3,
+          "histograma_conteos": {
+            "1": 3,
+            "3": 1
+          },
+          "anterior_en_cadena": "N34",
+          "factor_desde_anterior": "10",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005335",
+            "P325232 (1.a)"
+          ],
+          "valor_h0": "1800",
+          "valor_v01": "180"
+        },
+        "N49": {
+          "valor": "1800",
+          "subsistema": "ŠE′",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 4,
+          "cuadran_con_este_valor": 3,
+          "mejor_alternativa": {
+            "valor": "1440",
+            "cuadran": 1
+          },
+          "perfil_top5": [
+            {
+              "valor": "1800",
+              "cuadran": 3
+            },
+            {
+              "valor": "1440",
+              "cuadran": 1
+            },
+            {
+              "valor": "2160",
+              "cuadran": 1
+            },
+            {
+              "valor": "1200",
+              "cuadran": 1
+            },
+            {
+              "valor": "1080",
+              "cuadran": 1
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 4,
+          "histograma_conteos": {
+            "1": 5,
+            "3": 3,
+            "4": 2
+          },
+          "anterior_en_cadena": "N36",
+          "factor_desde_anterior": "10",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [
+            "P005402",
+            "P325232 (2.a)",
+            "P325232 (1.a)"
+          ],
+          "valor_h0": "1800",
+          "valor_v01": null
+        }
+      },
+      "orden_de_escritura": {
+        "orden_ascendente": [
+          "N16",
+          "N30~a",
+          "N30~c",
+          "N26",
+          "N29~a",
+          "N29~b",
+          "N29~c",
+          "N27",
+          "N28",
+          "N28~b",
+          "N28~c",
+          "N24",
+          "N24~b",
+          "N25",
+          "N24~a",
+          "N39~a",
+          "N39~b",
+          "N41",
+          "N42~a",
+          "N42~b",
+          "N40",
+          "N01",
+          "N04",
+          "N05",
+          "N03",
+          "N14",
+          "N19",
+          "N20",
+          "N18",
+          "N45",
+          "N46",
+          "N47",
+          "N34",
+          "N36",
+          "N37",
+          "N48",
+          "N49"
+        ],
+        "violaciones": [
+          {
+            "menor_escrito_antes_que_mayor": "N30~a antes que N24",
+            "n": 1,
+            "orden_descendente_n": 7
+          },
+          {
+            "menor_escrito_antes_que_mayor": "N26 antes que N28",
+            "n": 1,
+            "orden_descendente_n": 0
+          },
+          {
+            "menor_escrito_antes_que_mayor": "N26 antes que N24",
+            "n": 1,
+            "orden_descendente_n": 4
+          },
+          {
+            "menor_escrito_antes_que_mayor": "N39~a antes que N41",
+            "n": 1,
+            "orden_descendente_n": 1
+          },
+          {
+            "menor_escrito_antes_que_mayor": "N42~a antes que N40",
+            "n": 1,
+            "orden_descendente_n": 0
+          },
+          {
+            "menor_escrito_antes_que_mayor": "N01 antes que N04",
+            "n": 1,
+            "orden_descendente_n": 1
+          },
+          {
+            "menor_escrito_antes_que_mayor": "N01 antes que N19",
+            "n": 1,
+            "orden_descendente_n": 4
+          },
+          {
+            "menor_escrito_antes_que_mayor": "N14 antes que N19",
+            "n": 8,
+            "orden_descendente_n": 4
+          },
+          {
+            "menor_escrito_antes_que_mayor": "N45 antes que N46",
+            "n": 3,
+            "orden_descendente_n": 0
+          },
+          {
+            "menor_escrito_antes_que_mayor": "N34 antes que N36",
+            "n": 4,
+            "orden_descendente_n": 1
+          },
+          {
+            "menor_escrito_antes_que_mayor": "N48 antes que N49",
+            "n": 2,
+            "orden_descendente_n": 0
+          }
+        ]
+      }
+    },
+    "GAN2": {
+      "etiqueta": "GAN2 — superficie",
+      "unidad_base": "N01",
+      "signos": {
+        "N08": {
+          "valor": "1/4",
+          "subsistema": "GAN2",
+          "estado": "no_resuelto",
+          "casos_que_tocan": 17,
+          "cuadran_con_este_valor": 1,
+          "mejor_alternativa": {
+            "valor": "1/2",
+            "cuadran": 3
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/2",
+              "cuadran": 3
+            },
+            {
+              "valor": "1/4",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/5",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/3",
+              "cuadran": 1
+            },
+            {
+              "valor": "1/6",
+              "cuadran": 1
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 9,
+          "histograma_conteos": {
+            "1": 11,
+            "2": 1,
+            "3": 3,
+            "4": 1,
+            "6": 2,
+            "7": 1,
+            "8": 2,
+            "9": 2
+          },
+          "nota": "conteos de N08 hasta 9 en notaciones GAN2: incompatible con N08 = 1/4 de N01; ninguna ecuación lo aísla (se cancela)",
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/4",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/4",
+          "valor_v01": "1/4"
+        },
+        "N01": {
+          "valor": "1",
+          "subsistema": "GAN2",
+          "estado": "unidad_base",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": null,
+          "perfil_top5": [],
+          "conteo_max_en_notaciones_exclusivas": 5,
+          "histograma_conteos": {
+            "1": 7,
+            "2": 5,
+            "3": 15,
+            "4": 6,
+            "5": 5
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1",
+          "valor_v01": "1"
+        },
+        "N22": {
+          "valor": "6",
+          "subsistema": "GAN2",
+          "estado": "apoyo_debil_por_sumas",
+          "casos_que_tocan": 5,
+          "cuadran_con_este_valor": 2,
+          "mejor_alternativa": {
+            "valor": "5",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "6",
+              "cuadran": 2
+            },
+            {
+              "valor": "5",
+              "cuadran": 0
+            },
+            {
+              "valor": "4",
+              "cuadran": 0
+            },
+            {
+              "valor": "8",
+              "cuadran": 0
+            },
+            {
+              "valor": "3",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 2,
+          "histograma_conteos": {
+            "1": 50,
+            "2": 36
+          },
+          "anterior_en_cadena": "N01",
+          "factor_desde_anterior": "6",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "6",
+          "valor_v01": null
+        },
+        "N14": {
+          "valor": "18",
+          "subsistema": "GAN2",
+          "estado": "verificado_por_sumas",
+          "casos_que_tocan": 26,
+          "cuadran_con_este_valor": 9,
+          "mejor_alternativa": {
+            "valor": "20",
+            "cuadran": 7
+          },
+          "perfil_top5": [
+            {
+              "valor": "18",
+              "cuadran": 9
+            },
+            {
+              "valor": "20",
+              "cuadran": 7
+            },
+            {
+              "valor": "15",
+              "cuadran": 7
+            },
+            {
+              "valor": "12",
+              "cuadran": 7
+            },
+            {
+              "valor": "24",
+              "cuadran": 7
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 9,
+          "histograma_conteos": {
+            "1": 19,
+            "2": 6,
+            "3": 7,
+            "4": 3,
+            "5": 6,
+            "6": 1,
+            "9": 1
+          },
+          "anterior_en_cadena": "N22",
+          "factor_desde_anterior": "3",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "18",
+          "valor_v01": "6"
+        },
+        "N50": {
+          "valor": "180",
+          "subsistema": "GAN2",
+          "estado": "apoyo_debil_por_sumas",
+          "casos_que_tocan": 4,
+          "cuadran_con_este_valor": 1,
+          "mejor_alternativa": {
+            "valor": "144",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "180",
+              "cuadran": 1
+            },
+            {
+              "valor": "144",
+              "cuadran": 0
+            },
+            {
+              "valor": "216",
+              "cuadran": 0
+            },
+            {
+              "valor": "120",
+              "cuadran": 0
+            },
+            {
+              "valor": "108",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 5,
+          "histograma_conteos": {
+            "1": 2,
+            "2": 1,
+            "4": 2,
+            "5": 1
+          },
+          "anterior_en_cadena": "N14",
+          "factor_desde_anterior": "10",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "180",
+          "valor_v01": null
+        },
+        "N45": {
+          "valor": "1080",
+          "subsistema": "GAN2",
+          "estado": "empate_en_sumas",
+          "casos_que_tocan": 6,
+          "cuadran_con_este_valor": 1,
+          "mejor_alternativa": {
+            "valor": "900",
+            "cuadran": 1
+          },
+          "perfil_top5": [
+            {
+              "valor": "1080",
+              "cuadran": 1
+            },
+            {
+              "valor": "900",
+              "cuadran": 1
+            },
+            {
+              "valor": "720",
+              "cuadran": 1
+            },
+            {
+              "valor": "1440",
+              "cuadran": 1
+            },
+            {
+              "valor": "540",
+              "cuadran": 1
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 3,
+          "histograma_conteos": {
+            "1": 1,
+            "2": 1,
+            "3": 1
+          },
+          "anterior_en_cadena": "N50",
+          "factor_desde_anterior": "6",
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1080",
+          "valor_v01": "1080"
+        }
+      },
+      "orden_de_escritura": {
+        "orden_ascendente": [
+          "N08",
+          "N01",
+          "N22",
+          "N14",
+          "N50",
+          "N45"
+        ],
+        "violaciones": []
+      }
+    },
+    "EN": {
+      "etiqueta": "EN? — cúmulo N07/N08/N09/N11/N12 (Uruk IV; etiqueta tentativa)",
+      "unidad_base": "N01",
+      "signos": {
+        "N12": {
+          "valor": "1/32",
+          "subsistema": "EN",
+          "estado": "no_evaluable_por_sumas",
+          "casos_que_tocan": 1,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "1/30",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/32",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/30",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/40",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/45",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/24",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 1
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/32",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/32",
+          "valor_v01": null
+        },
+        "N11": {
+          "valor": "1/16",
+          "subsistema": "EN",
+          "estado": "no_evaluable_por_sumas",
+          "casos_que_tocan": 1,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "1/15",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/16",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/15",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/20",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/12",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/24",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 3
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/16",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/16",
+          "valor_v01": null
+        },
+        "N09": {
+          "valor": "1/8",
+          "subsistema": "EN",
+          "estado": "no_evaluable_por_sumas",
+          "casos_que_tocan": 5,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "1/10",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/8",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/10",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/6",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/12",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/15",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 6
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/8",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/8",
+          "valor_v01": null
+        },
+        "N07~b": {
+          "valor": "1/4",
+          "subsistema": "EN",
+          "estado": "no_evaluable_por_sumas",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "1/5",
+            "cuadran": 0
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/4",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/5",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/3",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/6",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/8",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 3,
+          "histograma_conteos": {
+            "3": 1
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/4",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/4",
+          "valor_v01": null
+        },
+        "N07~a": {
+          "valor": "1/4",
+          "subsistema": "EN",
+          "estado": "no_evaluable_por_sumas",
+          "casos_que_tocan": 18,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "1/2",
+            "cuadran": 8
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/2",
+              "cuadran": 8
+            },
+            {
+              "valor": "1/4",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/5",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/3",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/6",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 3,
+          "histograma_conteos": {
+            "1": 9,
+            "2": 8,
+            "3": 6
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/4",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/4",
+          "valor_v01": null
+        },
+        "N08": {
+          "valor": "1/2",
+          "subsistema": "EN",
+          "estado": "no_evaluable_por_sumas",
+          "casos_que_tocan": 8,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": {
+            "valor": "1/4",
+            "cuadran": 8
+          },
+          "perfil_top5": [
+            {
+              "valor": "1/4",
+              "cuadran": 8
+            },
+            {
+              "valor": "1/2",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/3",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/5",
+              "cuadran": 0
+            },
+            {
+              "valor": "1/6",
+              "cuadran": 0
+            }
+          ],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 1
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": "1/2",
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1/2",
+          "valor_v01": null
+        },
+        "N01": {
+          "valor": "1",
+          "subsistema": "EN",
+          "estado": "unidad_base",
+          "casos_que_tocan": 0,
+          "cuadran_con_este_valor": 0,
+          "mejor_alternativa": null,
+          "perfil_top5": [],
+          "conteo_max_en_notaciones_exclusivas": 1,
+          "histograma_conteos": {
+            "1": 3
+          },
+          "anterior_en_cadena": null,
+          "factor_desde_anterior": null,
+          "fraccion_de_la_unidad_base": null,
+          "ejemplos_P_informativos": [],
+          "valor_h0": "1",
+          "valor_v01": null
+        }
+      },
+      "orden_de_escritura": {
+        "orden_ascendente": [
+          "N12",
+          "N11",
+          "N09",
+          "N07~b",
+          "N07~a",
+          "N08",
+          "N01"
+        ],
+        "violaciones": []
+      }
+    }
+  },
+  "decisiones": [
+    {
+      "tema": "S: N45 vs N48",
+      "decision": "N48=600, N45=3600 (v0.1 + orden de escritura)",
+      "duelo_solo_SB": {
+        "N45=600, N48=3600 (H0, recuerdo de Englund)": 0,
+        "N48=600, N45=3600 (v0.1 + orden de escritura)": 3
+      },
+      "evidencia_adicional": "orden de escritura, conteo máximo de N48 en S y casi-cuadres (ver informe.md §2)"
+    }
+  ],
+  "tablillas_por_subsistema": {
+    "ŠE": {
+      "evaluables_H": 9,
+      "evaluables_A": 11,
+      "cuadran_A": 10,
+      "no_trivial_A": 10,
+      "nivel_L1_A": 9,
+      "v01_cuadra_A": 6,
+      "informativas_A": 6,
+      "cuadran_H": 6,
+      "no_trivial_H": 6,
+      "nivel_L1_H": 4,
+      "v01_cuadra_H": 3,
+      "informativas_H": 5,
+      "nivel_L2_A": 1,
+      "nivel_L2_H": 2,
+      "intracaso_A": 36,
+      "intracaso_cuadran_no_trivial_A": 7,
+      "intracaso_informativas_A": 4,
+      "intracaso_H": 8,
+      "intracaso_cuadran_no_trivial_H": 1,
+      "intracaso_informativas_H": 1
+    },
+    "ŠE+ŠE″": {
+      "evaluables_H": 3,
+      "cuadran_H": 1,
+      "no_trivial_H": 1,
+      "nivel_L1_H": 1,
+      "informativas_H": 1,
+      "evaluables_A": 1,
+      "intracaso_H": 7,
+      "intracaso_A": 4,
+      "intracaso_cuadran_no_trivial_A": 2,
+      "intracaso_informativas_A": 2
+    },
+    "S/B (solo N01/N14/N34)": {
+      "evaluables_H": 63,
+      "evaluables_A": 83,
+      "cuadran_A": 52,
+      "no_trivial_A": 25,
+      "nivel_L1_A": 17,
+      "v01_cuadra_A": 25,
+      "cuadran_H": 36,
+      "no_trivial_H": 30,
+      "nivel_L1_H": 21,
+      "v01_cuadra_H": 30,
+      "informativas_H": 5,
+      "informativas_A": 3,
+      "nivel_L2_H": 8,
+      "nivel_L1c_A": 1,
+      "nivel_L1c_H": 1,
+      "nivel_L2_A": 7,
+      "intracaso_H": 47,
+      "intracaso_A": 80,
+      "intracaso_cuadran_no_trivial_A": 24,
+      "intracaso_cuadran_no_trivial_H": 11,
+      "intracaso_informativas_A": 2,
+      "intracaso_informativas_H": 4
+    },
+    "EN": {
+      "evaluables_A": 14,
+      "evaluables_H": 5,
+      "cuadran_H": 1
+    },
+    "S'": {
+      "evaluables_H": 4,
+      "evaluables_A": 1,
+      "cuadran_A": 1,
+      "cuadran_H": 2,
+      "no_trivial_H": 1,
+      "nivel_L1_H": 1,
+      "intracaso_A": 1
+    },
+    "GAN2": {
+      "evaluables_H": 4,
+      "evaluables_A": 5,
+      "cuadran_A": 1,
+      "intracaso_A": 12,
+      "intracaso_H": 8,
+      "intracaso_cuadran_no_trivial_A": 1,
+      "intracaso_cuadran_no_trivial_H": 2
+    },
+    "S": {
+      "evaluables_H": 2,
+      "cuadran_H": 1,
+      "no_trivial_H": 1,
+      "nivel_L1_H": 1,
+      "informativas_H": 1,
+      "v01_cuadra_H": 1,
+      "evaluables_A": 5,
+      "cuadran_A": 1,
+      "intracaso_A": 3,
+      "intracaso_cuadran_no_trivial_A": 2,
+      "intracaso_informativas_A": 2,
+      "intracaso_H": 1
+    },
+    "ŠE+ŠE′": {
+      "evaluables_H": 9,
+      "evaluables_A": 8,
+      "cuadran_A": 5,
+      "no_trivial_A": 5,
+      "nivel_L1_A": 2,
+      "informativas_A": 5,
+      "cuadran_H": 5,
+      "no_trivial_H": 3,
+      "nivel_L2_H": 2,
+      "informativas_H": 3,
+      "nivel_L1c_A": 1,
+      "nivel_L2_A": 2,
+      "nivel_L1_H": 1,
+      "intracaso_A": 19,
+      "intracaso_cuadran_no_trivial_A": 10,
+      "intracaso_informativas_A": 9,
+      "intracaso_H": 4,
+      "intracaso_cuadran_no_trivial_H": 1,
+      "intracaso_informativas_H": 1
+    },
+    "ŠE+ŠE″+ŠE*": {
+      "evaluables_A": 2,
+      "cuadran_A": 2,
+      "no_trivial_A": 2,
+      "nivel_L1_A": 2,
+      "informativas_A": 2,
+      "evaluables_H": 1,
+      "cuadran_H": 1,
+      "intracaso_A": 17,
+      "intracaso_H": 3,
+      "intracaso_cuadran_no_trivial_A": 2,
+      "intracaso_informativas_A": 2,
+      "intracaso_cuadran_no_trivial_H": 1,
+      "intracaso_informativas_H": 1
+    },
+    "ŠE″": {
+      "evaluables_A": 3,
+      "cuadran_A": 2,
+      "no_trivial_A": 2,
+      "nivel_L1_A": 2,
+      "informativas_A": 2,
+      "intracaso_A": 7,
+      "intracaso_cuadran_no_trivial_A": 5,
+      "intracaso_informativas_A": 5,
+      "intracaso_H": 3,
+      "intracaso_cuadran_no_trivial_H": 1,
+      "intracaso_informativas_H": 1
+    },
+    "ŠE*": {
+      "evaluables_A": 2,
+      "cuadran_A": 2,
+      "no_trivial_A": 2,
+      "nivel_L3_A": 1,
+      "informativas_A": 2,
+      "nivel_L1_A": 1,
+      "evaluables_H": 1,
+      "cuadran_H": 1,
+      "no_trivial_H": 1,
+      "nivel_L1_H": 1,
+      "informativas_H": 1,
+      "intracaso_A": 2,
+      "intracaso_cuadran_no_trivial_A": 2,
+      "intracaso_informativas_A": 2
+    },
+    "ŠE′": {
+      "evaluables_H": 1,
+      "intracaso_A": 3,
+      "intracaso_cuadran_no_trivial_A": 2,
+      "intracaso_informativas_A": 2,
+      "intracaso_H": 1,
+      "intracaso_cuadran_no_trivial_H": 1,
+      "intracaso_informativas_H": 1
+    },
+    "B+S": {
+      "evaluables_H": 1,
+      "evaluables_A": 1
+    },
+    "ŠE″+ŠE*": {
+      "evaluables_H": 1,
+      "intracaso_A": 2
+    },
+    "B": {
+      "intracaso_A": 5
+    },
+    "ŠE′+ŠE″": {
+      "intracaso_A": 1,
+      "intracaso_cuadran_no_trivial_A": 1,
+      "intracaso_informativas_A": 1,
+      "intracaso_H": 1,
+      "intracaso_cuadran_no_trivial_H": 1,
+      "intracaso_informativas_H": 1
+    },
+    "ŠE+ŠE*": {
+      "intracaso_A": 5
+    }
+  },
+  "controles_positivos": {
+    "S/B (solo N01/N14/N34)": [
+      "P005573",
+      "P006268",
+      "P005138",
+      "P005469",
+      "P325748",
+      "P005476",
+      "P006082",
+      "P387747",
+      "P002510",
+      "P003234",
+      "P006277",
+      "P000813",
+      "P000998",
+      "P001704",
+      "P003075",
+      "P003249",
+      "P003252",
+      "P003985",
+      "P004112",
+      "P004249",
+      "P006025",
+      "P006072",
+      "P006073",
+      "P382662",
+      "P387748",
+      "P325347",
+      "P005088",
+      "P005275",
+      "P005410",
+      "P005460",
+      "P006067",
+      "P006394",
+      "P464156",
+      "P006063",
+      "P001492",
+      "P004163",
+      "P005413",
+      "P006146",
+      "P325357",
+      "P001156",
+      "P001244",
+      "P001269",
+      "P001368",
+      "P001382",
+      "P001402",
+      "P001550",
+      "P001556",
+      "P001565",
+      "P002109",
+      "P004358",
+      "P005463",
+      "P252166",
+      "P325353",
+      "P325356",
+      "P464151"
+    ],
+    "ŠE": [
+      "P005335",
+      "P005372",
+      "P005360",
+      "P005375",
+      "P005080",
+      "P005094",
+      "P006256",
+      "P002540",
+      "P005396",
+      "P387742",
+      "P005339",
+      "P005405",
+      "P005189",
+      "P005373",
+      "P005465",
+      "P005135"
+    ],
+    "ŠE+ŠE′": [
+      "P006064",
+      "P005353",
+      "P005379",
+      "P005105",
+      "P005402",
+      "P005450",
+      "P005116",
+      "P005453"
+    ],
+    "ŠE*": [
+      "P005325",
+      "P005326",
+      "P005331"
+    ],
+    "ŠE+ŠE″+ŠE*": [
+      "P005366",
+      "P005283"
+    ],
+    "ŠE″": [
+      "P005314",
+      "P519296"
+    ],
+    "S": [
+      "P003199"
+    ],
+    "S'": [
+      "P006053"
+    ],
+    "ŠE+ŠE″": [
+      "P006374"
+    ]
+  }
+}

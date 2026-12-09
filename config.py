@@ -31,6 +31,7 @@ MIN_SHARED_SIGNS = 1          # Exige al menos 1 signo de producto/institución 
 CDLI_DATA_REPO = "https://github.com/cdli-gh/data.git"
 CDLI_SIGNS_REPO = "https://github.com/cdli-gh/proto-cuneiform_signs.git"
 
-# Modelos CLI (verificar nombres exactos con `claude --help`)
-CLAUDE_HAIKU_MODEL = "claude-haiku-5-5"
-CLAUDE_OPUS_MODEL = "claude-opus-5-5"
+# Modelos CLI verificados en `claude` (Claude Code CLI)
+CLAUDE_HAIKU_MODEL = "haiku"
+CLAUDE_SONNET_MODEL = "sonnet"
+CLAUDE_OPUS_MODEL = "opus"

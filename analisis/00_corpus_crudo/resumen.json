@@ -1,0 +1,1605 @@
+{
+  "snapshot": {
+    "manifest": {
+      "source": "https://cdli.earth/search?period=<Uruk V|IV|III>&format=json",
+      "downloaded_utc": "2026-12-09T03:14:13Z",
+      "total_artifacts": 8026,
+      "artifacts_with_atf": 7417,
+      "files": {
+        "cdli_uruk_raw.jsonl": {
+          "bytes": 59249493,
+          "sha256": "b279a04ddd5fa9aaca8330158f760f6ef568d869ccee28f23d0b1b02f6d7c8a3"
+        },
+        "cdli_uruk_raw.atf": {
+          "bytes": 2097333,
+          "sha256": "cb27acd33d63c5fbd1ded96aedcf171ac7538fe893ef76f9df1f7e41b2bf022a"
+        },
+        "cdli_uruk_cat.csv": {
+          "bytes": 1613231,
+          "sha256": "dd086d159414dc0c9762b900856113fc2ba4da3d5d45948596fe693f3cf15548"
+        }
+      }
+    },
+    "hashes_verificados": {
+      "cdli_uruk_raw.jsonl": {
+        "sha256": "b279a04ddd5fa9aaca8330158f760f6ef568d869ccee28f23d0b1b02f6d7c8a3",
+        "coincide_manifest": true,
+        "bytes": 59249493
+      },
+      "cdli_uruk_raw.atf": {
+        "sha256": "cb27acd33d63c5fbd1ded96aedcf171ac7538fe893ef76f9df1f7e41b2bf022a",
+        "coincide_manifest": true,
+        "bytes": 2097333
+      },
+      "cdli_uruk_cat.csv": {
+        "sha256": "dd086d159414dc0c9762b900856113fc2ba4da3d5d45948596fe693f3cf15548",
+        "coincide_manifest": true,
+        "bytes": 1613231
+      }
+    },
+    "snapshot_sha256": "6d39080fff8e72365f5173e52d33603186da763b31e4bcb426b8a32a10416873"
+  },
+  "a_catalogo": {
+    "n_artefactos": 8026,
+    "n_con_atf_catalogo": 7417,
+    "n_bloques_atf": 7417,
+    "n_bloques_con_lineas": 6075,
+    "por_periodo": {
+      "Uruk III": 5934,
+      "Uruk IV": 1892,
+      "Uruk V": 200
+    },
+    "con_atf_por_periodo": {
+      "Uruk III": 5439,
+      "Uruk IV": 1836,
+      "Uruk V": 142
+    },
+    "proveniencia_top15": [
+      [
+        "Uruk (mod. Warka)",
+        4982
+      ],
+      [
+        "uncertain (mod. uncertain)",
+        1443
+      ],
+      [
+        "Umma (mod. Tell Jokha)",
+        400
+      ],
+      [
+        "uncertain (mod. Jemdet Nasr)",
+        305
+      ],
+      [
+        "Tutub (mod. Khafaje)",
+        297
+      ],
+      [
+        "Unknown",
+        106
+      ],
+      [
+        "uncertain (mod. Tell Agrab)",
+        68
+      ],
+      [
+        "Kish (mod. Tell Ingharra)",
+        54
+      ],
+      [
+        "Susa (mod. Shush)",
+        51
+      ],
+      [
+        "Girsu (mod. Tello)",
+        45
+      ],
+      [
+        "uncertain (mod. Tell Uqair)",
+        42
+      ],
+      [
+        "Ur (mod. Tell Muqayyar)",
+        42
+      ],
+      [
+        "uncertain (mod. Godin Tepe)",
+        39
+      ],
+      [
+        "Nagar (mod. Tell Brak)",
+        29
+      ],
+      [
+        "Larsa (mod. Tell as-Senkereh)",
+        28
+      ]
+    ],
+    "genero": {
+      "Administrative": 7197,
+      "Lexical": 710,
+      "Seals and sealings": 58,
+      "": 40,
+      "Vocabularies": 11,
+      "Official or display": 4,
+      "Mathematical": 3,
+      "Account": 2,
+      "Literary": 1
+    },
+    "con_atf_por_genero": {
+      "Administrative": 6619,
+      "Lexical": 708,
+      "Seals and sealings": 53,
+      "": 19,
+      "Vocabularies": 11,
+      "Mathematical": 3,
+      "Account": 2,
+      "Literary": 1,
+      "Official or display": 1
+    }
+  },
+  "b_lineas": {
+    "lineas_contenido": 42109,
+    "lineas_con_numeral": 29334,
+    "perdidas_v01": 8520,
+    "pct_perdidas_v01": 20.233,
+    "numerales_perdidas_v01": 5848,
+    "pct_numerales_perdidas_v01": 19.936,
+    "capturadas_v01": 33589,
+    "entradas_v01_parser_real": 33589,
+    "consistencia_conteo": true,
+    "lineas_sin_id_reconocible": 0,
+    "formas_id": [
+      {
+        "forma": "N",
+        "lineas": 28981,
+        "perdidas_v01": 3,
+        "pct_perdidas": 0.01,
+        "ejemplo": "P000001 1. [N] , [...]"
+      },
+      {
+        "forma": "N.a",
+        "lineas": 5427,
+        "perdidas_v01": 5427,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P000735 1.a. 2(N39~a) , HI@g~a EN~a SZIM~a"
+      },
+      {
+        "forma": "N'",
+        "lineas": 4610,
+        "perdidas_v01": 0,
+        "pct_perdidas": 0.0,
+        "ejemplo": "P000001 1'. 1(N01) , [...]"
+      },
+      {
+        "forma": "N.aN",
+        "lineas": 2590,
+        "perdidas_v01": 2590,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P000742 1.a1. [1(N01)] , HI@g~a"
+      },
+      {
+        "forma": "N.aNA",
+        "lineas": 98,
+        "perdidas_v01": 98,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P002413 1.b1A. [...] 2(N01) , |U4x1(N57)| TUR"
+      },
+      {
+        "forma": "N.aNB",
+        "lineas": 79,
+        "perdidas_v01": 79,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P002413 1.b1B. , EN~a AB~a#?"
+      },
+      {
+        "forma": "N.a'",
+        "lineas": 62,
+        "perdidas_v01": 62,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P000062 3.a'. 1(N01) , NAR#"
+      },
+      {
+        "forma": "N.aNBN",
+        "lineas": 60,
+        "perdidas_v01": 60,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P002694 3.b1B1. , [...]"
+      },
+      {
+        "forma": "N.aN.aN",
+        "lineas": 40,
+        "perdidas_v01": 40,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P387752 1.b1.b01. , NIN NAB DI"
+      },
+      {
+        "forma": "aN",
+        "lineas": 34,
+        "perdidas_v01": 34,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P464118 a001. [...]"
+      },
+      {
+        "forma": "N.aNa",
+        "lineas": 26,
+        "perdidas_v01": 26,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P006378 1.b2a. 2(N42~a) , BA KU~b2 SZIM~a#"
+      },
+      {
+        "forma": "N'.a",
+        "lineas": 15,
+        "perdidas_v01": 15,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P325744 2'.a. 1(N38)"
+      },
+      {
+        "forma": "AN",
+        "lineas": 12,
+        "perdidas_v01": 12,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P471683 A1. UDU~a SZU MUSZEN"
+      },
+      {
+        "forma": "DN",
+        "lineas": 12,
+        "perdidas_v01": 12,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P471687 D1. [...] AB2?"
+      },
+      {
+        "forma": "N.aNAN",
+        "lineas": 8,
+        "perdidas_v01": 8,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P003529 3.b1A1. 1(N01) , DUG~c"
+      },
+      {
+        "forma": "N.aN.a",
+        "lineas": 8,
+        "perdidas_v01": 8,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P006414 1.c2.a. 2(N05)# 2(N42~a) , SZE~a# X"
+      },
+      {
+        "forma": "N.aNC",
+        "lineas": 7,
+        "perdidas_v01": 7,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P002413 1.b1C. , [...]"
+      },
+      {
+        "forma": "N.aNaN",
+        "lineas": 7,
+        "perdidas_v01": 7,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P218054 1.a1a1. [...] 5(N01)# , [...] UDU~a#?"
+      },
+      {
+        "forma": "CN",
+        "lineas": 7,
+        "perdidas_v01": 7,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P471687 C1. |DUG~b+X|?"
+      },
+      {
+        "forma": "BN",
+        "lineas": 5,
+        "perdidas_v01": 5,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P471687 B1. [...]"
+      },
+      {
+        "forma": "N.a.N",
+        "lineas": 4,
+        "perdidas_v01": 4,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P006363 1.b.3. 1(N01) , GURUSZDA~a"
+      },
+      {
+        "forma": "NaNaN",
+        "lineas": 4,
+        "perdidas_v01": 4,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P411608 1b2a1. 1(N01) , GAL~a"
+      },
+      {
+        "forma": "N.aN'",
+        "lineas": 4,
+        "perdidas_v01": 4,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P471695 2.b3'. , (EN~a AN EZINU~d)a"
+      },
+      {
+        "forma": "EN",
+        "lineas": 3,
+        "perdidas_v01": 3,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P471687 E1. DARA3~c SIG2~b"
+      },
+      {
+        "forma": "N.aBN",
+        "lineas": 2,
+        "perdidas_v01": 2,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P006254 1.aB1. 2(N01) , SI4~f#"
+      },
+      {
+        "forma": "N-N",
+        "lineas": 2,
+        "perdidas_v01": 2,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P006275 6-7. 1(N01) , SANGA~a UMUN2"
+      },
+      {
+        "forma": "Na",
+        "lineas": 1,
+        "perdidas_v01": 0,
+        "pct_perdidas": 0.0,
+        "ejemplo": "P002113 1a. 8(N01)# , SZITA~a1 EN~a [...] SAG"
+      },
+      {
+        "forma": "N.'",
+        "lineas": 1,
+        "perdidas_v01": 1,
+        "pct_perdidas": 100.0,
+        "ejemplo": "P411614 1.'. [...]"
+      }
+    ],
+    "marcas_estructurales": {
+      "column": 13169,
+      "obverse": 6061,
+      "tablet": 6054,
+      "reverse": 3070,
+      "surface": 1362,
+      "object": 1357,
+      "seal": 47,
+      "bottom": 26,
+      "top": 3,
+      "left": 2,
+      "fragment": 2
+    }
+  },
+  "c_numerales": {
+    "tokens_numerales": 37438,
+    "tokens_familia_N": 37430,
+    "tokens_otra_familia": {
+      "LAGAB~a": 8
+    },
+    "cantidades": {
+      "entero": 37438
+    },
+    "signos_N_distintos": 61,
+    "variantes_distintas": 98,
+    "top50_signos_N": [
+      [
+        "N01",
+        21625
+      ],
+      [
+        "N14",
+        5930
+      ],
+      [
+        "N57",
+        1830
+      ],
+      [
+        "N34",
+        1819
+      ],
+      [
+        "N39",
+        578
+      ],
+      [
+        "N45",
+        484
+      ],
+      [
+        "N08",
+        430
+      ],
+      [
+        "N24",
+        409
+      ],
+      [
+        "N02",
+        388
+      ],
+      [
+        "N19",
+        365
+      ],
+      [
+        "N04",
+        339
+      ],
+      [
+        "N42",
+        294
+      ],
+      [
+        "N05",
+        271
+      ],
+      [
+        "N58",
+        257
+      ],
+      [
+        "N51",
+        209
+      ],
+      [
+        "N20",
+        189
+      ],
+      [
+        "N48",
+        176
+      ],
+      [
+        "N03",
+        169
+      ],
+      [
+        "N50",
+        167
+      ],
+      [
+        "N25",
+        149
+      ],
+      [
+        "N22",
+        145
+      ],
+      [
+        "N46",
+        142
+      ],
+      [
+        "N28",
+        131
+      ],
+      [
+        "N40",
+        118
+      ],
+      [
+        "N30",
+        111
+      ],
+      [
+        "N41",
+        88
+      ],
+      [
+        "N29",
+        72
+      ],
+      [
+        "N36",
+        67
+      ],
+      [
+        "N18",
+        51
+      ],
+      [
+        "N07",
+        46
+      ],
+      [
+        "N26",
+        45
+      ],
+      [
+        "N52",
+        44
+      ],
+      [
+        "N38",
+        30
+      ],
+      [
+        "N15",
+        30
+      ],
+      [
+        "N47",
+        28
+      ],
+      [
+        "N54",
+        28
+      ],
+      [
+        "N59",
+        27
+      ],
+      [
+        "N21",
+        21
+      ],
+      [
+        "N06",
+        20
+      ],
+      [
+        "N09",
+        18
+      ],
+      [
+        "N49",
+        17
+      ],
+      [
+        "N27",
+        13
+      ],
+      [
+        "N16",
+        10
+      ],
+      [
+        "N35",
+        7
+      ],
+      [
+        "N37",
+        7
+      ],
+      [
+        "N23",
+        6
+      ],
+      [
+        "N11",
+        4
+      ],
+      [
+        "N43",
+        4
+      ],
+      [
+        "N60",
+        4
+      ],
+      [
+        "N31",
+        3
+      ]
+    ],
+    "top20_variantes": [
+      [
+        "N01",
+        21607
+      ],
+      [
+        "N14",
+        5927
+      ],
+      [
+        "N57",
+        1830
+      ],
+      [
+        "N34",
+        1817
+      ],
+      [
+        "N39~a",
+        543
+      ],
+      [
+        "N45",
+        482
+      ],
+      [
+        "N08",
+        421
+      ],
+      [
+        "N02",
+        388
+      ],
+      [
+        "N19",
+        365
+      ],
+      [
+        "N24",
+        353
+      ],
+      [
+        "N04",
+        339
+      ],
+      [
+        "N42~a",
+        291
+      ],
+      [
+        "N05",
+        271
+      ],
+      [
+        "N58",
+        257
+      ],
+      [
+        "N51",
+        209
+      ],
+      [
+        "N20",
+        189
+      ],
+      [
+        "N48",
+        176
+      ],
+      [
+        "N03",
+        169
+      ],
+      [
+        "N50",
+        167
+      ],
+      [
+        "N25",
+        149
+      ]
+    ],
+    "en_lineas_perdidas_v01": 8112,
+    "en_lineas_capturadas": 29282,
+    "fallan_RE_NUMERAL": 1454,
+    "pct_fallan_sobre_capturadas": 4.966,
+    "pct_perdidos_total_v01": 25.552,
+    "cantidad_n_marcada_rota": 0,
+    "razones_fallo": {
+      "otro": 771,
+      "variante_~minuscula": 659,
+      "modificador_@": 24
+    },
+    "ejemplos_fallo": {
+      "otro": [
+        "P000006 10: |GURUSZ~ax2(N14)|",
+        "P000006 1: |AB2x2(N14)|",
+        "P000007 4': |1(N58).BAD~b|"
+      ],
+      "variante_~minuscula": [
+        "P000148 1': 1(N29~a)",
+        "P000734 1: 1(N39~a)",
+        "P000734 1: 4(N39~a)"
+      ],
+      "modificador_@": [
+        "P000409 1: [1(N01@f)]",
+        "P000409 1: 1(N01@f)",
+        "P000409 2: 1(N01@f)"
+      ]
+    },
+    "top20_formas_fallidas": [
+      [
+        "1(N39~a)",
+        137
+      ],
+      [
+        "2(N39~a)",
+        107
+      ],
+      [
+        "|U4x1(N57)|",
+        86
+      ],
+      [
+        "|1(N58).BAD~a|",
+        67
+      ],
+      [
+        "3(N39~a)",
+        53
+      ],
+      [
+        "1(N42~a)",
+        52
+      ],
+      [
+        "|DUG~cx1(N57)|",
+        41
+      ],
+      [
+        "|U4.1(N08)|",
+        41
+      ],
+      [
+        "2(N42~a)",
+        37
+      ],
+      [
+        "|U4x2(N57)|",
+        36
+      ],
+      [
+        "|1(N57).SZUBUR|",
+        34
+      ],
+      [
+        "|E2~ax1(N57)@t|",
+        31
+      ],
+      [
+        "1(N29~a)",
+        27
+      ],
+      [
+        "4(N39~a)",
+        27
+      ],
+      [
+        "|U4x3(N57)|",
+        25
+      ],
+      [
+        "|U4x1(N01)|",
+        25
+      ],
+      [
+        "|3(N57).PIRIG~b1|",
+        24
+      ],
+      [
+        "1(N30~a)",
+        22
+      ],
+      [
+        "3(N42~a)",
+        22
+      ],
+      [
+        "1(N30~c)",
+        20
+      ]
+    ]
+  },
+  "d_otros": {
+    "clases_token_todas": {
+      "sign": 48559,
+      "comma": 39913,
+      "numeral": 37394,
+      "ellipsis": 29718,
+      "unknown_sign": 6656,
+      "compound": 2609,
+      "numeral_unknown": 717
+    },
+    "compuestos_total": 2609,
+    "compuestos_perdidos_v01_en_lineas_capturadas": 2147,
+    "compuestos_distintos": 604,
+    "top20_compuestos": [
+      [
+        "|DUG~bxX|",
+        128
+      ],
+      [
+        "|SZE~a.NAM2|",
+        105
+      ],
+      [
+        "|GA~a.ZATU753|",
+        85
+      ],
+      [
+        "|GI&GI|",
+        80
+      ],
+      [
+        "|NI~a.RU|",
+        78
+      ],
+      [
+        "|SAL.KUR~a|",
+        49
+      ],
+      [
+        "|BU~a+DU6~a|",
+        44
+      ],
+      [
+        "|GISZxSZU2~a|",
+        38
+      ],
+      [
+        "|SZU2.EN~a|",
+        37
+      ],
+      [
+        "|TUG2~a.(BAD&BAD)|",
+        35
+      ],
+      [
+        "|ZATU714xHI@g~a|",
+        34
+      ],
+      [
+        "|ZATU737xSAL|",
+        33
+      ],
+      [
+        "|NUN~a+EN~a|",
+        33
+      ],
+      [
+        "|ZATU759xKU6~a|",
+        31
+      ],
+      [
+        "|ZATU651xEN~a|",
+        28
+      ],
+      [
+        "|GISZ.TE|",
+        27
+      ],
+      [
+        "|ZATU737xDI|",
+        26
+      ],
+      [
+        "|SZE~a&SZE~a|",
+        26
+      ],
+      [
+        "|SAR~axSZE~a|",
+        24
+      ],
+      [
+        "|SZU&SZU|",
+        22
+      ]
+    ],
+    "comas_total": 39913,
+    "comas_en_lineas_capturadas": 31841,
+    "dolar_total": 5153,
+    "dolar_top": [
+      [
+        "$ beginning broken",
+        1433
+      ],
+      [
+        "$ (no linguistic content)",
+        1379
+      ],
+      [
+        "$ rest broken",
+        1239
+      ],
+      [
+        "$ blank space",
+        545
+      ],
+      [
+        "$ broken",
+        251
+      ],
+      [
+        "$ blank",
+        110
+      ],
+      [
+        "$ (not given)",
+        82
+      ],
+      [
+        "$ n lines broken",
+        31
+      ],
+      [
+        "$ (colophon)",
+        20
+      ],
+      [
+        "$ double ruling",
+        11
+      ],
+      [
+        "$ (defaced)",
+        8
+      ],
+      [
+        "$ rest of column broken",
+        8
+      ],
+      [
+        "$ beginning of column broken",
+        5
+      ],
+      [
+        "$ (colophon ?)",
+        4
+      ],
+      [
+        "$ (no legend)",
+        3
+      ],
+      [
+        "$ (not imaged)",
+        3
+      ],
+      [
+        "$ ( no linguistic content)",
+        3
+      ],
+      [
+        "$blank space",
+        2
+      ],
+      [
+        "$ double ruling vertical",
+        2
+      ],
+      [
+        "$ several lines broken",
+        2
+      ],
+      [
+        "$ (design, colophon)",
+        1
+      ],
+      [
+        "$ (design)",
+        1
+      ],
+      [
+        "$ (human design)",
+        1
+      ],
+      [
+        "$ (unknown fit of following in vessels e",
+        1
+      ],
+      [
+        "$ ([...])",
+        1
+      ]
+    ],
+    "single_ruling": 0,
+    "double_ruling": 13,
+    "blank": 658,
+    "lineas_Q": 6939,
+    "tablillas_con_Q": 563,
+    "lineas_hash_comentario": 7721
+  },
+  "e_dano": {
+    "tablillas_con_lineas": 6075,
+    "marcadas_broken_v01": 5110,
+    "pct_broken_v01": 84.115,
+    "con_numeral_danado": 3323,
+    "pct_numeral_danado": 54.7,
+    "solo_signo_textual_danado": 2287,
+    "pct_solo_textual": 37.646,
+    "intactas": 465,
+    "pct_intactas": 7.654,
+    "broken_v01_pero_numerales_sanos": 2057,
+    "broken_v01_pero_totalmente_intactas": 0,
+    "broken_v01_solo_texto": 2057,
+    "numeral_danado_no_marcadas_v01": 270,
+    "corchete_en_cualquier_parte": 5111
+  },
+  "f_ejemplos": {
+    "admin_intactas_obv_rev_total": 40,
+    "admin_intactas_top15": [
+      {
+        "p": "P005314",
+        "signos": [
+          "N05",
+          "N14",
+          "N20",
+          "N25",
+          "N28",
+          "N30",
+          "N34",
+          "N42",
+          "N51"
+        ],
+        "n_signos": 9,
+        "periodo": "Uruk III",
+        "obv": {
+          "N51": 7,
+          "N30": 2,
+          "N05": 8,
+          "N42": 6,
+          "N34": 1,
+          "N28": 2,
+          "N20": 2,
+          "N14": 3,
+          "N25": 1
+        },
+        "rev": {
+          "N20": 3,
+          "N05": 3,
+          "N42": 1,
+          "N25": 1
+        }
+      },
+      {
+        "p": "P005335",
+        "signos": [
+          "N01",
+          "N14",
+          "N34",
+          "N39",
+          "N45",
+          "N48",
+          "N58"
+        ],
+        "n_signos": 7,
+        "periodo": "Uruk III",
+        "obv": {
+          "N45": 5,
+          "N14": 20,
+          "N01": 6,
+          "N34": 4
+        },
+        "rev": {
+          "N34": 11,
+          "N45": 3,
+          "N14": 6,
+          "N01": 6,
+          "N39": 6,
+          "N48": 1,
+          "N58": 1
+        }
+      },
+      {
+        "p": "P464182",
+        "signos": [
+          "N01",
+          "N04",
+          "N14",
+          "N19",
+          "N45",
+          "N46",
+          "N57"
+        ],
+        "n_signos": 7,
+        "periodo": "Uruk III",
+        "obv": {
+          "N14": 13,
+          "N01": 6,
+          "N57": 3,
+          "N19": 10,
+          "N04": 12
+        },
+        "rev": {
+          "N14": 26,
+          "N01": 5,
+          "N57": 4,
+          "N45": 5,
+          "N19": 21,
+          "N04": 13,
+          "N46": 1
+        }
+      },
+      {
+        "p": "P006064",
+        "signos": [
+          "N01",
+          "N14",
+          "N19",
+          "N34",
+          "N45",
+          "N46"
+        ],
+        "n_signos": 6,
+        "periodo": "Uruk III",
+        "obv": {
+          "N14": 37,
+          "N46": 1,
+          "N19": 4,
+          "N01": 4
+        },
+        "rev": {
+          "N34": 2,
+          "N14": 8,
+          "N01": 8,
+          "N46": 1,
+          "N19": 4,
+          "N45": 2
+        }
+      },
+      {
+        "p": "P001319",
+        "signos": [
+          "N01",
+          "N07",
+          "N09",
+          "N11",
+          "N12"
+        ],
+        "n_signos": 5,
+        "periodo": "Uruk IV",
+        "obv": {
+          "N07": 1,
+          "N11": 1
+        },
+        "rev": {
+          "N01": 1,
+          "N07": 3,
+          "N09": 1,
+          "N12": 1
+        }
+      },
+      {
+        "p": "P005372",
+        "signos": [
+          "N01",
+          "N14",
+          "N34",
+          "N39",
+          "N45"
+        ],
+        "n_signos": 5,
+        "periodo": "Uruk III",
+        "obv": {
+          "N34": 4,
+          "N14": 24,
+          "N01": 6,
+          "N39": 6,
+          "N45": 5
+        },
+        "rev": {
+          "N34": 6,
+          "N45": 1,
+          "N14": 5,
+          "N01": 1,
+          "N39": 1
+        }
+      },
+      {
+        "p": "P006250",
+        "signos": [
+          "N01",
+          "N14",
+          "N34",
+          "N45",
+          "N48"
+        ],
+        "n_signos": 5,
+        "periodo": "Uruk III",
+        "obv": {
+          "N45": 2,
+          "N34": 24,
+          "N48": 5,
+          "N14": 9,
+          "N01": 8
+        },
+        "rev": {
+          "N45": 3,
+          "N48": 1,
+          "N34": 5,
+          "N14": 4
+        }
+      },
+      {
+        "p": "P387744",
+        "signos": [
+          "N01",
+          "N14",
+          "N34",
+          "N45",
+          "N57"
+        ],
+        "n_signos": 5,
+        "periodo": "Uruk III",
+        "obv": {
+          "N45": 4,
+          "N14": 7,
+          "N01": 5,
+          "N57": 5
+        },
+        "rev": {
+          "N34": 1,
+          "N14": 7,
+          "N01": 5
+        }
+      },
+      {
+        "p": "P005094",
+        "signos": [
+          "N01",
+          "N06",
+          "N14",
+          "N45"
+        ],
+        "n_signos": 4,
+        "periodo": "Uruk III",
+        "obv": {
+          "N45": 1,
+          "N14": 11,
+          "N06": 1,
+          "N01": 6
+        },
+        "rev": {
+          "N45": 2,
+          "N14": 2
+        }
+      },
+      {
+        "p": "P005105",
+        "signos": [
+          "N01",
+          "N04",
+          "N14",
+          "N19"
+        ],
+        "n_signos": 4,
+        "periodo": "Uruk III",
+        "obv": {
+          "N19": 2,
+          "N04": 3,
+          "N14": 5
+        },
+        "rev": {
+          "N14": 7,
+          "N01": 3
+        }
+      },
+      {
+        "p": "P005353",
+        "signos": [
+          "N14",
+          "N19",
+          "N45",
+          "N46"
+        ],
+        "n_signos": 4,
+        "periodo": "Uruk III",
+        "obv": {
+          "N14": 26,
+          "N19": 11,
+          "N46": 1
+        },
+        "rev": {
+          "N45": 3,
+          "N46": 1,
+          "N14": 8,
+          "N19": 8
+        }
+      },
+      {
+        "p": "P005360",
+        "signos": [
+          "N01",
+          "N14",
+          "N34",
+          "N45"
+        ],
+        "n_signos": 4,
+        "periodo": "Uruk III",
+        "obv": {
+          "N34": 1,
+          "N14": 10,
+          "N45": 2,
+          "N01": 3
+        },
+        "rev": {
+          "N34": 2,
+          "N01": 3
+        }
+      },
+      {
+        "p": "P005375",
+        "signos": [
+          "N01",
+          "N14",
+          "N34",
+          "N45"
+        ],
+        "n_signos": 4,
+        "periodo": "Uruk III",
+        "obv": {
+          "N34": 2,
+          "N45": 2,
+          "N14": 22,
+          "N01": 1
+        },
+        "rev": {
+          "N34": 3,
+          "N45": 1,
+          "N14": 2,
+          "N01": 1
+        }
+      },
+      {
+        "p": "P001248",
+        "signos": [
+          "N07",
+          "N08",
+          "N57"
+        ],
+        "n_signos": 3,
+        "periodo": "Uruk IV",
+        "obv": {
+          "N08": 1,
+          "N57": 1
+        },
+        "rev": {
+          "N07": 1
+        }
+      },
+      {
+        "p": "P001308",
+        "signos": [
+          "N07",
+          "N08",
+          "N14"
+        ],
+        "n_signos": 3,
+        "periodo": "Uruk IV",
+        "obv": {
+          "N07": 1,
+          "N14": 2
+        },
+        "rev": {
+          "N08": 1
+        }
+      }
+    ],
+    "subcasos_total_tablillas": 981,
+    "subcasos_ejemplos": [
+      {
+        "p": "P006054",
+        "ids": [
+          "1.a",
+          "1.b",
+          "2.a",
+          "2.b",
+          "3.a",
+          "3.b"
+        ],
+        "n": 116
+      },
+      {
+        "p": "P006140",
+        "ids": [
+          "1.a",
+          "1.b",
+          "3.a",
+          "3.b",
+          "4.a",
+          "4.b"
+        ],
+        "n": 113
+      },
+      {
+        "p": "P006268",
+        "ids": [
+          "1.a",
+          "1.b01",
+          "1.b02",
+          "1.b03",
+          "1.b04",
+          "1.b05"
+        ],
+        "n": 95
+      },
+      {
+        "p": "P005573",
+        "ids": [
+          "1.a",
+          "1.b01",
+          "1.b02",
+          "1.b03",
+          "1.b04",
+          "1.b05"
+        ],
+        "n": 83
+      },
+      {
+        "p": "P003808",
+        "ids": [
+          "1.a",
+          "1.b",
+          "2.a",
+          "2.b",
+          "3.a",
+          "3.b"
+        ],
+        "n": 79
+      },
+      {
+        "p": "P005279",
+        "ids": [
+          "1.a",
+          "1.b1",
+          "1.b2",
+          "2.a",
+          "2.b1",
+          "2.b2"
+        ],
+        "n": 73
+      },
+      {
+        "p": "P387752",
+        "ids": [
+          "1.a",
+          "1.b1.a",
+          "1.b1.b01",
+          "1.b1.b02",
+          "1.b1.b03",
+          "1.b1.b04"
+        ],
+        "n": 59
+      },
+      {
+        "p": "P003654",
+        "ids": [
+          "1.a",
+          "1.b",
+          "2.a",
+          "2.b",
+          "3.a",
+          "3.b"
+        ],
+        "n": 58
+      },
+      {
+        "p": "P006271",
+        "ids": [
+          "1.a",
+          "1.b",
+          "2.a",
+          "2.b",
+          "3.a",
+          "3.b"
+        ],
+        "n": 58
+      },
+      {
+        "p": "P411610",
+        "ids": [
+          "1.a",
+          "1.b1",
+          "1.b2",
+          "2.a",
+          "2.b",
+          "3.a"
+        ],
+        "n": 58
+      }
+    ],
+    "sumas_obv_rev_por_signo_n": {
+      "N48": 5,
+      "N50": 3,
+      "N45": 6
+    },
+    "sumas_obv_rev_coinciden_por_signo": {
+      "N45": 1,
+      "N48": 1,
+      "N50": 2,
+      "N51": 0,
+      "N54": 0,
+      "N56": 0
+    },
+    "sumas_ejemplos": {
+      "N45": [
+        {
+          "p": "P325232",
+          "genero": "Administrative",
+          "obv": 2,
+          "rev": 2,
+          "suma_directa_coincide": true
+        },
+        {
+          "p": "P005094",
+          "genero": "Administrative",
+          "obv": 1,
+          "rev": 2,
+          "suma_directa_coincide": false
+        },
+        {
+          "p": "P005335",
+          "genero": "Administrative",
+          "obv": 5,
+          "rev": 3,
+          "suma_directa_coincide": false
+        },
+        {
+          "p": "P005372",
+          "genero": "Administrative",
+          "obv": 5,
+          "rev": 1,
+          "suma_directa_coincide": false
+        },
+        {
+          "p": "P005375",
+          "genero": "Administrative",
+          "obv": 2,
+          "rev": 1,
+          "suma_directa_coincide": false
+        },
+        {
+          "p": "P006250",
+          "genero": "Administrative",
+          "obv": 2,
+          "rev": 3,
+          "suma_directa_coincide": false
+        }
+      ],
+      "N48": [
+        {
+          "p": "P464163",
+          "genero": "Administrative",
+          "obv": 4,
+          "rev": 4,
+          "suma_directa_coincide": true
+        },
+        {
+          "p": "P004338",
+          "genero": "Administrative",
+          "obv": 1,
+          "rev": 4,
+          "suma_directa_coincide": false
+        },
+        {
+          "p": "P004430",
+          "genero": "Administrative",
+          "obv": 1,
+          "rev": 8,
+          "suma_directa_coincide": false
+        },
+        {
+          "p": "P004431",
+          "genero": "Administrative",
+          "obv": 4,
+          "rev": 3,
+          "suma_directa_coincide": false
+        },
+        {
+          "p": "P006250",
+          "genero": "Administrative",
+          "obv": 5,
+          "rev": 1,
+          "suma_directa_coincide": false
+        }
+      ],
+      "N50": [
+        {
+          "p": "P004660",
+          "genero": "Administrative",
+          "obv": 1,
+          "rev": 1,
+          "suma_directa_coincide": true
+        },
+        {
+          "p": "P325495",
+          "genero": "Administrative",
+          "obv": 1,
+          "rev": 1,
+          "suma_directa_coincide": true
+        },
+        {
+          "p": "P004730",
+          "genero": "Administrative",
+          "obv": 4,
+          "rev": 2,
+          "suma_directa_coincide": false
+        }
+      ],
+      "N51": [],
+      "N54": [],
+      "N56": []
+    }
+  },
+  "advertencias": [
+    "Daño numérico = [..] sobre el numeral, # o ? en el token, n(N..) o N desnudo; heurística por línea (no cruza líneas).",
+    "Sumas anverso->reverso: solo cantidades enteras en signos N sin convertir (sin metrología); 'coincide' = igualdad directa de conteos por signo base.",
+    "Tablillas 'intactas' excluyen cualquier X, [...], [], # o ? en signos o numerales."
+  ]
+}

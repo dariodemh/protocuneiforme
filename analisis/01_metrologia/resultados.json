@@ -1,0 +1,4852 @@
+{
+  "seleccion": {
+    "excluidas_lexicas_o_Q": 720,
+    "administrativas": 6618,
+    "con_numerales_en_ambas_caras": 1261,
+    "numeral_danado_ilegible": 1015,
+    "sin_numerales_en_ambas_caras": 5357,
+    "evaluables_tier_H": 105,
+    "evaluables_tier_A": 141,
+    "tier_A_no_asignables": 7,
+    "excluidas_otro_genero": 79,
+    "tier_H_no_asignables": 4,
+    "tier_H_sin_asignacion_valida": 1
+  },
+  "no_asignables": [
+    [
+      "P001227",
+      "A",
+      [
+        "N01",
+        "N07~b",
+        "N08",
+        "N14",
+        "N24"
+      ]
+    ],
+    [
+      "P005151",
+      "H",
+      [
+        "N01",
+        "N08",
+        "N14",
+        "N34"
+      ]
+    ],
+    [
+      "P005437",
+      "H",
+      [
+        "N57"
+      ]
+    ],
+    [
+      "P006377",
+      "H",
+      [
+        "N19",
+        "N57"
+      ]
+    ],
+    [
+      "P006389",
+      "H",
+      [
+        "N01",
+        "N14",
+        "N34",
+        "N57",
+        "N58"
+      ]
+    ],
+    [
+      "P235786",
+      "A",
+      [
+        "N01",
+        "N57"
+      ]
+    ],
+    [
+      "P325351",
+      "A",
+      [
+        "N01",
+        "N57"
+      ]
+    ],
+    [
+      "P325452",
+      "A",
+      [
+        "N01",
+        "N57"
+      ]
+    ],
+    [
+      "P387735",
+      "A",
+      [
+        "N57"
+      ]
+    ],
+    [
+      "P387751",
+      "A",
+      [
+        "N01",
+        "N57"
+      ]
+    ],
+    [
+      "P411616",
+      "A",
+      [
+        "N01",
+        "N04",
+        "N57"
+      ]
+    ]
+  ],
+  "n_casos": 234,
+  "n_intracaso": 280,
+  "score_H0": [
+    166,
+    89,
+    77
+  ],
+  "score_verificada": [
+    166,
+    89,
+    77
+  ],
+  "score_v01_misma_maquinaria": [
+    105,
+    65,
+    40
+  ],
+  "v01_evaluables": 163,
+  "ajustes": [],
+  "modelo_nulo": {
+    "perm": {
+      "n": 200,
+      "media": 14.21,
+      "max": 96,
+      "p_valor": 0.005
+    },
+    "factores": {
+      "n": 200,
+      "media": 30.76,
+      "max": 98,
+      "p_valor": 0.005
+    }
+  },
+  "duelo_S": {
+    "alternativas": {
+      "A": "N45=600, N48=3600 (H0, recuerdo de Englund)",
+      "B": "N48=600, N45=3600 (v0.1 + orden de escritura)"
+    },
+    "cuadran": {
+      "A": [],
+      "B": [
+        "P002821",
+        "P003199",
+        "P003499"
+      ]
+    },
+    "decision": "B",
+    "detalle": [
+      {
+        "tipo": "tablilla",
+        "p": "P003199",
+        "A": false,
+        "B": true,
+        "texto": "SZIR~a? X X"
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P004660",
+        "A": false,
+        "B": false,
+        "texto": "EN~a# |SZE~a.NAM2|# SZANDANA~a ZATU707~a KI [...]"
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P005077",
+        "A": false,
+        "B": false,
+        "texto": "SZE~a GAN2"
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P005094",
+        "A": false,
+        "B": false,
+        "texto": " TAR~a  TAR~a  TAR~a SZE~a GU7"
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P005339",
+        "A": false,
+        "B": false,
+        "texto": "AN# MUSZ3~a U4 TAK4~a ALAN~c USZ~a SZUBUR BU~a UNUG~a UR5~a SI4~f NI~a# SA~c DILMUN ERIM~a"
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P005360",
+        "A": false,
+        "B": false,
+        "texto": "BA KI KALAM~b BULUG3 PA~a BULUG3 SZURUPPAK~b MUSZEN SZE~a SZE~a KINGAL"
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P005369",
+        "A": false,
+        "B": false,
+        "texto": "SZE~a EN~a DU KI NI~a SA~c BU~a TUR MUSZEN |DAR~axA|? SZE3 1(N04) SZE~a SANGA~a KU~b2 SZIM"
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P005375",
+        "A": false,
+        "B": false,
+        "texto": "KINGAL ZAG~a BARA3 EN~c SAL GAL~a TE SZE~a KU~b2 SZIM~a SI4~f BA NI~a SA~c"
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P005405",
+        "A": false,
+        "B": false,
+        "texto": "SZE~a ZAG~a GIR3@g~b HI TUR3~a# PAP~a# X X DA~a# ANSZE~b#? EN~a TI U8 DU KU6~a SZE~a BA GI"
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P005465",
+        "A": false,
+        "B": false,
+        "texto": "SZESZ~a E2~a# DU# [EN~a] A#"
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P006198",
+        "A": false,
+        "B": false,
+        "texto": "NUNUZ~a1 |SZE~a.NAM2| GA~a# GAL~a# NAM2# PA~a# RAD~a# X [...] DI RAD~a GIR3~c NUNUZ~a1 3(N"
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P006250",
+        "A": false,
+        "B": false,
+        "texto": "SZE3 ZATU837~a ZATU837~b SZE3 "
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P006256",
+        "A": false,
+        "B": false,
+        "texto": "SZE~a AN PIRIG~b1 MUD NUN~a LUM MA DAR~b PAP~a PAP~a PIRIG~b1 KI# GAL~a DU BU~a# DU SAL SZ"
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P325346",
+        "A": false,
+        "B": false,
+        "texto": "SZEN~b SZEN~b TUR SZEN~c@t BA SZITA~a1 SILA3~a DUG~a A SZU2 KASZ~b GUG2 SZITA~a1 KU6~a SZI"
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P325355",
+        "A": false,
+        "B": false,
+        "texto": "ERIM~a KA2~a KA2~a SZU DU |ZATU737xBUR~a| URU~a1# ZATU659 KA2~a [...] KA2~a [...] KA2~a |6"
+      },
+      {
+        "tipo": "tablilla",
+        "p": "P387744",
+        "A": false,
+        "B": false,
+        "texto": "2(N57) SZU EN~a SZE~a SZE~a EN~a PAP~a PAP~a@t SZE~a 3(N57) SZE~a SAL E~a"
+      },
+      {
+        "tipo": "intra-caso 1.a",
+        "p": "P002420",
+        "A": false,
+        "B": false,
+        "texto": "APIN~a PA~a SI AN KI# BA SZE~a SZE~a# GI# [...]"
+      },
+      {
+        "tipo": "intra-caso 2.a",
+        "p": "P002627",
+        "A": false,
+        "B": false,
+        "texto": "ZATU756 EN~a SZE3 TUR NUN~a [...] GAN2 SZE~a KI TUG2~a"
+      },
+      {
+        "tipo": "intra-caso 1.a",
+        "p": "P002821",
+        "A": false,
+        "B": true,
+        "texto": "DARA4~c1 [...] [...] [...]"
+      },
+      {
+        "tipo": "intra-caso 1.a",
+        "p": "P003499",
+        "A": false,
+        "B": true,
+        "texto": "UDU~a SANGA~a SUKKAL SAR~a PAP~a SZURUPPAK~a# U4 |GISZ.TE| A SIG |GISZ.TE| A"
+      },
+      {
+        "tipo": "intra-caso 1.a",
+        "p": "P004884",
+        "A": false,
+        "B": false,
+        "texto": "GAN2 MU SZU SZITA~a1 ERIN BA GI"
+      },
+      {
+        "tipo": "intra-caso 1.a",
+        "p": "P005389",
+        "A": false,
+        "B": false,
+        "texto": "HI@g~a SZE~a HI@g~a SZE~a"
+      },
+      {
+        "tipo": "intra-caso 3.a",
+        "p": "P325239",
+        "A": false,
+        "B": false,
+        "texto": "[...] [...] [...]"
+      },
+      {
+        "tipo": "intra-caso 1.a",
+        "p": "P411628",
+        "A": false,
+        "B": false,
+        "texto": "GAN2 EN~a EN~a [...] GI"
+      },
+      {
+        "tipo": "intra-caso 1.a",
+        "p": "P416126",
+        "A": false,
+        "B": false,
+        "texto": "DA~a# SZE~a KU6~a KISAL~b1 SZE~a UR5~a AN ZATU788 NUNUZ~a1 UB ZI~a# GIR@g~b# NIM~b1 HI UNU"
+      }
+    ]
+  },
+  "alternativas_H0": [
+    {
+      "alternativa": "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)",
+      "familia": "SB",
+      "casos_que_tocan": 42,
+      "cuadran_entre_los_que_tocan": 23,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)",
+      "familia": "SB",
+      "casos_que_tocan": 42,
+      "cuadran_entre_los_que_tocan": 23,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "B: N54=1200, N56=7200",
+      "familia": "SB",
+      "casos_que_tocan": 1,
+      "cuadran_entre_los_que_tocan": 0,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "B: N56=1200, N54=36000 (v0.1)",
+      "familia": "SB",
+      "casos_que_tocan": 1,
+      "cuadran_entre_los_que_tocan": 0,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "ŠE: N45=60, N34=180, N48=1800",
+      "familia": "SE",
+      "casos_que_tocan": 118,
+      "cuadran_entre_los_que_tocan": 53,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "ŠE: N48=180 (v0.1; N34=180 también)",
+      "familia": "SE",
+      "casos_que_tocan": 10,
+      "cuadran_entre_los_que_tocan": 1,
+      "cuadran_total": 162
+    },
+    {
+      "alternativa": "ŠE: N34=60, N45=180 (orden invertido)",
+      "familia": "SE",
+      "casos_que_tocan": 117,
+      "cuadran_entre_los_que_tocan": 19,
+      "cuadran_total": 133
+    },
+    {
+      "alternativa": "ŠE fracciones v0.1: N29~a=1/20, N30~c=1/30",
+      "familia": "SE",
+      "casos_que_tocan": 10,
+      "cuadran_entre_los_que_tocan": 2,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "ŠE′ = ŠE ×1 (N04=1, N19=6, N46=60, N36=180)",
+      "familia": "SE",
+      "casos_que_tocan": 45,
+      "cuadran_entre_los_que_tocan": 24,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "ŠE′ con factor 10 (N19=10, N46=100)",
+      "familia": "SE",
+      "casos_que_tocan": 42,
+      "cuadran_entre_los_que_tocan": 4,
+      "cuadran_total": 146
+    },
+    {
+      "alternativa": "GAN2: N22=6, N14=18, N50=180, N45=1080",
+      "familia": "GAN2",
+      "casos_que_tocan": 29,
+      "cuadran_entre_los_que_tocan": 9,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "GAN2: N14=6 (v0.1: N14=6 iku, N22 ausente → 3)",
+      "familia": "GAN2",
+      "casos_que_tocan": 26,
+      "cuadran_entre_los_que_tocan": 6,
+      "cuadran_total": 163
+    },
+    {
+      "alternativa": "GAN2: N45=180, N50=1080 (orden invertido)",
+      "familia": "GAN2",
+      "casos_que_tocan": 9,
+      "cuadran_entre_los_que_tocan": 1,
+      "cuadran_total": 165
+    }
+  ],
+  "alternativas_final": [
+    {
+      "alternativa": "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)",
+      "familia": "SB",
+      "casos_que_tocan": 42,
+      "cuadran_entre_los_que_tocan": 23,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)",
+      "familia": "SB",
+      "casos_que_tocan": 42,
+      "cuadran_entre_los_que_tocan": 23,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "B: N54=1200, N56=7200",
+      "familia": "SB",
+      "casos_que_tocan": 1,
+      "cuadran_entre_los_que_tocan": 0,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "B: N56=1200, N54=36000 (v0.1)",
+      "familia": "SB",
+      "casos_que_tocan": 1,
+      "cuadran_entre_los_que_tocan": 0,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "ŠE: N45=60, N34=180, N48=1800",
+      "familia": "SE",
+      "casos_que_tocan": 118,
+      "cuadran_entre_los_que_tocan": 53,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "ŠE: N48=180 (v0.1; N34=180 también)",
+      "familia": "SE",
+      "casos_que_tocan": 10,
+      "cuadran_entre_los_que_tocan": 4,
+      "cuadran_total": 165
+    },
+    {
+      "alternativa": "ŠE: N34=60, N45=180 (orden invertido)",
+      "familia": "SE",
+      "casos_que_tocan": 117,
+      "cuadran_entre_los_que_tocan": 22,
+      "cuadran_total": 136
+    },
+    {
+      "alternativa": "ŠE fracciones v0.1: N29~a=1/20, N30~c=1/30",
+      "familia": "SE",
+      "casos_que_tocan": 10,
+      "cuadran_entre_los_que_tocan": 2,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "ŠE′ = ŠE ×1 (N04=1, N19=6, N46=60, N36=180)",
+      "familia": "SE",
+      "casos_que_tocan": 45,
+      "cuadran_entre_los_que_tocan": 24,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "ŠE′ con factor 10 (N19=10, N46=100)",
+      "familia": "SE",
+      "casos_que_tocan": 42,
+      "cuadran_entre_los_que_tocan": 4,
+      "cuadran_total": 146
+    },
+    {
+      "alternativa": "GAN2: N22=6, N14=18, N50=180, N45=1080",
+      "familia": "GAN2",
+      "casos_que_tocan": 29,
+      "cuadran_entre_los_que_tocan": 9,
+      "cuadran_total": 166
+    },
+    {
+      "alternativa": "GAN2: N14=6 (v0.1: N14=6 iku, N22 ausente → 3)",
+      "familia": "GAN2",
+      "casos_que_tocan": 26,
+      "cuadran_entre_los_que_tocan": 6,
+      "cuadran_total": 163
+    },
+    {
+      "alternativa": "GAN2: N45=180, N50=1080 (orden invertido)",
+      "familia": "GAN2",
+      "casos_que_tocan": 9,
+      "cuadran_entre_los_que_tocan": 1,
+      "cuadran_total": 165
+    }
+  ],
+  "tablillas_que_cuadran": [
+    {
+      "p": "P000813",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "48",
+          "48"
+        ]
+      }
+    },
+    {
+      "p": "P000998",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "10",
+          "10"
+        ]
+      }
+    },
+    {
+      "p": "P001156",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "22",
+          "22"
+        ]
+      }
+    },
+    {
+      "p": "P001244",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "50",
+          "50"
+        ]
+      }
+    },
+    {
+      "p": "P001269",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "12",
+          "12"
+        ]
+      }
+    },
+    {
+      "p": "P001368",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "26",
+          "26"
+        ]
+      }
+    },
+    {
+      "p": "P001382",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "13",
+          "13"
+        ]
+      }
+    },
+    {
+      "p": "P001402",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "14",
+          "14"
+        ]
+      }
+    },
+    {
+      "p": "P001492",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.035,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "65",
+          "65"
+        ]
+      }
+    },
+    {
+      "p": "P001550",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "13",
+          "13"
+        ]
+      }
+    },
+    {
+      "p": "P001556",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "21",
+          "21"
+        ]
+      }
+    },
+    {
+      "p": "P001565",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "12",
+          "12"
+        ]
+      }
+    },
+    {
+      "p": "P001704",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "51",
+          "51"
+        ]
+      }
+    },
+    {
+      "p": "P002109",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "20",
+          "20"
+        ]
+      }
+    },
+    {
+      "p": "P002510",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "71",
+          "71"
+        ]
+      }
+    },
+    {
+      "p": "P002540",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.21,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SE": [
+          "12",
+          "12"
+        ]
+      }
+    },
+    {
+      "p": "P003075",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "25",
+          "25"
+        ]
+      }
+    },
+    {
+      "p": "P003199",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.035,
+      "sistemas": [
+        "S"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "600",
+          "600"
+        ]
+      }
+    },
+    {
+      "p": "P003234",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.05,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "90",
+          "90"
+        ]
+      }
+    },
+    {
+      "p": "P003249",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "40",
+          "40"
+        ]
+      }
+    },
+    {
+      "p": "P003252",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "10",
+          "10"
+        ]
+      }
+    },
+    {
+      "p": "P003985",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "22",
+          "22"
+        ]
+      }
+    },
+    {
+      "p": "P004112",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "21",
+          "21"
+        ]
+      }
+    },
+    {
+      "p": "P004163",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.035,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "60",
+          "60"
+        ]
+      }
+    },
+    {
+      "p": "P004249",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "41",
+          "41"
+        ]
+      }
+    },
+    {
+      "p": "P004358",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "29",
+          "29"
+        ]
+      }
+    },
+    {
+      "p": "P005080",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.095,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SE": [
+          "61/10",
+          "61/10"
+        ]
+      }
+    },
+    {
+      "p": "P005088",
+      "tier": "H",
+      "nivel": "L2",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "26",
+          "26"
+        ]
+      }
+    },
+    {
+      "p": "P005094",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SE": [
+          "132",
+          "132"
+        ]
+      }
+    },
+    {
+      "p": "P005105",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE+ŠE′"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "45",
+          "45"
+        ]
+      }
+    },
+    {
+      "p": "P005116",
+      "tier": "H",
+      "nivel": "L2",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE+ŠE′"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "71",
+          "71"
+        ]
+      }
+    },
+    {
+      "p": "P005135",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.21,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SE": [
+          "10",
+          "10"
+        ]
+      }
+    },
+    {
+      "p": "P005138",
+      "tier": "A",
+      "nivel": "L1c",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "42",
+          "42"
+        ]
+      }
+    },
+    {
+      "p": "P005189",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "1074/5",
+          "1074/5"
+        ]
+      }
+    },
+    {
+      "p": "P005275",
+      "tier": "H",
+      "nivel": "L1c",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "13",
+          "13"
+        ]
+      }
+    },
+    {
+      "p": "P005283",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE+ŠE″+ŠE*"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "64",
+          "64"
+        ]
+      }
+    },
+    {
+      "p": "P005314",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.005,
+      "sistemas": [
+        "ŠE″"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "213/10",
+          "213/10"
+        ]
+      }
+    },
+    {
+      "p": "P005325",
+      "tier": "A",
+      "nivel": "L3",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE*"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "94/5",
+          "94/5"
+        ]
+      }
+    },
+    {
+      "p": "P005326",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE*"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "21",
+          "21"
+        ]
+      }
+    },
+    {
+      "p": "P005331",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE*"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "17",
+          "17"
+        ]
+      }
+    },
+    {
+      "p": "P005335",
+      "tier": "A",
+      "nivel": "L2",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "1146",
+          "1146"
+        ]
+      }
+    },
+    {
+      "p": "P005339",
+      "tier": "H",
+      "nivel": "L2",
+      "frac_nulo": 0.01,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "252",
+          "252"
+        ]
+      }
+    },
+    {
+      "p": "P005353",
+      "tier": "A",
+      "nivel": "L1c",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE+ŠE′"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "168",
+          "168"
+        ]
+      }
+    },
+    {
+      "p": "P005360",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "363",
+          "363"
+        ]
+      }
+    },
+    {
+      "p": "P005366",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE+ŠE″+ŠE*"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "1027/30",
+          "1027/30"
+        ]
+      }
+    },
+    {
+      "p": "P005372",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "5856/5",
+          "5856/5"
+        ]
+      }
+    },
+    {
+      "p": "P005373",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "1536/5",
+          "1536/5"
+        ]
+      }
+    },
+    {
+      "p": "P005375",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "613",
+          "613"
+        ]
+      }
+    },
+    {
+      "p": "P005379",
+      "tier": "A",
+      "nivel": "L2",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE+ŠE′"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "72",
+          "72"
+        ]
+      }
+    },
+    {
+      "p": "P005396",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.21,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SE": [
+          "53",
+          "53"
+        ]
+      }
+    },
+    {
+      "p": "P005402",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE+ŠE′"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "1858",
+          "1858"
+        ]
+      }
+    },
+    {
+      "p": "P005405",
+      "tier": "H",
+      "nivel": "L2",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SE": [
+          "167",
+          "167"
+        ]
+      }
+    },
+    {
+      "p": "P005410",
+      "tier": "H",
+      "nivel": "L2",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "13",
+          "13"
+        ]
+      }
+    },
+    {
+      "p": "P005413",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.14,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "160",
+          "160"
+        ]
+      }
+    },
+    {
+      "p": "P005450",
+      "tier": "H",
+      "nivel": "L2",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE+ŠE′"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "1448",
+          "1448"
+        ]
+      }
+    },
+    {
+      "p": "P005453",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE+ŠE′"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "401",
+          "401"
+        ]
+      }
+    },
+    {
+      "p": "P005460",
+      "tier": "H",
+      "nivel": "L2",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "12",
+          "12"
+        ]
+      }
+    },
+    {
+      "p": "P005463",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "30",
+          "30"
+        ]
+      }
+    },
+    {
+      "p": "P005465",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SE": [
+          "76",
+          "76"
+        ]
+      }
+    },
+    {
+      "p": "P005469",
+      "tier": "A",
+      "nivel": "L2",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "10",
+          "10"
+        ]
+      }
+    },
+    {
+      "p": "P005476",
+      "tier": "A",
+      "nivel": "L2",
+      "frac_nulo": 1.0,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "3",
+          "3"
+        ]
+      }
+    },
+    {
+      "p": "P005573",
+      "tier": "A",
+      "nivel": "L2",
+      "frac_nulo": 0.06,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "74",
+          "74"
+        ]
+      }
+    },
+    {
+      "p": "P006025",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "24",
+          "24"
+        ]
+      }
+    },
+    {
+      "p": "P006053",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.125,
+      "sistemas": [
+        "S'"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "S'": [
+          "21",
+          "21"
+        ]
+      }
+    },
+    {
+      "p": "P006063",
+      "tier": "H",
+      "nivel": "L2",
+      "frac_nulo": 1.0,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "9",
+          "9"
+        ]
+      }
+    },
+    {
+      "p": "P006064",
+      "tier": "A",
+      "nivel": "L2",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE+ŠE′"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "310",
+          "310"
+        ]
+      }
+    },
+    {
+      "p": "P006067",
+      "tier": "H",
+      "nivel": "L2",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "54",
+          "54"
+        ]
+      }
+    },
+    {
+      "p": "P006072",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "16",
+          "16"
+        ]
+      }
+    },
+    {
+      "p": "P006073",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "11",
+          "11"
+        ]
+      }
+    },
+    {
+      "p": "P006082",
+      "tier": "A",
+      "nivel": "L2",
+      "frac_nulo": 1.0,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "3",
+          "3"
+        ]
+      }
+    },
+    {
+      "p": "P006146",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.035,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "87",
+          "87"
+        ]
+      }
+    },
+    {
+      "p": "P006256",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SE": [
+          "138",
+          "138"
+        ]
+      }
+    },
+    {
+      "p": "P006268",
+      "tier": "A",
+      "nivel": "L2",
+      "frac_nulo": 0.035,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "85",
+          "85"
+        ]
+      }
+    },
+    {
+      "p": "P006277",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.035,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "76",
+          "76"
+        ]
+      }
+    },
+    {
+      "p": "P006374",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE+ŠE″"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "110",
+          "110"
+        ]
+      }
+    },
+    {
+      "p": "P006394",
+      "tier": "H",
+      "nivel": "L2",
+      "frac_nulo": 0.33,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "13",
+          "13"
+        ]
+      }
+    },
+    {
+      "p": "P252166",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.33,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "51",
+          "51"
+        ]
+      }
+    },
+    {
+      "p": "P325347",
+      "tier": "H",
+      "nivel": "L2",
+      "frac_nulo": 0.05,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "72",
+          "72"
+        ]
+      }
+    },
+    {
+      "p": "P325353",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "50",
+          "50"
+        ]
+      }
+    },
+    {
+      "p": "P325356",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "20",
+          "20"
+        ]
+      }
+    },
+    {
+      "p": "P325357",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.035,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "129",
+          "129"
+        ]
+      }
+    },
+    {
+      "p": "P325748",
+      "tier": "A",
+      "nivel": "L2",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "13",
+          "13"
+        ]
+      }
+    },
+    {
+      "p": "P382662",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "16",
+          "16"
+        ]
+      }
+    },
+    {
+      "p": "P387742",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.24,
+      "sistemas": [
+        "ŠE"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SE": [
+          "31",
+          "31"
+        ]
+      }
+    },
+    {
+      "p": "P387747",
+      "tier": "A",
+      "nivel": "L2",
+      "frac_nulo": 1.0,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "7",
+          "7"
+        ]
+      }
+    },
+    {
+      "p": "P387748",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "11",
+          "11"
+        ]
+      }
+    },
+    {
+      "p": "P464151",
+      "tier": "H",
+      "nivel": "L1",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "31",
+          "31"
+        ]
+      }
+    },
+    {
+      "p": "P464156",
+      "tier": "H",
+      "nivel": "L2",
+      "frac_nulo": 0.305,
+      "sistemas": [
+        "S/B (solo N01/N14/N34)"
+      ],
+      "v01_cuadra": true,
+      "sumas": {
+        "SB": [
+          "11",
+          "11"
+        ]
+      }
+    },
+    {
+      "p": "P519296",
+      "tier": "A",
+      "nivel": "L1",
+      "frac_nulo": 0.0,
+      "sistemas": [
+        "ŠE″"
+      ],
+      "v01_cuadra": false,
+      "sumas": {
+        "SE": [
+          "132",
+          "132"
+        ]
+      }
+    }
+  ],
+  "intracaso_que_cuadran": [
+    {
+      "p": "P002420",
+      "tier": "A",
+      "sistema": "ŠE",
+      "frac_nulo": 0.0,
+      "total": "1.a. 2(N45) , APIN~a PA~a SI AN KI#",
+      "componentes": [
+        "1.b1. 9(N14) , BA SZE~a",
+        "1.b2. 1(N45) 1(N14) , SZE~a# GI# [...]"
+      ]
+    },
+    {
+      "p": "P002821",
+      "tier": "A",
+      "sistema": "S",
+      "frac_nulo": 0.035,
+      "total": "1.a. 5(N48) 5(N34) , DARA4~c1",
+      "componentes": [
+        "1.b1. 4(N48) 8(N34) , [...]",
+        "1.b2. 5(N34) , [...]",
+        "1.b3. 2(N34) , [...]"
+      ]
+    },
+    {
+      "p": "P003499",
+      "tier": "A",
+      "sistema": "S",
+      "frac_nulo": 0.035,
+      "total": "1.a. 2(N48) 3(N34) , UDU~a SANGA~a SUKKAL SAR~a PAP~a SZURUPPAK~a#",
+      "componentes": [
+        "1.b1. 1(N48) 4(N34) , U4 |GISZ.TE| A",
+        "1.b2. 9(N34) , SIG |GISZ.TE| A"
+      ]
+    },
+    {
+      "p": "P003579",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "1.a. 2(N14) 2(N01) , X DUG~c SZAKIR~c ZATU752",
+      "componentes": [
+        "1.b1. 1(N14) 9(N01) , BA",
+        "1.b2. 3(N01) , GI"
+      ]
+    },
+    {
+      "p": "P003659",
+      "tier": "H",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "2.a. 3(N14) , U2~a",
+      "componentes": [
+        "2.b1. 5(N01)# , BA#",
+        "2.b2. 2(N14) 5(N01) , GI"
+      ]
+    },
+    {
+      "p": "P003761",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.05,
+      "total": "1.a. 1(N34) 2(N14) 4(N01) , U2~a",
+      "componentes": [
+        "1.b1. 3(N14) 5(N01) , U2~a",
+        "1.b2. 2(N14) 5(N01) , MUN~a1",
+        "1.b4. 2(N14) , EN~a ME~a SI",
+        "1.b5. 4(N01) , MUD NUN~a"
+      ]
+    },
+    {
+      "p": "P004434",
+      "tier": "H",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.035,
+      "total": "1.a. 1(N34) 1(N14) 4(N01) , EN~a SIG2~b SZU2 GADA~a TUG2~a",
+      "componentes": [
+        "1.b1. 1(N14) 2(N01)# , [SIG2~b]",
+        "1.b2. 1(N14) 1(N01) , X [TUG2~a]",
+        "1.b3. 2(N01) , BA [...]",
+        "1.b4. 7(N01) , [BARA2~a]",
+        "1.b5. 2(N14) 4(N01) , [SZU2]",
+        "1.b6. 1(N14) 8(N01) , [GADA~a]"
+      ]
+    },
+    {
+      "p": "P004874",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "1.a. 3(N14) 4(N01) , GU7",
+      "componentes": [
+        "1.b1. 6(N01) , GISZIMMAR~b1 KAR2~a NUN~a",
+        "1.b2. 2(N14) 8(N01) , |U4.2(N08)|# X [...]"
+      ]
+    },
+    {
+      "p": "P004884",
+      "tier": "A",
+      "sistema": "GAN2",
+      "frac_nulo": 0.18,
+      "total": "1.a. 1(N50) , GAN2 MU SZU SZITA~a1 ERIN",
+      "componentes": [
+        "1.b1. 5(N14) , BA",
+        "1.b2. 5(N14) , GI"
+      ]
+    },
+    {
+      "p": "P004908",
+      "tier": "A",
+      "sistema": "ŠE*",
+      "frac_nulo": 0.035,
+      "total": "2.a. 2(N03) , SZU EN~a NUN~a",
+      "componentes": [
+        "2.b1. 1(N03) 3(N40) , BA",
+        "2.b2. 2(N40) , GI"
+      ]
+    },
+    {
+      "p": "P004908",
+      "tier": "A",
+      "sistema": "ŠE*",
+      "frac_nulo": 0.035,
+      "total": "3.a. 2(N03) , AMAR",
+      "componentes": [
+        "3.b1. 3(N40) , BA",
+        "3.b2. 1(N03) 2(N40) , GI"
+      ]
+    },
+    {
+      "p": "P005138",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "3.a. 1(N14) 1(N01) , SZU E2~b NANNA~a",
+      "componentes": [
+        "3.b1. 5(N01) , ZATU751~a#?",
+        "3.b2. 5(N01) , NAGAR~a AB~a",
+        "3.b3. 1(N01) , KASKAL# [...]"
+      ]
+    },
+    {
+      "p": "P005156",
+      "tier": "A",
+      "sistema": "ŠE″",
+      "frac_nulo": 0.0,
+      "total": "1.a. 2(N20) ,",
+      "componentes": [
+        "1.b1. 5(N05) , |1(N58).BAD~a|#",
+        "1.b2. 1(N20) 1(N05) , ERIN#"
+      ]
+    },
+    {
+      "p": "P005162",
+      "tier": "A",
+      "sistema": "ŠE″",
+      "frac_nulo": 0.0,
+      "total": "1.a. 2(N20) ,",
+      "componentes": [
+        "1.b1. 5(N05) , |1(N58).BAD~a|",
+        "1.b2. 1(N20) 1(N05) , ERIN"
+      ]
+    },
+    {
+      "p": "P005252",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "1.a. 2(N14) 2(N01) , |U4x1(N57)| LAGAB~b DUR~b",
+      "componentes": [
+        "1.b1. 9(N01) , BA DUR~b",
+        "1.b2. 1(N14) 3(N01) , GI#"
+      ]
+    },
+    {
+      "p": "P005353",
+      "tier": "A",
+      "sistema": "ŠE+ŠE′",
+      "frac_nulo": 0.0,
+      "total": "2.a. 1(N46) , SZE~a UNUG~a E2~a",
+      "componentes": [
+        "2.b1. 5(N14) , SZE~a",
+        "2.b2. 5(N19) ,"
+      ]
+    },
+    {
+      "p": "P005353",
+      "tier": "A",
+      "sistema": "ŠE+ŠE′",
+      "frac_nulo": 0.0,
+      "total": "1.a. 1(N45) 1(N46) 8(N14) , SZE~a",
+      "componentes": [
+        "1.b1. 2(N45) , SZE~a",
+        "1.b2. 8(N19) ,"
+      ]
+    },
+    {
+      "p": "P005358",
+      "tier": "A",
+      "sistema": "ŠE",
+      "frac_nulo": 0.095,
+      "total": "1.a. 4(N14) 1(N39~a) , SI4~f BA",
+      "componentes": [
+        "1.b1. 3(N14) 4(N01) 1(N39~a) ,",
+        "1.b2. 2(N01) , SZE~a"
+      ]
+    },
+    {
+      "p": "P005362",
+      "tier": "A",
+      "sistema": "ŠE+ŠE″+ŠE*",
+      "frac_nulo": 0.0,
+      "total": "1.a. 1(N45) 9(N14) 2(N39~a) , HI@g~a",
+      "componentes": [
+        "1.b1. 9(N20) 1(N05) 3(N42~a) , HI@g~a",
+        "1.b2. 9(N18) 4(N03) 4(N40) ,"
+      ]
+    },
+    {
+      "p": "P005363",
+      "tier": "A",
+      "sistema": "ŠE+ŠE″+ŠE*",
+      "frac_nulo": 0.0,
+      "total": "1.a. 2(N47) 1(N20) 1(N05) 1(N40) , HI@g~a BA",
+      "componentes": [
+        "1.b1. 8(N20) 4(N05) 2(N42~a) , HI@g~a",
+        "1.b2. 1(N45~a) 2(N18) 2(N03) 4(N40) ,"
+      ]
+    },
+    {
+      "p": "P005384",
+      "tier": "A",
+      "sistema": "ŠE+ŠE′",
+      "frac_nulo": 0.0,
+      "total": "1.a. 1(N46) 2(N14) 5(N01) , SZE~a",
+      "componentes": [
+        "1.b1. 3(N14) 1(N01) , SZE~a",
+        "1.b2. 9(N19) 4(N04) ,"
+      ]
+    },
+    {
+      "p": "P005386",
+      "tier": "A",
+      "sistema": "ŠE′",
+      "frac_nulo": 0.0,
+      "total": "1.a. 2(N46) 3(N19) , SI4~f AZ GAL~a SANGA~a SANGA~a",
+      "componentes": [
+        "1.b1. 1(N46) 7(N19) , 1(N04)",
+        "1.b2. 6(N19) , |GISZ.TE|"
+      ]
+    },
+    {
+      "p": "P005390",
+      "tier": "A",
+      "sistema": "ŠE",
+      "frac_nulo": 0.0,
+      "total": "1.a. 2(N45) 5(N14) 3(N01) , SZE~a",
+      "componentes": [
+        "1.b1. 1(N45) 7(N14) , GI#",
+        "1.b2. 8(N14) 3(N01) , BA"
+      ]
+    },
+    {
+      "p": "P005445",
+      "tier": "H",
+      "sistema": "ŠE+ŠE′",
+      "frac_nulo": 0.0,
+      "total": "1.a. 6(N34)# 1(N45) 2(N14)# 3(N01)# , AN# MAR~a# PA~a#",
+      "componentes": [
+        "1.b1. 3(N34) 2(N45) 6(N14) 4(N01) , SZE~a",
+        "1.b2. 2(N36) 1(N46)# 5(N19)# 5(N04) ,"
+      ]
+    },
+    {
+      "p": "P005447",
+      "tier": "A",
+      "sistema": "ŠE+ŠE′",
+      "frac_nulo": 0.0,
+      "total": "1.a. 1(N34) 9(N14) 1(N01) , MAR~a AN PA~a",
+      "componentes": [
+        "1.b1. 2(N45) 7(N14) 1(N01) , SZE~a",
+        "1.b2. 1(N46) 2(N19) ,"
+      ]
+    },
+    {
+      "p": "P005447",
+      "tier": "A",
+      "sistema": "ŠE+ŠE′",
+      "frac_nulo": 0.0,
+      "total": "2.a. 2(N14) 4(N01) , NAM2 BU~a PAP~a",
+      "componentes": [
+        "2.b1. 4(N01) , SZE~a",
+        "2.b2. 2(N19) ,"
+      ]
+    },
+    {
+      "p": "P006056",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "6.a. 1(N14) 2(N01) , SU~a PAP~a ZATU825 AB2",
+      "componentes": [
+        "6.b1. 1(N01) , DUB~a PAP~a SU~a",
+        "6.b2. 4(N01) , BAR",
+        "6.b3. 2(N01) , X",
+        "6.b4. 5(N01) , KUR~a X"
+      ]
+    },
+    {
+      "p": "P006056",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "2.a. 1(N14) 3(N01) , SU~a PAP~a |AB~axSUKKAL|",
+      "componentes": [
+        "2.b1. 9(N01) , DUB~a SU~a PAP~a",
+        "2.b2. 4(N01) , BAR"
+      ]
+    },
+    {
+      "p": "P006080",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "1.a. 5(N14) 5(N01) , 1(N57) 2(N57) MUN~a1",
+      "componentes": [
+        "1.b1. 1(N14) 7(N01) , BA",
+        "1.b2. 3(N14) 8(N01) , GI"
+      ]
+    },
+    {
+      "p": "P006081",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "2.a. 3(N14) , UDU~a",
+      "componentes": [
+        "2.b1. 1(N14) 5(N01) , U8",
+        "2.b2. 1(N14) 5(N01) , UD5~a"
+      ]
+    },
+    {
+      "p": "P006116",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "1.a. 2(N14) 5(N01) , UDU~a 1(N57) BA ZATU819",
+      "componentes": [
+        "1.b1. 1(N14) 1(N01) , UD5~a",
+        "1.b2. 4(N01) , UTUA~a",
+        "1.b3. 3(N01) , NUN~b",
+        "1.b4. 7(N01) , MASZ2"
+      ]
+    },
+    {
+      "p": "P006140",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "2.a. 3(N34) 5(N14) 5(N01) , LAGAB~b UDU~a",
+      "componentes": [
+        "2.b1. 3(N34) 2(N14) 7(N01) , EN~a SZUBUR# MASZ",
+        "2.b2. 2(N14) 8(N01) , ERIM~a#"
+      ]
+    },
+    {
+      "p": "P006254",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "1.a. 2(N14) , TE EN~a#",
+      "componentes": [
+        "1.b1. 1(N14) 7(N01) , BA",
+        "1.b2. 3(N01) , BA SI KU~b1"
+      ]
+    },
+    {
+      "p": "P006254",
+      "tier": "H",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "2.a. 2(N14) , [...]",
+      "componentes": [
+        "2.b1. 6(N01) , BA",
+        "2.b2. 1(N14) 4(N01)# , SZE~a#? [...]"
+      ]
+    },
+    {
+      "p": "P006278",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "1.a. 2(N14) 5(N01) , UDU~a 1(N57) BA",
+      "componentes": [
+        "1.b1. 1(N14) 1(N01) , UD5~a",
+        "1.b2. 4(N01) , UTUA~a",
+        "1.b3. 3(N01) , NUN~b",
+        "1.b4. 7(N01) , MASZ2"
+      ]
+    },
+    {
+      "p": "P006278",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "2.a. 2(N14) 2(N01) , KA~a |SZE~a.NAM2|",
+      "componentes": [
+        "2.b1. 1(N01) , U8",
+        "2.b2. 1(N14) , UD5~a",
+        "2.b3. 5(N01) , NUN~b",
+        "2.b4. 6(N01) , MASZ2"
+      ]
+    },
+    {
+      "p": "P006293",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "5.a. 1(N14) 1(N01) , |U4x1(N57)| BAR",
+      "componentes": [
+        "5.b1. 5(N01) , SILA4~c",
+        "5.b2. 6(N01) , MASZ"
+      ]
+    },
+    {
+      "p": "P006328",
+      "tier": "A",
+      "sistema": "ŠE′+ŠE″",
+      "frac_nulo": 0.0,
+      "total": "1.a. 1(N46) 1(N20) 3(N05) , HI@g~a",
+      "componentes": [
+        "1.b1. 5(N05) 1(N42~a) , HI@g~a GU7",
+        "1.b2. 1(N46) 3(N05) 4(N42~a) , BA"
+      ]
+    },
+    {
+      "p": "P006328",
+      "tier": "H",
+      "sistema": "ŠE′+ŠE″",
+      "frac_nulo": 0.0,
+      "total": "2.a. 1(N46) 2(N20) 4(N05) 3(N42~a)# , SZE~a",
+      "componentes": [
+        "2.b1. 1(N20) 5(N05) 3(N42~a) , GU7 SZE~a",
+        "2.b2. 1(N46) 5(N05) , SZE~a BA"
+      ]
+    },
+    {
+      "p": "P006363",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "1.a. 1(N14) , UD5~a",
+      "componentes": [
+        "1.b1. 8(N01) , BA",
+        "1.b2. 1(N01) , NIN",
+        "1.b.3. 1(N01) , GURUSZDA~a"
+      ]
+    },
+    {
+      "p": "P006363",
+      "tier": "H",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "5.a. 1(N14) 1(N01)# , UDU~a",
+      "componentes": [
+        "5.b1. 5(N01) , UDU~a",
+        "5.b2. 6(N01) , UDUNITA~a"
+      ]
+    },
+    {
+      "p": "P006378",
+      "tier": "H",
+      "sistema": "ŠE″",
+      "frac_nulo": 0.04,
+      "total": "1.a. 2(N05) 3(N42~a) , HI@g~a |(U4+1(N14)).3(N08)|",
+      "componentes": [
+        "1.b1. 1(N05) 2(N42~a) , BA# U4 GAR",
+        "1.b2a. 2(N42~a) , BA KU~b2 SZIM~a#",
+        "1.b2b. 4(N42~a)# , |U4x1(N57)|"
+      ]
+    },
+    {
+      "p": "P006380",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "4.a. 2(N14) 1(N01) , UDU~a MASZ BAR",
+      "componentes": [
+        "4.b1. 1(N14) 3(N01) , UDU~a",
+        "4.b2. 8(N01) , MASZ"
+      ]
+    },
+    {
+      "p": "P006384",
+      "tier": "A",
+      "sistema": "ŠE″",
+      "frac_nulo": 0.01,
+      "total": "1.a. 1(N05) 1(N42~a) , [...]",
+      "componentes": [
+        "1.b1. 2(N42~a) , HI@g~a",
+        "1.b2. 3(N42~a) 1(N25) , SZE~a",
+        "1.b3. 1(N25) , GUG2"
+      ]
+    },
+    {
+      "p": "P006386",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "1.a. 4(N14) 2(N01) , KASZ~a X",
+      "componentes": [
+        "1.b1. 3(N14) 8(N01) , GU7",
+        "1.b2. 4(N01) , KI"
+      ]
+    },
+    {
+      "p": "P006389",
+      "tier": "H",
+      "sistema": "GAN2",
+      "frac_nulo": 0.115,
+      "total": "2.a. 5(N14)# 1(N22) , GAN2",
+      "componentes": [
+        "2.b1. 2(N22)# , X",
+        "2.b2. 2(N22)# , X",
+        "2.b3. 3(N14) 2(N22) , EN~a",
+        "2.b4. 1(N22) , SAL E2~b"
+      ]
+    },
+    {
+      "p": "P006389",
+      "tier": "H",
+      "sistema": "GAN2",
+      "frac_nulo": 0.13,
+      "total": "3.a. 5(N14) 2(N22) 8(N08) , GAN2",
+      "componentes": [
+        "3.b1. 1(N01) 8(N08) , BAR",
+        "3.b2. 1(N22) 3(N01) , |SZE~a.NAM2|",
+        "3.b3. 5(N14)# 2(N01) , |NUN~a+NAM2|#"
+      ]
+    },
+    {
+      "p": "P006395",
+      "tier": "H",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.33,
+      "total": "1.a. 1(N14)# , SZITA~b1# DUG~a",
+      "componentes": [
+        "1.b1. 8(N01)# , GU7",
+        "1.b2. 2(N01) , BA"
+      ]
+    },
+    {
+      "p": "P006395",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.33,
+      "total": "2.a. 1(N14) , KASZ~a U4",
+      "componentes": [
+        "2.b1. 5(N01) , GU7#",
+        "2.b2. 5(N01) , BA"
+      ]
+    },
+    {
+      "p": "P006407",
+      "tier": "H",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "1.a. 3(N14)# 3(N01) , X X [...]",
+      "componentes": [
+        "1.b1. 2(N14) 8(N01)# , URU~a1",
+        "1.b2. 5(N01) , TAK4~a KI# BAR"
+      ]
+    },
+    {
+      "p": "P006407",
+      "tier": "H",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "1.a. 2(N14)# 2(N01)# , GU7",
+      "componentes": [
+        "1.b1. 5(N01)# , [...]",
+        "1.b2. 3(N01)# , [...]",
+        "1.b3. 1(N14)# 1(N01)# , NIN#",
+        "1.b4. 3(N01) , GIR3~c#?"
+      ]
+    },
+    {
+      "p": "P006407",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "2.a. 1(N14) 1(N01) , BA KI",
+      "componentes": [
+        "2.b1. 5(N01) , NIM~b1",
+        "2.b2. 2(N01) , ME~a ZATU659 GAL~a",
+        "2.b3. 2(N01) , SIG7",
+        "2.b4. 2(N01) , SI E2~a"
+      ]
+    },
+    {
+      "p": "P231788",
+      "tier": "A",
+      "sistema": "ŠE",
+      "frac_nulo": 0.0,
+      "total": "2.a. 2(N45) 5(N14) 2(N01) 4(N39~a) , TI@t LAM~b",
+      "componentes": [
+        "2.b1. 1(N45) 7(N14) 1(N01) 3(N39~a) , SAG",
+        "2.b2. 8(N14) 1(N01) 1(N39~a) , BA KI"
+      ]
+    },
+    {
+      "p": "P231788",
+      "tier": "A",
+      "sistema": "ŠE′",
+      "frac_nulo": 0.0,
+      "total": "3.a. 2(N46) 2(N19) 2(N04) ,",
+      "componentes": [
+        "3.b1. 1(N46) 3(N19) 5(N04) 1(N41) , SAG",
+        "3.b2. 8(N19) 2(N04) 4(N41) , BA KI"
+      ]
+    },
+    {
+      "p": "P283918",
+      "tier": "A",
+      "sistema": "ŠE",
+      "frac_nulo": 0.02,
+      "total": "2.a. 1(N01) 3(N39~a) 1(N29~a) 1(N16) , |U4x1(N01)| KASZ~b",
+      "componentes": [
+        "2.b1. 1(N01) 2(N39~a) 1(N24) , UR5~a",
+        "2.b2. 1(N24) 1(N29~a) 1(N16) , TAR~a"
+      ]
+    },
+    {
+      "p": "P283919",
+      "tier": "A",
+      "sistema": "ŠE+ŠE″",
+      "frac_nulo": 0.0,
+      "total": "1.a. 4(N20) 4(N05) 4(N42~a) 1(N25) , HAL#? DUG~a GAR",
+      "componentes": [
+        "1.b1. 1(N20) 4(N05) 4(N42~a) 1(N25) , HI@g~a",
+        "1.b2. 3(N14) , SZE~a"
+      ]
+    },
+    {
+      "p": "P325156",
+      "tier": "H",
+      "sistema": "ŠE",
+      "frac_nulo": 0.0,
+      "total": "1.a. 2(N14)# 3(N01) 2(N39~a) , HI@g~a SZE~a",
+      "componentes": [
+        "1.b1. 4(N01)# 4(N39~a)# , HI@g~a",
+        "1.b2. 1(N14) 4(N01) 3(N39~a) , SZE~a"
+      ]
+    },
+    {
+      "p": "P325166",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "1.a. 1(N14) 3(N01) , SIG BA",
+      "componentes": [
+        "1.b1. 9(N01) , HAL",
+        "1.b2. 4(N01) , TAR~a NIMGIR"
+      ]
+    },
+    {
+      "p": "P325193",
+      "tier": "A",
+      "sistema": "ŠE+ŠE″",
+      "frac_nulo": 0.0,
+      "total": "1.a. 2(N20) , UR5~a",
+      "componentes": [
+        "1.b1. 1(N14) 5(N01) 4(N39~a) 1(N24) , BA",
+        "1.b2. 1(N24) , GI"
+      ]
+    },
+    {
+      "p": "P325218",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.05,
+      "total": "1.a. 6(N34) 4(N14) 2(N01) , LAGAB~b DARA4~c2 UDU~a",
+      "componentes": [
+        "1.b1. 5(N14) 6(N01) , UDU~a IB~c",
+        "1.b2. 5(N34) 4(N14) 6(N01) , BA DARA4~c2 [...]"
+      ]
+    },
+    {
+      "p": "P325224",
+      "tier": "A",
+      "sistema": "ŠE″",
+      "frac_nulo": 0.0,
+      "total": "1.a. 2(N20) 1(N05) 1(N42~a) 1(N25) 1(N28~c) 1(N29~c) 1(N30~c) ,",
+      "componentes": [
+        "1.b1. 5(N05) 1(N42~a) 1(N28~c) 1(N29~c) 1(N30~c) ,",
+        "1.b2. 1(N20) 2(N05) 1(N25) , SZE~a"
+      ]
+    },
+    {
+      "p": "P325227",
+      "tier": "A",
+      "sistema": "ŠE″",
+      "frac_nulo": 0.0,
+      "total": "1.a. 1(N20) , HI@g~a",
+      "componentes": [
+        "1.b1. 5(N05) 3(N42~a) , BA",
+        "1.b2. 2(N42~a) , GI"
+      ]
+    },
+    {
+      "p": "P325228",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "3.a. 2(N14) 2(N01) , SIG2~b MASZ BAR",
+      "componentes": [
+        "3.b1. 1(N14) 3(N01) , SIG2~b",
+        "3.b2. 9(N01) ,"
+      ]
+    },
+    {
+      "p": "P325232",
+      "tier": "A",
+      "sistema": "ŠE+ŠE′",
+      "frac_nulo": 0.0,
+      "total": "2.a. 1(N49) 2(N14) 5(N01) , SZE~a UNUG~a TAR~a",
+      "componentes": [
+        "2.b1. 1(N45) 9(N14) , SZE~a",
+        "2.b2. 9(N36) 3(N19) 5(N04) ,",
+        "2.b3. 1(N46) , [|LAGAB~b.TE|]"
+      ]
+    },
+    {
+      "p": "P325232",
+      "tier": "A",
+      "sistema": "ŠE+ŠE′",
+      "frac_nulo": 0.0,
+      "total": "1.a. 1(N48) 4(N49) 7(N14) 4(N01) , SZE~a GIBIL U4 NAR NAGA~a",
+      "componentes": [
+        "1.b1. 1(N48) 3(N14) 2(N01) , SZE~a",
+        "1.b2. 3(N49) 9(N36) 1(N46) 6(N19) 2(N04) ,",
+        "1.b3. 1(N46) 8(N19) , |LAGAB~b.TE|"
+      ]
+    },
+    {
+      "p": "P325347",
+      "tier": "H",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.05,
+      "total": "1.a. 1(N34) 1(N14) 2(N01) , LAGAB~b SZE3 U8",
+      "componentes": [
+        "1.b1. 5(N14) 7(N01) , U8 DUB~a",
+        "1.b2. 1(N14) 5(N01)# , |U4x1(N57)| BAR"
+      ]
+    },
+    {
+      "p": "P325454",
+      "tier": "H",
+      "sistema": "ŠE+ŠE″+ŠE*",
+      "frac_nulo": 0.0,
+      "total": "1.a. 1(N47) 8(N18) 3(N03) , LAGAB~b",
+      "componentes": [
+        "1.b1. 1(N45)# 6(N18) 3(N40) , GU7# 1(N30~a)?",
+        "1.b2. 2(N18) 2(N03) 2(N40) , BA"
+      ]
+    },
+    {
+      "p": "P325751",
+      "tier": "A",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "1.a. 2(N14) 1(N01) , [...] SU~a",
+      "componentes": [
+        "1.b1. 3(N01) , UTUA~a",
+        "1.b2. 2(N01) , ZATU628~a",
+        "1.b3. 1(N14) 6(N01) , MASZ"
+      ]
+    },
+    {
+      "p": "P325753",
+      "tier": "H",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.305,
+      "total": "2.a. 1(N14)# 2(N01) , SZE~a# SZEN~c@t",
+      "componentes": [
+        "2.b1. 7(N01)# , SZEN~c@t",
+        "2.b2. 5(N01) , U4 SZEN~c@t"
+      ]
+    },
+    {
+      "p": "P411608",
+      "tier": "A",
+      "sistema": "ŠE",
+      "frac_nulo": 0.055,
+      "total": "2.a. 1(N01) , SUM~a ISZ~a KISAL~b1",
+      "componentes": [
+        "2.b. 2(N39~a) , GUM~b SUM~a",
+        "2.c. 3(N39~a) , SI SUM~a"
+      ]
+    },
+    {
+      "p": "P464177",
+      "tier": "A",
+      "sistema": "ŠE+ŠE′",
+      "frac_nulo": 0.0,
+      "total": "1.a. 1(N45) 3(N19) 3(N04) , SZE~a",
+      "componentes": [
+        "1.b1. 2(N14) 1(N01) , SZE~a",
+        "1.b2. 6(N19) 4(N04) ,",
+        "1.b3. 4(N19) 4(N04) , LAGAB~b TE"
+      ]
+    },
+    {
+      "p": "P464181",
+      "tier": "A",
+      "sistema": "ŠE",
+      "frac_nulo": 0.095,
+      "total": "1.a. 6(N14) , LAGAB~b SZE~a MUSZ3~a",
+      "componentes": [
+        "1.b. 5(N14) 3(N01) , |3(N57).EN2| SI4~f",
+        "1.c. 3(N01) , GAN2"
+      ]
+    },
+    {
+      "p": "P464181",
+      "tier": "A",
+      "sistema": "ŠE+ŠE′",
+      "frac_nulo": 0.06,
+      "total": "4.a. 7(N19) , LA2 TE EN~a PAP~a PAP@t",
+      "componentes": [
+        "4.b. 3(N19) 2(N04) , |NUN~a+NAM2|#",
+        "4.c1. 3(N19) 1(N04) , ZATU659#",
+        "4.c2. 3(N01) , GAN2"
+      ]
+    },
+    {
+      "p": "P464183",
+      "tier": "A",
+      "sistema": "ŠE+ŠE′",
+      "frac_nulo": 0.0,
+      "total": "2.a. 1(N45) 4(N14) 4(N01) , SZE~a [...]",
+      "componentes": [
+        "2.b1. 9(N14) 2(N01) ,",
+        "2.b2. 5(N19) 2(N04) ,"
+      ]
+    },
+    {
+      "p": "P464200",
+      "tier": "H",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.05,
+      "total": "1.a. 1(N34) ,",
+      "componentes": [
+        "1.b1. 2(N14) 2(N01)# ,",
+        "1.b2. 3(N14) 8(N01) , TUR"
+      ]
+    },
+    {
+      "p": "P464200",
+      "tier": "H",
+      "sistema": "S/B (solo N01/N14/N34)",
+      "frac_nulo": 0.05,
+      "total": "2.a. 1(N34) , SILA4~c?",
+      "componentes": [
+        "2.b1. 4(N01) , AB~a",
+        "2.b2. 5(N14)# 6(N01) ,"
+      ]
+    },
+    {
+      "p": "P464273",
+      "tier": "H",
+      "sistema": "ŠE′",
+      "frac_nulo": 0.0,
+      "total": "2.a. 1(N36) 2(N46) 1(N19) 5(N04)# ,",
+      "componentes": [
+        "2.b1. 5(N19) , LAGAB~b TE",
+        "2.b2. 1(N36) 1(N46) 6(N19) 3(N04) , GIBIL U4",
+        "2.b3. 2(N04) , LAGAB~b TE GIBIL U4"
+      ]
+    }
+  ],
+  "v01_cuadra_y_verificada_no": [],
+  "casi_cuadres_N45_N48": [
+    {
+      "p": "P003199",
+      "familia": "SB",
+      "tier": "H",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "600",
+        "reverso": "3600",
+        "delta": "-3000",
+        "error_rel": 0.83333
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "600",
+        "reverso": "600",
+        "delta": "0",
+        "error_rel": 0.0
+      }
+    },
+    {
+      "p": "P003199",
+      "familia": "SE",
+      "tier": "H",
+      "ŠE verificada": {
+        "anverso": "1800",
+        "reverso": "1800",
+        "delta": "0",
+        "error_rel": 0.0
+      }
+    },
+    {
+      "p": "P005077",
+      "familia": "SB",
+      "tier": "H",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "1250",
+        "reverso": "36000",
+        "delta": "-34750",
+        "error_rel": 0.96528
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "7250",
+        "reverso": "36000",
+        "delta": "-28750",
+        "error_rel": 0.79861
+      }
+    },
+    {
+      "p": "P005094",
+      "familia": "SB",
+      "tier": "A",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "716",
+        "reverso": "1220",
+        "delta": "-504",
+        "error_rel": 0.41311
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "3716",
+        "reverso": "7220",
+        "delta": "-3504",
+        "error_rel": 0.48532
+      }
+    },
+    {
+      "p": "P005094",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "132",
+        "reverso": "132",
+        "delta": "0",
+        "error_rel": 0.0
+      }
+    },
+    {
+      "p": "P005189",
+      "familia": "SE",
+      "tier": "H",
+      "ŠE verificada": {
+        "anverso": "1074/5",
+        "reverso": "1074/5",
+        "delta": "0",
+        "error_rel": 0.0
+      }
+    },
+    {
+      "p": "P005283",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "64",
+        "reverso": "64",
+        "delta": "0",
+        "error_rel": 0.0
+      }
+    },
+    {
+      "p": "P005335",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "1146",
+        "reverso": "20016/5",
+        "delta": "-14286/5",
+        "error_rel": 0.71373
+      }
+    },
+    {
+      "p": "P005339",
+      "familia": "SB",
+      "tier": "H",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "1412",
+        "reverso": "1480",
+        "delta": "-68",
+        "error_rel": 0.04595
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "7412",
+        "reverso": "7480",
+        "delta": "-68",
+        "error_rel": 0.00909
+      }
+    },
+    {
+      "p": "P005339",
+      "familia": "SE",
+      "tier": "H",
+      "ŠE verificada": {
+        "anverso": "252",
+        "reverso": "720",
+        "delta": "-468",
+        "error_rel": 0.65
+      }
+    },
+    {
+      "p": "P005353",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "282",
+        "reverso": "336",
+        "delta": "-54",
+        "error_rel": 0.16071
+      }
+    },
+    {
+      "p": "P005360",
+      "familia": "SB",
+      "tier": "A",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "1363",
+        "reverso": "123",
+        "delta": "1240",
+        "error_rel": 0.90976
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "7363",
+        "reverso": "123",
+        "delta": "7240",
+        "error_rel": 0.98329
+      }
+    },
+    {
+      "p": "P005360",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "363",
+        "reverso": "363",
+        "delta": "0",
+        "error_rel": 0.0
+      }
+    },
+    {
+      "p": "P005369",
+      "familia": "SB",
+      "tier": "A",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "1578",
+        "reverso": "335",
+        "delta": "1243",
+        "error_rel": 0.78771
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "7578",
+        "reverso": "335",
+        "delta": "7243",
+        "error_rel": 0.95579
+      }
+    },
+    {
+      "p": "P005369",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "782",
+        "reverso": "779",
+        "delta": "3",
+        "error_rel": 0.00384
+      }
+    },
+    {
+      "p": "P005372",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "5856/5",
+        "reverso": "5856/5",
+        "delta": "0",
+        "error_rel": 0.0
+      }
+    },
+    {
+      "p": "P005373",
+      "familia": "SE",
+      "tier": "H",
+      "ŠE verificada": {
+        "anverso": "1536/5",
+        "reverso": "1536/5",
+        "delta": "0",
+        "error_rel": 0.0
+      }
+    },
+    {
+      "p": "P005375",
+      "familia": "SB",
+      "tier": "A",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "1541",
+        "reverso": "801",
+        "delta": "740",
+        "error_rel": 0.48021
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "7541",
+        "reverso": "3801",
+        "delta": "3740",
+        "error_rel": 0.49596
+      }
+    },
+    {
+      "p": "P005375",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "613",
+        "reverso": "613",
+        "delta": "0",
+        "error_rel": 0.0
+      }
+    },
+    {
+      "p": "P005379",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "72",
+        "reverso": "144",
+        "delta": "-72",
+        "error_rel": 0.5
+      }
+    },
+    {
+      "p": "P005405",
+      "familia": "SB",
+      "tier": "H",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "771",
+        "reverso": "2550",
+        "delta": "-1779",
+        "error_rel": 0.69765
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "3771",
+        "reverso": "14550",
+        "delta": "-10779",
+        "error_rel": 0.74082
+      }
+    },
+    {
+      "p": "P005405",
+      "familia": "SE",
+      "tier": "H",
+      "ŠE verificada": {
+        "anverso": "167",
+        "reverso": "334",
+        "delta": "-167",
+        "error_rel": 0.5
+      }
+    },
+    {
+      "p": "P005446",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "912",
+        "reverso": "852",
+        "delta": "60",
+        "error_rel": 0.06579
+      }
+    },
+    {
+      "p": "P005447",
+      "familia": "SE",
+      "tier": "H",
+      "ŠE verificada": {
+        "anverso": "251",
+        "reverso": "1004",
+        "delta": "-753",
+        "error_rel": 0.75
+      }
+    },
+    {
+      "p": "P005450",
+      "familia": "SE",
+      "tier": "H",
+      "ŠE verificada": {
+        "anverso": "1448",
+        "reverso": "2896",
+        "delta": "-1448",
+        "error_rel": 0.5
+      }
+    },
+    {
+      "p": "P005453",
+      "familia": "SE",
+      "tier": "H",
+      "ŠE verificada": {
+        "anverso": "401",
+        "reverso": "401",
+        "delta": "0",
+        "error_rel": 0.0
+      }
+    },
+    {
+      "p": "P005465",
+      "familia": "SB",
+      "tier": "H",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "120",
+        "reverso": "624",
+        "delta": "-504",
+        "error_rel": 0.80769
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "120",
+        "reverso": "3624",
+        "delta": "-3504",
+        "error_rel": 0.96689
+      }
+    },
+    {
+      "p": "P005465",
+      "familia": "SE",
+      "tier": "H",
+      "ŠE verificada": {
+        "anverso": "76",
+        "reverso": "76",
+        "delta": "0",
+        "error_rel": 0.0
+      }
+    },
+    {
+      "p": "P006064",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "310",
+        "reverso": "620",
+        "delta": "-310",
+        "error_rel": 0.5
+      }
+    },
+    {
+      "p": "P006198",
+      "familia": "SB",
+      "tier": "A",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "1360",
+        "reverso": "7361",
+        "delta": "-6001",
+        "error_rel": 0.81524
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "1360",
+        "reverso": "1361",
+        "delta": "-1",
+        "error_rel": 0.00073
+      }
+    },
+    {
+      "p": "P006198",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "3984",
+        "reverso": "3985",
+        "delta": "-1",
+        "error_rel": 0.00025
+      }
+    },
+    {
+      "p": "P006250",
+      "familia": "SB",
+      "tier": "A",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "20738",
+        "reverso": "5740",
+        "delta": "14998",
+        "error_rel": 0.72321
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "11738",
+        "reverso": "11740",
+        "delta": "-2",
+        "error_rel": 0.00017
+      }
+    },
+    {
+      "p": "P006250",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "13502",
+        "reverso": "2904",
+        "delta": "10598",
+        "error_rel": 0.78492
+      }
+    },
+    {
+      "p": "P006256",
+      "familia": "SB",
+      "tier": "A",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "214",
+        "reverso": "1230",
+        "delta": "-1016",
+        "error_rel": 0.82602
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "214",
+        "reverso": "7230",
+        "delta": "-7016",
+        "error_rel": 0.9704
+      }
+    },
+    {
+      "p": "P006256",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "138",
+        "reverso": "138",
+        "delta": "0",
+        "error_rel": 0.0
+      }
+    },
+    {
+      "p": "P006374",
+      "familia": "SE",
+      "tier": "H",
+      "ŠE verificada": {
+        "anverso": "110",
+        "reverso": "110",
+        "delta": "0",
+        "error_rel": 0.0
+      }
+    },
+    {
+      "p": "P325346",
+      "familia": "SB",
+      "tier": "H",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "1284",
+        "reverso": "17",
+        "delta": "1267",
+        "error_rel": 0.98676
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "4284",
+        "reverso": "17",
+        "delta": "4267",
+        "error_rel": 0.99603
+      }
+    },
+    {
+      "p": "P325346",
+      "familia": "SE",
+      "tier": "H",
+      "ŠE verificada": {
+        "anverso": "1920",
+        "reverso": "17",
+        "delta": "1903",
+        "error_rel": 0.99115
+      }
+    },
+    {
+      "p": "P325355",
+      "familia": "SB",
+      "tier": "A",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "1172",
+        "reverso": "4162",
+        "delta": "-2990",
+        "error_rel": 0.7184
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "1172",
+        "reverso": "1162",
+        "delta": "10",
+        "error_rel": 0.00853
+      }
+    },
+    {
+      "p": "P325454",
+      "familia": "SE",
+      "tier": "H",
+      "ŠE verificada": {
+        "anverso": "111",
+        "reverso": "222",
+        "delta": "-111",
+        "error_rel": 0.5
+      }
+    },
+    {
+      "p": "P387744",
+      "familia": "SB",
+      "tier": "A",
+      "S: N45=600, N48=3600, N50=36000 (recuerdo de Englund, H0)": {
+        "anverso": "2475",
+        "reverso": "135",
+        "delta": "2340",
+        "error_rel": 0.94545
+      },
+      "S: N48=600, N45=3600, N50=36000 (v0.1 + orden de escritura)": {
+        "anverso": "14475",
+        "reverso": "135",
+        "delta": "14340",
+        "error_rel": 0.99067
+      }
+    },
+    {
+      "p": "P387744",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "287",
+        "reverso": "227",
+        "delta": "60",
+        "error_rel": 0.20906
+      }
+    },
+    {
+      "p": "P429582",
+      "familia": "SE",
+      "tier": "H",
+      "ŠE verificada": {
+        "anverso": "383",
+        "reverso": "767",
+        "delta": "-384",
+        "error_rel": 0.50065
+      }
+    },
+    {
+      "p": "P464182",
+      "familia": "SE",
+      "tier": "A",
+      "ŠE verificada": {
+        "anverso": "156",
+        "reverso": "660",
+        "delta": "-504",
+        "error_rel": 0.76364
+      }
+    }
+  ],
+  "errores_candidatos": [
+    {
+      "p": "P000834",
+      "tier": "H",
+      "familia": "SB",
+      "tipo": "anverso≠reverso",
+      "anverso": "7",
+      "reverso": "9",
+      "delta": "-2",
+      "delta_como_unidad": [
+        "2×N01"
+      ]
+    },
+    {
+      "p": "P001318",
+      "tier": "H",
+      "familia": "SB",
+      "tipo": "anverso≠reverso",
+      "anverso": "10",
+      "reverso": "9",
+      "delta": "1",
+      "delta_como_unidad": [
+        "N01"
+      ]
+    },
+    {
+      "p": "P003065",
+      "tier": "A",
+      "familia": "SB",
+      "tipo": "anverso≠reverso",
+      "anverso": "10",
+      "reverso": "12",
+      "delta": "-2",
+      "delta_como_unidad": [
+        "2×N01"
+      ]
+    },
+    {
+      "p": "P005078",
+      "tier": "H",
+      "familia": "SE",
+      "tipo": "anverso≠reverso",
+      "anverso": "163",
+      "reverso": "223",
+      "delta": "-60",
+      "delta_como_unidad": [
+        "N45",
+        "N46",
+        "N47"
+      ]
+    },
+    {
+      "p": "P005446",
+      "tier": "A",
+      "familia": "SE",
+      "tipo": "anverso≠reverso",
+      "anverso": "912",
+      "reverso": "852",
+      "delta": "60",
+      "delta_como_unidad": [
+        "N45",
+        "N46",
+        "N47"
+      ]
+    },
+    {
+      "p": "P325068",
+      "tier": "H",
+      "familia": "SE",
+      "tipo": "anverso≠reverso",
+      "anverso": "8",
+      "reverso": "2",
+      "delta": "6",
+      "delta_como_unidad": [
+        "N14",
+        "N19",
+        "N20",
+        "N18"
+      ]
+    },
+    {
+      "p": "P325164",
+      "tier": "H",
+      "familia": "SB",
+      "tipo": "anverso≠reverso",
+      "anverso": "26",
+      "reverso": "24",
+      "delta": "2",
+      "delta_como_unidad": [
+        "2×N01"
+      ]
+    },
+    {
+      "p": "P325355",
+      "tier": "A",
+      "familia": "SB",
+      "tipo": "anverso≠reverso",
+      "anverso": "1172",
+      "reverso": "1162",
+      "delta": "10",
+      "delta_como_unidad": [
+        "N14"
+      ]
+    },
+    {
+      "p": "P464173",
+      "tier": "H",
+      "familia": "SE",
+      "tipo": "anverso≠reverso",
+      "anverso": "48",
+      "reverso": "36",
+      "delta": "12",
+      "delta_como_unidad": [
+        "2×N14",
+        "2×N19",
+        "2×N20",
+        "2×N18"
+      ]
+    },
+    {
+      "p": "P005213",
+      "tier": "H",
+      "familia": "SE",
+      "tipo": "intra-caso 1.a",
+      "anverso": "1/2",
+      "reverso": "2/5",
+      "delta": "1/10",
+      "delta_como_unidad": [
+        "N24",
+        "N24~b",
+        "N25",
+        "N24~a"
+      ]
+    },
+    {
+      "p": "P006391",
+      "tier": "H",
+      "familia": "SE",
+      "tipo": "intra-caso 1.a",
+      "anverso": "577/60",
+      "reverso": "113/12",
+      "delta": "1/5",
+      "delta_como_unidad": [
+        "N39~a",
+        "N39~b",
+        "N41",
+        "N42~a",
+        "N42~b",
+        "N40"
+      ]
+    },
+    {
+      "p": "P006396",
+      "tier": "H",
+      "familia": "SE",
+      "tipo": "intra-caso 1.a",
+      "anverso": "14/5",
+      "reverso": "17/6",
+      "delta": "-1/30",
+      "delta_como_unidad": [
+        "N28",
+        "N28~b",
+        "N28~c"
+      ]
+    },
+    {
+      "p": "P231788",
+      "tier": "A",
+      "familia": "SE",
+      "tipo": "intra-caso 1.a",
+      "anverso": "280",
+      "reverso": "286",
+      "delta": "-6",
+      "delta_como_unidad": [
+        "N14",
+        "N19",
+        "N20",
+        "N18"
+      ]
+    },
+    {
+      "p": "P257531",
+      "tier": "A",
+      "familia": "SE",
+      "tipo": "intra-caso 2.a",
+      "anverso": "213/5",
+      "reverso": "218/5",
+      "delta": "-1",
+      "delta_como_unidad": [
+        "N01",
+        "N04",
+        "N05",
+        "N03"
+      ]
+    },
+    {
+      "p": "P411609",
+      "tier": "A",
+      "familia": "SE",
+      "tipo": "intra-caso 1.a",
+      "anverso": "90",
+      "reverso": "96",
+      "delta": "-6",
+      "delta_como_unidad": [
+        "N14",
+        "N19",
+        "N20",
+        "N18"
+      ]
+    },
+    {
+      "p": "P411610",
+      "tier": "H",
+      "familia": "SE",
+      "tipo": "intra-caso 1.a",
+      "anverso": "357/10",
+      "reverso": "179/5",
+      "delta": "-1/10",
+      "delta_como_unidad": [
+        "N24",
+        "N24~b",
+        "N25",
+        "N24~a"
+      ]
+    },
+    {
+      "p": "P411623",
+      "tier": "H",
+      "familia": "SE",
+      "tipo": "intra-caso 1.a",
+      "anverso": "9",
+      "reverso": "10",
+      "delta": "-1",
+      "delta_como_unidad": [
+        "N01",
+        "N04",
+        "N05",
+        "N03"
+      ]
+    }
+  ],
+  "auditoria_signos": [
+    {
+      "signo": "N01",
+      "tokens_admin": 15110,
+      "en_cantidad": 14961,
+      "tras_coma": 23,
+      "en_compuestos": 126,
+      "tabla_verificada": [
+        "SB:N01=1",
+        "ŠE:N01=1",
+        "GAN2:N01=1",
+        "EN:N01=1"
+      ],
+      "en_v01": [
+        "S:N01=1",
+        "B:N01=1",
+        "SE:N01=1",
+        "GAN2:N01=1",
+        "U4:N01=1"
+      ],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 616,
+      "ej_cantidad": [
+        "P000730 1. [...] 4(N01)# , ZATU764 [...]",
+        "P000731 2. [...] 1(N01)# , [...] SZUM#"
+      ],
+      "ej_tras_coma": [
+        "P003439 1. , X 3(N14) 4(N01)?",
+        "P004490 3. [...] , NAM2 KAB 1(N01)"
+      ]
+    },
+    {
+      "signo": "N14",
+      "tokens_admin": 5698,
+      "en_cantidad": 5620,
+      "tras_coma": 13,
+      "en_compuestos": 65,
+      "tabla_verificada": [
+        "SB:N14=10",
+        "ŠE:N14=6",
+        "GAN2:N14=18"
+      ],
+      "en_v01": [
+        "S:N14=10",
+        "B:N14=10",
+        "SE:N14=6",
+        "GAN2:N14=6",
+        "U4:N14=10"
+      ],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 288,
+      "ej_cantidad": [
+        "P000730 2. [...] 2(N14)# , |SAGxGESZTU~a|#",
+        "P000730 3. 2(N14)# , URUDU~a# ERIM~a"
+      ],
+      "ej_tras_coma": [
+        "P003439 1. , X 3(N14) 4(N01)?",
+        "P004006 2. 3(N01) , 2(N14) TUG2~a"
+      ]
+    },
+    {
+      "signo": "N34",
+      "tokens_admin": 1719,
+      "en_cantidad": 1714,
+      "tras_coma": 4,
+      "en_compuestos": 1,
+      "tabla_verificada": [
+        "SB:N34=60",
+        "ŠE:N34=180"
+      ],
+      "en_v01": [
+        "S:N34=60",
+        "B:N34=60",
+        "GAN2:N34=18",
+        "U4:N34=30"
+      ],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 54,
+      "ej_cantidad": [
+        "P000741 1. 2(N34)# [...] , [...]",
+        "P000742 5. 5(N34) 2(N14) , SZITA~a1"
+      ],
+      "ej_tras_coma": [
+        "P006363 2. ZATU773~a , 1(N34) 4(N14) 7(N01)# , [...]",
+        "P325161 1.a. 1(N57) , 5(N34) 2(N14) , GAN2# NUN~a? MUSZ3~a"
+      ]
+    },
+    {
+      "signo": "N57",
+      "tokens_admin": 1610,
+      "en_cantidad": 201,
+      "tras_coma": 779,
+      "en_compuestos": 630,
+      "tabla_verificada": [],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 0,
+      "ej_cantidad": [
+        "P001951 3. 1(N57) , DU E2~b NUNUZ~a1#",
+        "P001951 4.a. 1(N57) , NAGA~a# 3(N57)#"
+      ],
+      "ej_tras_coma": [
+        "P000736 6. , EZEN~b 2(N57)",
+        "P000742 3. 2(N14) , BA 1(N57) SZITA~a1"
+      ]
+    },
+    {
+      "signo": "N39",
+      "tokens_admin": 576,
+      "en_cantidad": 538,
+      "tras_coma": 38,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE:N39~a=1/5",
+        "ŠE:N39~b=1/5"
+      ],
+      "en_v01": [
+        "SE:N39B=1/5"
+      ],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 20,
+      "ej_cantidad": [
+        "P000734 1. 1(N01) 4(N39~a) 1(N24) 1(N30~a) , DUG~a",
+        "P000735 1.a. 2(N39~a) , HI@g~a EN~a SZIM~a"
+      ],
+      "ej_tras_coma": [
+        "P000734 1. 2(N01)# , 1(N39~a)",
+        "P000735 1. 3(N01) , 1(N39~a)"
+      ]
+    },
+    {
+      "signo": "N45",
+      "tokens_admin": 469,
+      "en_cantidad": 466,
+      "tras_coma": 3,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "S:N45=3600",
+        "ŠE:N45=60",
+        "GAN2:N45=1080"
+      ],
+      "en_v01": [
+        "S:N45=3600",
+        "SE:N45=60",
+        "GAN2:N45=1080"
+      ],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 54,
+      "ej_cantidad": [
+        "P000765 1. [...] 1(N45) 2(N34) 3(N14) , SZE3",
+        "P001270 1. 9(N34)# 1(N45)# 7(N14)# 3(N01)# , X"
+      ],
+      "ej_tras_coma": [
+        "P002138 1. [...] , SI#? 1(N45) [...] X SU~a# NE~a#",
+        "P464175 1. , E~a 1(N46) 1(N45) 2(N14) 1(N01) , SZE~a GIR3~c# [...]"
+      ]
+    },
+    {
+      "signo": "N08",
+      "tokens_admin": 422,
+      "en_cantidad": 318,
+      "tras_coma": 4,
+      "en_compuestos": 100,
+      "tabla_verificada": [
+        "GAN2:N08=1/4",
+        "EN:N08=1/2"
+      ],
+      "en_v01": [
+        "GAN2:N08=1/4"
+      ],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 1,
+      "ej_cantidad": [
+        "P000731 1. [...] 1(N01)# 2(N08)# , ZATU734#",
+        "P000788 1. 2(N01) 1(N08) , HASZHUR"
+      ],
+      "ej_tras_coma": [
+        "P004568 4. 5(N01) , ZATU625 1(N08)",
+        "P006035 7.b. , 1(N08~b)"
+      ]
+    },
+    {
+      "signo": "N24",
+      "tokens_admin": 407,
+      "en_cantidad": 351,
+      "tras_coma": 50,
+      "en_compuestos": 6,
+      "tabla_verificada": [
+        "ŠE:N24=1/10",
+        "ŠE′:N24~b=1/10",
+        "ŠE*:N24~a=1/10"
+      ],
+      "en_v01": [
+        "SE:N24=1/10"
+      ],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 8,
+      "ej_cantidad": [
+        "P000734 1. 1(N01) 4(N39~a) 1(N24) 1(N30~a) , DUG~a",
+        "P000735 1.b. 2(N01) 1(N24) 1(N28)# 1(N30~c) , SZE~a"
+      ],
+      "ej_tras_coma": [
+        "P000734 2. 2(N01) , 1(N24)",
+        "P000735 2. 5(N01) , 1(N24)"
+      ]
+    },
+    {
+      "signo": "N02",
+      "tokens_admin": 378,
+      "en_cantidad": 346,
+      "tras_coma": 24,
+      "en_compuestos": 8,
+      "tabla_verificada": [
+        "S':N02=1"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 7,
+      "ej_cantidad": [
+        "P000805 1. 2(N02) ,",
+        "P000834 4. 3(N02) ,"
+      ],
+      "ej_tras_coma": [
+        "P002532 1. 2(N01) , |UR2x1(N57)| NAR? 1(N02)",
+        "P003520 1. 1(N01) , TUG2~a 1(N02) BA KU6~a RU RAD~a"
+      ]
+    },
+    {
+      "signo": "N19",
+      "tokens_admin": 365,
+      "en_cantidad": 363,
+      "tras_coma": 2,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE′:N19=6"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 33,
+      "ej_cantidad": [
+        "P001270 1. 1(N46)# 1(N19)# [...] 2(N01)# , GI#",
+        "P001270 2. 2(N36)# 1(N46)# 2(N19)# 2(N01)#? , GI#"
+      ],
+      "ej_tras_coma": [
+        "P006376 4. 1(N01) , SIG2~a 1(N19)? SZE~a",
+        "P325238 3.a. [...] N , SZE~a SZE3 PAP~a 1(N19)"
+      ]
+    },
+    {
+      "signo": "N04",
+      "tokens_admin": 332,
+      "en_cantidad": 281,
+      "tras_coma": 47,
+      "en_compuestos": 4,
+      "tabla_verificada": [
+        "ŠE′:N04=1"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 17,
+      "ej_cantidad": [
+        "P001270 3. 1(N36) 2(N46) 1(N04)# , |DU8~cxHI|#?",
+        "P002310 1. 1(N04) , LUM# [...]"
+      ],
+      "ej_tras_coma": [
+        "P002260 2. [...] 3(N01) , 1(N04) NAM2 [...]",
+        "P002344 3. , 3(N57) 1(N04)# [...]"
+      ]
+    },
+    {
+      "signo": "N42",
+      "tokens_admin": 294,
+      "en_cantidad": 294,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE″:N42~a=1/5",
+        "ŠE″:N42~b=1/5"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 12,
+      "ej_cantidad": [
+        "P000738 1. [...] X 3(N42~a)? [...] , |ZATU714xHI@g~a|#? [...]",
+        "P000759 1.b. 4(N42~a) [1(N25) 1(N28~c)] , [...]"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N05",
+      "tokens_admin": 269,
+      "en_cantidad": 268,
+      "tras_coma": 1,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE″:N05=1"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 18,
+      "ej_cantidad": [
+        "P000765 2. [...] 1(N47)# 2(N20)# 3(N05) [...] , [...]",
+        "P001080 1. 2(N20)# [...] 2(N05)# 2(N42~b)# 1(N25)# 1(N28~c)# [...] , [...]"
+      ],
+      "ej_tras_coma": [
+        "P003802 1. 1(N20) , TUR |SILA3~axGESZTU~c3| 1(N05)"
+      ]
+    },
+    {
+      "signo": "N58",
+      "tokens_admin": 209,
+      "en_cantidad": 13,
+      "tras_coma": 101,
+      "en_compuestos": 95,
+      "tabla_verificada": [],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 0,
+      "ej_cantidad": [
+        "P004891 2.a. 1(N45) 1(N58) 2(N34) , X [...]",
+        "P005114 1. 1(N14) 1(N58) 6(N14) 1(N01) 3(N08)? , SZE~a"
+      ],
+      "ej_tras_coma": [
+        "P000734 4. 4(N01) , 2(N58)",
+        "P000735 4. 3(N01) , 2(N58)"
+      ]
+    },
+    {
+      "signo": "N51",
+      "tokens_admin": 208,
+      "en_cantidad": 208,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "B:N51=120"
+      ],
+      "en_v01": [
+        "B:N51=120"
+      ],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 2,
+      "ej_cantidad": [
+        "P000802 1. [...] 1(N51)# 1(N34)# [...] , [...]",
+        "P000806 1. [...] 4(N51)# , SZA3~c SUKUD@g~a"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N20",
+      "tokens_admin": 186,
+      "en_cantidad": 186,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE″:N20=6"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 22,
+      "ej_cantidad": [
+        "P000765 2. [...] 1(N47)# 2(N20)# 3(N05) [...] , [...]",
+        "P001080 1. 2(N20)# [...] 2(N05)# 2(N42~b)# 1(N25)# 1(N28~c)# [...] , [...]"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N03",
+      "tokens_admin": 169,
+      "en_cantidad": 169,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE*:N03=1"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 24,
+      "ej_cantidad": [
+        "P001230 3. 1(N18) 4(N03) ,",
+        "P002348 4. 1(N03) [...] , GIR3~c [...]"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N48",
+      "tokens_admin": 168,
+      "en_cantidad": 168,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "S:N48=600",
+        "ŠE:N48=1800"
+      ],
+      "en_v01": [
+        "S:N48=600",
+        "SE:N48=180",
+        "GAN2:N48=180"
+      ],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 5,
+      "ej_cantidad": [
+        "P000757 1. 1(N48) 5(N34) 7(N01) , LAGAR~a PIRIG~a1",
+        "P000768 1. 1(N48) 1(N34) 3(N14) , NUNUZ~a2"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N50",
+      "tokens_admin": 158,
+      "en_cantidad": 158,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "S:N50=36000",
+        "GAN2:N50=180"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 1,
+      "ej_cantidad": [
+        "P001689 1. 2(N45) 4(N50) , SZE~a# SAR~a# [...]",
+        "P001689 1. 2(N45) 2(N50)#? [...] , BARA2~a#? [...]"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N25",
+      "tokens_admin": 149,
+      "en_cantidad": 149,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE″:N25=1/10"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 5,
+      "ej_cantidad": [
+        "P000759 1.b. 4(N42~a) [1(N25) 1(N28~c)] , [...]",
+        "P001080 1. 2(N20)# [...] 2(N05)# 2(N42~b)# 1(N25)# 1(N28~c)# [...] , [...]"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N46",
+      "tokens_admin": 142,
+      "en_cantidad": 140,
+      "tras_coma": 2,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE′:N46=60"
+      ],
+      "en_v01": [
+        "B:N46=7200"
+      ],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 21,
+      "ej_cantidad": [
+        "P001270 2. 5(N36)# 1(N46)# 2(N14) 3(N01)# , X",
+        "P001270 3. 1(N36) 2(N46) 1(N04)# , |DU8~cxHI|#?"
+      ],
+      "ej_tras_coma": [
+        "P464167 1. , SZE~a 1(N46) 6(N14) 3(N01)",
+        "P464175 1. , E~a 1(N46) 1(N45) 2(N14) 1(N01) , SZE~a GIR3~c# [...]"
+      ]
+    },
+    {
+      "signo": "N22",
+      "tokens_admin": 142,
+      "en_cantidad": 142,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "GAN2:N22=6"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 2,
+      "ej_cantidad": [
+        "P001990 1. 6(N14) 1(N22) 3(N01)# [...] , [...]",
+        "P002292 2.b. 1(N22) 2(N01) , GAN2# GI [...]"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N28",
+      "tokens_admin": 130,
+      "en_cantidad": 110,
+      "tras_coma": 20,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE:N28=1/30",
+        "ŠE′:N28~b=1/30",
+        "ŠE″:N28~c=1/30"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 3,
+      "ej_cantidad": [
+        "P000735 1.b. 2(N01) 1(N24) 1(N28)# 1(N30~c) , SZE~a",
+        "P000742 1.a2. 1(N01) 1(N28) , ZATU714"
+      ],
+      "ej_tras_coma": [
+        "P000822 1.b. 1(N34) , 1(N28)",
+        "P001080 6. 2(N14) , 1(N28) GI6# [...]"
+      ]
+    },
+    {
+      "signo": "N40",
+      "tokens_admin": 118,
+      "en_cantidad": 118,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE*:N40=1/5"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 18,
+      "ej_cantidad": [
+        "P000743 2. 1(N40) , HI#? [...]",
+        "P003316 4. 2(N03) 2(N40) , [...]"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N30",
+      "tokens_admin": 111,
+      "en_cantidad": 92,
+      "tras_coma": 19,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE:N30~a=1/120",
+        "ŠE″:N30~c=1/120"
+      ],
+      "en_v01": [
+        "SE:N30C=1/30"
+      ],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 1,
+      "ej_cantidad": [
+        "P000734 1. 1(N01) 4(N39~a) 1(N24) 1(N30~a) , DUG~a",
+        "P000735 1.b. 2(N01) 1(N24) 1(N28)# 1(N30~c) , SZE~a"
+      ],
+      "ej_tras_coma": [
+        "P001377 4. 1(N01) , 1(N30~c) NUN~a",
+        "P001377 2. [...] 1(N01)# , 1(N30~d) SZU2#?"
+      ]
+    },
+    {
+      "signo": "N41",
+      "tokens_admin": 88,
+      "en_cantidad": 88,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE′:N41=1/5"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 4,
+      "ej_cantidad": [
+        "P002551 2.b2. 1(N41) ,",
+        "P002626 2. [...] 1(N41)# ,"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N29",
+      "tokens_admin": 70,
+      "en_cantidad": 63,
+      "tras_coma": 7,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE:N29~a=1/60",
+        "ŠE′:N29~b=1/60",
+        "ŠE″:N29~c=1/60"
+      ],
+      "en_v01": [
+        "SE:N29A=1/20"
+      ],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 2,
+      "ej_cantidad": [
+        "P002606 2. 2(N01) 2(N39~a) 1(N28) 1(N29~a)# , SZE~a",
+        "P002606 1. 2(N01) 3(N39~a) 1(N28) 1(N29~a) , HI@g~a SZE~a"
+      ],
+      "ej_tras_coma": [
+        "P001080 2. 2(N14)# [...] , 1(N29~a)#? [...]",
+        "P002552 1. [2(N20)] , GAR X KU6~a SAG X 1(N29~a)"
+      ]
+    },
+    {
+      "signo": "N36",
+      "tokens_admin": 67,
+      "en_cantidad": 67,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE′:N36=180"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 6,
+      "ej_cantidad": [
+        "P001043 1. [...] 1(N36) , [...] NESAG2~a# TE#",
+        "P001043 2. 1(N36) , GI AL"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N18",
+      "tokens_admin": 51,
+      "en_cantidad": 51,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE*:N18=6"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 9,
+      "ej_cantidad": [
+        "P001230 3. 1(N18) 4(N03) ,",
+        "P002393 1. [...] 1(N18) 1(N03) ,"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N07",
+      "tokens_admin": 46,
+      "en_cantidad": 46,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "EN:N07~b=1/4",
+        "EN:N07~a=1/4"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 0,
+      "ej_cantidad": [
+        "P000962 3. 1(N01) 1(N24) 1(N08) 3(N07~a)# , ZATU723#",
+        "P001138 1. 2(N07~a) , BA SANGA~a UNUG~a"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N26",
+      "tokens_admin": 45,
+      "en_cantidad": 27,
+      "tras_coma": 18,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE:N26=1/60"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 0,
+      "ej_cantidad": [
+        "P000736 1. 4(N01) 2(N39~a) 1(N24) 1(N26) , DUG~a",
+        "P003426 2. 2(N01) 2(N39~b) 1(N24) 1(N26)# , [...]"
+      ],
+      "ej_tras_coma": [
+        "P000734 3. 2(N01) , 1(N26)",
+        "P000735 3. 3(N01) , 1(N26)"
+      ]
+    },
+    {
+      "signo": "N52",
+      "tokens_admin": 44,
+      "en_cantidad": 44,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "B*:N52=12"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 0,
+      "ej_cantidad": [
+        "P000996 2. 4(N52)# [...] ,",
+        "P001230 4. 5(N52)# 1(N38)# ,"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N38",
+      "tokens_admin": 30,
+      "en_cantidad": 29,
+      "tras_coma": 1,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "B*:N38=6"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 0,
+      "ej_cantidad": [
+        "P001230 4. 5(N52)# 1(N38)# ,",
+        "P001234 3. 1(N38) ,"
+      ],
+      "ej_tras_coma": [
+        "P325747 2. 1(N05) , HI@g~a 1(N38)"
+      ]
+    },
+    {
+      "signo": "N15",
+      "tokens_admin": 30,
+      "en_cantidad": 29,
+      "tras_coma": 1,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "S':N15=10"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 1,
+      "ej_cantidad": [
+        "P001971 3. 1(N15) 4(N02) , DUG~c#",
+        "P002817 4. 1(N15) 2(N02) ,"
+      ],
+      "ej_tras_coma": [
+        "P006363 1. UDUNITA~a# , 1(N15) 8(N02) , [...]"
+      ]
+    },
+    {
+      "signo": "N47",
+      "tokens_admin": 28,
+      "en_cantidad": 28,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE″:N47=60"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 4,
+      "ej_cantidad": [
+        "P000765 2. [...] 1(N47)# 2(N20)# 3(N05) [...] , [...]",
+        "P001705 1. 2(N47)# 6(N20)# 4(N05)# , [...] X"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N54",
+      "tokens_admin": 28,
+      "en_cantidad": 28,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "B:N54=1200"
+      ],
+      "en_v01": [
+        "S:N54=36000"
+      ],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 0,
+      "ej_cantidad": [
+        "P001447 1. 1(N54)# 3(N51)# [...] , BA [...]",
+        "P001486 1. 1(N45) 2(N54)# [...] , 2(N57) SUKUD@g~c [...]"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N59",
+      "tokens_admin": 27,
+      "en_cantidad": 27,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 0,
+      "ej_cantidad": [
+        "P004890 3. [...] 2(N01) 3(N59) , LAL2~a# [...]",
+        "P004890 1. [...] 2(N14) 5(N01) 3(N59) , SZE3# LAL2~a [...]"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N21",
+      "tokens_admin": 21,
+      "en_cantidad": 21,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "B*:N21=1"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 0,
+      "ej_cantidad": [
+        "P003528 1. 1(N38) 2(N21) ,",
+        "P003807 4. 1(N52) 2(N21)# [...] , NUN~a? X SANGA~a"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N09",
+      "tokens_admin": 18,
+      "en_cantidad": 18,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "EN:N09=1/8"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 0,
+      "ej_cantidad": [
+        "P001278 1. 1(N09) , BAR LAM~b BA SZUBUR SZESZ~a",
+        "P001278 1. 1(N09)# ,"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N49",
+      "tokens_admin": 17,
+      "en_cantidad": 17,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE′:N49=1800"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 4,
+      "ej_cantidad": [
+        "P002673 1. 4(N49) 2(N36) 7(N19) , [...]",
+        "P002705 1. 2(N49) 6(N36) 5(N19) 1(N04)# [...] , [...]"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N06",
+      "tokens_admin": 16,
+      "en_cantidad": 6,
+      "tras_coma": 1,
+      "en_compuestos": 9,
+      "tabla_verificada": [],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 0,
+      "ej_cantidad": [
+        "P002571 1. [...] 1(N06)# , [...]",
+        "P002571 6. 1(N06) , SILA3~a#?"
+      ],
+      "ej_tras_coma": [
+        "P003738 1.b1. [...] , [...] HI@g~a 1(N06)"
+      ]
+    },
+    {
+      "signo": "N27",
+      "tokens_admin": 13,
+      "en_cantidad": 13,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE″:N27=1/60"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 0,
+      "ej_cantidad": [
+        "P001763 1. 1(N27) , KASZ~a [...]",
+        "P001763 1. 1(N05) 2(N42~a)# 1(N27)# [...] , [...]"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "LAGAB~a",
+      "tokens_admin": 8,
+      "en_cantidad": 8,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 0,
+      "ej_cantidad": [
+        "P003183 2. 4(LAGAB~a) , GI6 AMA~a",
+        "P003183 3. 2(LAGAB~a) , NA~a AMA~a SAL"
+      ],
+      "ej_tras_coma": []
+    },
+    {
+      "signo": "N16",
+      "tokens_admin": 8,
+      "en_cantidad": 5,
+      "tras_coma": 3,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "ŠE:N16=1/120"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 1,
+      "ej_cantidad": [
+        "P004410 1'. [...] 1(N30~c)# 1(N16) , [...] 3(N57)#? X HI@g~a# [...]",
+        "P283917 2. 1(N01) 1(N24) 1(N16) , HI@g~a ERIN E2~a UR2"
+      ],
+      "ej_tras_coma": [
+        "P004083 3. 1(N01) 1(N08) , NUN~a EN~a 1(N16) GUG2",
+        "P004378 1. 3(N14) [...] , 1(N16)# EN~a X |U4x2(N57)| [...]"
+      ]
+    },
+    {
+      "signo": "N35",
+      "tokens_admin": 7,
+      "en_cantidad": 7,
+      "tras_coma": 0,
+      "en_compuestos": 0,
+      "tabla_verificada": [
+        "S':N35=60"
+      ],
+      "en_v01": [],
+      "ecuaciones_que_cuadran_y_dependen_del_signo": 0,
+      "ej_cantidad": [
+        "P000963 3. 1(N35)? , PAP~a# NUN~a",
+        "P002003 3. 1(N35) 8(N02) ,"
+      ],
+      "ej_tras_coma": []
+    }
+  ],
+  "patrones_EN": [
+    {
+      "anverso": "1(N07~a)",
+      "reverso": "1(N08)",
+      "n": 6,
+      "P": [
+        "P001302",
+        "P001304",
+        "P001308",
+        "P001337"
+      ]
+    },
+    {
+      "anverso": "2(N07~a)",
+      "reverso": "3(N07~a)",
+      "n": 4,
+      "P": [
+        "P001138",
+        "P001293",
+        "P001356",
+        "P001427"
+      ]
+    },
+    {
+      "anverso": "1(N14) 1(N01) 3(N07~b) + 2(N01) 1(N24) 1(N08) 2(N07~b)",
+      "reverso": "1(N14) 4(N01) 1(N07~b)",
+      "n": 1,
+      "P": [
+        "P001227"
+      ]
+    },
+    {
+      "anverso": "1(N08)",
+      "reverso": "1(N07~a)",
+      "n": 1,
+      "P": [
+        "P001248"
+      ]
+    },
+    {
+      "anverso": "2(N07~a)",
+      "reverso": "1(N01) 2(N07~a)",
+      "n": 1,
+      "P": [
+        "P001251"
+      ]
+    },
+    {
+      "anverso": "1(N07~a) 1(N11)",
+      "reverso": "1(N01) 3(N07~a) 1(N09) 1(N12)",
+      "n": 1,
+      "P": [
+        "P001319"
+      ]
+    },
+    {
+      "anverso": "1(N07~a) 1(N09)",
+      "reverso": "1(N01) 2(N07~a) 1(N09)",
+      "n": 1,
+      "P": [
+        "P001328"
+      ]
+    }
+  ],
+  "u4": {
+    "lineas_con_compuesto_U4_numerico": 471,
+    "formas": [
+      [
+        "|U4xn(N57)|",
+        278
+      ],
+      [
+        "|U4.n(N08)|",
+        80
+      ],
+      [
+        "|U4xn(N01)|",
+        63
+      ],
+      [
+        "|U4x(n(N14).n(N01))|",
+        17
+      ],
+      [
+        "|U4.(n(N14).n(N08))|",
+        6
+      ],
+      [
+        "|U4xn(N14)|",
+        5
+      ],
+      [
+        "|U4+n(N08)|",
+        5
+      ],
+      [
+        "|U4xn(N01).n(N14)|",
+        3
+      ],
+      [
+        "|U4xn(N01).n(N08)|",
+        3
+      ],
+      [
+        "|U4.n(N14)|",
+        3
+      ],
+      [
+        "|(U4+n(N14)).n(N08)|",
+        3
+      ],
+      [
+        "|U4+n(N24)|",
+        3
+      ],
+      [
+        "|U4xn(N01).X|",
+        2
+      ],
+      [
+        "|U4xn(N58)@t|",
+        2
+      ],
+      [
+        "|U4x(X+n(N01))|",
+        1
+      ],
+      [
+        "|U4xN(N01)|",
+        1
+      ],
+      [
+        "|U4xn(N01).(n(N14).n(N08))|",
+        1
+      ],
+      [
+        "|U4xn(N01)+n(N24)|",
+        1
+      ],
+      [
+        "|U4x(n(N01).n(N24))|",
+        1
+      ],
+      [
+        "|U4x(n(N14).n(N01)).(n(N14).n(N08))|",
+        1
+      ]
+    ],
+    "posicion": [
+      [
+        "|U4xn(N57)|",
+        "calificacion",
+        278
+      ],
+      [
+        "|U4.n(N08)|",
+        "calificacion",
+        77
+      ],
+      [
+        "|U4xn(N01)|",
+        "calificacion",
+        62
+      ],
+      [
+        "|U4x(n(N14).n(N01))|",
+        "calificacion",
+        17
+      ],
+      [
+        "|U4.(n(N14).n(N08))|",
+        "calificacion",
+        6
+      ],
+      [
+        "|U4xn(N14)|",
+        "calificacion",
+        5
+      ],
+      [
+        "|U4+n(N08)|",
+        "calificacion",
+        5
+      ],
+      [
+        "|U4xn(N01).n(N14)|",
+        "calificacion",
+        3
+      ],
+      [
+        "|U4xn(N01).n(N08)|",
+        "calificacion",
+        3
+      ],
+      [
+        "|U4.n(N14)|",
+        "calificacion",
+        3
+      ],
+      [
+        "|(U4+n(N14)).n(N08)|",
+        "calificacion",
+        3
+      ],
+      [
+        "|U4+n(N24)|",
+        "calificacion",
+        3
+      ],
+      [
+        "|U4.n(N08)|",
+        "cantidad",
+        3
+      ],
+      [
+        "|U4xn(N01).X|",
+        "calificacion",
+        2
+      ],
+      [
+        "|U4xn(N58)@t|",
+        "calificacion",
+        2
+      ],
+      [
+        "|U4x(X+n(N01))|",
+        "calificacion",
+        1
+      ],
+      [
+        "|U4xN(N01)|",
+        "calificacion",
+        1
+      ],
+      [
+        "|U4xn(N01).(n(N14).n(N08))|",
+        "calificacion",
+        1
+      ],
+      [
+        "|U4xn(N01)|",
+        "cantidad",
+        1
+      ],
+      [
+        "|U4xn(N01)+n(N24)|",
+        "calificacion",
+        1
+      ],
+      [
+        "|U4x(n(N01).n(N24))|",
+        "calificacion",
+        1
+      ],
+      [
+        "|U4x(n(N14).n(N01)).(n(N14).n(N08))|",
+        "calificacion",
+        1
+      ]
+    ],
+    "ejemplos": {
+      "|U4xn(N57)|": [
+        "P001063 1. , |U4x1(N57)| KASZ~b GAR#",
+        "P001065 2. , |U4x3(N57)|# [...]",
+        "P001763 1. 1(N05) , DUG~a |U4x2(N57)| [...]"
+      ],
+      "|U4xn(N01)|": [
+        "P001951 2. , SZITA~a3 |U4x1(N01)|#? E2~b",
+        "P002068 1. [...] 2(N01) , |SILA3~axNI~a| HI BAN~a |U4x1(N01)|",
+        "P002248 1.a. , |U4x6(N01)| GAN2"
+      ],
+      "|U4xn(N01).n(N14)|": [
+        "P001968 1. , |U4x2(N01).2(N14)|? NAGA~a EN~a U4 SIG",
+        "P002906 1. , |U4x4(N01).2(N14)| [...]",
+        "P004266 1. [...] , |U4x5(N01).1(N14)|# X [...]"
+      ],
+      "|U4.n(N08)|": [
+        "P002265 2. [...] , SZITA~b1 |U4.1(N08)| MEN~a EN~a AN IDIGNA",
+        "P002359 2. , |U4.1(N08)|# GISZIMMAR~b1",
+        "P002359 3. , |U4.1(N08)|# KAR2~a NUN~a"
+      ],
+      "|U4x(n(N14).n(N01))|": [
+        "P002282 1. [...] 1(N34)# [...] , |U4x(1(N14).2(N01))|#? [...]",
+        "P002308 1. 2(N48)# 1(N34)#? [...] , |U4x(1(N14).2(N01))| [...]",
+        "P004809 1. [...] , |U4x(1(N14).4(N01))|#? [...]"
+      ],
+      "|U4xn(N01).n(N08)|": [
+        "P002820 1.b4. , |U4x3(N01).3(N08)| |(UDU~axTAR)~a| [...]",
+        "P005188 1.b. , |U4x1(N01).5(N08)|",
+        "P006333 4.a. , |U4x1(N01).5(N08)| [...]"
+      ],
+      "|U4.n(N14)|": [
+        "P003588 2. 2(N01) , KISIM~a TA~b X |U4.2(N14)| X",
+        "P005152 2.b1A. , |U4.2(N14)|",
+        "P212396 1.c. 2(N39~a) 1(N24) , |U4.1(N14)| SZE~a"
+      ],
+      "|U4.(n(N14).n(N08))|": [
+        "P005188 1.a1. , [|U4.(1(N14).8(N08))|?] TI# GIR3@g~b# [1(N57)]",
+        "P005188 1.a2. , |U4.(1(N14).4(N08))|#? 2(N57)#",
+        "P005213 3. 1(N01) , UDU~a |U4.(1(N14).5(N08))| GAL~a [SZAB~a]"
+      ],
+      "|U4xn(N14)|": [
+        "P005200 5. , |U4x1(N14)|",
+        "P006303 2. 1(N14) 3(N39~a)# , |U4x1(N14)| SIG7 NAGA~a#?",
+        "P006333 1.b. , |U4x1(N14)|#"
+      ],
+      "|(U4+n(N14)).n(N08)|": [
+        "P006378 1.a. 2(N05) 3(N42~a) , HI@g~a |(U4+1(N14)).3(N08)|",
+        "P006378 3. |(U4+1(N14)).3(N08)|",
+        "P006378 1.a. 4(N01) 2(N39~a) , SZE~a |(U4+1(N14)).1(N08)|"
+      ],
+      "|U4+n(N24)|": [
+        "P006396 1.b2. 2(N01) 2(N39~a) |U4x2(N01)| 1(N29~a) , |U4+1(N24)|#?",
+        "P006396 2. 4(N39~a)# 1(N29~a) , |U4x4(N01)| EZEN~b |U4+1(N24)| [BAR]",
+        "P006396 7. 1(N19) , EZEN~b URU~a1#? |U4+1(N24)| BAR"
+      ],
+      "|U4+n(N08)|": [
+        "P464190 1. , |U4+1(N08)| KAB",
+        "P464190 2. , |U4+1(N08)| |GI+A|#",
+        "P464190 3. , |U4+1(N08)| |GI&GI|"
+      ]
+    }
+  }
+}

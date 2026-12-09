@@ -42,8 +42,13 @@ def _load_parsed_tablets(path: Path = PARSED_CACHE) -> list[Tablet]:
                 period=item.get("period", "Unknown"),
                 provenience=item.get("provenience", "Unknown"),
                 genre=item.get("genre", ""),
+                subgenre=item.get("subgenre", ""),
+                excavation_no=item.get("excavation_no", ""),
+                findspot_square=item.get("findspot_square", ""),
                 cdli_url=item.get("cdli_url", ""),
                 entries=entries,
+                surface_lacunae=item.get("surface_lacunae", {}),
+                has_composite_links=item.get("has_composite_links", False),
             )
         )
     return tablets
