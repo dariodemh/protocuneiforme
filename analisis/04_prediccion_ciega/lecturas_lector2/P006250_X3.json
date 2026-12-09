@@ -1,0 +1,142 @@
+{
+ "id": "X3",
+ "lector": "lector2-sonnet",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Primer caso arriba-izq de la cara con mas signos: 1 circulo grande, bloque de cunas grandes y signo rayado (SZE3)",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 5,
+     "confianza": "media"
+    }
+   ],
+   "en_canto": "nada claro",
+   "nota": "cunas: 3 arriba + 2 abajo, algo erosionadas"
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segundo caso: columna izq de 3 circulos-con-cuna, columna central de 3 cunas, columna der de 5 circulos pequenos; 1 circulo grande y 1 dañado a la izq",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N48",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N34",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "alta"
+    }
+   ],
+   "en_canto": "nada claro",
+   "nota": "el segundo N45 es un circulo deteriorado en forma de rombo; la columna izq podria ser N48 (cuna+circulo)"
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Tercer caso, abajo: bloque N48 con hoyo, cunas, 3 circulos pequenos, columna de cunas estrechas; sin identificar ZATU837~b",
+   "lecturas": [
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 5,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "baja"
+    }
+   ],
+   "en_canto": "nada claro",
+   "nota": "zona erosionada; cunas N34 ~5-6; N01 columna estrecha no nitida"
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Columna 2 (derecha de la linea vertical): 1 N48 con hoyo, rejilla de cunas 3x2, 1 impresion redonda a la derecha, signo rayado",
+   "lecturas": [
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 6,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N01",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "en_canto": "canto derecho: hoyuelo redondo pequeno y marcas borrosas, posiblemente continuacion; no atribuible con seguridad",
+   "nota": "no vi N01 claro"
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Cara con huellas grises/erosionadas, la unica linea: circulos izq, impresion cuadrada, cunas tenues, columna de 4 circulos pequenos",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N34",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "en_canto": "nada claro",
+   "nota": "cunas muy tenues"
+  }
+ ],
+ "nota_general": "Orientacion identificada por contenido. Reverso muy erosionado."
+}

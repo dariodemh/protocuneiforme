@@ -67,6 +67,8 @@ Dos inspecciones, con resultados distintos:
 
 El lector ciego coincide con la transliteración en todas las demás cuentas que leyó con confianza alta (obv 1.2: 1 N45, 3 N48, 3 N34, 5 N14), lo que habla a favor de su fiabilidad en esta foto.
 
+**Segunda lectura ciega independiente** (otro modelo, Sonnet; imagen re-codificada y renombrada sin número P): obv 1.3, **5 N01** (baja); obv 2.1, N01 no visibles en la cara; «el canto derecho tiene un hoyuelo redondo y marcas borrosas, posiblemente continuación de obv col 2 línea 1». Ninguno de los dos lectores ciegos ve 8 N01 en obv 1.3, y **los dos** señalan marcas en el canto derecho junto a obv 2.1.
+
 **Conclusión:** la lectura de la Ronda 4 no se sostiene con lectura ciega. La evidencia fotográfica disponible **no permite decidir** entre errata y error del escriba. El lugar más prometedor ya no es obv 1.3 sino **obv 2.1**, cuyos N01 podrían estar escritos en el canto, fuera de la cara fotografiada.
 
 ## 5. Lo que pedimos
@@ -118,6 +120,8 @@ reverse
 | obv 2 | **1 N45**, 4 N14 — «1 círculo grande + 4 pequeños en 2×2. Muy claro» | **alta**, alta | **2**, 4 |
 | obv 3 | 2 N14, 2 N01 | alta, baja | 2, 2 |
 | rev 1 | 1 N34, 7 N14, 5 N01 | alta | 1, 7, 5 |
+
+**Segunda lectura ciega independiente** (otro modelo, Sonnet; imagen re-codificada y renombrada, sin número P ni designación): obv 2 → **1 N45 (alta)**, 4 N14 (alta), «no N01 seen». Coincide con el primer lector en el punto decisivo. Discrepan, en cambio, en los N01 pequeños de obv 1 (2 frente a 3) y obv 3 (1 frente a 2), ambos con confianza media o baja y junto a marcas N57 que pueden confundirse. Con las cuentas N01 del segundo lector la suma no cerraría exacta, así que la colación debe contar también esos N01.
 
 La línea 2 está bien identificada: sus N14 (4) la distinguen de las líneas 1 (1 N14) y 3 (2 N14), y todas las cuentas de N14 coinciden con el ATF. La única diferencia entre lectura y transliteración es justo la que cierra la cuenta.
 

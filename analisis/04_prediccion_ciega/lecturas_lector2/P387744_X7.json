@@ -1,0 +1,93 @@
+{
+ "id": "X7",
+ "lector": "lector2-sonnet",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Primer caso de la cara superior: 2 medialunas grandes (N45), 1 circulo pequeno, trazos finos arriba a la derecha, signos SZU/EN/SZE",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "en_canto": "nada claro",
+   "nota": "N01: 2 trazos finos arriba; N57 no contado"
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segundo caso: 1 medialuna grande + 4 circulos pequenos, signo SZE con espiga y PAP",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "en_canto": "nada claro",
+   "nota": "no se ve N01"
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Tercer caso: 2 circulos pequenos, 1 cuna triangular, espiga SZE, N57 a la derecha",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "en_canto": "nada claro",
+   "nota": "la cuna triangular podria ser N01"
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Cara inferior: columna de circulos, bloque de cunas triangulares, espiga SZE, cuna grande a la izq",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 7,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "baja"
+    }
+   ],
+   "en_canto": "nada claro",
+   "nota": "N34: gran impresion a la izq. 7 circulos (2+2+2+1). Las 5 cunas triangulares a la derecha son N01 con baja certeza; fila superior (triangulo/escalera) no contada"
+  }
+ ],
+ "nota_general": "Sin canto visible en la foto."
+}
