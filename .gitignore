@@ -5,6 +5,8 @@ __pycache__/
 .env
 data/raw/
 outputs/*.jsonl
+outputs/parsed_tablets.json
+pipeline_state.json
 *.log
 .DS_Store
 Thumbs.db

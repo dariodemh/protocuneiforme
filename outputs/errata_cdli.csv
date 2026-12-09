@@ -1,0 +1,228 @@
+p_number,designation,period,provenience,damage_tier,structure,primary_system,error_category,uses_provisional,obverse_sum,reverse_sum,diff,case_id,cdli_url
+P001391,"ATU 5, pl. 081, W 9655,s",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,mismatch,SE,off_by_one_wedge,False,2,1,-1,,https://cdli.earth/artifacts/1391
+P003504,"W 20274,006",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,mismatch,S,off_by_one_wedge,False,18,17,-1,,https://cdli.earth/artifacts/3504
+P003623,"ATU 7, pl. 053, W 20274,125",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,off_by_one_wedge,False,2,1,-1,2,https://cdli.earth/artifacts/3623
+P003706,W 20423,Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,mismatch,SE,off_by_one_wedge,False,8,7,-1,,https://cdli.earth/artifacts/3706
+P004381,IM 134916,Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,intra_case,SE,off_by_one_wedge,False,2,1,-1,3,https://cdli.earth/artifacts/4381
+P004394,IM 074329,Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,off_by_one_wedge,False,2,3,1,3,https://cdli.earth/artifacts/4394
+P004430,IM 074345,Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,S,off_by_one_wedge,False,9,10,1,2,https://cdli.earth/artifacts/4430
+P004439,W 21695,Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,off_by_one_wedge,False,2,1,-1,2,https://cdli.earth/artifacts/4439
+P005422,"MSVO 4, 20",Uruk III (ca. 3200-3000 BC),uncertain (mod. Tell Uqair),A,mismatch,S,off_by_one_wedge,False,17,16,-1,,https://cdli.earth/artifacts/5422
+P005481,"MSVO 4, 79",Uruk III (ca. 3200-3000 BC),Ešnunna (mod. Tell Asmar),A,mismatch,SE,off_by_one_wedge,False,7,6,-1,,https://cdli.earth/artifacts/5481
+P006198,MS 2868,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,mismatch,SE,off_by_one_wedge,False,3984,3985,1,,https://cdli.earth/artifacts/6198
+P006279,MS 3887,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,mismatch,S,off_by_one_wedge,False,19,18,-1,,https://cdli.earth/artifacts/6279
+P006291,MS 4488,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,intra_case,SE,off_by_one_wedge,False,2,1,-1,1,https://cdli.earth/artifacts/6291
+P006395,"CUSAS 31, 118",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,intra_case,S,off_by_one_wedge,False,31,30,-1,3,https://cdli.earth/artifacts/6395
+P009452,"Iran 13, 009 06",Uruk V (ca. 3500-3350 BC),uncertain (mod. Godin Tepe),A,mismatch,SE,off_by_one_wedge,False,10,9,-1,,https://cdli.earth/artifacts/9452
+P257531,"CUSAS 01, 117",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,off_by_one_wedge,False,218/5,213/5,-1,2,https://cdli.earth/artifacts/257531
+P387736,"CUSAS 31, 022",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,mismatch,S,off_by_one_wedge,False,9,10,1,,https://cdli.earth/artifacts/387736
+P464165,"CUSAS 31, 082",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,S,off_by_one_wedge,False,20,21,1,4,https://cdli.earth/artifacts/464165
+P003761,"W 20494,01",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,off_by_one_wedge,False,29,23,-6,1,https://cdli.earth/artifacts/3761
+P005279,"MSVO 1, 212",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),A,intra_case,SE,off_by_one_wedge,False,7,1,-6,4,https://cdli.earth/artifacts/5279
+P005280,"MSVO 1, 213",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),A,intra_case,SE,off_by_one_wedge,False,7,1,-6,4,https://cdli.earth/artifacts/5280
+P005469,"MSVO 4, 67",Uruk III (ca. 3200-3000 BC),Larsa (mod. Tell as-Senkereh),A,mismatch,SE,off_by_one_wedge,False,10,16,6,,https://cdli.earth/artifacts/5469
+P231788,"CUSAS 31, 151",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,intra_case,SE,off_by_one_wedge,False,286,280,-6,1,https://cdli.earth/artifacts/231788
+P411609,"CUSAS 21, 076",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,off_by_one_wedge,False,96,90,-6,1,https://cdli.earth/artifacts/411609
+P005446,"MSVO 4, 44",Uruk III (ca. 3200-3000 BC),Larsa (mod. Tell as-Senkereh),A,mismatch,SE,off_by_one_wedge,False,912,852,-60,,https://cdli.earth/artifacts/5446
+P387744,"CUSAS 31, 111",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,mismatch,SE,off_by_one_wedge,False,287,227,-60,,https://cdli.earth/artifacts/387744
+P001298,"ATU 5, pl. 068, W 9579,az",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,intra_case,SE,small_unit_error,False,3,1,-2,1,https://cdli.earth/artifacts/1298
+P003520,"W 20274,022",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,small_unit_error,False,3,1,-2,7,https://cdli.earth/artifacts/3520
+P004248,IM 074292,Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,mismatch,SE,small_unit_error,False,24,22,-2,,https://cdli.earth/artifacts/4248
+P005313,"MSVO 3, 02",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,small_unit_error,False,3,5,2,7,https://cdli.earth/artifacts/5313
+P006250,MS 2964,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,mismatch,S,small_unit_error,False,11738,11740,2,,https://cdli.earth/artifacts/6250
+P325232,"CUSAS 01, 098",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,small_unit_error,False,7227,7229,2,1,https://cdli.earth/artifacts/325232
+P325452,"CUSAS 01, 168",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,small_unit_error,False,8,6,-2,1,https://cdli.earth/artifacts/325452
+P464159,"CUSAS 31, 073",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,small_unit_error,False,10,8,-2,1,https://cdli.earth/artifacts/464159
+P002179,"ATU 6, pl. 056, W 14777,c",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,carry_or_base_error,False,8,2,-6,9,https://cdli.earth/artifacts/2179
+P411610,"CUSAS 21, 078",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,missing_or_extra_entry,False,16/5,2,-6/5,6,https://cdli.earth/artifacts/411610
+P005476,"MSVO 4, 74",Uruk III (ca. 3200-3000 BC),Kish (mod. Tell Uhaimir),A,mismatch,SE,missing_or_extra_entry,False,3,6,3,,https://cdli.earth/artifacts/5476
+P006082,MS 2514,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,mismatch,SE,missing_or_extra_entry,False,3,6,3,,https://cdli.earth/artifacts/6082
+P006144,MS 2842,Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,mismatch,SE,missing_or_extra_entry,False,50,46,-4,,https://cdli.earth/artifacts/6144
+P004360,IM 074314,Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,mismatch,S,missing_or_extra_entry,False,46,51,5,,https://cdli.earth/artifacts/4360
+P006056,MS 2439,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,intra_case,SE,missing_or_extra_entry,False,11,6,-5,3,https://cdli.earth/artifacts/6056
+P387751,"CUSAS 31, 026",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,mismatch,SE,missing_or_extra_entry,False,6,12,6,,https://cdli.earth/artifacts/387751
+P387747,"CUSAS 31, 059",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,mismatch,SE,missing_or_extra_entry,False,7,14,7,,https://cdli.earth/artifacts/387747
+P003520,"W 20274,022",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,missing_or_extra_entry,False,9,1,-8,1,https://cdli.earth/artifacts/3520
+P325748,"CUSAS 01, 181",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,mismatch,SE,missing_or_extra_entry,False,13,22,9,,https://cdli.earth/artifacts/325748
+P004871,"BagM 22, 115, W 24024,1",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,missing_or_extra_entry,False,13,1,-12,2,https://cdli.earth/artifacts/4871
+P006251,MS 2965,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,mismatch,S,missing_or_extra_entry,False,145,123,-22,,https://cdli.earth/artifacts/6251
+P005379,"MSVO 3, 68",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,mismatch,SE,missing_or_extra_entry,False,72,144,72,,https://cdli.earth/artifacts/5379
+P005573,MRAH O.4995,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,mismatch,S,missing_or_extra_entry,False,74,148,74,,https://cdli.earth/artifacts/5573
+P006268,CDLJ 2009/4 §4,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,mismatch,S,missing_or_extra_entry,False,85,170,85,,https://cdli.earth/artifacts/6268
+P003520,"W 20274,022",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,B,missing_or_extra_entry,True,241,1,-240,1,https://cdli.earth/artifacts/3520
+P006064,MS 2497,Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,mismatch,SE,missing_or_extra_entry,False,310,620,310,,https://cdli.earth/artifacts/6064
+P325235,"CUSAS 01, 127",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,True,37/20,229/120,7/120,1,https://cdli.earth/artifacts/325235
+P325760,"CUSAS 01, 136",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,2,13/5,3/5,1,https://cdli.earth/artifacts/325760
+P330049,"CUSAS 01, 145",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,3/10,1,7/10,7,https://cdli.earth/artifacts/330049
+P325229,"CUSAS 01, 144",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,True,2/15,1,13/15,2,https://cdli.earth/artifacts/325229
+P005091,"MSVO 1, 024",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,187/10,98/5,9/10,1,https://cdli.earth/artifacts/5091
+P325229,"CUSAS 01, 144",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,63/10,5,-13/10,5,https://cdli.earth/artifacts/325229
+P330049,"CUSAS 01, 145",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,2/5,2,8/5,6,https://cdli.earth/artifacts/330049
+P325241,"CUSAS 01, 146",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,3/10,2,17/10,4,https://cdli.earth/artifacts/325241
+P005181,"MSVO 1, 114",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,41/10,11/5,-19/10,1,https://cdli.earth/artifacts/5181
+P330049,"CUSAS 01, 145",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,23/5,2,-13/5,2,https://cdli.earth/artifacts/330049
+P411610,"CUSAS 21, 078",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,12/5,5,13/5,5,https://cdli.earth/artifacts/411610
+P003761,"W 20494,01",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,35,32,-3,2,https://cdli.earth/artifacts/3761
+P004871,"BagM 22, 115, W 24024,1",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,4,1,-3,1,https://cdli.earth/artifacts/4871
+P004871,"BagM 22, 115, W 24024,1",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,4,1,-3,5,https://cdli.earth/artifacts/4871
+P005178,"MSVO 1, 111",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,4,7,3,11,https://cdli.earth/artifacts/5178
+P006056,MS 2439,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,5,2,-3,7,https://cdli.earth/artifacts/6056
+P325745,"CUSAS 01, 063",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,4,1,-3,1,https://cdli.earth/artifacts/325745
+P464181,"CUSAS 31, 142",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,39,42,3,5,https://cdli.earth/artifacts/464181
+P006378,"CUSAS 01, 114",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,True,43/30,9/2,46/15,2,https://cdli.earth/artifacts/6378
+P212396,CDLB 2003/4,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,5/2,6,7/2,2,https://cdli.earth/artifacts/212396
+P330049,"CUSAS 01, 145",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,33/5,3,-18/5,5,https://cdli.earth/artifacts/330049
+P004381,IM 134916,Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,5,1,-4,2,https://cdli.earth/artifacts/4381
+P005183,"MSVO 1, 116",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,2/5,5,23/5,4,https://cdli.earth/artifacts/5183
+P005175,"MSVO 1, 108",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,11/10,6,49/10,3,https://cdli.earth/artifacts/5175
+P002179,"ATU 6, pl. 056, W 14777,c",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,7,2,-5,7,https://cdli.earth/artifacts/2179
+P005181,"MSVO 1, 114",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,6,1,-5,1,https://cdli.earth/artifacts/5181
+P257531,"CUSAS 01, 117",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,7,2,-5,1,https://cdli.earth/artifacts/257531
+P330049,"CUSAS 01, 145",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,4/5,6,26/5,2,https://cdli.earth/artifacts/330049
+P257531,"CUSAS 01, 117",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,True,173/24,2,-125/24,2,https://cdli.earth/artifacts/257531
+P003679,"W 20367,03",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,mismatch,S,unexplained_or_possible_cdli_erratum,False,54,60,6,,https://cdli.earth/artifacts/3679
+P325362,"CUSAS 01, 123",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,True,53/10,12,67/10,8,https://cdli.earth/artifacts/325362
+P411610,"CUSAS 21, 078",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,16/5,12,44/5,2,https://cdli.earth/artifacts/411610
+P002179,"ATU 6, pl. 056, W 14777,c",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,10,1,-9,8,https://cdli.earth/artifacts/2179
+P325234,"CUSAS 01, 140",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,11,2,-9,2,https://cdli.earth/artifacts/325234
+P005454,"MSVO 4, 52",Uruk III (ca. 3200-3000 BC),Larsa (mod. Tell as-Senkereh),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,79/5,6,-49/5,2,https://cdli.earth/artifacts/5454
+P003137,IM 133656,Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,mismatch,SE,unexplained_or_possible_cdli_erratum,False,4,14,10,,https://cdli.earth/artifacts/3137
+P003809,"W 20511,03",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,12,2,-10,5,https://cdli.earth/artifacts/3809
+P005313,"MSVO 3, 02",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,36/5,18,54/5,8,https://cdli.earth/artifacts/5313
+P000817,"ATU 5, pl. 013, W 6710,e",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,mismatch,SE,unexplained_or_possible_cdli_erratum,False,15,4,-11,,https://cdli.earth/artifacts/817
+P005454,"MSVO 4, 52",Uruk III (ca. 3200-3000 BC),Larsa (mod. Tell as-Senkereh),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,19,38/5,-57/5,3,https://cdli.earth/artifacts/5454
+P325362,"CUSAS 01, 123",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,6,18,12,7,https://cdli.earth/artifacts/325362
+P005160,"MSVO 1, 093",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,43/10,18,137/10,2,https://cdli.earth/artifacts/5160
+P001343,"ATU 5, pl. 073, W 9579,cu",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,mismatch,SE,unexplained_or_possible_cdli_erratum,False,16,2,-14,,https://cdli.earth/artifacts/1343
+P004871,"BagM 22, 115, W 24024,1",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,16,1,-15,3,https://cdli.earth/artifacts/4871
+P003250,IM 064850,Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,mismatch,SE,unexplained_or_possible_cdli_erratum,False,17,1,-16,,https://cdli.earth/artifacts/3250
+P005358,"MSVO 3, 47",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,mismatch,SE,unexplained_or_possible_cdli_erratum,False,121/5,41/5,-16,,https://cdli.earth/artifacts/5358
+P002052,"ATU 6, pl. 043, W 14341",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,mismatch,SE,unexplained_or_possible_cdli_erratum,False,23,6,-17,,https://cdli.earth/artifacts/2052
+P005176,"MSVO 1, 109",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,39/10,29,251/10,2,https://cdli.earth/artifacts/5176
+P003809,"W 20511,03",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,30,1,-29,7,https://cdli.earth/artifacts/3809
+P325157,"CUSAS 01, 007",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,396,366,-30,3,https://cdli.earth/artifacts/325157
+P009453,"Iran 13, 010 01",Uruk V (ca. 3500-3350 BC),uncertain (mod. Godin Tepe),A,mismatch,SE,unexplained_or_possible_cdli_erratum,False,15,54,39,,https://cdli.earth/artifacts/9453
+P002551,"ATU 6, pl. 084, W 15920,a1",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,11/5,42,199/5,2,https://cdli.earth/artifacts/2551
+P006404,"CUSAS 31, 158",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,intra_case,S,unexplained_or_possible_cdli_erratum,False,20,60,40,1,https://cdli.earth/artifacts/6404
+P411619,"CUSAS 21, 038",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,66,24,-42,4,https://cdli.earth/artifacts/411619
+P004430,IM 074345,Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,49,6,-43,6,https://cdli.earth/artifacts/4430
+P006117,MS 2696,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,intra_case,S,unexplained_or_possible_cdli_erratum,False,115,54,-61,1,https://cdli.earth/artifacts/6117
+P004430,IM 074345,Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,S,unexplained_or_possible_cdli_erratum,False,370,260,-110,1,https://cdli.earth/artifacts/4430
+P325157,"CUSAS 01, 007",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,S,unexplained_or_possible_cdli_erratum,False,215,105,-110,4,https://cdli.earth/artifacts/325157
+P003520,"W 20274,022",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,B,unexplained_or_possible_cdli_erratum,True,131,1,-130,2,https://cdli.earth/artifacts/3520
+P003520,"W 20274,022",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,B,unexplained_or_possible_cdli_erratum,True,134,1,-133,4,https://cdli.earth/artifacts/3520
+P006317,MS 4537,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,intra_case,S,unexplained_or_possible_cdli_erratum,False,320,180,-140,3,https://cdli.earth/artifacts/6317
+P325738,"CUSAS 01, 079",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,11,170,159,4,https://cdli.earth/artifacts/325738
+P005313,"MSVO 3, 02",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,54/5,180,846/5,1,https://cdli.earth/artifacts/5313
+P005312,"MSVO 3, 01",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,207,36,-171,1,https://cdli.earth/artifacts/5312
+P003520,"W 20274,022",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,B,unexplained_or_possible_cdli_erratum,True,248,1,-247,5,https://cdli.earth/artifacts/3520
+P003520,"W 20274,022",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,B,unexplained_or_possible_cdli_erratum,True,269,1,-268,3,https://cdli.earth/artifacts/3520
+P005313,"MSVO 3, 02",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,72/5,360,1728/5,1,https://cdli.earth/artifacts/5313
+P325362,"CUSAS 01, 123",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,12,360,348,5,https://cdli.earth/artifacts/325362
+P003909,IM 073463,Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,mismatch,S,unexplained_or_possible_cdli_erratum,False,510,30,-480,,https://cdli.earth/artifacts/3909
+P411619,"CUSAS 21, 038",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,S,unexplained_or_possible_cdli_erratum,False,990,480,-510,5,https://cdli.earth/artifacts/411619
+P005312,"MSVO 3, 01",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,unexplained_or_possible_cdli_erratum,False,1291,368,-923,1,https://cdli.earth/artifacts/5312
+P005369,"MSVO 3, 58",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,mismatch,SE,multi_account_or_non_summing_reverse,False,782,779,-3,,https://cdli.earth/artifacts/5369
+P001922,"ATU 6, pl. 028, W 13946,d",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,mismatch,SE,multi_account_or_non_summing_reverse,False,18,13,-5,,https://cdli.earth/artifacts/1922
+P002179,"ATU 6, pl. 056, W 14777,c",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,multi_account_or_non_summing_reverse,False,7,2,-5,4,https://cdli.earth/artifacts/2179
+P003502,IM 067381,Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,multi_account_or_non_summing_reverse,False,6,1,-5,1,https://cdli.earth/artifacts/3502
+P003529,"W 20274,031",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,multi_account_or_non_summing_reverse,False,6,1,-5,3,https://cdli.earth/artifacts/3529
+P325234,"CUSAS 01, 140",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,mismatch,SE,multi_account_or_non_summing_reverse,True,826/15,2987/60,-317/60,,https://cdli.earth/artifacts/325234
+P325452,"CUSAS 01, 168",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,mismatch,SE,multi_account_or_non_summing_reverse,False,24,16,-8,,https://cdli.earth/artifacts/325452
+P325229,"CUSAS 01, 144",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,multi_account_or_non_summing_reverse,False,42/5,1/5,-41/5,1,https://cdli.earth/artifacts/325229
+P002179,"ATU 6, pl. 056, W 14777,c",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,multi_account_or_non_summing_reverse,False,10,1,-9,6,https://cdli.earth/artifacts/2179
+P006026,MS 2358,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,mismatch,SE,multi_account_or_non_summing_reverse,False,6,18,12,,https://cdli.earth/artifacts/6026
+P330049,"CUSAS 01, 145",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,multi_account_or_non_summing_reverse,False,33/2,30,27/2,1,https://cdli.earth/artifacts/330049
+P006061,MS 2444,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,mismatch,SE,multi_account_or_non_summing_reverse,False,18,34,16,,https://cdli.earth/artifacts/6061
+P325350,"CUSAS 01, 040",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,mismatch,SE,multi_account_or_non_summing_reverse,False,42,73,31,,https://cdli.earth/artifacts/325350
+P325234,"CUSAS 01, 140",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,SE,multi_account_or_non_summing_reverse,True,1427/40,133/120,-1037/30,1,https://cdli.earth/artifacts/325234
+P003808,"W 20511,02",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),A,intra_case,SE,multi_account_or_non_summing_reverse,False,37,1,-36,2,https://cdli.earth/artifacts/3808
+P325352,"CUSAS 01, 047",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,mismatch,SE,multi_account_or_non_summing_reverse,False,41,97,56,,https://cdli.earth/artifacts/325352
+P006117,MS 2696,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),A,mismatch,SE,multi_account_or_non_summing_reverse,False,618,543,-75,,https://cdli.earth/artifacts/6117
+P004234,IM 074343,Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,mismatch,S,multi_account_or_non_summing_reverse,False,180,56,-124,,https://cdli.earth/artifacts/4234
+P006380,"CUSAS 01, 065",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,intra_case,S,multi_account_or_non_summing_reverse,False,367,188,-179,2,https://cdli.earth/artifacts/6380
+P004359,IM 081243,Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),A,mismatch,S,multi_account_or_non_summing_reverse,False,12,281,269,,https://cdli.earth/artifacts/4359
+P464182,"CUSAS 31, 143",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),A,mismatch,SE,multi_account_or_non_summing_reverse,False,156,660,504,,https://cdli.earth/artifacts/464182
+P411610,"CUSAS 21, 078",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,intra_case,SE,off_by_one_wedge,False,179/5,357/10,-1/10,1,https://cdli.earth/artifacts/411610
+P006391,"CUSAS 31, 095",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,SE,off_by_one_wedge,True,113/12,577/60,1/5,1,https://cdli.earth/artifacts/6391
+P000881,"ATU 5, pl. 019, W 6882,a",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),H,intra_case,SE,off_by_one_wedge,False,7,6,-1,1,https://cdli.earth/artifacts/881
+P003531,"W 20274,033",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),H,mismatch,SE,off_by_one_wedge,False,21,20,-1,,https://cdli.earth/artifacts/3531
+P004333,IM 074311,Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),H,mismatch,SE,off_by_one_wedge,False,8,7,-1,,https://cdli.earth/artifacts/4333
+P411623,"CUSAS 21, 085",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,intra_case,SE,off_by_one_wedge,False,10,9,-1,1,https://cdli.earth/artifacts/411623
+P002068,"ATU 6, pl. 045, W 14365",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),H,intra_case,SE,off_by_one_wedge,False,12,6,-6,2,https://cdli.earth/artifacts/2068
+P325068,"CUSAS 01, 157",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,mismatch,SE,off_by_one_wedge,False,8,2,-6,,https://cdli.earth/artifacts/325068
+P416126,"CUSAS 31, 096",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,intra_case,SE,off_by_one_wedge,False,96,90,-6,1,https://cdli.earth/artifacts/416126
+P005078,"MSVO 1, 011",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),H,mismatch,SE,off_by_one_wedge,False,163,223,60,,https://cdli.earth/artifacts/5078
+P001050,"ATU 5, pl. 038, W 9123,ac",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),H,mismatch,SE,small_unit_error,False,5,3,-2,,https://cdli.earth/artifacts/1050
+P001373,"ATU 5, pl. 078, W 9579,dz",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),H,mismatch,SE,small_unit_error,False,8,6,-2,,https://cdli.earth/artifacts/1373
+P003567,"ATU 7, pl. 049, W 20274,69",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),H,mismatch,SE,small_unit_error,False,5,7,2,,https://cdli.earth/artifacts/3567
+P006386,"CUSAS 31, 117",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,SE,small_unit_error,False,4,6,2,5,https://cdli.earth/artifacts/6386
+P006396,"CUSAS 31, 099",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,SE,carry_or_base_error,True,17/6,14/5,-1/30,1,https://cdli.earth/artifacts/6396
+P002179,"ATU 6, pl. 056, W 14777,c",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),H,intra_case,SE,carry_or_base_error,False,8,2,-6,3,https://cdli.earth/artifacts/2179
+P006414,"CUSAS 31, 102",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,SE,missing_or_extra_entry,False,44/5,5,-19/5,1,https://cdli.earth/artifacts/6414
+P464156,"CUSAS 31, 070",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,mismatch,SE,missing_or_extra_entry,False,11,18,7,,https://cdli.earth/artifacts/464156
+P005460,"MSVO 4, 58",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,mismatch,SE,missing_or_extra_entry,False,12,20,8,,https://cdli.earth/artifacts/5460
+P005410,"MSVO 4, 08",Uruk III (ca. 3200-3000 BC),uncertain (mod. Tell Uqair),H,mismatch,SE,missing_or_extra_entry,False,13,22,9,,https://cdli.earth/artifacts/5410
+P006063,MS 2446,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,mismatch,SE,missing_or_extra_entry,False,9,18,9,,https://cdli.earth/artifacts/6063
+P003804,"ATU 7, pl. 066, W 20500+",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),H,intra_case,SE,missing_or_extra_entry,False,13,1,-12,1,https://cdli.earth/artifacts/3804
+P003809,"W 20511,03",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),H,intra_case,SE,missing_or_extra_entry,False,17,2,-15,7,https://cdli.earth/artifacts/3809
+P005161,"MSVO 1, 094 + 124 ?",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),H,intra_case,SE,missing_or_extra_entry,True,355,312,-43,1,https://cdli.earth/artifacts/5161
+P005116,"MSVO 1, 049",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),H,mismatch,SE,missing_or_extra_entry,False,71,142,71,,https://cdli.earth/artifacts/5116
+P325347,"CUSAS 01, 045",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,mismatch,S,missing_or_extra_entry,False,72,144,72,,https://cdli.earth/artifacts/325347
+P005405,"MSVO 4, 03",Uruk III (ca. 3200-3000 BC),uncertain (mod. Tell Uqair),H,mismatch,SE,missing_or_extra_entry,False,167,334,167,,https://cdli.earth/artifacts/5405
+P006413,"CUSAS 31, 008",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,S,missing_or_extra_entry,False,484,242,-242,1,https://cdli.earth/artifacts/6413
+P006055,MS 2438,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,mismatch,S,missing_or_extra_entry,False,91,348,257,,https://cdli.earth/artifacts/6055
+P429582,"CUSAS 31, 147",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,mismatch,SE,missing_or_extra_entry,False,383,767,384,,https://cdli.earth/artifacts/429582
+P005450,"MSVO 4, 48",Uruk III (ca. 3200-3000 BC),Larsa (mod. Tell as-Senkereh),H,mismatch,SE,missing_or_extra_entry,False,1448,2896,1448,,https://cdli.earth/artifacts/5450
+P006386,"CUSAS 31, 117",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,SE,unexplained_or_possible_cdli_erratum,False,4,7,3,1,https://cdli.earth/artifacts/6386
+P005346,"MSVO 3, 35",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),H,mismatch,SE,unexplained_or_possible_cdli_erratum,False,49/10,1,-39/10,,https://cdli.earth/artifacts/5346
+P006386,"CUSAS 31, 117",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,SE,unexplained_or_possible_cdli_erratum,False,3,7,4,6,https://cdli.earth/artifacts/6386
+P481006,"CUSAS 31, add199",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,intra_case,S,unexplained_or_possible_cdli_erratum,False,456,460,4,2,https://cdli.earth/artifacts/481006
+P005175,"MSVO 1, 108",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),H,intra_case,SE,unexplained_or_possible_cdli_erratum,True,13/30,5,137/30,4,https://cdli.earth/artifacts/5175
+P006381,"CUSAS 31, 092",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,SE,unexplained_or_possible_cdli_erratum,True,119/12,149/30,-99/20,1,https://cdli.earth/artifacts/6381
+P005170,"MSVO 1, 103",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),H,intra_case,SE,unexplained_or_possible_cdli_erratum,False,9/10,6,51/10,2,https://cdli.earth/artifacts/5170
+P006367,"CUSAS 31, 037",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,GAN2,unexplained_or_possible_cdli_erratum,False,49,56,7,5,https://cdli.earth/artifacts/6367
+P005225,"MSVO 1, 158",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),H,intra_case,SE,unexplained_or_possible_cdli_erratum,False,43/5,1,-38/5,1,https://cdli.earth/artifacts/5225
+P002261,"IM 023435,12",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),H,intra_case,SE,unexplained_or_possible_cdli_erratum,False,26,18,-8,1,https://cdli.earth/artifacts/2261
+P000753,"ATU 5, pl. 004, W 6245,c",Uruk V (ca. 3500-3350 BC),Uruk (mod. Warka),H,mismatch,SE,unexplained_or_possible_cdli_erratum,False,23,11,-12,,https://cdli.earth/artifacts/753
+P464173,"CUSAS 31, 134",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,mismatch,SE,unexplained_or_possible_cdli_erratum,False,48,36,-12,,https://cdli.earth/artifacts/464173
+P006023,MS 2355,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,mismatch,SE,unexplained_or_possible_cdli_erratum,False,1266,1279,13,,https://cdli.earth/artifacts/6023
+P200003,MS 4590/1,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,SE,unexplained_or_possible_cdli_erratum,False,90,72,-18,1,https://cdli.earth/artifacts/200003
+P000734,"ATU 5, pl. 001, W 5233,a",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),H,mismatch,SE,unexplained_or_possible_cdli_erratum,True,23,229/120,-2531/120,,https://cdli.earth/artifacts/734
+P325156,"CUSAS 01, 121",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,intra_case,SE,unexplained_or_possible_cdli_erratum,False,11/10,24,229/10,1,https://cdli.earth/artifacts/325156
+P006404,"CUSAS 31, 158",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,S,unexplained_or_possible_cdli_erratum,False,20,60,40,2,https://cdli.earth/artifacts/6404
+P006404,"CUSAS 31, 158",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,S,unexplained_or_possible_cdli_erratum,False,20,60,40,3,https://cdli.earth/artifacts/6404
+P325157,"CUSAS 01, 007",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,intra_case,SE,unexplained_or_possible_cdli_erratum,False,406,360,-46,5,https://cdli.earth/artifacts/325157
+P000867,"ATU 5, pl. 018, W 6881,o2+",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),H,mismatch,S,unexplained_or_possible_cdli_erratum,False,9,65,56,,https://cdli.earth/artifacts/867
+P000852,"ATU 5, pl. 017, W 6881,b",Uruk V (ca. 3500-3350 BC),Uruk (mod. Warka),H,mismatch,S,unexplained_or_possible_cdli_erratum,False,74,9,-65,,https://cdli.earth/artifacts/852
+P001372,"ATU 5, pl. 077, W 9579,dy",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),H,mismatch,S,unexplained_or_possible_cdli_erratum,False,85,15,-70,,https://cdli.earth/artifacts/1372
+P002457,"IM 023445,08",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),H,mismatch,S,unexplained_or_possible_cdli_erratum,False,10,90,80,,https://cdli.earth/artifacts/2457
+P006389,"CUSAS 31, 038",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,S,unexplained_or_possible_cdli_erratum,False,114,22,-92,4,https://cdli.earth/artifacts/6389
+P411619,"CUSAS 21, 038",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,intra_case,S,unexplained_or_possible_cdli_erratum,False,194,80,-114,3,https://cdli.earth/artifacts/411619
+P006317,MS 4537,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,S,unexplained_or_possible_cdli_erratum,False,360,240,-120,4,https://cdli.earth/artifacts/6317
+P005378,"MSVO 3, 67",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),H,intra_case,SE,unexplained_or_possible_cdli_erratum,False,276,141,-135,1,https://cdli.earth/artifacts/5378
+P001226,"ATU 5, pl. 056, W 9393,a",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),H,mismatch,S,unexplained_or_possible_cdli_erratum,False,185,16,-169,,https://cdli.earth/artifacts/1226
+P411619,"CUSAS 21, 038",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,intra_case,S,unexplained_or_possible_cdli_erratum,False,726,275,-451,1,https://cdli.earth/artifacts/411619
+P411619,"CUSAS 21, 038",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,intra_case,S,unexplained_or_possible_cdli_erratum,False,844,324,-520,2,https://cdli.earth/artifacts/411619
+P411619,"CUSAS 21, 038",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,intra_case,SE,unexplained_or_possible_cdli_erratum,False,839,1440,601,5,https://cdli.earth/artifacts/411619
+P005077,"MSVO 1, 010",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),H,mismatch,GAN2,unexplained_or_possible_cdli_erratum,True,2250,180,-2070,,https://cdli.earth/artifacts/5077
+P006397,"CUSAS 31, 007",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,S,unexplained_or_possible_cdli_erratum,True,180349,320,-180029,1,https://cdli.earth/artifacts/6397
+P005272,"MSVO 1, 205",Uruk III (ca. 3200-3000 BC),Kish (mod. Tell Uhaimir),H,mismatch,SE,multi_account_or_non_summing_reverse,False,4,7,3,,https://cdli.earth/artifacts/5272
+P006352,"CUSAS 31, 049",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,mismatch,SE,multi_account_or_non_summing_reverse,False,26,23,-3,,https://cdli.earth/artifacts/6352
+P000928,"ATU 5, pl. 023, W 7024",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),H,mismatch,SE,multi_account_or_non_summing_reverse,False,39,43,4,,https://cdli.earth/artifacts/928
+P001387,"ATU 5, pl. 080, W 9655,o",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),H,mismatch,SE,multi_account_or_non_summing_reverse,False,6,2,-4,,https://cdli.earth/artifacts/1387
+P006394,"CUSAS 31, 013",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,mismatch,SE,multi_account_or_non_summing_reverse,False,13,18,5,,https://cdli.earth/artifacts/6394
+P003530,"W 20274,032",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),H,mismatch,SE,multi_account_or_non_summing_reverse,False,16,24,8,,https://cdli.earth/artifacts/3530
+P006058,MS 2441,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,mismatch,SE,multi_account_or_non_summing_reverse,False,15,28,13,,https://cdli.earth/artifacts/6058
+P005088,"MSVO 1, 021",Uruk III (ca. 3200-3000 BC),uncertain (mod. Jemdet Nasr),H,mismatch,SE,multi_account_or_non_summing_reverse,False,22,36,14,,https://cdli.earth/artifacts/5088
+P006307,MS 4503,Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,intra_case,SE,multi_account_or_non_summing_reverse,False,32,14,-18,2,https://cdli.earth/artifacts/6307
+P006378,"CUSAS 01, 114",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,mismatch,SE,multi_account_or_non_summing_reverse,True,167/15,1993/60,265/12,,https://cdli.earth/artifacts/6378
+P006067,MS 2500,Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,mismatch,SE,multi_account_or_non_summing_reverse,False,54,80,26,,https://cdli.earth/artifacts/6067
+P000735,"ATU 5, pl. 002, W 5233,b",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),H,mismatch,SE,multi_account_or_non_summing_reverse,True,36,61/24,-803/24,,https://cdli.earth/artifacts/735
+P006386,"CUSAS 31, 117",Uruk III (ca. 3200-3000 BC),Umma (mod. Tell Jokha),H,mismatch,S,multi_account_or_non_summing_reverse,False,61,120,59,,https://cdli.earth/artifacts/6386
+P469727,"CUSAS 31, add198",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,mismatch,S,multi_account_or_non_summing_reverse,False,100,196,96,,https://cdli.earth/artifacts/469727
+P005386,"MSVO 3, 75",Uruk III (ca. 3200-3000 BC),Uruk (mod. Warka),H,mismatch,SE,multi_account_or_non_summing_reverse,False,702/5,1387/5,137,,https://cdli.earth/artifacts/5386
+P001235,"ATU 5, pl. 058, W 9578,c",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),H,mismatch,S,multi_account_or_non_summing_reverse,False,406,161,-245,,https://cdli.earth/artifacts/1235
+P001240,"ATU 5, pl. 059, W 9578,h",Uruk IV (ca. 3350-3200 BC),Uruk (mod. Warka),H,mismatch,S,multi_account_or_non_summing_reverse,False,337,86,-251,,https://cdli.earth/artifacts/1240
+P005447,"MSVO 4, 45",Uruk III (ca. 3200-3000 BC),Larsa (mod. Tell as-Senkereh),H,mismatch,SE,multi_account_or_non_summing_reverse,False,251,753,502,,https://cdli.earth/artifacts/5447
+P325346,"CUSAS 01, 167",Uruk III (ca. 3200-3000 BC),uncertain (mod. uncertain),H,mismatch,SE,multi_account_or_non_summing_reverse,False,1920,17,-1903,,https://cdli.earth/artifacts/325346

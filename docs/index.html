@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Proto-Cuneiform Accounting Audit · Uruk IV/III</title>
+  <title>Proto-Cuneiform Accounting Audit v2.0 · Uruk V–III</title>
   <style>
     :root {
       --bg: #12100e;
@@ -15,6 +15,7 @@
       --accent: #d99b43;
       --ok: #5fb878;
       --warn: #e06c55;
+      --info: #6aa8d6;
       --mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
       --sans: "Inter", system-ui, -apple-system, sans-serif;
     }
@@ -31,26 +32,29 @@
       padding: 2rem 1.5rem;
       background: linear-gradient(180deg, #1d1814 0%, #12100e 100%);
     }
-    .container { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 1.25rem; }
     h1 { margin: 0 0 0.4rem; font-size: 1.85rem; letter-spacing: -0.02em; }
-    .subtitle { color: var(--muted); margin: 0; font-size: 0.98rem; }
+    .subtitle { color: var(--muted); margin: 0; font-size: 0.96rem; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem; }
     .badge {
       display: inline-block;
-      padding: 0.2rem 0.55rem;
+      padding: 0.22rem 0.6rem;
       border-radius: 999px;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-family: var(--mono);
       background: var(--surface-2);
       border: 1px solid var(--border);
       color: var(--accent);
-      margin-bottom: 0.75rem;
     }
+    .badge.ok { color: var(--ok); border-color: rgba(95, 184, 120, 0.35); }
+    .badge.neg { color: var(--warn); border-color: rgba(224, 108, 85, 0.45); }
+    .badge.info { color: var(--info); border-color: rgba(106, 168, 214, 0.35); }
     main { padding: 1.75rem 0 4rem; }
     .grid-kpi {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
       gap: 1rem;
-      margin-bottom: 1.75rem;
+      margin-bottom: 1.5rem;
     }
     .card {
       background: var(--surface);
@@ -58,9 +62,20 @@
       border-radius: 10px;
       padding: 1.15rem 1.25rem;
     }
-    .kpi-label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
-    .kpi-val { font-size: 1.65rem; font-weight: 700; font-family: var(--mono); margin-top: 0.25rem; color: var(--accent); }
-    .kpi-sub { font-size: 0.82rem; color: var(--muted); margin-top: 0.2rem; }
+    .kpi-label { font-size: 0.76rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .kpi-val { font-size: 1.55rem; font-weight: 700; font-family: var(--mono); margin-top: 0.25rem; color: var(--accent); }
+    .kpi-val.neg { color: var(--warn); }
+    .kpi-val.ok { color: var(--ok); }
+    .kpi-sub { font-size: 0.8rem; color: var(--muted); margin-top: 0.25rem; }
+    .honesty-banner {
+      background: rgba(224, 108, 85, 0.09);
+      border: 1px solid rgba(224, 108, 85, 0.35);
+      border-radius: 10px;
+      padding: 0.95rem 1.2rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+    }
+    .honesty-banner strong { color: var(--warn); }
     .tabs { display: flex; gap: 0.5rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
     .tab-btn {
       background: var(--surface);
@@ -84,9 +99,9 @@
       font-size: 0.9rem;
     }
     .controls { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1rem; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
-    th, td { text-align: left; padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--border); }
-    th { color: var(--muted); font-weight: 600; font-size: 0.78rem; text-transform: uppercase; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th, td { text-align: left; padding: 0.6rem 0.7rem; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
     tr:hover { background: var(--surface-2); }
     .mono { font-family: var(--mono); }
     .pill-ok { color: var(--ok); font-weight: 600; }
@@ -106,17 +121,20 @@
       padding: 1rem;
     }
     .face-title { font-family: var(--mono); font-size: 0.82rem; color: var(--accent); margin-bottom: 0.6rem; }
-    .entry-line { font-family: var(--mono); font-size: 0.84rem; padding: 0.25rem 0; border-bottom: 1px dashed #2e2720; }
+    .entry-line { font-family: var(--mono); font-size: 0.83rem; padding: 0.25rem 0; border-bottom: 1px dashed #2e2720; }
     footer { border-top: 1px solid var(--border); padding: 1.5rem 0; color: var(--muted); font-size: 0.84rem; }
   </style>
 </head>
 <body>
   <header>
     <div class="container">
-      <div class="badge">URUK IV–III · ~3350–3000 BCE · CDLI OPEN CORPUS</div>
+      <div class="badge-row">
+        <span class="badge">URUK V–III · ~3500–3000 BCE · CDLI OPEN CORPUS</span>
+        <span class="badge ok" id="badge-proto">PROTOCOLO v2.0.0 · SHA-256: cargando…</span>
+      </div>
       <h1>Auditoría Contable Computacional del Proto-Cuneiforme</h1>
       <p class="subtitle">
-        Verificación aritmética exacta (metrológica de Englund), cadenas de consolidación entre tablillas con modelos nulos y lector serverless.
+        Protocolos congelados P01–P04 con metrología exacta verificada empíricamente (Ronda 1), modelos nulos calibrados y reporte explícito de resultados negativos.
       </p>
     </div>
   </header>
@@ -124,36 +142,50 @@
   <main class="container">
     <section class="grid-kpi" id="kpi-grid">
       <div class="card">
-        <div class="kpi-label">Tablillas en Corpus</div>
+        <div class="kpi-label">Corpus CDLI Parseado</div>
         <div class="kpi-val" id="kpi-total">—</div>
-        <div class="kpi-sub" id="kpi-updated">Esperando ejecución del pipeline</div>
+        <div class="kpi-sub" id="kpi-updated">0% pérdida de líneas ATF</div>
       </div>
       <div class="card">
-        <div class="kpi-label">P01 · Coincidencia Exacta</div>
-        <div class="kpi-val" id="kpi-p01">—</div>
-        <div class="kpi-sub" id="kpi-p01-sub">Anverso == Reverso (N=1000 nulo)</div>
+        <div class="kpi-label">P01 · Aritmética Interna</div>
+        <div class="kpi-val ok" id="kpi-p01">—</div>
+        <div class="kpi-sub" id="kpi-p01-sub">L1/L1c/L2/L3 + intra-caso vs. nulo</div>
       </div>
       <div class="card">
-        <div class="kpi-label">P02 · Cadenas Consolidación</div>
-        <div class="kpi-val" id="kpi-p02">—</div>
-        <div class="kpi-sub" id="kpi-p02-sub">Enlaces &ge; 10 con signos compartidos</div>
+        <div class="kpi-label">P02 · Consolidación Entre Tablillas</div>
+        <div class="kpi-val neg" id="kpi-p02">—</div>
+        <div class="kpi-sub" id="kpi-p02-sub">FDR a nivel de par (resultado negativo)</div>
       </div>
       <div class="card">
-        <div class="kpi-label">P03 · Signos Replicados</div>
+        <div class="kpi-label">P03 · Estructura de Signos</div>
         <div class="kpi-val" id="kpi-p03">—</div>
-        <div class="kpi-sub">Asimetría posicional (z &gt; 3, held-out)</div>
+        <div class="kpi-sub" id="kpi-p03-sub">Solo administrativas (con salvedad ATF)</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">P04 · Copias y Duplicados</div>
+        <div class="kpi-val ok" id="kpi-p04">—</div>
+        <div class="kpi-sub" id="kpi-p04-sub">Pares FDR &lt; 0.05 (≥3 líneas)</div>
       </div>
     </section>
 
+    <div class="honesty-banner" id="honesty-banner">
+      <strong>Nota de Honestidad Científica (Protocolo v2.0.0):</strong>
+      En <strong>P02</strong> (cadenas de consolidación <code>reverso → anverso</code> con signos a nivel de entrada, sin fallback de tablilla),
+      el corpus observado arroja <em>menos</em> enlaces que el modelo nulo (<strong>resultado NEGATIVO</strong>, <code>0</code> pares sobreviven BH FDR).
+      En <strong>P03</strong>, los 193 signos replicados son 100% post-numerales (<code>0</code> pre-numerales) debido a la convención de serialización
+      <code>numeral , signo</code> del ATF del CDLI — artefacto documentado para rediseño en v2.1.
+    </div>
+
     <div class="tabs">
-      <button class="tab-btn active" data-tab="reader">Lector de Tablillas</button>
-      <button class="tab-btn" data-tab="converter">Conversor Metrológico (Englund)</button>
-      <button class="tab-btn" data-tab="chains">Cadenas P02</button>
+      <button class="tab-btn active" data-tab="reader">Lector de Tablillas (P01)</button>
+      <button class="tab-btn" data-tab="copies">Copias y Duplicados (P04)</button>
+      <button class="tab-btn" data-tab="chains">Cadenas P02 (Negativo)</button>
+      <button class="tab-btn" data-tab="converter">Conversor Metrológico v2.0</button>
     </div>
 
     <section class="panel active card" id="panel-reader">
       <div class="controls">
-        <input id="search-input" type="text" placeholder="Buscar P-number (ej. P000001) o signo..." style="min-width: 280px;" />
+        <input id="search-input" type="text" placeholder="Buscar P-number (ej. P005375, P006198) o signo..." style="min-width: 300px;" />
         <select id="status-filter">
           <option value="all">Todos los estados</option>
           <option value="exact_match">Exact Match (P01)</option>
@@ -167,67 +199,120 @@
               <th>P-Number</th>
               <th>Periodo</th>
               <th>Proveniencia</th>
-              <th>Estado P01</th>
+              <th>Nivel</th>
+              <th>Estado / Estructura</th>
               <th>Sistema</th>
-              <th>Anverso / Reverso</th>
+              <th>Anverso / Reverso (Δ)</th>
             </tr>
           </thead>
           <tbody id="tablets-tbody">
-            <tr><td colspan="6" style="color:var(--muted);">Ejecuta <code>python run_pipeline.py --step all</code> para poblar <code>docs/data/</code>.</td></tr>
+            <tr><td colspan="7" style="color:var(--muted);">Cargando muestra de tablillas…</td></tr>
           </tbody>
         </table>
       </div>
       <div id="tablet-inspector" class="tablet-detail" style="display:none;"></div>
     </section>
 
-    <section class="panel card" id="panel-converter">
+    <section class="panel card" id="panel-copies">
       <p style="margin-top:0;color:var(--muted);">
-        Ingresa numerales en sintaxis ATF del CDLI (ejemplo: <code>2(N34) 3(N14) 5(N01)</code> o <code>1(N14) 2(N01) 1(N39B)</code>) para evaluar su valor exacto en todos los sistemas de Englund.
-      </p>
-      <div class="controls">
-        <input id="conv-input" type="text" value="1(N34) 2(N14) 3(N01)" style="min-width:340px;" />
-      </div>
-      <table>
-        <thead>
-          <tr><th>Sistema</th><th>Descripción</th><th>Valor Exacto (unidades N01)</th><th>Decimal</th></tr>
-        </thead>
-        <tbody id="conv-tbody"></tbody>
-      </table>
-    </section>
-
-    <section class="panel card" id="panel-chains">
-      <p style="margin-top:0;color:var(--muted);">
-        Enlaces candidatos donde el total del reverso de una tablilla reaparece como entrada en el anverso de otra de la misma proveniencia compartiendo signos no triviales.
+        Pares de tablillas administrativas (≥3 entradas numéricas) que sobreviven corrección Benjamini-Hochberg FDR (<code>q &lt; 0.05</code>) sobre todo el universo de pares del mismo periodo.
+        Incluye candidatos a duplicado exacto, borradores de archivo (p.ej. lote <code>W 20274</code> en Uruk) y plantillas paralelas.
       </p>
       <div style="overflow-x:auto;">
         <table>
           <thead>
-            <tr><th>Origen (Reverso)</th><th>Destino (Anverso)</th><th>Proveniencia</th><th>Valor</th><th>Signos Compartidos</th></tr>
+            <tr>
+              <th>Tablilla A</th>
+              <th>Tablilla B</th>
+              <th>Periodo</th>
+              <th>Categoría</th>
+              <th>J_line / J_num / J_sign</th>
+              <th>q (FDR)</th>
+            </tr>
           </thead>
-          <tbody id="chains-tbody">
-            <tr><td colspan="5" style="color:var(--muted);">Sin cadenas cargadas todavía.</td></tr>
+          <tbody id="copies-tbody">
+            <tr><td colspan="6" style="color:var(--muted);">Sin pares P04 cargados todavía.</td></tr>
           </tbody>
         </table>
       </div>
+    </section>
+
+    <section class="panel card" id="panel-chains">
+      <p style="margin-top:0;color:var(--muted);">
+        <strong>Resultado negativo bajo protocolo congelado v2.0:</strong> ninguno de estos 12 enlaces candidatos supera BH FDR a nivel de par (<code>q = 1.0</code>),
+        y el puntaje global ponderado por rareza es inferior a la media del modelo nulo (<code>p = 0.991</code>). Se muestran por transparencia metodológica.
+      </p>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr><th>Origen (Reverso)</th><th>Destino (Anverso)</th><th>Estrato</th><th>Valor</th><th>Signos Compartidos</th><th>Score</th><th>q (FDR)</th></tr>
+          </thead>
+          <tbody id="chains-tbody">
+            <tr><td colspan="7" style="color:var(--muted);">Sin cadenas cargadas todavía.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel card" id="panel-converter">
+      <p style="margin-top:0;color:var(--muted);">
+        Tablas verificadas empíricamente en Ronda 1 (<code>166</code> ecuaciones exactas, <code>p &le; 0.005</code>).
+        Ejemplo: <code>2(N48) 2(N34) 4(N14)</code> (= 3984 en SE) o <code>1(N34) 2(N14) 3(N01)</code> (= 83 en S).
+        <code>U4</code> y <code>GAN2:N08</code> están excluidos de sumas aritméticas.
+      </p>
+      <div class="controls">
+        <input id="conv-input" type="text" value="2(N48) 2(N34) 4(N14)" style="min-width:340px;" />
+      </div>
+      <table>
+        <thead>
+          <tr><th>Sistema</th><th>Descripción</th><th>Valor Exacto (unidades base)</th><th>Decimal</th></tr>
+        </thead>
+        <tbody id="conv-tbody"></tbody>
+      </table>
     </section>
   </main>
 
   <footer>
     <div class="container">
-      Datos fuente: <a href="https://github.com/cdli-gh/data" target="_blank" rel="noopener">CDLI Open Data</a> &middot;
-      Lista de signos: <a href="https://github.com/cdli-gh/proto-cuneiform_signs" target="_blank" rel="noopener">Englund / CDLI (CC BY 4.0)</a> &middot;
-      Código MIT.
+      Datos fuente: <a href="https://cdli.earth" target="_blank" rel="noopener">CDLI Open Data (API viva Uruk V/IV/III)</a> &middot;
+      Protocolos congelados SHA-256 &middot; Código MIT.
     </div>
   </footer>
 
   <script>
-    // Tablas exactas de Englund expresadas como [numerador, denominador]
+    // Tablas exactas verificadas en Ronda 1 (src/metrology.py v2.0) como [numerador, denominador]
     const SYSTEMS = {
-      S:    { label: "Sexagesimal (conteo general)", map: { N01:[1,1], N14:[10,1], N34:[60,1], N48:[600,1], N45:[3600,1], N54:[36000,1] } },
-      B:    { label: "Bisexagesimal (raciones)",     map: { N01:[1,1], N14:[10,1], N34:[60,1], N51:[120,1], N56:[1200,1], N46:[7200,1] } },
-      SE:   { label: "Capacidad / Cebada (SE)",      map: { N30C:[1,30], N29A:[1,20], N24:[1,10], N39B:[1,5], N01:[1,1], N14:[6,1], N45:[60,1], N48:[180,1] } },
-      GAN2: { label: "Área / Campos (GAN2)",         map: { N08:[1,4], N01:[1,1], N14:[6,1], N34:[18,1], N48:[180,1], N45:[1080,1] } },
-      U4:   { label: "Calendario / Tiempo (U4)",     map: { N01:[1,1], N14:[10,1], N34:[30,1] } }
+      SE: {
+        label: "Capacidad / Cebada (SE unificado: ŠE + ŠE′ + ŠE″ + ŠE*)",
+        map: {
+          "N16":[1,120], "N30~a":[1,120], "N30~c":[1,120],
+          "N26":[1,60], "N27":[1,60], "N29~a":[1,60], "N29~b":[1,60], "N29~c":[1,60],
+          "N28":[1,30], "N28~b":[1,30], "N28~c":[1,30],
+          "N24":[1,10], "N24~a":[1,10], "N24~b":[1,10], "N25":[1,10],
+          "N39~a":[1,5], "N39~b":[1,5], "N39B":[1,5], "N40":[1,5], "N41":[1,5], "N42~a":[1,5], "N42~b":[1,5],
+          "N01":[1,1], "N03":[1,1], "N04":[1,1], "N05":[1,1],
+          "N14":[6,1], "N18":[6,1], "N19":[6,1], "N20":[6,1],
+          "N45":[60,1], "N46":[60,1], "N47":[60,1],
+          "N34":[180,1], "N36":[180,1], "N37":[180,1],
+          "N48":[1800,1], "N49":[1800,1]
+        }
+      },
+      S: {
+        label: "Sexagesimal (S: conteo discreto)",
+        map: { "N01":[1,1], "N14":[10,1], "N34":[60,1], "N48":[600,1], "N45":[3600,1], "N50":[36000,1] }
+      },
+      B: {
+        label: "Bisexagesimal (B: raciones; sin verificación por sumas)",
+        map: { "N01":[1,1], "N14":[10,1], "N34":[60,1], "N51":[120,1], "N54":[1200,1], "N56":[7200,1] }
+      },
+      GAN2: {
+        label: "Área / Campos (GAN2 en iku; N08 no resuelto excluido)",
+        map: { "N01":[1,1], "N22":[6,1], "N14":[18,1], "N50":[180,1], "N45":[1080,1] }
+      },
+      "S'": {
+        label: "Sexagesimal derivado (S′)",
+        map: { "N02":[1,1], "N15":[10,1], "N35":[60,1] }
+      }
     };
 
     function gcd(a, b) { return b === 0 ? Math.abs(a) : gcd(b, a % b); }
@@ -238,7 +323,7 @@
 
     function updateConverter() {
       const raw = document.getElementById("conv-input").value.trim();
-      const tokens = [...raw.matchAll(/(\d+)\(([A-Z]\d+[A-Z0-9~]*)\)/g)].map(m => ({ count: parseInt(m[1], 10), sign: m[2] }));
+      const tokens = [...raw.matchAll(/(\d+)\(([^()\s]+)\)/g)].map(m => ({ count: parseInt(m[1], 10), sign: m[2] }));
       const tbody = document.getElementById("conv-tbody");
       tbody.innerHTML = "";
       for (const [code, info] of Object.entries(SYSTEMS)) {
@@ -294,12 +379,12 @@
       const filtered = allTablets.filter(t => {
         if (st !== "all" && t.audit_status !== st) return false;
         if (!q) return true;
-        const text = `${t.p_number} ${t.designation} ${t.provenience} ${JSON.stringify(t.obverse)} ${JSON.stringify(t.reverse)}`.toLowerCase();
+        const text = `${t.p_number} ${t.designation} ${t.provenience} ${t.error_category || ""} ${JSON.stringify(t.obverse)} ${JSON.stringify(t.reverse)}`.toLowerCase();
         return text.includes(q);
-      }).slice(0, 80);
+      }).slice(0, 100);
 
       if (!filtered.length) {
-        tbody.innerHTML = `<tr><td colspan="6" style="color:var(--muted);">No hay tablillas que coincidan con el filtro actual.</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="7" style="color:var(--muted);">No hay tablillas que coincidan con el filtro actual.</td></tr>`;
         return;
       }
       tbody.innerHTML = "";
@@ -307,13 +392,18 @@
         const tr = document.createElement("tr");
         tr.style.cursor = "pointer";
         const cls = tab.audit_status === "exact_match" ? "pill-ok" : (tab.audit_status === "discrepancy" ? "pill-warn" : "");
+        const stLabel = tab.audit_status === "exact_match"
+          ? `exact (${tab.structure || "L1"})`
+          : (tab.audit_status === "discrepancy" ? `disc (${tab.error_category || "?"})` : tab.audit_status);
+        const diffStr = tab.diff && tab.diff !== "0" ? ` (Δ=${tab.diff})` : "";
         tr.innerHTML = `
           <td class="mono"><a href="${tab.cdli_url}" target="_blank" rel="noopener">${tab.p_number}</a></td>
-          <td>${tab.period}</td>
+          <td>${(tab.period || "").split(" (")[0]}</td>
           <td>${tab.provenience}</td>
-          <td class="mono ${cls}">${tab.audit_status}</td>
+          <td class="mono">${tab.damage_tier || "—"}</td>
+          <td class="mono ${cls}">${stLabel}</td>
           <td class="mono">${tab.primary_system || "—"}</td>
-          <td class="mono">${tab.obverse_sum || "—"} / ${tab.reverse_sum || "—"}</td>`;
+          <td class="mono">${tab.obverse_sum || "—"} / ${tab.reverse_sum || "—"}${diffStr}</td>`;
         tr.addEventListener("click", () => renderTabletInspector(tab));
         tbody.appendChild(tr);
       }
@@ -325,15 +415,29 @@
     async function loadData() {
       try {
         const summary = await (await fetch("data/corpus_summary.json")).json();
-        document.getElementById("kpi-total").textContent = summary.total_tablets ?? 0;
-        document.getElementById("kpi-updated").textContent = summary.generated_at_utc ? `Actualizado: ${summary.generated_at_utc.slice(0, 10)}` : "Placeholder inicial";
+        const lock = summary.protocol_lock || {};
+        if (lock.sha256) {
+          document.getElementById("badge-proto").textContent = `PROTOCOLO v${lock.version || "2.0.0"} · SHA-256: ${lock.sha256.slice(0, 16)}…`;
+        }
+        document.getElementById("kpi-total").textContent = (summary.total_tablets ?? 0).toLocaleString();
+        document.getElementById("kpi-updated").textContent = `${(summary.administrative_tablets ?? 0).toLocaleString()} administrativas · ${(summary.generated_at_utc || "").slice(0, 10)}`;
+
         const p01 = summary.p01_audit || {};
-        document.getElementById("kpi-p01").textContent = p01.auditable_complete ? `${(p01.observed_match_rate * 100).toFixed(1)}%` : "0%";
-        document.getElementById("kpi-p01-sub").textContent = `${p01.exact_matches || 0}/${p01.auditable_complete || 0} exactas (p=${p01.p_value ?? "—"})`;
+        document.getElementById("kpi-p01").textContent = `${p01.total_nontrivial_equations || 0} ec.`;
+        document.getElementById("kpi-p01-sub").textContent = `nulo ${p01.null_mean_equations ?? "—"} · p=${p01.p_value ?? "—"} (${p01.evidence_level || "—"})`;
+
         const p02 = summary.p02_consolidation || {};
-        document.getElementById("kpi-p02").textContent = p02.total_observed_links ?? 0;
+        const gs = p02.global_summary || {};
+        document.getElementById("kpi-p02").textContent = `${p02.significant_pairs_fdr ?? 0} FDR`;
+        document.getElementById("kpi-p02-sub").textContent = `${p02.total_observed_links ?? 0} enlaces vs nulo ${gs.null_mean_links ?? "—"} · p=${gs.p_value_score ?? "—"} (${p02.evidence_level || "—"})`;
+
         const p03 = summary.p03_networks || {};
-        document.getElementById("kpi-p03").textContent = p03.replicated_significant_signs ?? 0;
+        document.getElementById("kpi-p03").textContent = `${p03.replicated_significant_signs ?? 0}`;
+        document.getElementById("kpi-p03-sub").textContent = `post: ${p03.replicated_postnumeral_signs ?? 0} · pre: ${p03.replicated_prenumeral_signs ?? 0} (artefacto ATF)`;
+
+        const p04 = summary.p04_copies || {};
+        document.getElementById("kpi-p04").textContent = `${p04.significant_pairs_fdr ?? 0} pares`;
+        document.getElementById("kpi-p04-sub").textContent = `de ${(p04.total_same_period_pairs_tested ?? 0).toLocaleString()} pares (${p04.evidence_level || "—"})`;
       } catch (e) { /* placeholder */ }
 
       try {
@@ -345,6 +449,22 @@
       } catch (e) { /* aún no generado */ }
 
       try {
+        const copies = await (await fetch("data/copies.json")).json();
+        if (Array.isArray(copies) && copies.length) {
+          const tbody = document.getElementById("copies-tbody");
+          tbody.innerHTML = copies.slice(0, 100).map(c => `
+            <tr>
+              <td class="mono"><a href="${c.url_a}" target="_blank" rel="noopener">${c.p_number_a}</a> <span style="color:var(--muted)">(${c.designation_a || ""})</span></td>
+              <td class="mono"><a href="${c.url_b}" target="_blank" rel="noopener">${c.p_number_b}</a> <span style="color:var(--muted)">(${c.designation_b || ""})</span></td>
+              <td>${(c.period || "").split(" (")[0]}</td>
+              <td class="mono">${c.category}</td>
+              <td class="mono">${c.jaccard_line} / ${c.jaccard_num} / ${c.jaccard_sign}</td>
+              <td class="mono pill-ok">${c.q_value_fdr}</td>
+            </tr>`).join("");
+        }
+      } catch (e) { /* aún no generado */ }
+
+      try {
         const chains = await (await fetch("data/chains.json")).json();
         if (Array.isArray(chains) && chains.length) {
           const tbody = document.getElementById("chains-tbody");
@@ -352,9 +472,11 @@
             <tr>
               <td class="mono"><a href="${c.source_url}" target="_blank" rel="noopener">${c.source_p_number}</a></td>
               <td class="mono"><a href="${c.target_url}" target="_blank" rel="noopener">${c.target_p_number}</a></td>
-              <td>${c.provenience}</td>
+              <td>${c.provenience} · ${c.system}</td>
               <td class="mono">${c.value}</td>
               <td class="mono">${(c.shared_signs || []).join(", ")}</td>
+              <td class="mono">${c.rarity_score ?? "—"}</td>
+              <td class="mono pill-warn">${c.pair_q_value_fdr ?? "1.0"}</td>
             </tr>`).join("");
         }
       } catch (e) { /* aún no generado */ }
