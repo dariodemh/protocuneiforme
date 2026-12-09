@@ -22,7 +22,69 @@ def _load_protocol_lock_meta() -> dict[str, Any]:
         pdata = json.loads(proto_file.read_text(encoding="utf-8"))
         meta["version"] = pdata.get("version", "")
         meta["corpus_snapshot_sha256"] = pdata.get("corpus_snapshot_sha256", "")
+    for tag, lf in (("v2_1", "SHA256SUMS_v2_1.json"), ("v2_2", "SHA256SUMS_v2_2.json")):
+        p = PROTO_DIR / lf
+        if p.exists():
+            meta[tag] = json.loads(p.read_text(encoding="utf-8"))
     return meta
+
+
+def _load_v2_1_v2_2_summary() -> dict[str, Any]:
+    root = PROTO_DIR.parent
+    out: dict[str, Any] = {}
+    p01b = load_json_if_exists(root / "analisis" / "07_p01b_l2b" / "resultados.json")
+    if p01b:
+        out["p01b_l2b"] = {
+            "observed_l2b": p01b.get("observed_l2b"),
+            "n_candidates": p01b.get("n_candidates"),
+            "by_tier": p01b.get("by_tier"),
+            "null_tables_mean": p01b.get("null_tables_mean"),
+            "null_structural_mean": p01b.get("null_structural_mean"),
+            "p_tables": p01b.get("p_tables"),
+            "p_structural": p01b.get("p_structural"),
+            "passes": p01b.get("passes"),
+        }
+    p07b = load_json_if_exists(root / "analisis" / "09_v2_2" / "p07b_resultados.json")
+    if p07b:
+        s_cls = p07b.get("classes", {}).get("S", {})
+        se_cls = p07b.get("classes", {}).get("SE", {})
+        out["p07b_metrology"] = {
+            "s_solved": s_cls.get("solved", {}),
+            "s_n_equations": s_cls.get("n_equations", 0),
+            "s_n_units": s_cls.get("n_units", 0),
+            "s_control_pass": s_cls.get("control", {}).get("pass"),
+            "se_n_equations": se_cls.get("n_equations", 0),
+            "se_solved": se_cls.get("solved", {}),
+            "en_negative_control_pass": p07b.get("negative_control_EN", {}).get("pass"),
+        }
+    p04b = load_json_if_exists(root / "analisis" / "09_v2_2" / "p04b_resultados.json")
+    if p04b:
+        out["p04b_copies"] = {
+            "significant_pairs_count": p04b.get("significant_pairs_count", 0),
+            "candidate_pairs_tested": p04b.get("candidate_pairs_tested", 0),
+            "significant_by_category": p04b.get("significant_by_category", {}),
+            "evidence_level": p04b.get("evidence_level"),
+            "significant_pairs": p04b.get("significant_pairs", []),
+        }
+    p02b = load_json_if_exists(root / "analisis" / "06_consolidacion_items" / "resultados.json")
+    if p02b:
+        out["p02b_items"] = {
+            "estado": p02b.get("estado"),
+            "n_pairs": p02b.get("n_pairs"),
+            "kushim_detected_as_candidate": p02b.get("kushim_detected_as_candidate"),
+        }
+    p08 = load_json_if_exists(root / "analisis" / "04_prediccion_ciega" / "evaluacion.json")
+    if p08:
+        out["p08_pilot"] = p08.get("primario", {})
+    p08b = load_json_if_exists(root / "analisis" / "09_v2_2" / "p08b_registro_ciego.json")
+    if p08b:
+        out["p08b_prereg"] = {
+            "n_discrepancy": p08b.get("n_discrepancy", 0),
+            "n_control": p08b.get("n_control", 0),
+            "n_total": p08b.get("n_total", 0),
+            "kappa_min": p08b.get("kappa_min", 0.6),
+        }
+    return out
 
 
 def export_web_data(
@@ -107,6 +169,7 @@ def export_web_data(
             "significant_by_category": cp.get("significant_by_category", {}),
             "passes_protocol": cp.get("passes_protocol", False),
         },
+        "v2_1_v2_2": _load_v2_1_v2_2_summary(),
     }
 
     audit_index: dict[str, dict[str, Any]] = {}

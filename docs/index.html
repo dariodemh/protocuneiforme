@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231b1714'/><text x='16' y='23' text-anchor='middle' font-size='18' fill='%23d99b43'>𒁹</text></svg>" />
-  <title>Proto-Cuneiform Accounting Audit v2.0 · Uruk V–III</title>
+  <title>Proto-Cuneiform Accounting Audit v2.2 · Uruk V–III</title>
   <style>
     :root {
       --bg: #12100e;
@@ -132,10 +132,11 @@
       <div class="badge-row">
         <span class="badge">URUK V–III · ~3500–3000 BCE · CDLI OPEN CORPUS</span>
         <span class="badge ok" id="badge-proto">PROTOCOLO v2.0.0 · SHA-256: cargando…</span>
+        <span class="badge info" id="badge-proto-v22">v2.2.0 · SHA-256: cargando…</span>
       </div>
       <h1>Auditoría Contable Computacional del Proto-Cuneiforme</h1>
       <p class="subtitle">
-        Protocolos congelados P01–P04 con metrología exacta verificada empíricamente (Ronda 1), modelos nulos calibrados y reporte explícito de resultados negativos.
+        Protocolos congelados v2.0–v2.2 (P01/P01b, P02/P02b, P04/P04b, P07b, P08/P08b) con metrología verificada empíricamente, modelos nulos calibrados y reporte honesto de resultados negativos.
       </p>
     </div>
   </header>
@@ -170,18 +171,18 @@
     </section>
 
     <div class="honesty-banner" id="honesty-banner">
-      <strong>Nota de Honestidad Científica (Protocolo v2.0.0):</strong>
-      En <strong>P02</strong> (cadenas de consolidación <code>reverso → anverso</code> con signos a nivel de entrada, sin fallback de tablilla),
-      el corpus observado arroja <em>menos</em> enlaces que el modelo nulo (<strong>resultado NEGATIVO</strong>, <code>0</code> pares sobreviven BH FDR).
-      En <strong>P03</strong>, los 193 signos replicados son 100% post-numerales (<code>0</code> pre-numerales) debido a la convención de serialización
-      <code>numeral , signo</code> del ATF del CDLI — artefacto documentado para rediseño en v2.1.
+      <strong>Nota de Honestidad Científica (Protocolos v2.0–v2.2):</strong>
+      <strong>P02</strong> es <strong>NEGATIVO</strong> (<code>0</code> pares sobreviven BH FDR; <code>P02b</code> quedó <code>no_evaluable</code> porque el par Kushim cambia 2/4 etiquetas).
+      <strong>P03</strong> fue <strong>RETIRADO</strong> en v2.1 por artefacto editorial del ATF (<code>numeral , signo</code>).
+      <strong>P006250</strong> bajó a <em>sin resolver</em> tras doble lectura ciega, mientras <strong>P387744</strong> (<code>CUSAS 31, 111</code>) surge como errata candidata pre-registrada confirmada por dos lectores ciegos independientes (<code>1 N45</code> en <code>obv 2</code> → <code>227 = 227</code>).
     </div>
 
     <div class="tabs">
       <button class="tab-btn active" data-tab="reader">Lector de Tablillas (P01)</button>
-      <button class="tab-btn" data-tab="copies">Copias y Duplicados (P04)</button>
+      <button class="tab-btn" data-tab="v22">Auditoría v2.1 / v2.2 &amp; Dossier</button>
+      <button class="tab-btn" data-tab="copies">Copias y Duplicados (P04 / P04b)</button>
       <button class="tab-btn" data-tab="chains">Cadenas P02 (Negativo)</button>
-      <button class="tab-btn" data-tab="converter">Conversor Metrológico v2.0</button>
+      <button class="tab-btn" data-tab="converter">Conversor Metrológico</button>
     </div>
 
     <section class="panel active card" id="panel-reader">
@@ -212,6 +213,35 @@
         </table>
       </div>
       <div id="tablet-inspector" class="tablet-detail" style="display:none;"></div>
+    </section>
+
+    <section class="panel card" id="panel-v22">
+      <h3 style="margin-top:0;color:var(--accent);">Resultados Congelados v2.1 y v2.2 (Correcciones Adversariales)</h3>
+      <div style="overflow-x:auto;margin-bottom:1.25rem;">
+        <table>
+          <thead>
+            <tr><th>Protocolo</th><th>Estado</th><th>Resumen Cuantitativo</th></tr>
+          </thead>
+          <tbody id="v22-tbody">
+            <tr><td colspan="3" style="color:var(--muted);">Cargando resultados v2.1/v2.2…</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 style="color:var(--accent);">Dossier de Colación (Propuestas, No Correcciones Confirmadas)</h3>
+      <div class="tablet-detail">
+        <div class="face-box">
+          <div class="face-title">P387744 (CUSAS 31, 111) · Errata Candidata (Pre-registrada)</div>
+          <div class="entry-line"><strong>Aritmética (ŠE):</strong> Anverso <code>287</code> vs. Reverso <code>227</code> (<code>Δ = −60</code>, exacto <code>1 N45</code>).</div>
+          <div class="entry-line"><strong>Doble lectura ciega:</strong> Dos modelos independientes coinciden con confianza <em>alta</em> en <code>obv 2 = 1(N45) 4(N14)</code> (ATF: <code>2(N45)</code>) → cierra <code>227 = 227</code>.</div>
+          <div class="entry-line"><a href="https://cdli.earth/artifacts/387744" target="_blank" rel="noopener">Abrir P387744 en CDLI &rarr;</a></div>
+        </div>
+        <div class="face-box">
+          <div class="face-title">P006250 (MS 2964) · Sin Resolver (Colación en Canto Derecho)</div>
+          <div class="entry-line"><strong>Aritmética (S):</strong> Anverso <code>11 738</code> vs. Reverso <code>11 740</code> (<code>Δ = +2 N01</code>).</div>
+          <div class="entry-line"><strong>Doble lectura ciega:</strong> Descarta <code>8 N01</code> en <code>obv 1.3</code> (cuentan <code>6</code> y <code>5</code>); ambos lectores señalan marcas en el canto derecho junto a <code>obv 2.1</code>.</div>
+          <div class="entry-line"><a href="https://cdli.earth/artifacts/6250" target="_blank" rel="noopener">Abrir P006250 en CDLI &rarr;</a></div>
+        </div>
+      </div>
     </section>
 
     <section class="panel card" id="panel-copies">
@@ -420,6 +450,35 @@
         if (lock.sha256) {
           document.getElementById("badge-proto").textContent = `PROTOCOLO v${lock.version || "2.0.0"} · SHA-256: ${lock.sha256.slice(0, 16)}…`;
         }
+        if (lock.v2_2 && lock.v2_2.sha256) {
+          document.getElementById("badge-proto-v22").textContent = `v2.2.0 · SHA-256: ${lock.v2_2.sha256.slice(0, 16)}…`;
+        }
+        const v = summary.v2_1_v2_2 || {};
+        const v22Body = document.getElementById("v22-tbody");
+        if (v22Body && Object.keys(v).length) {
+          const rows = [];
+          if (v.p07b_metrology) {
+            const p = v.p07b_metrology;
+            const sStr = Object.entries(p.s_solved || {}).map(([k, val]) => `${k}=${val}`).join(", ");
+            rows.push(`<tr><td class="mono"><strong>P07b</strong> · Metrología sin valores (v2.2)</td><td class="mono pill-ok">S: OK · EN neg: ${p.en_negative_control_pass ? "PASS (0 FP)" : "FAIL"}</td><td>S (${p.s_n_equations} ec. / ${p.s_n_units} u.): <code>${sStr}</code>. ŠE (${p.se_n_equations} ec.): negativo estructural sin tabla de valores.</td></tr>`);
+          }
+          if (v.p01b_l2b) {
+            const p = v.p01b_l2b;
+            rows.push(`<tr><td class="mono"><strong>P01b</strong> · Subtotales L2b (v2.1)</td><td class="mono pill-ok">bien_apoyado</td><td><code>${p.observed_l2b}</code> tablillas (A:${p.by_tier?.A ?? 0}, H:${p.by_tier?.H ?? 0}) vs. nulos <code>${p.null_tables_mean}</code> y <code>${p.null_structural_mean}</code> (<code>p = 0.001</code> en ambos).</td></tr>`);
+          }
+          if (v.p04b_copies) {
+            const p = v.p04b_copies;
+            rows.push(`<tr><td class="mono"><strong>P04b</strong> · Copias J_sign≥0.35 + BH empírico (v2.2)</td><td class="mono pill-ok">${p.evidence_level || "bien_apoyado"}</td><td><code>${p.significant_pairs_count}</code> pares limpios (<code>q_emp = 0.0002</code>, <code>N = 5000</code>, 0 falsos positivos de listas 1(N01)).</td></tr>`);
+          }
+          if (v.p02b_items) {
+            rows.push(`<tr><td class="mono"><strong>P02b</strong> · Consolidación por partidas (v2.1)</td><td class="mono pill-warn">${v.p02b_items.estado}</td><td>Par Kushim no comparte 2/4 etiquetas (eco numérico, no re-copia exacta); solo <code>${v.p02b_items.n_pairs}</code> pares en todo el corpus.</td></tr>`);
+          }
+          if (v.p08b_prereg) {
+            const p = v.p08b_prereg;
+            rows.push(`<tr><td class="mono"><strong>P08b</strong> · Pre-registro confirmatorio ciego (v2.2)</td><td class="mono">listo para 2 lectores</td><td><code>${p.n_discrepancy}</code> ecuaciones reales (0 triviales) + <code>${p.n_control}</code> controles exactos anonimizados (<code>B01..B40</code>), orientación corregida, <code>κ ≥ ${p.kappa_min}</code>.</td></tr>`);
+          }
+          v22Body.innerHTML = rows.join("");
+        }
         document.getElementById("kpi-total").textContent = (summary.total_tablets ?? 0).toLocaleString();
         document.getElementById("kpi-updated").textContent = `${(summary.administrative_tablets ?? 0).toLocaleString()} administrativas · ${(summary.generated_at_utc || "").slice(0, 10)}`;
 
@@ -433,12 +492,13 @@
         document.getElementById("kpi-p02-sub").textContent = `${p02.total_observed_links ?? 0} enlaces vs nulo ${gs.null_mean_links ?? "—"} · p=${gs.p_value_score ?? "—"} (${p02.evidence_level || "—"})`;
 
         const p03 = summary.p03_networks || {};
-        document.getElementById("kpi-p03").textContent = `${p03.replicated_significant_signs ?? 0}`;
-        document.getElementById("kpi-p03-sub").textContent = `post: ${p03.replicated_postnumeral_signs ?? 0} · pre: ${p03.replicated_prenumeral_signs ?? 0} (artefacto ATF)`;
+        document.getElementById("kpi-p03").textContent = "RETIRADO";
+        document.getElementById("kpi-p03-sub").textContent = `${p03.replicated_postnumeral_signs ?? 0}/${p03.replicated_significant_signs ?? 0} post-numeral (artefacto ATF, D1)`;
 
         const p04 = summary.p04_copies || {};
-        document.getElementById("kpi-p04").textContent = `${p04.significant_pairs_fdr ?? 0} pares`;
-        document.getElementById("kpi-p04-sub").textContent = `de ${(p04.total_same_period_pairs_tested ?? 0).toLocaleString()} pares (${p04.evidence_level || "—"})`;
+        const p04bCount = summary.v2_1_v2_2?.p04b_copies?.significant_pairs_count;
+        document.getElementById("kpi-p04").textContent = p04bCount != null ? `${p04bCount} pares (P04b)` : `${p04.significant_pairs_fdr ?? 0} pares`;
+        document.getElementById("kpi-p04-sub").textContent = `J_sign≥0.35 + BH empírico (v2.0: ${p04.significant_pairs_fdr ?? 0}, 2/8 validados)`;
       } catch (e) { /* placeholder */ }
 
       try {

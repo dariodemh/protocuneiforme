@@ -1,0 +1,57 @@
+{
+  "version": "2.2.0",
+  "project": "proto_cuneiforme_audit",
+  "base_protocols": [
+    {
+      "file": "protocolos_congelados.json",
+      "version": "2.0.0",
+      "sha256": "7d5959a17be8dcfe2184a56778aa591c883078ad5162a0d4eee664037efa523a"
+    },
+    {
+      "file": "protocolos_v2_1.json",
+      "version": "2.1.0",
+      "sha256": "e91156ad605d043872b1ca74e20bfe799a1dc7571964568a061dc959c2a4b3d5"
+    }
+  ],
+  "corpus_snapshot_sha256": "6d39080fff8e72365f5173e52d33603186da763b31e4bcb426b8a32a10416873",
+  "random_seed": 20261210,
+  "regla": "v2.0 y v2.1 permanecen congelados e intactos. v2.2 corrige fallos de diseño diagnosticados en P07, P04 y P08 (piloto) y se congela antes de correr sobre el corpus.",
+  "protocols": [
+    {
+      "id": "P07b",
+      "name": "Metrologia_sin_Valores_Corregida_v2_2",
+      "script": "analisis/09_v2_2/p07b_metrologia_v2_2.py",
+      "fixes": [
+        "Excluye sustituciones triviales 1:1 (1 X = 1 Y) sin acarreo para corregir el control negativo EN.",
+        "Incluye ecuaciones estructurales multilínea sin tabla de valores (L1_multi_rev y L2_rev_grand) para evaluar SE."
+      ],
+      "pass_criterion": "Mismos criterios estrictos de P07 v2.1: voto por unidad, nulo condicional N=10000, BH sobre 31 objetivos (q <= 0.01), estabilidad, hold-out y control negativo EN con 0 falsos positivos."
+    },
+    {
+      "id": "P04b",
+      "name": "Copias_Filtro_Jsign_y_BH_Empirico_v2_2",
+      "script": "analisis/09_v2_2/p04b_copias_v2_2.py",
+      "fixes": [
+        "Pre-registra J_sign >= 0.35 (D4) para descartar listas genéricas de 1(N01).",
+        "Reporta log10(p_hypergeom) sin redondear a 0.0 (D2).",
+        "Aplica BH directamente a las p empíricas emparejadas por tamaño (N=5000, q_emp <= 0.01) junto con guarda BH a nivel de universo (q_univ <= 0.05) (D9)."
+      ]
+    },
+    {
+      "id": "P08b",
+      "name": "PreRegistro_Confirmatorio_Ciego_v2_2",
+      "script": "analisis/09_v2_2/p08b_preparar_v2_2.py",
+      "fixes": [
+        "Filtra las no-ecuaciones triviales (exige total >= 5, >= 1 locus predicho y cobertura_azar < 0.85).",
+        "Reporta todos los sistemas compatibles (D5).",
+        "Prepara 20 discrepancias + 20 controles exactos intercalados y anonimizados (B01..B40) con regla de orientación corregida para 2 lectores independientes (kappa >= 0.6)."
+      ]
+    }
+  ],
+  "code_sha256": {
+    "analisis/09_v2_2/p07b_metrologia_v2_2.py": "ee41ab2cc6dfaaae6211c521180beedcd7b40e1c17bb6a3102c084c5281dd0b1",
+    "analisis/09_v2_2/p04b_copias_v2_2.py": "0ab208c167994eb12db59d9dc9dd419e81e690733fa07cae39393ac220872dae",
+    "analisis/09_v2_2/p08b_preparar_v2_2.py": "f0ff4e1ca2c013f11e67b889a3786dd7b72d937ceb5a8ff4a1524ecdef89ab96"
+  },
+  "nota_ejecucion_previa": "Antes del congelamiento, P07b, P04b y P08b solo se ejecutaron con pytest --selftest sobre datos sintéticos."
+}

@@ -131,4 +131,4 @@ Contar los N45 (círculos grandes) de obv 2 sobre la foto de alta resolución o 
 
 ## Límites
 
-Lectura hecha por un modelo de visión (un solo lector), en un experimento piloto cuya hipótesis general (H_detector) no quedó apoyada. Esta tablilla es su única diferencia foto-ATF que cierra la cuenta. Tómese como señal para colación, no como corrección.
+Lecturas hechas por dos modelos de visión independientes (con imágenes re-codificadas y renombradas en el segundo lector), dentro de un experimento piloto cuya hipótesis general (`H_detector`) no quedó apoyada. Ambos lectores coinciden con confianza alta en `obv 2` (`1 N45`), pero discrepan en los `N01` pequeños de `obv 1` y `obv 3` (confianza media/baja). Esta tablilla es la única diferencia foto-ATF del piloto que cierra la cuenta. Tómese como señal para colación humana sobre foto de alta resolución o RTI, no como corrección confirmada.

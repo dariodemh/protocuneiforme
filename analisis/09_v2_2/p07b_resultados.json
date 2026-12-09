@@ -1,0 +1,638 @@
+{
+  "params": {
+    "MIN_SUPPORT": 3,
+    "MIN_SHARE": 0.5,
+    "DOMINANCE": 2.0,
+    "N_NULL": 10000,
+    "N_NULL_HOLDOUT": 1000,
+    "N_SEMISYN": 100,
+    "SEMISYN_MIN_RECOVERY": 0.8,
+    "ALPHA": 0.01,
+    "SEED": 20261209
+  },
+  "classes": {
+    "S": {
+      "n_equations": 220,
+      "n_units": 165,
+      "n_tier_A": 125,
+      "unit": "N01",
+      "solved": {
+        "N01": "1",
+        "N14": "10",
+        "N34": "60",
+        "N48": "600"
+      },
+      "history": [
+        {
+          "round": 1,
+          "sign": "N14",
+          "value": "10",
+          "support_units": 56,
+          "votes_units_total": 78,
+          "runner_up_units": 4,
+          "p_null": 9.999000099990002e-05,
+          "null_mean_units": 4.745,
+          "null_max_units": 11
+        },
+        {
+          "round": 2,
+          "sign": "N34",
+          "value": "60",
+          "support_units": 15,
+          "votes_units_total": 24,
+          "runner_up_units": 1,
+          "p_null": 9.999000099990002e-05,
+          "null_mean_units": 2.219,
+          "null_max_units": 6
+        },
+        {
+          "round": 3,
+          "sign": "N48",
+          "value": "600",
+          "support_units": 3,
+          "votes_units_total": 4,
+          "runner_up_units": 1,
+          "p_null": 9.999000099990002e-05,
+          "null_mean_units": 0.95,
+          "null_max_units": 2
+        }
+      ],
+      "unresolved_votes": {
+        "N45": [
+          [
+            "96",
+            2
+          ],
+          [
+            "100",
+            1
+          ],
+          [
+            "7",
+            1
+          ],
+          [
+            "3598",
+            1
+          ]
+        ]
+      },
+      "control": {
+        "recovered": {
+          "N14": "10",
+          "N34": "60",
+          "N48": "600"
+        },
+        "exact": [
+          "N14",
+          "N34",
+          "N48"
+        ],
+        "wrong": [],
+        "pass": true
+      },
+      "closure_rate_fully_determined": 0.3961352657004831,
+      "n_fully_determined": 207,
+      "stability": {
+        "N14": {
+          "winner": "10",
+          "units": 71,
+          "stable": true
+        },
+        "N34": {
+          "winner": "60",
+          "units": 18,
+          "stable": true
+        },
+        "N48": {
+          "winner": "600",
+          "units": 3,
+          "stable": true
+        }
+      },
+      "holdout": {
+        "n_train_eqs": 166,
+        "n_test_eqs": 54,
+        "test_exact_train_table": 19,
+        "test_exact_null_mean": 2.437,
+        "test_exact_null_max": 19,
+        "p_holdout": 0.029970029970029972,
+        "per_target": {}
+      },
+      "by_period": {
+        "Uruk III (ca. 3200-3000 BC)": {
+          "N01": "1",
+          "N14": "10",
+          "N34": "60"
+        },
+        "Uruk IV (ca. 3350-3200 BC)": {
+          "N01": "1",
+          "N14": "10",
+          "N34": "60"
+        },
+        "Uruk V (ca. 3500-3350 BC)": {
+          "N01": "1"
+        }
+      }
+    },
+    "SE": {
+      "n_equations": 107,
+      "n_units": 75,
+      "n_tier_A": 71,
+      "unit": "N01",
+      "solved": {
+        "N01": "1"
+      },
+      "history": [],
+      "unresolved_votes": {
+        "N14": [
+          [
+            "10",
+            2
+          ],
+          [
+            "6",
+            1
+          ]
+        ],
+        "N24": [
+          [
+            "1",
+            1
+          ]
+        ]
+      },
+      "control": {
+        "recovered": {},
+        "exact": [],
+        "wrong": [],
+        "pass": false
+      },
+      "closure_rate_fully_determined": 0.0,
+      "n_fully_determined": 2,
+      "stability": {},
+      "holdout": {
+        "n_train_eqs": 77,
+        "n_test_eqs": 30,
+        "test_exact_train_table": 0,
+        "test_exact_null_mean": 0.0,
+        "test_exact_null_max": 0,
+        "p_holdout": 1.0,
+        "per_target": {}
+      },
+      "by_period": {
+        "Uruk III (ca. 3200-3000 BC)": {
+          "N01": "1"
+        },
+        "Uruk IV (ca. 3350-3200 BC)": {
+          "N01": "1"
+        }
+      }
+    },
+    "GAN2": {
+      "n_equations": 19,
+      "n_units": 10,
+      "n_tier_A": 8,
+      "unit": "N01",
+      "solved": {
+        "N01": "1",
+        "N14": "10"
+      },
+      "history": [
+        {
+          "round": 1,
+          "sign": "N14",
+          "value": "10",
+          "support_units": 3,
+          "votes_units_total": 5,
+          "runner_up_units": 1,
+          "p_null": 9.999000099990002e-05,
+          "null_mean_units": 1.029,
+          "null_max_units": 2
+        }
+      ],
+      "unresolved_votes": {
+        "N50": [
+          [
+            "100",
+            1
+          ]
+        ],
+        "N22": [
+          [
+            "5",
+            1
+          ]
+        ]
+      },
+      "control": {
+        "recovered": {},
+        "exact": [],
+        "wrong": [],
+        "pass": null
+      },
+      "closure_rate_fully_determined": 0.4,
+      "n_fully_determined": 10,
+      "stability": {
+        "N14": {
+          "winner": "10",
+          "units": 3,
+          "stable": true
+        }
+      },
+      "holdout": {
+        "n_train_eqs": 5,
+        "n_test_eqs": 14,
+        "test_exact_train_table": 0,
+        "test_exact_null_mean": 0.0,
+        "test_exact_null_max": 0,
+        "p_holdout": 1.0,
+        "per_target": {}
+      },
+      "by_period": {
+        "Uruk III (ca. 3200-3000 BC)": {
+          "N01": "1",
+          "N14": "10"
+        }
+      },
+      "semisynthetic": {
+        "tried": 500,
+        "recovered_exact": 14,
+        "recovered_wrong": 0,
+        "rate": 0.028,
+        "evaluable": false
+      }
+    },
+    "B": {
+      "n_equations": 8,
+      "n_units": 2,
+      "n_tier_A": 8,
+      "unit": "N01",
+      "solved": {
+        "N01": "1"
+      },
+      "history": [],
+      "unresolved_votes": {},
+      "control": {
+        "recovered": {},
+        "exact": [],
+        "wrong": [],
+        "pass": true
+      },
+      "closure_rate_fully_determined": 0.0,
+      "n_fully_determined": 3,
+      "stability": {},
+      "holdout": {
+        "n_train_eqs": 8,
+        "n_test_eqs": 0,
+        "test_exact_train_table": 0,
+        "test_exact_null_mean": 0.0,
+        "test_exact_null_max": 0,
+        "p_holdout": 1.0,
+        "per_target": {}
+      },
+      "by_period": {
+        "Uruk III (ca. 3200-3000 BC)": {
+          "N01": "1"
+        }
+      },
+      "semisynthetic": {
+        "tried": 113,
+        "recovered_exact": 0,
+        "recovered_wrong": 0,
+        "rate": 0.0,
+        "evaluable": false
+      }
+    },
+    "S'": {
+      "n_equations": 1,
+      "n_units": 1,
+      "n_tier_A": 0,
+      "unit": "N02",
+      "solved": {
+        "N02": "1"
+      },
+      "history": [],
+      "unresolved_votes": {
+        "N15": [
+          [
+            "10",
+            1
+          ]
+        ]
+      },
+      "control": {
+        "recovered": {},
+        "exact": [],
+        "wrong": [],
+        "pass": null
+      },
+      "closure_rate_fully_determined": null,
+      "n_fully_determined": 0,
+      "stability": {},
+      "holdout": {
+        "n_train_eqs": 0,
+        "n_test_eqs": 1,
+        "test_exact_train_table": 0,
+        "test_exact_null_mean": 0.0,
+        "test_exact_null_max": 0,
+        "p_holdout": 1.0,
+        "per_target": {}
+      },
+      "by_period": {
+        "Uruk III (ca. 3200-3000 BC)": {
+          "N02": "1"
+        }
+      },
+      "semisynthetic": {
+        "tried": 0,
+        "recovered_exact": 0,
+        "recovered_wrong": 0,
+        "rate": null,
+        "evaluable": false
+      }
+    }
+  },
+  "corrupt_fraction_used_in_semisynthetic": 0.6077,
+  "negative_control_EN": {
+    "n_equations": 11,
+    "unit": "N07~a",
+    "accepted": [],
+    "q": {},
+    "n_q_le_alpha": 0,
+    "pass": true
+  },
+  "targets": {
+    "S:N50": {
+      "estado": "no_resuelto",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "B:N51": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "B:N54": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "B:N56": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "S':N15": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": [
+        [
+          "10",
+          1
+        ]
+      ]
+    },
+    "S':N35": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "GAN2:N22": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": [
+        [
+          "5",
+          1
+        ]
+      ]
+    },
+    "GAN2:N14": {
+      "estado": "no_evaluable",
+      "value": "10",
+      "support_units": 3,
+      "p_null": 9.999000099990002e-05,
+      "q_bh": 0.0031,
+      "votos_si_no_aceptado": null
+    },
+    "GAN2:N50": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": [
+        [
+          "100",
+          1
+        ]
+      ]
+    },
+    "GAN2:N45": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "GAN2:N08": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N16": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N26": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N27": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N28": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N29~a": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N29~b": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N29~c": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N30~a": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N30~c": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N37": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N24~b": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N41": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N42~a": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N25": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N24~a": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N40": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N46": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N47": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N36": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    },
+    "SE:N49": {
+      "estado": "no_evaluable",
+      "value": null,
+      "support_units": 0,
+      "p_null": 1.0,
+      "q_bh": 1.0,
+      "votos_si_no_aceptado": null
+    }
+  },
+  "protocol": "P07b_Metrologia_sin_Valores_v2_2",
+  "n_equations_total": 355,
+  "equations_by_kind": {
+    "L1": 105,
+    "L1_multi_rev": 57,
+    "intra_case": 154,
+    "L2_rev_grand": 39
+  }
+}

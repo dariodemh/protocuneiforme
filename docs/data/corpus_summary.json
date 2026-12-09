@@ -1,11 +1,21 @@
 {
-  "generated_at_utc": "2026-12-09T04:16:51.516815+00:00",
+  "generated_at_utc": "2026-12-09T17:09:56.781608+00:00",
   "protocol_lock": {
     "file": "protocolos_congelados.json",
     "sha256": "7d5959a17be8dcfe2184a56778aa591c883078ad5162a0d4eee664037efa523a",
     "frozen_at_utc": "2026-12-09T04:16:00.424045+00:00",
     "version": "2.0.0",
-    "corpus_snapshot_sha256": "6d39080fff8e72365f5173e52d33603186da763b31e4bcb426b8a32a10416873"
+    "corpus_snapshot_sha256": "6d39080fff8e72365f5173e52d33603186da763b31e4bcb426b8a32a10416873",
+    "v2_1": {
+      "file": "protocolos_v2_1.json",
+      "sha256": "e91156ad605d043872b1ca74e20bfe799a1dc7571964568a061dc959c2a4b3d5",
+      "frozen_at_utc": "2026-12-09T08:26:54.572139+00:00"
+    },
+    "v2_2": {
+      "file": "protocolos_v2_2.json",
+      "sha256": "4007092142e2b5d7a37b1b4170058021965f176ab5e4b5ea34809a0d0b70d3dd",
+      "frozen_at_utc": "2026-12-09T17:08:50.309780+00:00"
+    }
   },
   "total_tablets": 7417,
   "administrative_tablets": 6642,
@@ -1427,5 +1437,200 @@
       "shared_template_parallel": 2
     },
     "passes_protocol": true
+  },
+  "v2_1_v2_2": {
+    "p01b_l2b": {
+      "observed_l2b": 18,
+      "n_candidates": 52,
+      "by_tier": {
+        "H": 11,
+        "A": 7
+      },
+      "null_tables_mean": 3.077,
+      "null_structural_mean": 3.442,
+      "p_tables": 0.000999000999000999,
+      "p_structural": 0.000999000999000999,
+      "passes": true
+    },
+    "p07b_metrology": {
+      "s_solved": {
+        "N01": "1",
+        "N14": "10",
+        "N34": "60",
+        "N48": "600"
+      },
+      "s_n_equations": 220,
+      "s_n_units": 165,
+      "s_control_pass": true,
+      "se_n_equations": 107,
+      "se_solved": {
+        "N01": "1"
+      },
+      "en_negative_control_pass": true
+    },
+    "p04b_copies": {
+      "significant_pairs_count": 4,
+      "candidate_pairs_tested": 19,
+      "significant_by_category": {
+        "exact_duplicate_candidate": 1,
+        "near_copy_or_draft": 1,
+        "shared_template_parallel": 2
+      },
+      "evidence_level": "bien_apoyado",
+      "significant_pairs": [
+        {
+          "p_number_a": "P325217",
+          "p_number_b": "P325487",
+          "designation_a": "CUSAS 01, 031",
+          "designation_b": "CUSAS 01, 032",
+          "period": "Uruk III (ca. 3200-3000 BC)",
+          "provenience_a": "uncertain (mod. uncertain)",
+          "provenience_b": "uncertain (mod. uncertain)",
+          "same_provenience": true,
+          "n_entries_a": 3,
+          "n_entries_b": 3,
+          "shared_exact_lines": 3,
+          "shared_num_lines": 3,
+          "shared_signs_count": 9,
+          "jaccard_line": 1.0,
+          "jaccard_num": 1.0,
+          "jaccard_sign": 1.0,
+          "seq_ratio": 1.0,
+          "composite_similarity": 1.0,
+          "category": "exact_duplicate_candidate",
+          "log10_p_hypergeom": -10.4873,
+          "url_a": "https://cdli.earth/artifacts/325217",
+          "url_b": "https://cdli.earth/artifacts/325487",
+          "null_mean_sim": 0.0707,
+          "null_max_sim": 0.5385,
+          "null_exceedances": 0,
+          "p_emp_size_matched": 0.0002,
+          "q_bh_empirical_candidates": 0.0002,
+          "log10_q_bh_universe": -4.585,
+          "significant_p04b": true
+        },
+        {
+          "p_number_a": "P003531",
+          "p_number_b": "P003587",
+          "designation_a": "W 20274,033",
+          "designation_b": "W 20274,089",
+          "period": "Uruk III (ca. 3200-3000 BC)",
+          "provenience_a": "Uruk (mod. Warka)",
+          "provenience_b": "Uruk (mod. Warka)",
+          "same_provenience": true,
+          "n_entries_a": 19,
+          "n_entries_b": 18,
+          "shared_exact_lines": 10,
+          "shared_num_lines": 18,
+          "shared_signs_count": 36,
+          "jaccard_line": 0.3704,
+          "jaccard_num": 0.9474,
+          "jaccard_sign": 0.7347,
+          "seq_ratio": 0.5405,
+          "composite_similarity": 0.841,
+          "category": "near_copy_or_draft",
+          "log10_p_hypergeom": -8.6314,
+          "url_a": "https://cdli.earth/artifacts/3531",
+          "url_b": "https://cdli.earth/artifacts/3587",
+          "null_mean_sim": 0.1673,
+          "null_max_sim": 0.346,
+          "null_exceedances": 0,
+          "p_emp_size_matched": 0.0002,
+          "q_bh_empirical_candidates": 0.0002,
+          "log10_q_bh_universe": -3.0273,
+          "significant_p04b": true
+        },
+        {
+          "p_number_a": "P005232",
+          "p_number_b": "P005236",
+          "designation_a": "MSVO 1, 165",
+          "designation_b": "MSVO 1, 169",
+          "period": "Uruk III (ca. 3200-3000 BC)",
+          "provenience_a": "uncertain (mod. Jemdet Nasr)",
+          "provenience_b": "uncertain (mod. Jemdet Nasr)",
+          "same_provenience": true,
+          "n_entries_a": 5,
+          "n_entries_b": 3,
+          "shared_exact_lines": 3,
+          "shared_num_lines": 3,
+          "shared_signs_count": 4,
+          "jaccard_line": 0.6,
+          "jaccard_num": 0.6,
+          "jaccard_sign": 0.6667,
+          "seq_ratio": 0.75,
+          "composite_similarity": 0.6333,
+          "category": "shared_template_parallel",
+          "log10_p_hypergeom": -7.6336,
+          "url_a": "https://cdli.earth/artifacts/5232",
+          "url_b": "https://cdli.earth/artifacts/5236",
+          "null_mean_sim": 0.076,
+          "null_max_sim": 0.4538,
+          "null_exceedances": 0,
+          "p_emp_size_matched": 0.0002,
+          "q_bh_empirical_candidates": 0.0002,
+          "log10_q_bh_universe": -2.2059,
+          "significant_p04b": true
+        },
+        {
+          "p_number_a": "P005230",
+          "p_number_b": "P005232",
+          "designation_a": "MSVO 1, 163",
+          "designation_b": "MSVO 1, 165",
+          "period": "Uruk III (ca. 3200-3000 BC)",
+          "provenience_a": "uncertain (mod. Jemdet Nasr)",
+          "provenience_b": "uncertain (mod. Jemdet Nasr)",
+          "same_provenience": true,
+          "n_entries_a": 4,
+          "n_entries_b": 5,
+          "shared_exact_lines": 3,
+          "shared_num_lines": 3,
+          "shared_signs_count": 4,
+          "jaccard_line": 0.5,
+          "jaccard_num": 0.5,
+          "jaccard_sign": 0.6667,
+          "seq_ratio": 0.6667,
+          "composite_similarity": 0.5833,
+          "category": "shared_template_parallel",
+          "log10_p_hypergeom": -7.1038,
+          "url_a": "https://cdli.earth/artifacts/5230",
+          "url_b": "https://cdli.earth/artifacts/5232",
+          "null_mean_sim": 0.0852,
+          "null_max_sim": 0.4357,
+          "null_exceedances": 0,
+          "p_emp_size_matched": 0.0002,
+          "q_bh_empirical_candidates": 0.0002,
+          "log10_q_bh_universe": -1.801,
+          "significant_p04b": true
+        }
+      ]
+    },
+    "p02b_items": {
+      "estado": "no_evaluable",
+      "n_pairs": 4,
+      "kushim_detected_as_candidate": false
+    },
+    "p08_pilot": {
+      "n_tablillas": 20,
+      "por_clase": {
+        "coincide_con_atf": 3,
+        "coincide_con_atf_parcial": 6,
+        "discrepante_no_cierra": 2,
+        "errata_candidata": 1,
+        "no_evaluable": 8
+      },
+      "con_diferencias": 5,
+      "aciertos_estrictos": 2,
+      "aciertos_direccion": 3,
+      "cobertura_azar_media": 0.458,
+      "tasa_acierto_estricto": 0.4,
+      "H_detector_localizacion": false,
+      "H_detector_cierre": 0.5
+    },
+    "p08b_prereg": {
+      "n_discrepancy": 20,
+      "n_control": 20,
+      "n_total": 40,
+      "kappa_min": 0.6
+    }
   }
 }

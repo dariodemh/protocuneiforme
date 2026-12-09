@@ -1,0 +1,4865 @@
+{
+  "protocol": "P08b_Confirmatorio_Ciego_v2_2",
+  "seed": 20261210,
+  "orientation_rule": "NO asumas que 'línea 1 = arriba a la derecha'. En las fotografías del CDLI los numerales suelen aparecer a la izquierda o arriba dentro de cada casilla y el orden de columnas varía entre Uruk IV y III. Identifica cada cara (anverso/reverso) por su curvatura y etiqueta CDLI, describe las casillas por su posición física (columna izquierda/derecha, fila superior/inferior) y cuenta solo impresiones numéricas claramente visibles, reportando confianza (alta/media/baja/ilegible).",
+  "kappa_min": 0.6,
+  "n_discrepancy": 20,
+  "n_control": 20,
+  "n_total": 40,
+  "blind_manifest_without_labels": [
+    {
+      "blind_id": "B01",
+      "p_number": "P002599",
+      "cdli_url": "https://cdli.earth/artifacts/2599"
+    },
+    {
+      "blind_id": "B02",
+      "p_number": "P005313",
+      "cdli_url": "https://cdli.earth/artifacts/5313"
+    },
+    {
+      "blind_id": "B03",
+      "p_number": "P231788",
+      "cdli_url": "https://cdli.earth/artifacts/231788"
+    },
+    {
+      "blind_id": "B04",
+      "p_number": "P006073",
+      "cdli_url": "https://cdli.earth/artifacts/6073"
+    },
+    {
+      "blind_id": "B05",
+      "p_number": "P004112",
+      "cdli_url": "https://cdli.earth/artifacts/4112"
+    },
+    {
+      "blind_id": "B06",
+      "p_number": "P387741",
+      "cdli_url": "https://cdli.earth/artifacts/387741"
+    },
+    {
+      "blind_id": "B07",
+      "p_number": "P006279",
+      "cdli_url": "https://cdli.earth/artifacts/6279"
+    },
+    {
+      "blind_id": "B08",
+      "p_number": "P003515",
+      "cdli_url": "https://cdli.earth/artifacts/3515"
+    },
+    {
+      "blind_id": "B09",
+      "p_number": "P005469",
+      "cdli_url": "https://cdli.earth/artifacts/5469"
+    },
+    {
+      "blind_id": "B10",
+      "p_number": "P003249",
+      "cdli_url": "https://cdli.earth/artifacts/3249"
+    },
+    {
+      "blind_id": "B11",
+      "p_number": "P005402",
+      "cdli_url": "https://cdli.earth/artifacts/5402"
+    },
+    {
+      "blind_id": "B12",
+      "p_number": "P006250",
+      "cdli_url": "https://cdli.earth/artifacts/6250"
+    },
+    {
+      "blind_id": "B13",
+      "p_number": "P005360",
+      "cdli_url": "https://cdli.earth/artifacts/5360"
+    },
+    {
+      "blind_id": "B14",
+      "p_number": "P005481",
+      "cdli_url": "https://cdli.earth/artifacts/5481"
+    },
+    {
+      "blind_id": "B15",
+      "p_number": "P387735",
+      "cdli_url": "https://cdli.earth/artifacts/387735"
+    },
+    {
+      "blind_id": "B16",
+      "p_number": "P519296",
+      "cdli_url": "https://cdli.earth/artifacts/519296"
+    },
+    {
+      "blind_id": "B17",
+      "p_number": "P003504",
+      "cdli_url": "https://cdli.earth/artifacts/3504"
+    },
+    {
+      "blind_id": "B18",
+      "p_number": "P411609",
+      "cdli_url": "https://cdli.earth/artifacts/411609"
+    },
+    {
+      "blind_id": "B19",
+      "p_number": "P006198",
+      "cdli_url": "https://cdli.earth/artifacts/6198"
+    },
+    {
+      "blind_id": "B20",
+      "p_number": "P411616",
+      "cdli_url": "https://cdli.earth/artifacts/411616"
+    },
+    {
+      "blind_id": "B21",
+      "p_number": "P003091",
+      "cdli_url": "https://cdli.earth/artifacts/3091"
+    },
+    {
+      "blind_id": "B22",
+      "p_number": "P006072",
+      "cdli_url": "https://cdli.earth/artifacts/6072"
+    },
+    {
+      "blind_id": "B23",
+      "p_number": "P005251",
+      "cdli_url": "https://cdli.earth/artifacts/5251"
+    },
+    {
+      "blind_id": "B24",
+      "p_number": "P387748",
+      "cdli_url": "https://cdli.earth/artifacts/387748"
+    },
+    {
+      "blind_id": "B25",
+      "p_number": "P004430",
+      "cdli_url": "https://cdli.earth/artifacts/4430"
+    },
+    {
+      "blind_id": "B26",
+      "p_number": "P387744",
+      "cdli_url": "https://cdli.earth/artifacts/387744"
+    },
+    {
+      "blind_id": "B27",
+      "p_number": "P235786",
+      "cdli_url": "https://cdli.earth/artifacts/235786"
+    },
+    {
+      "blind_id": "B28",
+      "p_number": "P005446",
+      "cdli_url": "https://cdli.earth/artifacts/5446"
+    },
+    {
+      "blind_id": "B29",
+      "p_number": "P000998",
+      "cdli_url": "https://cdli.earth/artifacts/998"
+    },
+    {
+      "blind_id": "B30",
+      "p_number": "P005279",
+      "cdli_url": "https://cdli.earth/artifacts/5279"
+    },
+    {
+      "blind_id": "B31",
+      "p_number": "P003252",
+      "cdli_url": "https://cdli.earth/artifacts/3252"
+    },
+    {
+      "blind_id": "B32",
+      "p_number": "P009452",
+      "cdli_url": "https://cdli.earth/artifacts/9452"
+    },
+    {
+      "blind_id": "B33",
+      "p_number": "P001554",
+      "cdli_url": "https://cdli.earth/artifacts/1554"
+    },
+    {
+      "blind_id": "B34",
+      "p_number": "P006395",
+      "cdli_url": "https://cdli.earth/artifacts/6395"
+    },
+    {
+      "blind_id": "B35",
+      "p_number": "P004248",
+      "cdli_url": "https://cdli.earth/artifacts/4248"
+    },
+    {
+      "blind_id": "B36",
+      "p_number": "P005375",
+      "cdli_url": "https://cdli.earth/artifacts/5375"
+    },
+    {
+      "blind_id": "B37",
+      "p_number": "P003761",
+      "cdli_url": "https://cdli.earth/artifacts/3761"
+    },
+    {
+      "blind_id": "B38",
+      "p_number": "P257531",
+      "cdli_url": "https://cdli.earth/artifacts/257531"
+    },
+    {
+      "blind_id": "B39",
+      "p_number": "P003706",
+      "cdli_url": "https://cdli.earth/artifacts/3706"
+    },
+    {
+      "blind_id": "B40",
+      "p_number": "P005280",
+      "cdli_url": "https://cdli.earth/artifacts/5280"
+    }
+  ],
+  "sealed_ground_truth": [
+    {
+      "p_number": "P002599",
+      "designation": "ATU 6, pl. 086, W 16632,b",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk IV (ca. 3350-3200 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/2599",
+      "system": "SE",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "8",
+        "lado_2": "8",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B01"
+    },
+    {
+      "p_number": "P005313",
+      "designation": "MSVO 3, 02",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/5313",
+      "system": "SE",
+      "structure": "intra_case",
+      "error_category": "small_unit_error",
+      "atf_sums": {
+        "lado_1": "3",
+        "lado_2": "5",
+        "diff_rev_menos_anv": "2"
+      },
+      "equation": "obverse col 1 caso 7: total = suma de 2 partidas",
+      "lines": [
+        {
+          "index": 0,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "7.a",
+          "raw_text": "5(N01) , SZEN~b GAL~a",
+          "numerals_atf": "5(N01)"
+        },
+        {
+          "index": 1,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "7.b1",
+          "raw_text": "1(N05) 2(N42~a) 1(N25) ,",
+          "numerals_atf": "1(N05) 2(N42~a) 1(N25)"
+        },
+        {
+          "index": 2,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "7.b2",
+          "raw_text": "1(N03) 2(N40) 1(N24~a) ,",
+          "numerals_atf": "1(N03) 2(N40) 1(N24~a)"
+        }
+      ],
+      "n_numeral_tokens": 7,
+      "n_tokens_covered_by_predictions": 3,
+      "chance_coverage": 0.4286,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 5,
+          "predicted_clay_count": 3,
+          "delta": -2,
+          "cost": 2,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "7.a",
+          "raw_text": "5(N01) , SZEN~b GAL~a",
+          "numerals_atf": "5(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "count_change",
+          "sign": "N05",
+          "atf_count": 1,
+          "predicted_clay_count": 3,
+          "delta": 2,
+          "cost": 2,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "7.b1",
+          "raw_text": "1(N05) 2(N42~a) 1(N25) ,",
+          "numerals_atf": "1(N05) 2(N42~a) 1(N25)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "count_change",
+          "sign": "N03",
+          "atf_count": 1,
+          "predicted_clay_count": 3,
+          "delta": 2,
+          "cost": 2,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "7.b2",
+          "raw_text": "1(N03) 2(N40) 1(N24~a) ,",
+          "numerals_atf": "1(N03) 2(N40) 1(N24~a)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N01",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "7.b1",
+          "raw_text": "1(N05) 2(N42~a) 1(N25) ,",
+          "numerals_atf": "1(N05) 2(N42~a) 1(N25)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "7.b1",
+          "raw_text": "1(N05) 2(N42~a) 1(N25) ,",
+          "numerals_atf": "1(N05) 2(N42~a) 1(N25)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "7.b1",
+          "raw_text": "1(N05) 2(N42~a) 1(N25) ,",
+          "numerals_atf": "1(N05) 2(N42~a) 1(N25)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "missing_sign",
+          "sign": "N01",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "7.b2",
+          "raw_text": "1(N03) 2(N40) 1(N24~a) ,",
+          "numerals_atf": "1(N03) 2(N40) 1(N24~a)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "7.b2",
+          "raw_text": "1(N03) 2(N40) 1(N24~a) ,",
+          "numerals_atf": "1(N03) 2(N40) 1(N24~a)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "7.b2",
+          "raw_text": "1(N03) 2(N40) 1(N24~a) ,",
+          "numerals_atf": "1(N03) 2(N40) 1(N24~a)"
+        }
+      ],
+      "compatible_systems": [],
+      "system_ambiguous": false,
+      "arm": "discrepancy",
+      "blind_id": "B02"
+    },
+    {
+      "p_number": "P231788",
+      "designation": "CUSAS 31, 151",
+      "provenience": "Umma (mod. Tell Jokha)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/231788",
+      "system": "SE",
+      "structure": "intra_case",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "286",
+        "lado_2": "280",
+        "diff_rev_menos_anv": "-6"
+      },
+      "equation": "reverse col 1 caso 1: total = suma de 2 partidas",
+      "lines": [
+        {
+          "index": 0,
+          "role": "total_de_caso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N34) 1(N45) 6(N14) 4(N01) , GAN2 |URU~a1x3(N57)| SZE~a",
+          "numerals_atf": "1(N34) 1(N45) 6(N14) 4(N01)"
+        },
+        {
+          "index": 1,
+          "role": "partida",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.b1",
+          "raw_text": "1(N34) 1(N45) 1(N14) 1(N39~a) , SAG",
+          "numerals_atf": "1(N34) 1(N45) 1(N14) 1(N39~a)"
+        },
+        {
+          "index": 2,
+          "role": "partida",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.b2",
+          "raw_text": "6(N14) 3(N01) 4(N39~a) , BA KI",
+          "numerals_atf": "6(N14) 3(N01) 4(N39~a)"
+        }
+      ],
+      "n_numeral_tokens": 11,
+      "n_tokens_covered_by_predictions": 3,
+      "chance_coverage": 0.2727,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "count_change",
+          "sign": "N14",
+          "atf_count": 6,
+          "predicted_clay_count": 7,
+          "delta": 1,
+          "cost": 1,
+          "role": "total_de_caso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N34) 1(N45) 6(N14) 4(N01) , GAN2 |URU~a1x3(N57)| SZE~a",
+          "numerals_atf": "1(N34) 1(N45) 6(N14) 4(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "count_change",
+          "sign": "N14",
+          "atf_count": 1,
+          "predicted_clay_count": 0,
+          "delta": -1,
+          "cost": 1,
+          "role": "partida",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.b1",
+          "raw_text": "1(N34) 1(N45) 1(N14) 1(N39~a) , SAG",
+          "numerals_atf": "1(N34) 1(N45) 1(N14) 1(N39~a)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "count_change",
+          "sign": "N14",
+          "atf_count": 6,
+          "predicted_clay_count": 5,
+          "delta": -1,
+          "cost": 1,
+          "role": "partida",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.b2",
+          "raw_text": "6(N14) 3(N01) 4(N39~a) , BA KI",
+          "numerals_atf": "6(N14) 3(N01) 4(N39~a)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N34) 1(N45) 6(N14) 4(N01) , GAN2 |URU~a1x3(N57)| SZE~a",
+          "numerals_atf": "1(N34) 1(N45) 6(N14) 4(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N34) 1(N45) 6(N14) 4(N01) , GAN2 |URU~a1x3(N57)| SZE~a",
+          "numerals_atf": "1(N34) 1(N45) 6(N14) 4(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N34) 1(N45) 6(N14) 4(N01) , GAN2 |URU~a1x3(N57)| SZE~a",
+          "numerals_atf": "1(N34) 1(N45) 6(N14) 4(N01)"
+        }
+      ],
+      "compatible_systems": [
+        "SE"
+      ],
+      "system_ambiguous": false,
+      "arm": "discrepancy",
+      "blind_id": "B03"
+    },
+    {
+      "p_number": "P006073",
+      "designation": "MS 2505",
+      "provenience": "Umma (mod. Tell Jokha)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/6073",
+      "system": "S",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "11",
+        "lado_2": "11",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B04"
+    },
+    {
+      "p_number": "P004112",
+      "designation": "IM 074213",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk IV (ca. 3350-3200 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/4112",
+      "system": "S",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "21",
+        "lado_2": "21",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B05"
+    },
+    {
+      "p_number": "P387741",
+      "designation": "CUSAS 31, 024",
+      "provenience": "uncertain (mod. uncertain)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/387741",
+      "system": "SE",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "7",
+        "lado_2": "7",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B06"
+    },
+    {
+      "p_number": "P006279",
+      "designation": "MS 3887",
+      "provenience": "Umma (mod. Tell Jokha)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/6279",
+      "system": "S",
+      "structure": "mismatch",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "19",
+        "lado_2": "18",
+        "diff_rev_menos_anv": "-1"
+      },
+      "equation": "Σ anverso = Σ reverso (o L1c/L2/L3 de P01 v2.0)",
+      "lines": [
+        {
+          "index": 0,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N01) , (UNUG~a TE)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "1(N01) , (EN~a SAG AN)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "1(N01) , (EN~a HI RAD~a)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 3,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4",
+          "raw_text": "1(N01) , (SZA TAK4~a A)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 4,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "5",
+          "raw_text": "1(N01) , (SZA DAR~b E2~b)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "6",
+          "raw_text": "1(N01) , (U2~b A)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 6,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "7",
+          "raw_text": "1(N01) , (GA2~a2 SZU)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 7,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "8",
+          "raw_text": "1(N01) , (GIR3~c)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 8,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "1(N01) , (EN~a KI)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 9,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2",
+          "raw_text": "1(N01) , (MUN~a1 AL TE A)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 10,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "3",
+          "raw_text": "1(N01) , (EN~a SZE~a SAG)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 11,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "4",
+          "raw_text": "1(N01) , (KID~b# LAGAB~a)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 12,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "5",
+          "raw_text": "1(N01) , (EN~a PIRIG~b1#)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 13,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "6",
+          "raw_text": "1(N01) , (LA2 SUG5)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 14,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "7",
+          "raw_text": "1(N01) , (BU~a PAP~a BU~a)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 15,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "8",
+          "raw_text": "1(N01) , (SZU SZU)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 16,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "9",
+          "raw_text": "1(N01) , (EN~a IB~a)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 17,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "10",
+          "raw_text": "1(N01) , (SI 5(N57))a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 18,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "3",
+          "line_id": "1",
+          "raw_text": "1(N01) , (TUR3~a ZATU773~a SI)a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 19,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N14) 8(N01) , BA MUN~a1 2(N57) SU~a PAP~a",
+          "numerals_atf": "1(N14) 8(N01)"
+        }
+      ],
+      "n_numeral_tokens": 21,
+      "n_tokens_covered_by_predictions": 1,
+      "chance_coverage": 0.0476,
+      "predicted_loci": [
+        {
+          "entry_index": 19,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 8,
+          "predicted_clay_count": 9,
+          "delta": 1,
+          "cost": 1,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N14) 8(N01) , BA MUN~a1 2(N57) SU~a PAP~a",
+          "numerals_atf": "1(N14) 8(N01)"
+        }
+      ],
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "system_ambiguous": true,
+      "arm": "discrepancy",
+      "blind_id": "B07"
+    },
+    {
+      "p_number": "P003515",
+      "designation": "W 20274,017",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/3515",
+      "system": "SE",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "378",
+        "lado_2": "378",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B08"
+    },
+    {
+      "p_number": "P005469",
+      "designation": "MSVO 4, 67",
+      "provenience": "Larsa (mod. Tell as-Senkereh)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/5469",
+      "system": "SE",
+      "structure": "mismatch",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "10",
+        "lado_2": "16",
+        "diff_rev_menos_anv": "6"
+      },
+      "equation": "Σ anverso = Σ reverso (o L1c/L2/L3 de P01 v2.0)",
+      "lines": [
+        {
+          "index": 0,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N01) , DARA4~c1",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2.a",
+          "raw_text": "1(N01) , 1(N04) GI",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3.a",
+          "raw_text": "1(N01) , GI NIN",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 3,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , LU2 PAP~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 4,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "5.a",
+          "raw_text": "1(N01) , MAR~a PAP~a SAL",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "6.a",
+          "raw_text": "1(N01) , DA~a |MUSZENx2(N57)|",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 6,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1.a",
+          "raw_text": "1(N01) , ZATU628~b KI SAG",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 7,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2.a",
+          "raw_text": "1(N01) , DIM~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 8,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "3.a",
+          "raw_text": "1(N01) , TUM~c",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 9,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , LA2 NI~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 10,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "6(N01) , SAL SZIM~a",
+          "numerals_atf": "6(N01)"
+        },
+        {
+          "index": 11,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "4(N01) , SZAM2",
+          "numerals_atf": "4(N01)"
+        },
+        {
+          "index": 12,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "1(N14) , SAL# SZAM2# AN MAR~a SZIM~a",
+          "numerals_atf": "1(N14)"
+        }
+      ],
+      "n_numeral_tokens": 13,
+      "n_tokens_covered_by_predictions": 0,
+      "chance_coverage": 0.0,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N14",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N01) , DARA4~c1",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N01) , DARA4~c1",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N01) , DARA4~c1",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N01) , DARA4~c1",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N14",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2.a",
+          "raw_text": "1(N01) , 1(N04) GI",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2.a",
+          "raw_text": "1(N01) , 1(N04) GI",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2.a",
+          "raw_text": "1(N01) , 1(N04) GI",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2.a",
+          "raw_text": "1(N01) , 1(N04) GI",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "missing_sign",
+          "sign": "N14",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3.a",
+          "raw_text": "1(N01) , GI NIN",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3.a",
+          "raw_text": "1(N01) , GI NIN",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3.a",
+          "raw_text": "1(N01) , GI NIN",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3.a",
+          "raw_text": "1(N01) , GI NIN",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 3,
+          "kind": "missing_sign",
+          "sign": "N14",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , LU2 PAP~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 3,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , LU2 PAP~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 3,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , LU2 PAP~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 3,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , LU2 PAP~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 4,
+          "kind": "missing_sign",
+          "sign": "N14",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "5.a",
+          "raw_text": "1(N01) , MAR~a PAP~a SAL",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 4,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "5.a",
+          "raw_text": "1(N01) , MAR~a PAP~a SAL",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 4,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "5.a",
+          "raw_text": "1(N01) , MAR~a PAP~a SAL",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 4,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "5.a",
+          "raw_text": "1(N01) , MAR~a PAP~a SAL",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 5,
+          "kind": "missing_sign",
+          "sign": "N14",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "6.a",
+          "raw_text": "1(N01) , DA~a |MUSZENx2(N57)|",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 5,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "6.a",
+          "raw_text": "1(N01) , DA~a |MUSZENx2(N57)|",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 5,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "6.a",
+          "raw_text": "1(N01) , DA~a |MUSZENx2(N57)|",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 5,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "6.a",
+          "raw_text": "1(N01) , DA~a |MUSZENx2(N57)|",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 6,
+          "kind": "missing_sign",
+          "sign": "N14",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1.a",
+          "raw_text": "1(N01) , ZATU628~b KI SAG",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 6,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1.a",
+          "raw_text": "1(N01) , ZATU628~b KI SAG",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 6,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1.a",
+          "raw_text": "1(N01) , ZATU628~b KI SAG",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 6,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1.a",
+          "raw_text": "1(N01) , ZATU628~b KI SAG",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 7,
+          "kind": "missing_sign",
+          "sign": "N14",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2.a",
+          "raw_text": "1(N01) , DIM~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 7,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2.a",
+          "raw_text": "1(N01) , DIM~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 7,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2.a",
+          "raw_text": "1(N01) , DIM~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 7,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2.a",
+          "raw_text": "1(N01) , DIM~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 8,
+          "kind": "missing_sign",
+          "sign": "N14",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "3.a",
+          "raw_text": "1(N01) , TUM~c",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 8,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "3.a",
+          "raw_text": "1(N01) , TUM~c",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 8,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "3.a",
+          "raw_text": "1(N01) , TUM~c",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 8,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "3.a",
+          "raw_text": "1(N01) , TUM~c",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 9,
+          "kind": "missing_sign",
+          "sign": "N14",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , LA2 NI~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 9,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , LA2 NI~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 9,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , LA2 NI~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 9,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , LA2 NI~a",
+          "numerals_atf": "1(N01)"
+        }
+      ],
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "system_ambiguous": true,
+      "arm": "discrepancy",
+      "blind_id": "B09"
+    },
+    {
+      "p_number": "P003249",
+      "designation": "IM 064849",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk IV (ca. 3350-3200 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/3249",
+      "system": "S",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "40",
+        "lado_2": "40",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B10"
+    },
+    {
+      "p_number": "P005402",
+      "designation": "BSOAS 62, 116",
+      "provenience": "uncertain (mod. Jemdet Nasr)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/5402",
+      "system": "SE",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "1858",
+        "lado_2": "1858",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "SE"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B11"
+    },
+    {
+      "p_number": "P006250",
+      "designation": "MS 2964",
+      "provenience": "Umma (mod. Tell Jokha)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/6250",
+      "system": "S",
+      "structure": "mismatch",
+      "error_category": "small_unit_error",
+      "atf_sums": {
+        "lado_1": "11738",
+        "lado_2": "11740",
+        "diff_rev_menos_anv": "2"
+      },
+      "equation": "Σ anverso = Σ reverso (o L1c/L2/L3 de P01 v2.0)",
+      "lines": [
+        {
+          "index": 0,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N45) 5(N34) , SZE3",
+          "numerals_atf": "1(N45) 5(N34)"
+        },
+        {
+          "index": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "1(N45) 3(N48) 3(N34) 5(N14) , ZATU837~a",
+          "numerals_atf": "1(N45) 3(N48) 3(N34) 5(N14)"
+        },
+        {
+          "index": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "1(N48) 8(N34) 3(N14) 6(N01) , ZATU837~b",
+          "numerals_atf": "1(N48) 8(N34) 3(N14) 6(N01)"
+        },
+        {
+          "index": 3,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "1(N48) 8(N34) 1(N14) 2(N01) , SZE3",
+          "numerals_atf": "1(N48) 8(N34) 1(N14) 2(N01)"
+        },
+        {
+          "index": 4,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "3(N45) 1(N48) 5(N34) 4(N14) ,",
+          "numerals_atf": "3(N45) 1(N48) 5(N34) 4(N14)"
+        }
+      ],
+      "n_numeral_tokens": 18,
+      "n_tokens_covered_by_predictions": 2,
+      "chance_coverage": 0.1111,
+      "predicted_loci": [
+        {
+          "entry_index": 2,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 6,
+          "predicted_clay_count": 8,
+          "delta": 2,
+          "cost": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "1(N48) 8(N34) 3(N14) 6(N01) , ZATU837~b",
+          "numerals_atf": "1(N48) 8(N34) 3(N14) 6(N01)"
+        },
+        {
+          "entry_index": 3,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 2,
+          "predicted_clay_count": 4,
+          "delta": 2,
+          "cost": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "1(N48) 8(N34) 1(N14) 2(N01) , SZE3",
+          "numerals_atf": "1(N48) 8(N34) 1(N14) 2(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N01",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N45) 5(N34) , SZE3",
+          "numerals_atf": "1(N45) 5(N34)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N01",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "1(N45) 3(N48) 3(N34) 5(N14) , ZATU837~a",
+          "numerals_atf": "1(N45) 3(N48) 3(N34) 5(N14)"
+        }
+      ],
+      "compatible_systems": [
+        "S",
+        "SE"
+      ],
+      "system_ambiguous": true,
+      "arm": "discrepancy",
+      "blind_id": "B12"
+    },
+    {
+      "p_number": "P005360",
+      "designation": "MSVO 3, 49",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/5360",
+      "system": "SE",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "363",
+        "lado_2": "363",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B13"
+    },
+    {
+      "p_number": "P005481",
+      "designation": "MSVO 4, 79",
+      "provenience": "Ešnunna (mod. Tell Asmar)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/5481",
+      "system": "SE",
+      "structure": "mismatch",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "7",
+        "lado_2": "6",
+        "diff_rev_menos_anv": "-1"
+      },
+      "equation": "Σ anverso = Σ reverso (o L1c/L2/L3 de P01 v2.0)",
+      "lines": [
+        {
+          "index": 0,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N14) 1(N01) , SZE~a E2~b |LAL2~axNIM~b2|",
+          "numerals_atf": "1(N14) 1(N01)"
+        },
+        {
+          "index": 1,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N14) , SZE~a DUB~a E2~b |LAL2~axNIM~b2|",
+          "numerals_atf": "1(N14)"
+        }
+      ],
+      "n_numeral_tokens": 3,
+      "n_tokens_covered_by_predictions": 1,
+      "chance_coverage": 0.3333,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 1,
+          "predicted_clay_count": 0,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N14) 1(N01) , SZE~a E2~b |LAL2~axNIM~b2|",
+          "numerals_atf": "1(N14) 1(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N01",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N14) , SZE~a DUB~a E2~b |LAL2~axNIM~b2|",
+          "numerals_atf": "1(N14)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N14) , SZE~a DUB~a E2~b |LAL2~axNIM~b2|",
+          "numerals_atf": "1(N14)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N14) , SZE~a DUB~a E2~b |LAL2~axNIM~b2|",
+          "numerals_atf": "1(N14)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N14) , SZE~a DUB~a E2~b |LAL2~axNIM~b2|",
+          "numerals_atf": "1(N14)"
+        }
+      ],
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "system_ambiguous": true,
+      "arm": "discrepancy",
+      "blind_id": "B14"
+    },
+    {
+      "p_number": "P387735",
+      "designation": "CUSAS 31, 107",
+      "provenience": "uncertain (mod. uncertain)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/387735",
+      "system": "SE",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "33",
+        "lado_2": "33",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B15"
+    },
+    {
+      "p_number": "P519296",
+      "designation": "Anonymous 519296",
+      "provenience": "uncertain (mod. uncertain)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/519296",
+      "system": "SE",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "132",
+        "lado_2": "132",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "SE"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B16"
+    },
+    {
+      "p_number": "P003504",
+      "designation": "W 20274,006",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/3504",
+      "system": "S",
+      "structure": "mismatch",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "18",
+        "lado_2": "17",
+        "diff_rev_menos_anv": "-1"
+      },
+      "equation": "Σ anverso = Σ reverso (o L1c/L2/L3 de P01 v2.0)",
+      "lines": [
+        {
+          "index": 0,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a1",
+          "raw_text": "7(N01) ,",
+          "numerals_atf": "7(N01)"
+        },
+        {
+          "index": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a2",
+          "raw_text": "1(N01) KU3~a ,",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2.a1",
+          "raw_text": "4(N01) ,",
+          "numerals_atf": "4(N01)"
+        },
+        {
+          "index": 3,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2.a2",
+          "raw_text": "1(N01) KU3~a ,",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 4,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "5(N01) , SI4~a NE~a GI SZE~a",
+          "numerals_atf": "5(N01)"
+        },
+        {
+          "index": 5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N14) 7(N01) , BA DUG~c |GI&GI|",
+          "numerals_atf": "1(N14) 7(N01)"
+        }
+      ],
+      "n_numeral_tokens": 7,
+      "n_tokens_covered_by_predictions": 4,
+      "chance_coverage": 0.5714,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 7,
+          "predicted_clay_count": 6,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a1",
+          "raw_text": "7(N01) ,",
+          "numerals_atf": "7(N01)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 4,
+          "predicted_clay_count": 3,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2.a1",
+          "raw_text": "4(N01) ,",
+          "numerals_atf": "4(N01)"
+        },
+        {
+          "entry_index": 4,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 5,
+          "predicted_clay_count": 4,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "5(N01) , SI4~a NE~a GI SZE~a",
+          "numerals_atf": "5(N01)"
+        },
+        {
+          "entry_index": 5,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 7,
+          "predicted_clay_count": 8,
+          "delta": 1,
+          "cost": 1,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N14) 7(N01) , BA DUG~c |GI&GI|",
+          "numerals_atf": "1(N14) 7(N01)"
+        }
+      ],
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "system_ambiguous": true,
+      "arm": "discrepancy",
+      "blind_id": "B17"
+    },
+    {
+      "p_number": "P411609",
+      "designation": "CUSAS 21, 076",
+      "provenience": "uncertain (mod. uncertain)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/411609",
+      "system": "SE",
+      "structure": "intra_case",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "96",
+        "lado_2": "90",
+        "diff_rev_menos_anv": "-6"
+      },
+      "equation": "obverse col 1 caso 1: total = suma de 2 partidas",
+      "lines": [
+        {
+          "index": 0,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N45) 5(N14) , SZE~a KU6~a KISAL~b1",
+          "numerals_atf": "1(N45) 5(N14)"
+        },
+        {
+          "index": 1,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.b1",
+          "raw_text": "9(N19)",
+          "numerals_atf": "9(N19)"
+        },
+        {
+          "index": 2,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.b2",
+          "raw_text": "7(N19) , |LAGAB~b.TE|",
+          "numerals_atf": "7(N19)"
+        }
+      ],
+      "n_numeral_tokens": 4,
+      "n_tokens_covered_by_predictions": 3,
+      "chance_coverage": 0.75,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "count_change",
+          "sign": "N14",
+          "atf_count": 5,
+          "predicted_clay_count": 6,
+          "delta": 1,
+          "cost": 1,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N45) 5(N14) , SZE~a KU6~a KISAL~b1",
+          "numerals_atf": "1(N45) 5(N14)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "count_change",
+          "sign": "N19",
+          "atf_count": 9,
+          "predicted_clay_count": 8,
+          "delta": -1,
+          "cost": 1,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.b1",
+          "raw_text": "9(N19)",
+          "numerals_atf": "9(N19)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "count_change",
+          "sign": "N19",
+          "atf_count": 7,
+          "predicted_clay_count": 6,
+          "delta": -1,
+          "cost": 1,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.b2",
+          "raw_text": "7(N19) , |LAGAB~b.TE|",
+          "numerals_atf": "7(N19)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N45) 5(N14) , SZE~a KU6~a KISAL~b1",
+          "numerals_atf": "1(N45) 5(N14)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N45) 5(N14) , SZE~a KU6~a KISAL~b1",
+          "numerals_atf": "1(N45) 5(N14)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N45) 5(N14) , SZE~a KU6~a KISAL~b1",
+          "numerals_atf": "1(N45) 5(N14)"
+        }
+      ],
+      "compatible_systems": [
+        "SE"
+      ],
+      "system_ambiguous": false,
+      "arm": "discrepancy",
+      "blind_id": "B18"
+    },
+    {
+      "p_number": "P006198",
+      "designation": "MS 2868",
+      "provenience": "Umma (mod. Tell Jokha)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/6198",
+      "system": "SE",
+      "structure": "mismatch",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "3984",
+        "lado_2": "3985",
+        "diff_rev_menos_anv": "1"
+      },
+      "equation": "Σ anverso = Σ reverso (o L1c/L2/L3 de P01 v2.0)",
+      "lines": [
+        {
+          "index": 0,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "8(N34) , NUNUZ~a1 |SZE~a.NAM2|",
+          "numerals_atf": "8(N34)"
+        },
+        {
+          "index": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "8(N34) , GA~a# GAL~a#",
+          "numerals_atf": "8(N34)"
+        },
+        {
+          "index": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "3(N34) , NAM2# PA~a# RAD~a# X [...]",
+          "numerals_atf": "3(N34)"
+        },
+        {
+          "index": 3,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "2(N34) , DI RAD~a",
+          "numerals_atf": "2(N34)"
+        },
+        {
+          "index": 4,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2",
+          "raw_text": "1(N34) , GIR3~c",
+          "numerals_atf": "1(N34)"
+        },
+        {
+          "index": 5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "3",
+          "raw_text": "4(N14) , NUNUZ~a1 3(N57) |EN2.E2~b|",
+          "numerals_atf": "4(N14)"
+        },
+        {
+          "index": 6,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N01) , ESZDA",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 7,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "2(N48) 2(N34) 4(N14) , NUNUZ~a1 NE~a",
+          "numerals_atf": "2(N48) 2(N34) 4(N14)"
+        }
+      ],
+      "n_numeral_tokens": 10,
+      "n_tokens_covered_by_predictions": 0,
+      "chance_coverage": 0.0,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N01",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "8(N34) , NUNUZ~a1 |SZE~a.NAM2|",
+          "numerals_atf": "8(N34)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "8(N34) , NUNUZ~a1 |SZE~a.NAM2|",
+          "numerals_atf": "8(N34)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "8(N34) , NUNUZ~a1 |SZE~a.NAM2|",
+          "numerals_atf": "8(N34)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "8(N34) , NUNUZ~a1 |SZE~a.NAM2|",
+          "numerals_atf": "8(N34)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N01",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "8(N34) , GA~a# GAL~a#",
+          "numerals_atf": "8(N34)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "8(N34) , GA~a# GAL~a#",
+          "numerals_atf": "8(N34)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "8(N34) , GA~a# GAL~a#",
+          "numerals_atf": "8(N34)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "8(N34) , GA~a# GAL~a#",
+          "numerals_atf": "8(N34)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "missing_sign",
+          "sign": "N01",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "3(N34) , NAM2# PA~a# RAD~a# X [...]",
+          "numerals_atf": "3(N34)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "3(N34) , NAM2# PA~a# RAD~a# X [...]",
+          "numerals_atf": "3(N34)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "3(N34) , NAM2# PA~a# RAD~a# X [...]",
+          "numerals_atf": "3(N34)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "3(N34) , NAM2# PA~a# RAD~a# X [...]",
+          "numerals_atf": "3(N34)"
+        },
+        {
+          "entry_index": 3,
+          "kind": "missing_sign",
+          "sign": "N01",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "2(N34) , DI RAD~a",
+          "numerals_atf": "2(N34)"
+        },
+        {
+          "entry_index": 3,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "2(N34) , DI RAD~a",
+          "numerals_atf": "2(N34)"
+        },
+        {
+          "entry_index": 3,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "2(N34) , DI RAD~a",
+          "numerals_atf": "2(N34)"
+        },
+        {
+          "entry_index": 3,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "2(N34) , DI RAD~a",
+          "numerals_atf": "2(N34)"
+        },
+        {
+          "entry_index": 4,
+          "kind": "missing_sign",
+          "sign": "N01",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2",
+          "raw_text": "1(N34) , GIR3~c",
+          "numerals_atf": "1(N34)"
+        },
+        {
+          "entry_index": 4,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2",
+          "raw_text": "1(N34) , GIR3~c",
+          "numerals_atf": "1(N34)"
+        },
+        {
+          "entry_index": 4,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2",
+          "raw_text": "1(N34) , GIR3~c",
+          "numerals_atf": "1(N34)"
+        },
+        {
+          "entry_index": 4,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2",
+          "raw_text": "1(N34) , GIR3~c",
+          "numerals_atf": "1(N34)"
+        },
+        {
+          "entry_index": 5,
+          "kind": "missing_sign",
+          "sign": "N01",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "3",
+          "raw_text": "4(N14) , NUNUZ~a1 3(N57) |EN2.E2~b|",
+          "numerals_atf": "4(N14)"
+        },
+        {
+          "entry_index": 5,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "3",
+          "raw_text": "4(N14) , NUNUZ~a1 3(N57) |EN2.E2~b|",
+          "numerals_atf": "4(N14)"
+        },
+        {
+          "entry_index": 5,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "3",
+          "raw_text": "4(N14) , NUNUZ~a1 3(N57) |EN2.E2~b|",
+          "numerals_atf": "4(N14)"
+        },
+        {
+          "entry_index": 5,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "3",
+          "raw_text": "4(N14) , NUNUZ~a1 3(N57) |EN2.E2~b|",
+          "numerals_atf": "4(N14)"
+        },
+        {
+          "entry_index": 7,
+          "kind": "missing_sign",
+          "sign": "N01",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "2(N48) 2(N34) 4(N14) , NUNUZ~a1 NE~a",
+          "numerals_atf": "2(N48) 2(N34) 4(N14)"
+        },
+        {
+          "entry_index": 7,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "2(N48) 2(N34) 4(N14) , NUNUZ~a1 NE~a",
+          "numerals_atf": "2(N48) 2(N34) 4(N14)"
+        },
+        {
+          "entry_index": 7,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "2(N48) 2(N34) 4(N14) , NUNUZ~a1 NE~a",
+          "numerals_atf": "2(N48) 2(N34) 4(N14)"
+        },
+        {
+          "entry_index": 7,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "2(N48) 2(N34) 4(N14) , NUNUZ~a1 NE~a",
+          "numerals_atf": "2(N48) 2(N34) 4(N14)"
+        }
+      ],
+      "compatible_systems": [
+        "S",
+        "SE"
+      ],
+      "system_ambiguous": true,
+      "arm": "discrepancy",
+      "blind_id": "B19"
+    },
+    {
+      "p_number": "P411616",
+      "designation": "CUSAS 21, 079",
+      "provenience": "uncertain (mod. uncertain)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/411616",
+      "system": "SE",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "5",
+        "lado_2": "5",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "SE"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B20"
+    },
+    {
+      "p_number": "P003091",
+      "designation": "ATU 7, pl. 012, W 19408,55",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk IV (ca. 3350-3200 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/3091",
+      "system": "SE",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "7",
+        "lado_2": "7",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B21"
+    },
+    {
+      "p_number": "P006072",
+      "designation": "MS 2504",
+      "provenience": "Umma (mod. Tell Jokha)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/6072",
+      "system": "S",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "16",
+        "lado_2": "16",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B22"
+    },
+    {
+      "p_number": "P005251",
+      "designation": "MSVO 1, 184",
+      "provenience": "uncertain (mod. Jemdet Nasr)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/5251",
+      "system": "SE",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "1092",
+        "lado_2": "1092",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B23"
+    },
+    {
+      "p_number": "P387748",
+      "designation": "CUSAS 31, 058",
+      "provenience": "uncertain (mod. uncertain)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/387748",
+      "system": "S",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "11",
+        "lado_2": "11",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B24"
+    },
+    {
+      "p_number": "P004430",
+      "designation": "IM 074345",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/4430",
+      "system": "S",
+      "structure": "intra_case",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "9",
+        "lado_2": "10",
+        "diff_rev_menos_anv": "1"
+      },
+      "equation": "obverse col 1 caso 2: total = suma de 2 partidas",
+      "lines": [
+        {
+          "index": 0,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2.a",
+          "raw_text": "1(N14) , U4 EN~a SAG",
+          "numerals_atf": "1(N14)"
+        },
+        {
+          "index": 1,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2.b",
+          "raw_text": "2(N01) , NE~a",
+          "numerals_atf": "2(N01)"
+        },
+        {
+          "index": 2,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2.c",
+          "raw_text": "7(N01) , [...]",
+          "numerals_atf": "7(N01)"
+        }
+      ],
+      "n_numeral_tokens": 3,
+      "n_tokens_covered_by_predictions": 2,
+      "chance_coverage": 0.6667,
+      "predicted_loci": [
+        {
+          "entry_index": 1,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 2,
+          "predicted_clay_count": 3,
+          "delta": 1,
+          "cost": 1,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2.b",
+          "raw_text": "2(N01) , NE~a",
+          "numerals_atf": "2(N01)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 7,
+          "predicted_clay_count": 8,
+          "delta": 1,
+          "cost": 1,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2.c",
+          "raw_text": "7(N01) , [...]",
+          "numerals_atf": "7(N01)"
+        }
+      ],
+      "compatible_systems": [
+        "S",
+        "SE"
+      ],
+      "system_ambiguous": true,
+      "arm": "discrepancy",
+      "blind_id": "B25"
+    },
+    {
+      "p_number": "P387744",
+      "designation": "CUSAS 31, 111",
+      "provenience": "uncertain (mod. uncertain)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/387744",
+      "system": "SE",
+      "structure": "mismatch",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "287",
+        "lado_2": "227",
+        "diff_rev_menos_anv": "-60"
+      },
+      "equation": "Σ anverso = Σ reverso (o L1c/L2/L3 de P01 v2.0)",
+      "lines": [
+        {
+          "index": 0,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "2(N45) 1(N14) 3(N01) , 2(N57) SZU EN~a SZE~a",
+          "numerals_atf": "2(N45) 1(N14) 3(N01)"
+        },
+        {
+          "index": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "2(N45) 4(N14) , SZE~a EN~a PAP~a PAP~a@t",
+          "numerals_atf": "2(N45) 4(N14)"
+        },
+        {
+          "index": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "2(N14) 2(N01) , SZE~a 3(N57)",
+          "numerals_atf": "2(N14) 2(N01)"
+        },
+        {
+          "index": 3,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N34) 7(N14) 5(N01) , SZE~a SAL E~a",
+          "numerals_atf": "1(N34) 7(N14) 5(N01)"
+        }
+      ],
+      "n_numeral_tokens": 10,
+      "n_tokens_covered_by_predictions": 2,
+      "chance_coverage": 0.2,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "count_change",
+          "sign": "N45",
+          "atf_count": 2,
+          "predicted_clay_count": 1,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "2(N45) 1(N14) 3(N01) , 2(N57) SZU EN~a SZE~a",
+          "numerals_atf": "2(N45) 1(N14) 3(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "count_change",
+          "sign": "N45",
+          "atf_count": 2,
+          "predicted_clay_count": 1,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "2(N45) 4(N14) , SZE~a EN~a PAP~a PAP~a@t",
+          "numerals_atf": "2(N45) 4(N14)"
+        },
+        {
+          "entry_index": 3,
+          "kind": "missing_sign",
+          "sign": "N45",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N34) 7(N14) 5(N01) , SZE~a SAL E~a",
+          "numerals_atf": "1(N34) 7(N14) 5(N01)"
+        },
+        {
+          "entry_index": 3,
+          "kind": "missing_sign",
+          "sign": "N46",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N34) 7(N14) 5(N01) , SZE~a SAL E~a",
+          "numerals_atf": "1(N34) 7(N14) 5(N01)"
+        },
+        {
+          "entry_index": 3,
+          "kind": "missing_sign",
+          "sign": "N47",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N34) 7(N14) 5(N01) , SZE~a SAL E~a",
+          "numerals_atf": "1(N34) 7(N14) 5(N01)"
+        }
+      ],
+      "compatible_systems": [
+        "S",
+        "SE"
+      ],
+      "system_ambiguous": true,
+      "arm": "discrepancy",
+      "blind_id": "B26"
+    },
+    {
+      "p_number": "P235786",
+      "designation": "CUSAS 31, 041",
+      "provenience": "Umma (mod. Tell Jokha)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/235786",
+      "system": "S",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "54",
+        "lado_2": "54",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B27"
+    },
+    {
+      "p_number": "P005446",
+      "designation": "MSVO 4, 44",
+      "provenience": "Larsa (mod. Tell as-Senkereh)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/5446",
+      "system": "SE",
+      "structure": "mismatch",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "912",
+        "lado_2": "852",
+        "diff_rev_menos_anv": "-60"
+      },
+      "equation": "Σ anverso = Σ reverso (o L1c/L2/L3 de P01 v2.0)",
+      "lines": [
+        {
+          "index": 0,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "2(N45) 5(N14) , SZE~a E2~b DA~a",
+          "numerals_atf": "2(N45) 5(N14)"
+        },
+        {
+          "index": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "2(N45) 8(N14) , SZE~a 3(N57) PIRIG~b1 E2~b#",
+          "numerals_atf": "2(N45) 8(N14)"
+        },
+        {
+          "index": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "1(N45) 5(N14) , 2(N57) SZE~a# MA#? KU6~a# UR5~a#? |GISZ.TE|#",
+          "numerals_atf": "1(N45) 5(N14)"
+        },
+        {
+          "index": 3,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4",
+          "raw_text": "1(N45) 6(N14) , SZE~a BA X PIRIG~b1#",
+          "numerals_atf": "1(N45) 6(N14)"
+        },
+        {
+          "index": 4,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "1(N46) 5(N19) , PAP~a BU~a NAM2",
+          "numerals_atf": "1(N46) 5(N19)"
+        },
+        {
+          "index": 5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2.a",
+          "raw_text": "2(N45) , SZE~a KASKAL SUKUD#?",
+          "numerals_atf": "2(N45)"
+        },
+        {
+          "index": 6,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2.b",
+          "raw_text": "1(N46) 5(N19) , |GISZ.TE|",
+          "numerals_atf": "1(N46) 5(N19)"
+        },
+        {
+          "index": 7,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "3.a",
+          "raw_text": "8(N14) , EN~a# SI#? SAL KU3~a",
+          "numerals_atf": "8(N14)"
+        },
+        {
+          "index": 8,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "3.b",
+          "raw_text": "1(N46) ,",
+          "numerals_atf": "1(N46)"
+        },
+        {
+          "index": 9,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N36) 3(N34) 2(N46) 2(N19) , SZE~a PA~a NAM2 RAD~a",
+          "numerals_atf": "1(N36) 3(N34) 2(N46) 2(N19)"
+        }
+      ],
+      "n_numeral_tokens": 19,
+      "n_tokens_covered_by_predictions": 8,
+      "chance_coverage": 0.4211,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "count_change",
+          "sign": "N45",
+          "atf_count": 2,
+          "predicted_clay_count": 1,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "2(N45) 5(N14) , SZE~a E2~b DA~a",
+          "numerals_atf": "2(N45) 5(N14)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "count_change",
+          "sign": "N45",
+          "atf_count": 2,
+          "predicted_clay_count": 1,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "2(N45) 8(N14) , SZE~a 3(N57) PIRIG~b1 E2~b#",
+          "numerals_atf": "2(N45) 8(N14)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "count_change",
+          "sign": "N45",
+          "atf_count": 1,
+          "predicted_clay_count": 0,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "1(N45) 5(N14) , 2(N57) SZE~a# MA#? KU6~a# UR5~a#? |GISZ.TE|#",
+          "numerals_atf": "1(N45) 5(N14)"
+        },
+        {
+          "entry_index": 3,
+          "kind": "count_change",
+          "sign": "N45",
+          "atf_count": 1,
+          "predicted_clay_count": 0,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4",
+          "raw_text": "1(N45) 6(N14) , SZE~a BA X PIRIG~b1#",
+          "numerals_atf": "1(N45) 6(N14)"
+        },
+        {
+          "entry_index": 4,
+          "kind": "count_change",
+          "sign": "N46",
+          "atf_count": 1,
+          "predicted_clay_count": 0,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "1(N46) 5(N19) , PAP~a BU~a NAM2",
+          "numerals_atf": "1(N46) 5(N19)"
+        },
+        {
+          "entry_index": 5,
+          "kind": "count_change",
+          "sign": "N45",
+          "atf_count": 2,
+          "predicted_clay_count": 1,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2.a",
+          "raw_text": "2(N45) , SZE~a KASKAL SUKUD#?",
+          "numerals_atf": "2(N45)"
+        },
+        {
+          "entry_index": 6,
+          "kind": "count_change",
+          "sign": "N46",
+          "atf_count": 1,
+          "predicted_clay_count": 0,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2.b",
+          "raw_text": "1(N46) 5(N19) , |GISZ.TE|",
+          "numerals_atf": "1(N46) 5(N19)"
+        },
+        {
+          "entry_index": 9,
+          "kind": "count_change",
+          "sign": "N46",
+          "atf_count": 2,
+          "predicted_clay_count": 3,
+          "delta": 1,
+          "cost": 1,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N36) 3(N34) 2(N46) 2(N19) , SZE~a PA~a NAM2 RAD~a",
+          "numerals_atf": "1(N36) 3(N34) 2(N46) 2(N19)"
+        },
+        {
+          "entry_index": 9,
+          "kind": "missing_sign",
+          "sign": "N45",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N36) 3(N34) 2(N46) 2(N19) , SZE~a PA~a NAM2 RAD~a",
+          "numerals_atf": "1(N36) 3(N34) 2(N46) 2(N19)"
+        },
+        {
+          "entry_index": 9,
+          "kind": "missing_sign",
+          "sign": "N47",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1.a",
+          "raw_text": "1(N36) 3(N34) 2(N46) 2(N19) , SZE~a PA~a NAM2 RAD~a",
+          "numerals_atf": "1(N36) 3(N34) 2(N46) 2(N19)"
+        }
+      ],
+      "compatible_systems": [
+        "SE"
+      ],
+      "system_ambiguous": false,
+      "arm": "discrepancy",
+      "blind_id": "B28"
+    },
+    {
+      "p_number": "P000998",
+      "designation": "ATU 5, pl. 032, W 8405",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk IV (ca. 3350-3200 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/998",
+      "system": "S",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "10",
+        "lado_2": "10",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B29"
+    },
+    {
+      "p_number": "P005279",
+      "designation": "MSVO 1, 212",
+      "provenience": "uncertain (mod. Jemdet Nasr)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/5279",
+      "system": "SE",
+      "structure": "intra_case",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "7",
+        "lado_2": "1",
+        "diff_rev_menos_anv": "-6"
+      },
+      "equation": "obverse col 1 caso 4: total = suma de 2 partidas",
+      "lines": [
+        {
+          "index": 0,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , KUR~a# |MUSZENx2(N57)|# [...]",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 1,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.b1",
+          "raw_text": "1(N14) , UDU~a#",
+          "numerals_atf": "1(N14)"
+        },
+        {
+          "index": 2,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.b2",
+          "raw_text": "1(N01) , [...]",
+          "numerals_atf": "1(N01)"
+        }
+      ],
+      "n_numeral_tokens": 3,
+      "n_tokens_covered_by_predictions": 0,
+      "chance_coverage": 0.0,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N14",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , KUR~a# |MUSZENx2(N57)|# [...]",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , KUR~a# |MUSZENx2(N57)|# [...]",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , KUR~a# |MUSZENx2(N57)|# [...]",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , KUR~a# |MUSZENx2(N57)|# [...]",
+          "numerals_atf": "1(N01)"
+        }
+      ],
+      "compatible_systems": [],
+      "system_ambiguous": false,
+      "arm": "discrepancy",
+      "blind_id": "B30"
+    },
+    {
+      "p_number": "P003252",
+      "designation": "IM 064852",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk IV (ca. 3350-3200 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/3252",
+      "system": "S",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "10",
+        "lado_2": "10",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B31"
+    },
+    {
+      "p_number": "P009452",
+      "designation": "Iran 13, 009 06",
+      "provenience": "uncertain (mod. Godin Tepe)",
+      "period": "Uruk V (ca. 3500-3350 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/9452",
+      "system": "SE",
+      "structure": "mismatch",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "10",
+        "lado_2": "9",
+        "diff_rev_menos_anv": "-1"
+      },
+      "equation": "Σ anverso = Σ reverso (o L1c/L2/L3 de P01 v2.0)",
+      "lines": [
+        {
+          "index": 0,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N14) 4(N01)",
+          "numerals_atf": "1(N14) 4(N01)"
+        },
+        {
+          "index": 1,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N14) 3(N01)",
+          "numerals_atf": "1(N14) 3(N01)"
+        }
+      ],
+      "n_numeral_tokens": 4,
+      "n_tokens_covered_by_predictions": 2,
+      "chance_coverage": 0.5,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 4,
+          "predicted_clay_count": 3,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N14) 4(N01)",
+          "numerals_atf": "1(N14) 4(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 3,
+          "predicted_clay_count": 4,
+          "delta": 1,
+          "cost": 1,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N14) 3(N01)",
+          "numerals_atf": "1(N14) 3(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N14) 3(N01)",
+          "numerals_atf": "1(N14) 3(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N14) 3(N01)",
+          "numerals_atf": "1(N14) 3(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N14) 3(N01)",
+          "numerals_atf": "1(N14) 3(N01)"
+        }
+      ],
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "system_ambiguous": true,
+      "arm": "discrepancy",
+      "blind_id": "B32"
+    },
+    {
+      "p_number": "P001554",
+      "designation": "ATU 5, pl. 102, W 9656,ek",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk IV (ca. 3350-3200 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/1554",
+      "system": "SE",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "5",
+        "lado_2": "5",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B33"
+    },
+    {
+      "p_number": "P006395",
+      "designation": "CUSAS 31, 118",
+      "provenience": "Umma (mod. Tell Jokha)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/6395",
+      "system": "S",
+      "structure": "intra_case",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "31",
+        "lado_2": "30",
+        "diff_rev_menos_anv": "-1"
+      },
+      "equation": "reverse col 1 caso 3: total = suma de 2 partidas",
+      "lines": [
+        {
+          "index": 0,
+          "role": "total_de_caso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "3.a",
+          "raw_text": "3(N14) , LAGAB~b KASZ~a SZE~a",
+          "numerals_atf": "3(N14)"
+        },
+        {
+          "index": 1,
+          "role": "partida",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "3.b1",
+          "raw_text": "1(N14) 8(N01) , GU7",
+          "numerals_atf": "1(N14) 8(N01)"
+        },
+        {
+          "index": 2,
+          "role": "partida",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "3.b2",
+          "raw_text": "1(N14) 3(N01) , BA",
+          "numerals_atf": "1(N14) 3(N01)"
+        }
+      ],
+      "n_numeral_tokens": 5,
+      "n_tokens_covered_by_predictions": 2,
+      "chance_coverage": 0.4,
+      "predicted_loci": [
+        {
+          "entry_index": 1,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 8,
+          "predicted_clay_count": 7,
+          "delta": -1,
+          "cost": 1,
+          "role": "partida",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "3.b1",
+          "raw_text": "1(N14) 8(N01) , GU7",
+          "numerals_atf": "1(N14) 8(N01)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 3,
+          "predicted_clay_count": 2,
+          "delta": -1,
+          "cost": 1,
+          "role": "partida",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "3.b2",
+          "raw_text": "1(N14) 3(N01) , BA",
+          "numerals_atf": "1(N14) 3(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N01",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "3.a",
+          "raw_text": "3(N14) , LAGAB~b KASZ~a SZE~a",
+          "numerals_atf": "3(N14)"
+        }
+      ],
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B",
+        "GAN2"
+      ],
+      "system_ambiguous": true,
+      "arm": "discrepancy",
+      "blind_id": "B34"
+    },
+    {
+      "p_number": "P004248",
+      "designation": "IM 074292",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk IV (ca. 3350-3200 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/4248",
+      "system": "SE",
+      "structure": "mismatch",
+      "error_category": "small_unit_error",
+      "atf_sums": {
+        "lado_1": "24",
+        "lado_2": "22",
+        "diff_rev_menos_anv": "-2"
+      },
+      "equation": "Σ anverso = Σ reverso (o L1c/L2/L3 de P01 v2.0)",
+      "lines": [
+        {
+          "index": 0,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "4(N01) , UNUG~c HASZHUR",
+          "numerals_atf": "4(N01)"
+        },
+        {
+          "index": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "3(N01) , UNUG~c PA~a IB~a",
+          "numerals_atf": "3(N01)"
+        },
+        {
+          "index": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "3(N01) , NAGA~b HASZHUR UNUG~c KISAL~a1",
+          "numerals_atf": "3(N01)"
+        },
+        {
+          "index": 3,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "1(N14) 4(N01) , SUKUD HASZHUR IB~a",
+          "numerals_atf": "1(N14) 4(N01)"
+        },
+        {
+          "index": 4,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "2",
+          "raw_text": "1(N01) , AK~a LAGAR~a MA",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "3",
+          "raw_text": "2(N01) , |ZATU651xMA|",
+          "numerals_atf": "2(N01)"
+        },
+        {
+          "index": 6,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "4",
+          "raw_text": "1(N01) , E2~a? GI6 MA",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 7,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N01) , ESZDA ERIM~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 8,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "4(N01) , ZATU675~c GI6",
+          "numerals_atf": "4(N01)"
+        },
+        {
+          "index": 9,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "1(N01) , KASZ~c E2~a?",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 10,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "2(N14) 4(N01) , HASZHUR",
+          "numerals_atf": "2(N14) 4(N01)"
+        }
+      ],
+      "n_numeral_tokens": 13,
+      "n_tokens_covered_by_predictions": 8,
+      "chance_coverage": 0.6154,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 4,
+          "predicted_clay_count": 2,
+          "delta": -2,
+          "cost": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "4(N01) , UNUG~c HASZHUR",
+          "numerals_atf": "4(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 3,
+          "predicted_clay_count": 1,
+          "delta": -2,
+          "cost": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "3(N01) , UNUG~c PA~a IB~a",
+          "numerals_atf": "3(N01)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 3,
+          "predicted_clay_count": 1,
+          "delta": -2,
+          "cost": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "3(N01) , NAGA~b HASZHUR UNUG~c KISAL~a1",
+          "numerals_atf": "3(N01)"
+        },
+        {
+          "entry_index": 3,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 4,
+          "predicted_clay_count": 2,
+          "delta": -2,
+          "cost": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "1(N14) 4(N01) , SUKUD HASZHUR IB~a",
+          "numerals_atf": "1(N14) 4(N01)"
+        },
+        {
+          "entry_index": 7,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 1,
+          "predicted_clay_count": 3,
+          "delta": 2,
+          "cost": 2,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N01) , ESZDA ERIM~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 8,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 4,
+          "predicted_clay_count": 6,
+          "delta": 2,
+          "cost": 2,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "4(N01) , ZATU675~c GI6",
+          "numerals_atf": "4(N01)"
+        },
+        {
+          "entry_index": 9,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 1,
+          "predicted_clay_count": 3,
+          "delta": 2,
+          "cost": 2,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "1(N01) , KASZ~c E2~a?",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 10,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 4,
+          "predicted_clay_count": 6,
+          "delta": 2,
+          "cost": 2,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "2(N14) 4(N01) , HASZHUR",
+          "numerals_atf": "2(N14) 4(N01)"
+        },
+        {
+          "entry_index": 7,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N01) , ESZDA ERIM~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 7,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N01) , ESZDA ERIM~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 7,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "1(N01) , ESZDA ERIM~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 8,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "4(N01) , ZATU675~c GI6",
+          "numerals_atf": "4(N01)"
+        },
+        {
+          "entry_index": 8,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "4(N01) , ZATU675~c GI6",
+          "numerals_atf": "4(N01)"
+        },
+        {
+          "entry_index": 8,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "4(N01) , ZATU675~c GI6",
+          "numerals_atf": "4(N01)"
+        },
+        {
+          "entry_index": 9,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "1(N01) , KASZ~c E2~a?",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 9,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "1(N01) , KASZ~c E2~a?",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 9,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "1(N01) , KASZ~c E2~a?",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 10,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "2(N14) 4(N01) , HASZHUR",
+          "numerals_atf": "2(N14) 4(N01)"
+        },
+        {
+          "entry_index": 10,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "2(N14) 4(N01) , HASZHUR",
+          "numerals_atf": "2(N14) 4(N01)"
+        },
+        {
+          "entry_index": 10,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 2,
+          "delta": 2,
+          "cost": 2.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "2(N14) 4(N01) , HASZHUR",
+          "numerals_atf": "2(N14) 4(N01)"
+        }
+      ],
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "system_ambiguous": true,
+      "arm": "discrepancy",
+      "blind_id": "B35"
+    },
+    {
+      "p_number": "P005375",
+      "designation": "MSVO 3, 64",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/5375",
+      "system": "SE",
+      "structure": "L1",
+      "atf_sums": {
+        "lado_1": "613",
+        "lado_2": "613",
+        "diff_rev_menos_anv": "0"
+      },
+      "compatible_systems": [
+        "S",
+        "SE"
+      ],
+      "arm": "exact_control",
+      "blind_id": "B36"
+    },
+    {
+      "p_number": "P003761",
+      "designation": "W 20494,01",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/3761",
+      "system": "SE",
+      "structure": "intra_case",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "29",
+        "lado_2": "23",
+        "diff_rev_menos_anv": "-6"
+      },
+      "equation": "obverse col 3 caso 1: total = suma de 2 partidas",
+      "lines": [
+        {
+          "index": 0,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "3",
+          "line_id": "1.a",
+          "raw_text": "3(N14) 5(N01) , U2~a",
+          "numerals_atf": "3(N14) 5(N01)"
+        },
+        {
+          "index": 1,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "3",
+          "line_id": "1.b1",
+          "raw_text": "3(N14) , MUD NUN~a",
+          "numerals_atf": "3(N14)"
+        },
+        {
+          "index": 2,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "3",
+          "line_id": "1.b2",
+          "raw_text": "1(N14) 5(N01) , SI [U4 AB2]",
+          "numerals_atf": "1(N14) 5(N01)"
+        }
+      ],
+      "n_numeral_tokens": 5,
+      "n_tokens_covered_by_predictions": 3,
+      "chance_coverage": 0.6,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "count_change",
+          "sign": "N14",
+          "atf_count": 3,
+          "predicted_clay_count": 4,
+          "delta": 1,
+          "cost": 1,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "3",
+          "line_id": "1.a",
+          "raw_text": "3(N14) 5(N01) , U2~a",
+          "numerals_atf": "3(N14) 5(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "count_change",
+          "sign": "N14",
+          "atf_count": 3,
+          "predicted_clay_count": 2,
+          "delta": -1,
+          "cost": 1,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "3",
+          "line_id": "1.b1",
+          "raw_text": "3(N14) , MUD NUN~a",
+          "numerals_atf": "3(N14)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "count_change",
+          "sign": "N14",
+          "atf_count": 1,
+          "predicted_clay_count": 0,
+          "delta": -1,
+          "cost": 1,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "3",
+          "line_id": "1.b2",
+          "raw_text": "1(N14) 5(N01) , SI [U4 AB2]",
+          "numerals_atf": "1(N14) 5(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "3",
+          "line_id": "1.a",
+          "raw_text": "3(N14) 5(N01) , U2~a",
+          "numerals_atf": "3(N14) 5(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "3",
+          "line_id": "1.a",
+          "raw_text": "3(N14) 5(N01) , U2~a",
+          "numerals_atf": "3(N14) 5(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "3",
+          "line_id": "1.a",
+          "raw_text": "3(N14) 5(N01) , U2~a",
+          "numerals_atf": "3(N14) 5(N01)"
+        }
+      ],
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "system_ambiguous": true,
+      "arm": "discrepancy",
+      "blind_id": "B37"
+    },
+    {
+      "p_number": "P257531",
+      "designation": "CUSAS 01, 117",
+      "provenience": "uncertain (mod. uncertain)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/257531",
+      "system": "SE",
+      "structure": "intra_case",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "218/5",
+        "lado_2": "213/5",
+        "diff_rev_menos_anv": "-1"
+      },
+      "equation": "reverse col 1 caso 2: total = suma de 2 partidas",
+      "lines": [
+        {
+          "index": 0,
+          "role": "total_de_caso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2.a",
+          "raw_text": "7(N20) 3(N42~a) , HI@g~a SZE~a",
+          "numerals_atf": "7(N20) 3(N42~a)"
+        },
+        {
+          "index": 1,
+          "role": "partida",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2.b1",
+          "raw_text": "5(N20) 3(N05) 3(N42~a) 1(N25) , HI@g~a SZE~a",
+          "numerals_atf": "5(N20) 3(N05) 3(N42~a) 1(N25)"
+        },
+        {
+          "index": 2,
+          "role": "partida",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2.b2",
+          "raw_text": "1(N20) 3(N05) 4(N42~a) 1(N25) , BA KI SZE~a",
+          "numerals_atf": "1(N20) 3(N05) 4(N42~a) 1(N25)"
+        }
+      ],
+      "n_numeral_tokens": 10,
+      "n_tokens_covered_by_predictions": 2,
+      "chance_coverage": 0.2,
+      "predicted_loci": [
+        {
+          "entry_index": 1,
+          "kind": "count_change",
+          "sign": "N05",
+          "atf_count": 3,
+          "predicted_clay_count": 2,
+          "delta": -1,
+          "cost": 1,
+          "role": "partida",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2.b1",
+          "raw_text": "5(N20) 3(N05) 3(N42~a) 1(N25) , HI@g~a SZE~a",
+          "numerals_atf": "5(N20) 3(N05) 3(N42~a) 1(N25)"
+        },
+        {
+          "entry_index": 2,
+          "kind": "count_change",
+          "sign": "N05",
+          "atf_count": 3,
+          "predicted_clay_count": 2,
+          "delta": -1,
+          "cost": 1,
+          "role": "partida",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2.b2",
+          "raw_text": "1(N20) 3(N05) 4(N42~a) 1(N25) , BA KI SZE~a",
+          "numerals_atf": "1(N20) 3(N05) 4(N42~a) 1(N25)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N01",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2.a",
+          "raw_text": "7(N20) 3(N42~a) , HI@g~a SZE~a",
+          "numerals_atf": "7(N20) 3(N42~a)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2.a",
+          "raw_text": "7(N20) 3(N42~a) , HI@g~a SZE~a",
+          "numerals_atf": "7(N20) 3(N42~a)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2.a",
+          "raw_text": "7(N20) 3(N42~a) , HI@g~a SZE~a",
+          "numerals_atf": "7(N20) 3(N42~a)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "2.a",
+          "raw_text": "7(N20) 3(N42~a) , HI@g~a SZE~a",
+          "numerals_atf": "7(N20) 3(N42~a)"
+        }
+      ],
+      "compatible_systems": [],
+      "system_ambiguous": false,
+      "arm": "discrepancy",
+      "blind_id": "B38"
+    },
+    {
+      "p_number": "P003706",
+      "designation": "W 20423",
+      "provenience": "Uruk (mod. Warka)",
+      "period": "Uruk IV (ca. 3350-3200 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/3706",
+      "system": "SE",
+      "structure": "mismatch",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "8",
+        "lado_2": "7",
+        "diff_rev_menos_anv": "-1"
+      },
+      "equation": "Σ anverso = Σ reverso (o L1c/L2/L3 de P01 v2.0)",
+      "lines": [
+        {
+          "index": 0,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "2(N01) , NAM2 KAB",
+          "numerals_atf": "2(N01)"
+        },
+        {
+          "index": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "2(N01) , GESZTU~a",
+          "numerals_atf": "2(N01)"
+        },
+        {
+          "index": 2,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "3",
+          "raw_text": "1(N01) , NUN~a SZU EN~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 3,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4",
+          "raw_text": "1(N01) , EN~a AMAR",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 4,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "5",
+          "raw_text": "1(N01) , |NUN~a+EN~a|",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 5,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "2",
+          "line_id": "1",
+          "raw_text": "1(N01) , AN |SZU2.EN~a|",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 6,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "7(N01) , SI KAB# NAM2#?",
+          "numerals_atf": "7(N01)"
+        }
+      ],
+      "n_numeral_tokens": 7,
+      "n_tokens_covered_by_predictions": 3,
+      "chance_coverage": 0.4286,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 2,
+          "predicted_clay_count": 1,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "2(N01) , NAM2 KAB",
+          "numerals_atf": "2(N01)"
+        },
+        {
+          "entry_index": 1,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 2,
+          "predicted_clay_count": 1,
+          "delta": -1,
+          "cost": 1,
+          "role": "anverso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "2",
+          "raw_text": "2(N01) , GESZTU~a",
+          "numerals_atf": "2(N01)"
+        },
+        {
+          "entry_index": 6,
+          "kind": "count_change",
+          "sign": "N01",
+          "atf_count": 7,
+          "predicted_clay_count": 8,
+          "delta": 1,
+          "cost": 1,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "7(N01) , SI KAB# NAM2#?",
+          "numerals_atf": "7(N01)"
+        },
+        {
+          "entry_index": 6,
+          "kind": "missing_sign",
+          "sign": "N04",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "7(N01) , SI KAB# NAM2#?",
+          "numerals_atf": "7(N01)"
+        },
+        {
+          "entry_index": 6,
+          "kind": "missing_sign",
+          "sign": "N05",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "7(N01) , SI KAB# NAM2#?",
+          "numerals_atf": "7(N01)"
+        },
+        {
+          "entry_index": 6,
+          "kind": "missing_sign",
+          "sign": "N03",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "reverso",
+          "surface": "reverse",
+          "column": "1",
+          "line_id": "1",
+          "raw_text": "7(N01) , SI KAB# NAM2#?",
+          "numerals_atf": "7(N01)"
+        }
+      ],
+      "compatible_systems": [
+        "S",
+        "SE",
+        "B"
+      ],
+      "system_ambiguous": true,
+      "arm": "discrepancy",
+      "blind_id": "B39"
+    },
+    {
+      "p_number": "P005280",
+      "designation": "MSVO 1, 213",
+      "provenience": "uncertain (mod. Jemdet Nasr)",
+      "period": "Uruk III (ca. 3200-3000 BC)",
+      "cdli_url": "https://cdli.earth/artifacts/5280",
+      "system": "SE",
+      "structure": "intra_case",
+      "error_category": "off_by_one_wedge",
+      "atf_sums": {
+        "lado_1": "7",
+        "lado_2": "1",
+        "diff_rev_menos_anv": "-6"
+      },
+      "equation": "obverse col 1 caso 4: total = suma de 2 partidas",
+      "lines": [
+        {
+          "index": 0,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , |SAGxMA| KUR~a SZA |MUSZENx2(N57)| E2~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "index": 1,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.b1",
+          "raw_text": "1(N14) , UDU~a",
+          "numerals_atf": "1(N14)"
+        },
+        {
+          "index": 2,
+          "role": "partida",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.b2",
+          "raw_text": "1(N01) , KISZ KUR~a",
+          "numerals_atf": "1(N01)"
+        }
+      ],
+      "n_numeral_tokens": 3,
+      "n_tokens_covered_by_predictions": 0,
+      "chance_coverage": 0.0,
+      "predicted_loci": [
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N14",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , |SAGxMA| KUR~a SZA |MUSZENx2(N57)| E2~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N19",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , |SAGxMA| KUR~a SZA |MUSZENx2(N57)| E2~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N20",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , |SAGxMA| KUR~a SZA |MUSZENx2(N57)| E2~a",
+          "numerals_atf": "1(N01)"
+        },
+        {
+          "entry_index": 0,
+          "kind": "missing_sign",
+          "sign": "N18",
+          "atf_count": 0,
+          "predicted_clay_count": 1,
+          "delta": 1,
+          "cost": 1.5,
+          "role": "total_de_caso",
+          "surface": "obverse",
+          "column": "1",
+          "line_id": "4.a",
+          "raw_text": "1(N01) , |SAGxMA| KUR~a SZA |MUSZENx2(N57)| E2~a",
+          "numerals_atf": "1(N01)"
+        }
+      ],
+      "compatible_systems": [],
+      "system_ambiguous": false,
+      "arm": "discrepancy",
+      "blind_id": "B40"
+    }
+  ]
+}
