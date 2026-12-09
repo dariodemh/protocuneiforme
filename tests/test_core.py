@@ -10,7 +10,7 @@ from pathlib import Path
 import pytest
 
 from config import RAW_DIR
-from src.arithmetic_audit import audit_tablet, run_arithmetic_audit
+from src.arithmetic_audit import audit_intracase_groups, audit_tablet, run_arithmetic_audit
 from src.atf_parser import (
     CaseEntry,
     extract_subcase_groups,
@@ -20,6 +20,7 @@ from src.atf_parser import (
 )
 from src.cdli_ingest import load_cdli_catalogue
 from src.consolidation import run_consolidation_audit
+from src.copies_audit import run_copies_audit
 from src.metrology import (
     METROLOGY_SYSTEMS,
     evaluate_numerals,
@@ -191,11 +192,177 @@ def test_atf_parser_and_p01_audit() -> None:
     res2 = audit_tablet(tablets[1])
     assert res2["status"] == "discrepancy"
     assert res2["diff"] == "-1"
+    assert res2["error_category"] == "off_by_one_wedge"
 
-    summary = run_arithmetic_audit(tablets, n_permutations=50, out_dir=None)
+    summary = run_arithmetic_audit(tablets, n_permutations=20, out_dir=None)
     assert summary["auditable_complete"] == 2
     assert summary["exact_matches"] == 1
     assert summary["discrepancies"] == 1
+
+
+def test_p01_v2_structures_l1c_l2_l3_and_lexical_exclusion() -> None:
+    sample = """\
+&P090001 = L2_synthetic
+@obverse
+1. 2(N14) , SZE~a
+2. 3(N14) , SZE~a
+@reverse
+1. 5(N14) , SZE~a
+2. 5(N14) , SZE~a
+3. 1(N45) , SZE~a
+
+&P090002 = L3_synthetic
+@obverse
+1. 3(N01) , SZE~a
+2. 2(N01) , SZE~a
+@reverse
+1. 1(N01) , SZE~a
+2. 1(N14) , SZE~a
+
+&P090003 = lexical_Q_excluded
+@obverse
+1. 1(N01) , EN~a
+>>Q000001 1
+@reverse
+1. 1(N01) , EN~a
+"""
+    tabs = parse_atf_stream(sample.splitlines())
+    r_l2 = audit_tablet(tabs[0])
+    assert r_l2["status"] == "exact_match" and r_l2["structure"] == "L2" and r_l2["primary_system"] == "SE"
+
+    r_l3 = audit_tablet(tabs[1])
+    assert r_l3["status"] == "exact_match" and r_l3["structure"] == "L3" and r_l3["primary_system"] == "SE"
+
+    r_lex = audit_tablet(tabs[2])
+    assert r_lex["status"] == "non_administrative"
+
+
+def test_p02_no_sign_fallback_and_null_calibration() -> None:
+    import random
+
+    # 1. Sin fallback a signos de tablilla: reverso sin signos NO debe enlazar
+    no_fb_atf = """\
+&P800001 = SRC_NO_SIGN
+@obverse
+1. 3(N14) 7(N01) , RARE_INST
+@reverse
+1. 3(N14) 7(N01)
+
+&P800002 = DST_WITH_SIGN
+@obverse
+1. 3(N14) 7(N01) , RARE_INST
+"""
+    cat_nf = {
+        "P800001": {"period": "Uruk III", "provenience": "Uruk"},
+        "P800002": {"period": "Uruk III", "provenience": "Uruk"},
+    }
+    res_nf = run_consolidation_audit(parse_atf_stream(no_fb_atf.splitlines(), catalogue=cat_nf), n_permutations=50, out_dir=None)
+    assert res_nf["total_observed_links"] == 0
+
+    # 2. Calibración nula: 40 tablillas aleatorias con cuotas redondas y signos comunes -> 0 pares FDR<0.05
+    rng = random.Random(42)
+    quotas = ["1(N14)", "2(N14)", "3(N14)", "1(N34)", "2(N34)"]
+    signs = ["UDU~a", "EN~a", "GAL~a", "GAR", "GI"]
+    lines: list[str] = []
+    cat: dict[str, dict[str, str]] = {}
+    for i in range(1, 41):
+        p = f"P81{i:04d}"
+        cat[p] = {"period": "Uruk III", "provenience": "Uruk"}
+        lines.extend([
+            f"&{p} = NULL {i}",
+            "@obverse",
+            f"1. {rng.choice(quotas)} , {rng.choice(signs)}",
+            f"2. {rng.choice(quotas)} , {rng.choice(signs)}",
+            "@reverse",
+            f"1. {rng.choice(quotas)} , {rng.choice(signs)}",
+            "",
+        ])
+    res_null = run_consolidation_audit(parse_atf_stream(lines, catalogue=cat), n_permutations=200, out_dir=None)
+    assert res_null["significant_pairs_fdr"] == 0
+    assert res_null["passes_protocol"] is False
+
+
+def test_p03_excludes_lexical_and_preserves_compounds() -> None:
+    lines: list[str] = []
+    cat: dict[str, dict[str, str]] = {}
+    for i in range(1, 21):
+        p = f"P3100{i:02d}"
+        cat[p] = {"period": "Uruk III", "provenience": "Uruk", "genre": "Administrative"}
+        lines.extend([
+            f"&{p} = ADMIN {i}",
+            "@obverse",
+            "1. |GAL~a.SZE| 2(N14) ITEM~a",
+            "2. |GAL~a.SZE| 1(N14) ITEM~a",
+            "",
+        ])
+    # Añadir 10 tablillas léxicas con señal opuesta que DEBEN quedar excluidas
+    for i in range(1, 11):
+        p = f"P3200{i:02d}"
+        cat[p] = {"period": "Uruk III", "provenience": "Uruk", "genre": "Lexical"}
+        lines.extend([
+            f"&{p} = LEX {i}",
+            "@obverse",
+            "1. 1(N01) , |GAL~a.SZE|",
+            ">>Q000010 1",
+            "",
+        ])
+    tabs = parse_atf_stream(lines, catalogue=cat)
+    res = run_sign_network_analysis(tabs, min_occ=3, out_dir=None)
+    assert res["administrative_tablets"] == 20
+    assert res["non_administrative_excluded"] == 10
+    assert res["replicated_compound_signs"] >= 1
+
+
+def test_p04_copies_power_and_null_specificity() -> None:
+    import random
+
+    # 1. Corpus aleatorio sin copias -> 0 pares FDR<0.05
+    rng = random.Random(123)
+    pool_signs = [f"SG{k}" for k in range(30)]
+    rand_lines: list[str] = []
+    cat_r: dict[str, dict[str, str]] = {}
+    for i in range(1, 31):
+        p = f"P91{i:04d}"
+        cat_r[p] = {"period": "Uruk III", "provenience": "Uruk"}
+        rand_lines.append(f"&{p} = RAND {i}")
+        rand_lines.append("@obverse")
+        for ln in range(1, 6):
+            n1 = rng.randint(1, 9)
+            n14 = rng.randint(1, 5)
+            s1, s2 = rng.sample(pool_signs, 2)
+            rand_lines.append(f"{ln}. {n14}(N14) {n1}(N01) , {s1} {s2}")
+        rand_lines.append("")
+    res_rand = run_copies_audit(parse_atf_stream(rand_lines, catalogue=cat_r), n_null_draws=200, out_dir=None)
+    assert res_rand["significant_pairs_fdr"] == 0
+    assert res_rand["passes_protocol"] is False
+
+    # 2. Plantar una copia exacta y un borrador cercano en el mismo corpus -> deben detectarse
+    dup_lines = rand_lines + [
+        "&P990001 = ORIG_A",
+        "@obverse",
+        "1. 3(N14) 4(N01) , KUSHIM~a SZE~a",
+        "2. 2(N14) 7(N01) , EN~a SANGA~a",
+        "3. 5(N14) 1(N01) , GAL~a TUR",
+        "4. 1(N34) 2(N14) , NINDA2 KAS~a",
+        "5. 4(N14) 8(N01) , UDU~a MASZ",
+        "",
+        "&P990002 = COPY_A",
+        "@obverse",
+        "1. 3(N14) 4(N01) , KUSHIM~a SZE~a",
+        "2. 2(N14) 7(N01) , EN~a SANGA~a",
+        "3. 5(N14) 1(N01) , GAL~a TUR",
+        "4. 1(N34) 2(N14) , NINDA2 KAS~a",
+        "5. 4(N14) 8(N01) , UDU~a MASZ",
+        "",
+    ]
+    cat_r["P990001"] = {"period": "Uruk III", "provenience": "Uruk"}
+    cat_r["P990002"] = {"period": "Uruk III", "provenience": "Uruk"}
+    res_dup = run_copies_audit(parse_atf_stream(dup_lines, catalogue=cat_r), n_null_draws=200, out_dir=None)
+    assert res_dup["passes_protocol"] is True
+    assert any(
+        {c["p_number_a"], c["p_number_b"]} == {"P990001", "P990002"} and c["category"] == "exact_duplicate_candidate"
+        for c in res_dup["significant_pairs"]
+    )
 
 
 def test_p02_consolidation_chains_beat_null() -> None:

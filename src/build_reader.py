@@ -1,4 +1,4 @@
-"""Exporta artefactos JSON ligeros en docs/data/ para el lector web serverless."""
+"""Exporta artefactos JSON ligeros en docs/data/ para el lector web serverless (v2.0)."""
 
 from __future__ import annotations
 
@@ -8,8 +8,21 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from config import DOCS_DATA_DIR, OUT_DIR
+from config import DOCS_DATA_DIR, OUT_DIR, PROTO_DIR
 from src.atf_parser import Tablet
+
+
+def _load_protocol_lock_meta() -> dict[str, Any]:
+    lock_file = PROTO_DIR / "SHA256SUMS.json"
+    proto_file = PROTO_DIR / "protocolos_congelados.json"
+    meta: dict[str, Any] = {}
+    if lock_file.exists():
+        meta.update(json.loads(lock_file.read_text(encoding="utf-8")))
+    if proto_file.exists():
+        pdata = json.loads(proto_file.read_text(encoding="utf-8"))
+        meta["version"] = pdata.get("version", "")
+        meta["corpus_snapshot_sha256"] = pdata.get("corpus_snapshot_sha256", "")
+    return meta
 
 
 def export_web_data(
@@ -17,68 +30,119 @@ def export_web_data(
     audit_summary: dict[str, Any] | None = None,
     consolidation_summary: dict[str, Any] | None = None,
     network_summary: dict[str, Any] | None = None,
+    copies_summary: dict[str, Any] | None = None,
     docs_data_dir: Path = DOCS_DATA_DIR,
-    max_tablets_sample: int = 300,
+    max_tablets_sample: int = 350,
 ) -> dict[str, Path]:
-    """Genera corpus_summary.json, tablets_sample.json y chains.json listos para Hostinger."""
+    """Genera corpus_summary.json, tablets_sample.json, chains.json y copies.json para docs/."""
     docs_data_dir.mkdir(parents=True, exist_ok=True)
 
     period_counts = Counter(t.period or "Unknown" for t in tablets)
     prov_counts = Counter(t.provenience or "Unknown" for t in tablets)
+    genre_counts = Counter(t.genre or "Unspecified" for t in tablets)
+    admin_count = sum(1 for t in tablets if t.is_administrative)
+
+    a = audit_summary or {}
+    c = consolidation_summary or {}
+    n = network_summary or {}
+    cp = copies_summary or {}
 
     summary_payload = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+        "protocol_lock": _load_protocol_lock_meta(),
         "total_tablets": len(tablets),
+        "administrative_tablets": admin_count,
         "periods": dict(period_counts.most_common(12)),
         "proveniences": dict(prov_counts.most_common(12)),
+        "genres": dict(genre_counts.most_common(10)),
         "p01_audit": {
-            "auditable_complete": (audit_summary or {}).get("auditable_complete", 0),
-            "exact_matches": (audit_summary or {}).get("exact_matches", 0),
-            "discrepancies": (audit_summary or {}).get("discrepancies", 0),
-            "observed_match_rate": (audit_summary or {}).get("observed_match_rate", 0.0),
-            "null_mean_match_rate": (audit_summary or {}).get("null_mean_match_rate", 0.0),
-            "p_value": (audit_summary or {}).get("p_value", 1.0),
-            "passes_protocol": (audit_summary or {}).get("passes_protocol", False),
+            "evidence_level": a.get("evidence_level", "pendiente"),
+            "auditable_complete": a.get("auditable_complete", 0),
+            "auditable_tier_A": a.get("auditable_tier_A", 0),
+            "exact_matches": a.get("exact_matches", 0),
+            "exact_matches_tier_A": a.get("exact_matches_tier_A", 0),
+            "intracase_exact": a.get("intracase_exact", 0),
+            "intracase_auditable": a.get("intracase_auditable", 0),
+            "total_nontrivial_equations": a.get("total_nontrivial_equations", 0),
+            "informative_equations_p05": a.get("informative_equations_p05", 0),
+            "discrepancies": a.get("discrepancies", 0),
+            "intracase_discrepancies": a.get("intracase_discrepancies", 0),
+            "observed_match_rate": a.get("observed_match_rate", 0.0),
+            "null_mean_equations": a.get("null_mean_equations", 0.0),
+            "null_max_equations": a.get("null_max_equations", 0),
+            "null_mean_match_rate": a.get("null_mean_match_rate", 0.0),
+            "p_value": a.get("p_value", 1.0),
+            "passes_protocol": a.get("passes_protocol", False),
+            "exact_by_structure": a.get("exact_by_structure", {}),
+            "exact_by_system": a.get("exact_by_system", {}),
+            "error_taxonomy": a.get("error_taxonomy", {}),
         },
         "p02_consolidation": {
-            "total_observed_links": (consolidation_summary or {}).get("total_observed_links", 0),
-            "passes_protocol": (consolidation_summary or {}).get("passes_protocol", False),
-            "provenience_summary": (consolidation_summary or {}).get("provenience_summary", []),
+            "evidence_level": c.get("evidence_level", "pendiente"),
+            "total_compatible_tablet_pairs": c.get("total_compatible_tablet_pairs", 0),
+            "total_observed_links": c.get("total_observed_links", 0),
+            "total_multi_entry_pairs": c.get("total_multi_entry_pairs", 0),
+            "significant_pairs_fdr": c.get("significant_pairs_fdr", 0),
+            "global_summary": c.get("global_summary", {}),
+            "passes_protocol": c.get("passes_protocol", False),
+            "provenience_summary": c.get("provenience_summary", [])[:30],
         },
         "p03_networks": {
-            "signs_evaluated": (network_summary or {}).get("signs_evaluated", 0),
-            "replicated_significant_signs": (network_summary or {}).get("replicated_significant_signs", 0),
-            "passes_protocol": (network_summary or {}).get("passes_protocol", False),
-            "top_positional_signs": (network_summary or {}).get("top_positional_signs", [])[:15],
+            "evidence_level": n.get("evidence_level", "pendiente"),
+            "administrative_tablets": n.get("administrative_tablets", 0),
+            "signs_evaluated": n.get("signs_evaluated", 0),
+            "replicated_significant_signs": n.get("replicated_significant_signs", 0),
+            "replicated_compound_signs": n.get("replicated_compound_signs", 0),
+            "replicated_prenumeral_signs": n.get("replicated_prenumeral_signs", 0),
+            "replicated_postnumeral_signs": n.get("replicated_postnumeral_signs", 0),
+            "passes_protocol": n.get("passes_protocol", False),
+            "top_positional_signs": n.get("replicated_signs_list", n.get("top_positional_signs", []))[:25],
+            "top_pmi_pairs": n.get("top_pmi_pairs", [])[:25],
+        },
+        "p04_copies": {
+            "evidence_level": cp.get("evidence_level", "pendiente"),
+            "eligible_tablets_min_entries": cp.get("eligible_tablets_min_entries", 0),
+            "total_same_period_pairs_tested": cp.get("total_same_period_pairs_tested", 0),
+            "significant_pairs_fdr": cp.get("significant_pairs_fdr", 0),
+            "significant_by_category": cp.get("significant_by_category", {}),
+            "passes_protocol": cp.get("passes_protocol", False),
         },
     }
 
-    audit_index = {}
-    for rec in (audit_summary or {}).get("exact_records", []):
+    audit_index: dict[str, dict[str, Any]] = {}
+    for rec in a.get("exact_records", []):
         audit_index[rec["p_number"]] = rec
-    for rec in (audit_summary or {}).get("discrepancy_records", []):
+    for rec in a.get("discrepancy_records", []):
         audit_index[rec["p_number"]] = rec
 
-    # Priorizar tablillas auditables en la muestra web
     ordered_tabs = sorted(
         tablets,
-        key=lambda t: (0 if t.p_number in audit_index else 1, t.p_number),
+        key=lambda t: (
+            0 if (t.p_number in audit_index and audit_index[t.p_number].get("damage_tier") == "A") else 1,
+            0 if t.p_number in audit_index else 1,
+            t.p_number,
+        ),
     )[:max_tablets_sample]
 
     sample_payload = []
     for t in ordered_tabs:
-        a = audit_index.get(t.p_number)
+        rec = audit_index.get(t.p_number)
         sample_payload.append(
             {
                 "p_number": t.p_number,
                 "designation": t.designation,
                 "period": t.period,
                 "provenience": t.provenience,
+                "genre": t.genre,
                 "cdli_url": t.cdli_url,
-                "audit_status": a["status"] if a else "not_auditable",
-                "primary_system": a.get("primary_system", "") if a else "",
-                "obverse_sum": a.get("obverse_sum", "") if a else "",
-                "reverse_sum": a.get("reverse_sum", "") if a else "",
+                "audit_status": rec["status"] if rec else "not_auditable",
+                "damage_tier": rec.get("damage_tier", "") if rec else "",
+                "structure": rec.get("structure", "") if rec else "",
+                "primary_system": rec.get("primary_system", "") if rec else "",
+                "error_category": rec.get("error_category", "") if rec else "",
+                "obverse_sum": rec.get("obverse_sum", "") if rec else "",
+                "reverse_sum": rec.get("reverse_sum", "") if rec else "",
+                "diff": rec.get("diff", "") if rec else "",
                 "obverse": [
                     {"line_id": e.line_id, "raw_text": e.raw_text, "signs": e.signs, "numerals": e.numerals}
                     for e in t.obverse_entries[:25]
@@ -90,17 +154,20 @@ def export_web_data(
             }
         )
 
-    chains_payload = (consolidation_summary or {}).get("chains", [])[:200]
+    chains_payload = c.get("chains", [])[:200]
+    copies_payload = cp.get("significant_pairs", cp.get("top_candidate_pairs", []))[:200]
 
     p_summary = docs_data_dir / "corpus_summary.json"
     p_sample = docs_data_dir / "tablets_sample.json"
     p_chains = docs_data_dir / "chains.json"
+    p_copies = docs_data_dir / "copies.json"
 
     p_summary.write_text(json.dumps(summary_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     p_sample.write_text(json.dumps(sample_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     p_chains.write_text(json.dumps(chains_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    p_copies.write_text(json.dumps(copies_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    return {"summary": p_summary, "sample": p_sample, "chains": p_chains}
+    return {"summary": p_summary, "sample": p_sample, "chains": p_chains, "copies": p_copies}
 
 
 def load_json_if_exists(path: Path) -> dict[str, Any] | None:
@@ -116,4 +183,5 @@ def rebuild_web_from_outputs(tablets: list[Tablet], out_dir: Path = OUT_DIR) -> 
         audit_summary=load_json_if_exists(out_dir / "arithmetic_audit.json"),
         consolidation_summary=load_json_if_exists(out_dir / "consolidation_chains.json"),
         network_summary=load_json_if_exists(out_dir / "sign_networks.json"),
+        copies_summary=load_json_if_exists(out_dir / "copies_audit.json"),
     )

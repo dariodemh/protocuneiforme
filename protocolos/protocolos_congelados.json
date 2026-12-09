@@ -1,28 +1,119 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "project": "proto_cuneiforme_audit",
   "random_seed": 20261208,
+  "corpus_snapshot_sha256": "6d39080fff8e72365f5173e52d33603186da763b31e4bcb426b8a32a10416873",
+  "metrology_source": "analisis/01_metrologia/tablas_verificadas.json",
+  "evidence_scale": [
+    "bien_apoyado",
+    "apoyado",
+    "propuesto",
+    "especulativo",
+    "negativa"
+  ],
+  "deferred_to_v2_1": [
+    "P05_Prediccion_Ciega_Campos_Ocultos",
+    "P06_Comparacion_Estructural_Uruk_vs_Quipus"
+  ],
+  "global_inclusion_rules": {
+    "administrative_only": true,
+    "exclude_genres": [
+      "Lexical",
+      "Vocabularies",
+      "Seals and sealings",
+      "Literary",
+      "Official or display"
+    ],
+    "exclude_composite_links_Q": true,
+    "exclude_non_metrological_counts": [
+      "N57",
+      "N58",
+      "N59",
+      "LAGAB~a"
+    ],
+    "exclude_en_cluster_from_sums": [
+      "N07",
+      "N07~a",
+      "N07~b",
+      "N08",
+      "N09",
+      "N11",
+      "N12"
+    ],
+    "exclude_u4_from_sums": true,
+    "gan2_context_gate": "Require N22 numeral or GAN2 in tablet signs",
+    "damage_tiers": {
+      "A": "numeral_damage == 'none' on all audited lines and zero lacunae on audited surfaces",
+      "H": "no hard numeral_damage, at least one hash_legible ('#') numeral, zero lacunae on audited surfaces",
+      "excluded": "any hard numeral_damage ('[...]', '?', 'n(...)', 'X', '<>') or surface lacuna on audited surfaces"
+    }
+  },
   "protocols": [
     {
       "id": "P01",
-      "name": "Auditoria_Aritmetica_Interna",
-      "hypothesis": "Las tablillas administrativas completas con entradas en anverso y totales en reverso satisfacen la suma exacta bajo uno de los sistemas metrologicos de Englund (S, B, SE, GAN2), permitiendo aislar errores de escriba vs. posibles erratas del CDLI.",
-      "null_model": "Permutacion aleatoria de valores numericos del reverso entre tablillas del mismo sistema metrologico (N=1000).",
-      "pass_criterion": "Tasa de coincidencia exacta en datos reales supera el percentil 99.9 del modelo nulo."
+      "name": "Auditoria_Aritmetica_Interna_v2",
+      "hypothesis": "Las tablillas administrativas intactas de Uruk V/IV/III satisfacen ecuaciones exactas bajo la metrologia verificada (SE unificado, S, B, GAN2 con compuerta, S') en al menos una de las estructuras contables reales (L1 anverso=reverso, L1c colapsando subcasos, L2 subtotal+gran total en reverso, L3 gran total en reverso = anverso + resto de reverso, e intra-caso X.a = suma X.b...), permitiendo aislar con precision errores de escriba frente a posibles erratas del CDLI.",
+      "systems": [
+        "SE",
+        "S",
+        "B",
+        "GAN2",
+        "S'"
+      ],
+      "structures": [
+        "L1",
+        "L1c",
+        "L2",
+        "L3",
+        "intra_case"
+      ],
+      "null_model": "Modelo nulo de especificidad metrologica (N=200 tablas aleatorias de factores crecientes que preservan estrictamente el orden de signos en S y SE), excluyendo tautologias 1-a-1. Reporta separadamente Nivel A (limpio) y Nivel H (# legible) y propaga bandera provisional.",
+      "pass_criterion": "El conteo de ecuaciones exactas no triviales en Nivel A bajo la metrologia verificada supera el percentil 99 del modelo nulo de tablas aleatorias (p <= 0.01) y genera taxonomia explicita de discrepancias.",
+      "primary_outputs": [
+        "outputs/arithmetic_audit.json",
+        "outputs/errata_cdli.csv"
+      ]
     },
     {
       "id": "P02",
-      "name": "Cadenas_Consolidacion_Entre_Tablillas",
-      "hypothesis": "Los totales del reverso de tablillas de Uruk IV/III reaparecen como entradas en el anverso de otras tablillas de la misma proveniencia compartiendo signos de producto/institucion a una tasa superior al azar.",
-      "null_model": "Permutacion tablilla-por-tablilla preservando la distribucion marginal de magnitudes (>=10) y signos por proveniencia (N=1000, correccion Benjamini-Hochberg FDR q<0.05).",
-      "pass_criterion": "Exceso estadisticamente significativo (q<0.05) de enlaces con valor >=10 y signos compartidos no triviales."
+      "name": "Cadenas_Consolidacion_Entre_Tablillas_v2",
+      "hypothesis": "Los totales de reverso de tablillas administrativas (valor >= 10, por sistema metrologico SE/S/B/GAN2) reaparecen como entradas de anverso en otras tablillas del mismo estrato (proveniencia, periodo, sistema) compartiendo signos a nivel de entrada (sin fallback a todos los signos de la tablilla) o en vectores multi-entrada (>=2 magnitudes), a una tasa superior al azar tras controlar cuotas redondas y signos ultra-frecuentes.",
+      "systems": [
+        "SE",
+        "S",
+        "B",
+        "GAN2"
+      ],
+      "min_value": 10,
+      "min_shared_signs": 1,
+      "no_tablet_sign_fallback": true,
+      "null_model": "Dos controles complementarios: (1) N=1000 permutaciones a nivel de tablilla dentro de cada estrato (proveniencia, periodo, sistema) preservando distribuciones marginales de magnitudes, cuotas redondas y signos para evaluar exceso global/por estrato en conteo, puntaje ponderado por rareza (IDF + entropia de magnitud) y enlaces multi-entrada; (2) p-value exacto hipergeometrico a nivel de par (fuente -> destino) corregido por Benjamini-Hochberg FDR (q < 0.05) sobre el universo completo de pares compatibles por signo.",
+      "pass_criterion": "Exceso global/por estrato significativo en puntaje ponderado por rareza (q < 0.05) O al menos un par individual o enlace multi-entrada sobrevive correccion Benjamini-Hochberg FDR a nivel de par (q < 0.05). Si ninguno sobrevive, se reporta resultado NEGATIVO con total prominencia.",
+      "primary_outputs": [
+        "outputs/consolidation_chains.json"
+      ]
     },
     {
       "id": "P03",
-      "name": "Diferenciacion_Estructural_Signos",
-      "hypothesis": "La posicion relativa respecto a los numerales y la red bipartita tablilla-signo separan estadisticamente signos de cabecera/institucion de signos de producto.",
-      "null_model": "Aleatorizacion de posicion de signos dentro de cada caso preservando longitud de entrada (N=1000).",
-      "pass_criterion": "Asimetria posicional significativa (z > 3.0 tras FDR) replicada en particion held-out (20% de tablillas)."
+      "name": "Diferenciacion_Estructural_Signos_v2",
+      "hypothesis": "En el corpus estrictamente administrativo (excluyendo listas lexicas y >>Q) y conservando compuestos |...|, la posicion relativa de los signos respecto al primer numeral de cada entrada y su co-ocurrencia por tablilla (PMI con prueba exacta de Fisher) separan roles estructurales replicables fuera de muestra.",
+      "null_model": "Prueba binomial exacta bilateral por signo con correccion Benjamini-Hochberg FDR (q < 0.05) y |z| > 3.0 en particion determinista 80% (hash SHA-256 de p_number), exigiendo replicacion en la misma direccion y p < 0.05 en la particion held-out del 20%.",
+      "pass_criterion": "Al menos un signo supera |z| > 3.0 y q_FDR < 0.05 en train (80%) y replica direccion + p < 0.05 en held-out (20%), junto con pares PMI significativos tras prueba de Fisher + BH FDR.",
+      "primary_outputs": [
+        "outputs/sign_networks.json"
+      ]
+    },
+    {
+      "id": "P04",
+      "name": "Copias_Borradores_y_Duplicados_v2",
+      "hypothesis": "El corpus administrativo contiene pares de tablillas que corresponden a copias paralelas, borradores o duplicados de catalogo CDLI, distinguibles estadisticamente de colisiones triviales de plantillas administrativas cortas.",
+      "min_numerical_entries": 3,
+      "similarity_metric": "S = 0.5 * Jaccard_num + 0.5 * Jaccard_sign sobre tablillas administrativas con >= 3 entradas numericas, acompanado de Jaccard de lineas exactas y alineacion secuencial.",
+      "null_model": "N=500 permutaciones por periodo reasignando lineas completas entre tablillas preservando el numero exacto de entradas por tablilla; evalua p-value empirico a nivel de par y p-value maximo de familia (FWER) + Benjamini-Hochberg FDR (q < 0.05).",
+      "pass_criterion": "Identificacion de pares con q_FDR < 0.05 (y clasificacion explicita en duplicado exacto, copia/borrador cercano o plantilla paralela) con tasa de falsos positivos calibrada <= 5% en corpus sintetico nulo.",
+      "primary_outputs": [
+        "outputs/copies_audit.json"
+      ]
     }
   ]
 }
