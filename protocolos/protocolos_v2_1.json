@@ -1,0 +1,165 @@
+{
+  "version": "2.1.0",
+  "project": "proto_cuneiforme_audit",
+  "base_protocol": {
+    "file": "protocolos_congelados.json",
+    "version": "2.0.0",
+    "sha256": "7d5959a17be8dcfe2184a56778aa591c883078ad5162a0d4eee664037efa523a"
+  },
+  "corpus_snapshot_sha256": "6d39080fff8e72365f5173e52d33603186da763b31e4bcb426b8a32a10416873",
+  "random_seed": 20261209,
+  "regla": "v2.0 sigue congelado e intacto. v2.1 añade protocolos nuevos y documenta desviaciones; no reescribe resultados de v2.0. Ningún análisis de v2.1 se corre sobre el corpus antes de que este archivo esté sellado en SHA256SUMS_v2_1.json.",
+  "desviaciones_documentadas_de_v2_0": [
+    {
+      "id": "D1",
+      "protocolo": "P03",
+      "hecho": "El código de P03 emitió evidence_level = bien_apoyado y passes_protocol = true (outputs/sign_networks.json). El informe de Ronda 2 lo reclasificó a mano como artefacto_metodologico tras ver los resultados (193/193 signos 'post-numeral': convención editorial del ATF, numeral , signo).",
+      "decision_v2_1": "El veredicto oficial de P03 v2.0 queda como 'pasa según criterio pre-registrado; criterio inválido por artefacto de transliteración'. P03 se retira; ver P03 en 'protocolos'."
+    },
+    {
+      "id": "D2",
+      "protocolo": "P04",
+      "hecho": "Cuatro de los 8 pares significativos de P04 tienen p_value_exact = 0.0: es round(p, 10) aplicado a una p hipergeométrica analítica (src/copies_audit.py:231), no un nulo empírico sin excedencias.",
+      "decision_v2_1": "Reportar 'p < 1e-10 (redondeo)' o log10(p). La regla p < 1/(N+1) se aplica solo a p empíricas."
+    },
+    {
+      "id": "D3",
+      "protocolo": "P04",
+      "hecho": "Ronda 4 escribió 'validación externa 100 %'. Solo 2 de 8 pares tienen respaldo bibliográfico citado; 1 es falso positivo (P005438/P325759); 5 no se han contrastado.",
+      "decision_v2_1": "Se reporta 2/8 validados, 1/8 falso positivo, 5/8 sin contrastar. Las citas bibliográficas deben copiarse de la ficha CDLI con fecha de consulta; las no verificadas se marcan como tales."
+    },
+    {
+      "id": "D4",
+      "protocolo": "P04",
+      "hecho": "El filtro J_sign >= 0.35 se propuso después de ver el falso positivo P005438/P325759.",
+      "decision_v2_1": "Se adopta como regla prospectiva (P04b). Su aplicación a los 8 pares de v2.0 se reporta solo como análisis de sensibilidad, no como nuevo resultado confirmatorio."
+    },
+    {
+      "id": "D5",
+      "protocolo": "P01",
+      "hecho": "P003761 obv col 3 caso 1: el mismo caso da Δ = -10 en S (35 frente a 30 + 15 = 45, lectura de SINTESIS.md y triaje_epigrafico.md) y Δ = -6 en SE (23 frente a 18 + 11 = 29, lo que exporta errata_cdli.csv). P01 v2.0 elige, para cada discrepancia, el sistema con menor |Δ|; esa regla no estaba justificada y puede asignar un sistema equivocado (bifurcación analítica).",
+      "decision_v2_1": "Cuando más de un sistema es compatible, la discrepancia se reporta en TODOS los sistemas compatibles, sin elegir por menor |Δ| ni por criterios de contexto no operacionalizados. La predicción registrada de P08 para P003761 usa SE (la del CSV) y se evalúa tal cual, anotando la ambigüedad."
+    },
+    {
+      "id": "D6",
+      "protocolo": "P01",
+      "hecho": "Los informes usan Δ = anverso − reverso en prosa y errata_cdli.csv usa diff = reverso − anverso (P006250: -2 en prosa, +2 en CSV).",
+      "decision_v2_1": "Convención única: Δ = reverso (o total de caso) − anverso (o suma de partidas)."
+    },
+    {
+      "id": "D7",
+      "protocolo": "P02",
+      "hecho": "Se citó p = 0.991 (puntaje ponderado) junto a 12 vs 21.96 enlaces, cuyo p es 0.994.",
+      "decision_v2_1": "Cada p se reporta junto a su propio estadístico."
+    },
+    {
+      "id": "D8",
+      "protocolo": "P01",
+      "hecho": "p = 0.004975 = 1/201 es el mínimo alcanzable con 200 tablas nulas.",
+      "decision_v2_1": "Se reporta como p <= 0.005 (cota por número de permutaciones) junto al máximo nulo (212) frente al observado (255)."
+    },
+    {
+      "id": "D9",
+      "protocolo": "P04",
+      "hecho": "v2.0 especificaba para P04 un p empírico con nulos de 500 extracciones por tamaño, pero la BH se aplicó a la p hipergeométrica analítica (src/copies_audit.py:284), con el p empírico solo como filtro adicional (<= 0.05). Desviación código-protocolo no documentada en v2.0.",
+      "decision_v2_1": "Se documenta. P04b (próxima corrida) aplicará BH a la p empírica."
+    },
+    {
+      "id": "D10",
+      "protocolo": "Ronda 3",
+      "hecho": "El barrido de 22.05 M de pares (Kushim, Kish/Umma, 30 clústeres) fue exploratorio y no estaba pre-registrado.",
+      "decision_v2_1": "Sus hallazgos solo generan hipótesis. P02b nace de ahí: el par Kushim se excluye del estadístico y su evidencia máxima es 'apoyado'."
+    },
+    {
+      "id": "D11",
+      "protocolo": "Ronda 4",
+      "hecho": "La lectura de P006250 obv 1.3 como 7-8 N01 la hizo un modelo que sabía que la cuenta cerraría con 8 (lectura no ciega).",
+      "decision_v2_1": "Las inspecciones visuales con hipótesis conocida se rotulan 'no ciegas' y no cuentan como evidencia de errata. Ver dossier de P006250 (Ronda 5)."
+    }
+  ],
+  "protocols": [
+    {
+      "id": "P07",
+      "name": "Metrologia_sin_Valores_por_Votacion",
+      "script": "analisis/05_metrologia_ciega/metrologia_ciega.py",
+      "hypothesis": "Sin recibir ninguna tabla de valores (con la asignación de signos a sistemas como dato previo), la votación por unidades independientes sobre ecuaciones contables recupera los factores verificados en Ronda 1 (control positivo, que NO es validación independiente: reutiliza las mismas ecuaciones) y, si pasan todos los controles, asigna valores a signos aún no resueltos.",
+      "inputs_permitidos": "Normalización de signos; asignación de signos a sistemas (Englund/Damerow); clase de la tablilla por presencia de signos exclusivos (SE, B, S′, GAN2 por compuerta N22/GAN2); S por defecto; tablillas con signos exclusivos de >= 2 clases, descartadas. Incógnitas restringidas a {unidad, controles, objetivos} de la clase: ecuaciones con otros signos se descartan. Unidad: N01 = 1 (N02 = 1 en S′). Ninguna tabla de valores.",
+      "inclusion": "Administrativas, nivel A u H. L1 solo con anverso de primer nivel (sin las hojas de grupos cuya cabecera tiene numerales) y reverso de exactamente 1 línea numérica. Intra-caso con >= 2 hojas. Signos EN excluidos salvo N08 en GAN2 (desviación declarada, limitada a P07). Vectores de coeficientes nulos descartados. Riesgo declarado: el parser aún parte agrupaciones '( ... )a' (corrección diferida a v2.2).",
+      "algoritmo": "Pelado: en cada ronda, las ecuaciones con un único signo desconocido votan su valor (> 0); cada UNIDAD independiente (clúster de tablillas unidas por pares de copia de P04: significativos y candidatos) emite un voto por signo, el mayoritario de sus ecuaciones, y se abstiene si empata. Se acepta el signo con más unidades si: >= 3 unidades, cuota >= 0.5 y >= 2 x el segundo valor. Desempate: apoyo, cuota y nombre del signo. Decisión del analista frente a la auditoría: NO se unen tablillas con vectores de coeficientes idénticos, porque fundiría como un solo testigo a tablillas independientes que registran la misma equivalencia (p. ej., 10 N01 = 1 N14).",
+      "null_model": "Nulo condicional por ronda: para el signo u aceptado en la ronda r, se fija el conjunto de conocidos de esa ronda, se desarreglan los lados 'total' entre ecuaciones de la clase (exigiendo p_number distinto) y se mide el máximo de unidades que apoyan un mismo valor de u. N = 10 000 (semilla 20261209). p = (#nulo >= obs + 1)/(N + 1). BH sobre la familia de los 31 objetivos pre-registrados (no aceptados entran con p = 1).",
+      "control_positivo": "Por clase. S: N14 = 10 y N34 = 60 exactos y ningún control erróneo. SE: >= 5 de {N39~a, N24, N14, N45, N34, N48} exactos y ningún control erróneo. B: ningún control (N14 = 10, N34 = 60) erróneo. Un control erróneo hace fallar la clase y sus objetivos pasan a 'no_evaluable'.",
+      "validacion_holdout": "Partición por clúster: SHA-256(unidad) mod 10 >= 7 = prueba. (a) Ecuaciones exactas en prueba con la tabla de entrenamiento frente a 1000 tablas aleatorias, sobre el subconjunto común de signos (informativo: ese nulo preserva el orden de signos y no puede fallar fácilmente). (b) Por objetivo: ecuaciones de prueba con el objetivo, totalmente determinadas, que cierran con el valor de entrenamiento frente al mejor alternativo v·f o v/f, f en {2,3,4,5,6,10,12}; exige >= 2 cierres y estrictamente más que cualquier alternativa.",
+      "objetivos": "S: N50. B: N51, N54, N56. S′: N15, N35. GAN2: N22, N14, N50, N45, N08. SE: fracciones finas (N16, N26, N27, N28, N29~a/b/c, N30~a/c), N37, N24~b, y signos de subsistemas (N41, N42~a, N25, N24~a, N40, N46, N47, N36, N49).",
+      "pass_criterion": "Un objetivo es 'resuelto' solo si: q_BH <= 0.01, estable, pasa el hold-out por objetivo, su clase pasa los controles (positivo o semi-sintético) y el control negativo EN pasa. Aceptado pero sin todo lo anterior: 'candidato_no_confirmado'. Sin votos suficientes: 'no_resuelto' (negativo explícito). Clases con < 3 ecuaciones: 'no_evaluable'.",
+      "riesgos_declarados": "Clasificación por presencia puede mezclar tablillas S y SE que solo usan N01/N14/N34 (contaminación de votos); las fracciones finas de ŠE se cancelan entre lados y no generan votos; los valores aceptados temprano condicionan los posteriores (propagación de errores).",
+      "control_semisintetico": "Para B, S′ y GAN2: se conservan los lados de partidas reales, se reescriben los totales con 100 tablas plantadas (generador de P01; N08 con valor plantado aleatorio en GAN2) y se corrompe la misma fracción de ecuaciones que no cierran en S y SE. Si la recuperación exacta de los objetivos plantados es < 80 %, los objetivos de la clase son 'no_evaluable'.",
+      "control_negativo": "P07 sobre ecuaciones L1 de tablillas EN (reverso no sumatorio según Ronda 1), con su signo más frecuente como unidad y nulo condicional (N = 1000): debe dar 0 signos con q_BH <= 0.01. Si falla, ningún objetivo puede declararse 'resuelto'.",
+      "estabilidad": "Deja-uno-fuera: cada signo aceptado se vuelve a votar con los demás fijos; si cambia el ganador, es 'inestable'. Se reporta la tasa de cierre de las ecuaciones totalmente determinadas por clase y una tabla por periodo (sensibilidad Uruk IV frente a III)."
+    },
+    {
+      "id": "P08",
+      "name": "Detector_de_Erratas_Prediccion_Ciega",
+      "registro": {
+        "file": "analisis/04_prediccion_ciega/predicciones_registradas.json",
+        "sha256": "d96629a539d9c2326b635c854f448c19c641b57f177d6d80b9222ec8ff44836a",
+        "commit": "d680531",
+        "registrado_antes_de_fotos": true
+      },
+      "hypothesis": "Ver 'hipotesis' en el archivo registrado: H_detector_localizacion (>= 70 % de las diferencias foto-ATF caen en un locus predicho y superan la cobertura por azar) y H_detector_cierre.",
+      "lectura": "Lectores ciegos (agentes sin acceso al ATF con cuentas, a las predicciones ni al repositorio) cuentan cuñas por línea en la foto oficial de CDLI con confianza alta/media/baja/ilegible. Solo cuentan lecturas alta o media. Lectura por modelo: señal de triaje, no colación; toda errata propuesta requiere colación humana sobre foto/RTI.",
+      "analisis": "Por tablilla: (a) lista de tokens donde la lectura ciega difiere del ATF; (b) si alguna diferencia coincide con un locus predicho (línea, signo y dirección); (c) si la ecuación cierra con la lectura ciega; (d) clasificación: errata_candidata (cierra con la foto), error_escriba (foto = ATF en todos los tokens legibles), discrepante_no_predicha, no_evaluable. La tasa de acierto se compara con la cobertura media por azar de las tablillas con diferencias.",
+      "limitaciones_declaradas": "P464165 no tiene foto en CDLI (no evaluable). Resolución de varias fotos < 600 px de ancho. Un único lector por tablilla.",
+      "estado_v2_1": "PILOTO. Un solo lector por tablilla (modelo de visión, sin calibrar, posiblemente con el ATF de CDLI memorizado) y con una regla de orientación en sus instrucciones ('línea 1 = arriba a la derecha') que los lectores encontraron inconsistente con las fotos del CDLI. El análisis primario es evaluar_lecturas.py (commit c52ed52, previo a las lecturas). El análisis secundario evaluar_lecturas_v2_1.py (clase no_ecuacion, Fisher por token, mínimo 8 unidades con diferencias, estratos) se fijó DESPUÉS de leer los resúmenes de los lectores y se rotula así.",
+      "diseno_confirmatorio_v2_2": "Dos lectores independientes de modelos distintos, imágenes renombradas sin EXIF, regla de orientación corregida, 20 tablillas de control que cierran intercaladas a ciegas, κ por token >= 0.6 y solo diferencias concordantes."
+    },
+    {
+      "id": "P02b",
+      "name": "Consolidacion_Partida_por_Partida",
+      "script": "analisis/06_consolidacion_items/p02b_consolidacion_items.py",
+      "hypothesis": "Las consolidaciones por re-listado (B contiene todas las partidas de A y añade >= 2) se concentran dentro de un mismo archivo (procedencia) más de lo que explica el azar.",
+      "definiciones": "Ver docstring del script. Partida = línea de anverso con numerales y >= 1 signo no numérico, sin daño numérico duro. Elegible: >= 3 partidas (MIN_ITEMS). Frecuencia = nº de tablillas elegibles distintas que contienen la partida. Copia/borrador (aparte): |B|-|A| <= 1, par P04 (significativo o candidato), |A|/|B| >= 0.8 o misma designación. Candidato: no copia, |B \\ A| >= 2, |A| >= 3. Informativo: >= 2 partidas distintas de A con frecuencia <= 5.",
+      "null_model": "Primario: permutación de la etiqueta de procedencia entre tablillas del mismo periodo (1000). Estadístico: componentes conexos de pares candidatos informativos con la misma procedencia, excluyendo la arista P005375–P005374. Secundario (suelo informativo): reparto de partidas dentro de procedencia x periodo (200).",
+      "pass_criterion": "p <= 0.01, >= 3 componentes y >= 2 grupos procedencia x periodo. Evidencia máxima 'apoyado'. Control de código: si el par Kushim no sale como candidato, P02b = 'no_evaluable' sin re-ajustes.",
+      "riesgos_declarados": "Copias con una línea añadida (borradores) cuentan como contención; se separarán en el reporte comparando con los pares de P04. Grupos de procedencia 'uncertain' mezclan colecciones.",
+      "potencia_declarada": "Calculada antes de correr, solo con metadatos de procedencia: Σπ² = 0.919 en Uruk IV (casi todo es de Uruk: harían falta ~55 componentes para p <= 0.01, sin potencia), 0.293 en Uruk III (~4 componentes) y 0.262 en Uruk V (~4)."
+    },
+    {
+      "id": "P01b",
+      "name": "Estructura_L2b_Subtotal_Parcial_en_Reverso",
+      "script": "analisis/07_p01b_l2b/l2b.py",
+      "hypothesis": "Entre las tablillas que no cierran con L1/L1c/L2/L3, una línea del reverso igual a Σ anverso (colapsado por sub-casos), con vector de cuentas distinto, aparece más de lo que permiten tablas aleatorias Y más de lo que da el emparejamiento estructural aleatorio.",
+      "null_model": "(1) 1000 tablas aleatorias del generador de P01; (2) estructural: 1000 desarreglos entre candidatos (Σ anverso de i frente a líneas del reverso de j). Ambos p <= 0.01.",
+      "pass_criterion": "Ambos nulos p <= 0.01. Excluye P006198 (inspiró L2b). Niveles A y H y aciertos con signos provisionales, por separado. Estrato separado: no se suma a P01. Nota: L2b se añadió tras ver P006198 (camino bifurcado declarado)."
+    },
+    {
+      "id": "P04b",
+      "name": "Copias_con_Filtro_de_Signos",
+      "hypothesis": "Igual que P04 v2.0, exigiendo además J_sign >= 0.35 para que un par se clasifique como copia.",
+      "estado": "Regla prospectiva para la próxima corrida completa (ver D4). En esta ronda solo análisis de sensibilidad sobre los 8 pares de v2.0."
+    },
+    {
+      "id": "P03",
+      "name": "Roles_Sintacticos_Retirado",
+      "estado": "Retirado. El orden de los signos dentro de un caso en el ATF es una decisión editorial, por lo que ninguna prueba de posición basada en la transliteración mide sintaxis antigua. Cualquier sucesor requiere datos de disposición física (coordenadas de signos en la foto), que el proyecto no tiene."
+    }
+  ],
+  "deferred_to_v2_2": [
+    "P05_Prediccion_Ciega_Campos_Ocultos",
+    "P06_Comparacion_Estructural_Uruk_vs_Quipus",
+    "Correccion del parser para agrupaciones ( ... )a"
+  ],
+  "code_sha256": {
+    "analisis/05_metrologia_ciega/metrologia_ciega.py": "4f3ea5197a4e07e0e5b44aeeae4f4473022dcfafbf83a558026a293d1eb4189c",
+    "analisis/06_consolidacion_items/p02b_consolidacion_items.py": "dda75166b7744f36195ab86676cfca82ebf9967af245788f0f18028457e57f2e",
+    "analisis/07_p01b_l2b/l2b.py": "dc22bc5a0788cc0cc1b9ce847396e82a80bc50184cb1c53a70346f55cf479375",
+    "analisis/04_prediccion_ciega/registrar_predicciones.py": "9001d83df3d7421e024cca3418e81f6a51c4b3bc2dc33076518f558969df4725",
+    "analisis/04_prediccion_ciega/evaluar_lecturas.py": "d6b892b8c11c138887e06a801aa8a235e9dd0169b6307b5f13732679da7364c5",
+    "src/metrology.py": "fb8a9ed423174df25e015b062c2d7b9e5ebc135f8212f1632325250da9dd218a",
+    "src/arithmetic_audit.py": "3bda411e645b786a29e2a60dbc4e1899d15a47068ba23b4da463a4b1611780f7",
+    "src/atf_parser.py": "3474cef8ae219848dbf10378c74c61ddbaeaa4b91be94cd7e4a36997ca29cbb2",
+    "run_pipeline.py": "e0b4b6b43f106e9b794c1360eff7feef1804e182e2efc0717f7a47f6ec2b19dd",
+    "config.py": "93d53b959ff6ff6cf7f26af64ae978a941bcedbd7ce2547e3c513a168e136611"
+  },
+  "nota_ejecucion_previa": "Antes del congelamiento, P07, P02b y P01b solo se ejecutaron con --selftest (datos sintéticos). El único dato del corpus consultado para el diseño fue la distribución de procedencias por periodo (potencia de P02b).",
+  "revision_adversarial": "Auditoría independiente previa al congelamiento: 7 bloqueantes y 9 importantes incorporados; una sugerencia rechazada con motivo (ver P07.algoritmo)."
+}
