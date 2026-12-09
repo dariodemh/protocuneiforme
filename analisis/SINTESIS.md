@@ -69,3 +69,16 @@ Extractor limpio temporal (sub-casos, variantes `~a/@f`, coma, compuestos; exclu
 - Correr `python -m src.claude_redteam --step all` (Haiku → Opus Abogado del Diablo) al reanudarse cuota de Claude CLI (02:40 America/Lima).
 - Triaje visual en `cdli.earth` (7 tablillas de Ronda 1 + `P325217/P325487`, `P003531/P003587`, `P006198`).
 - Documentar y congelar **v2.1** tras la auditoría de Opus (paréntesis `( ... )a`, rediseño de P03, filtro `J_sign` en P04, `L2b` en P01).
+
+## Ronda 2b y Ronda 3 — Triaje Epigráfico Local + Escaneo Exacto de 22.05M Pares (`analisis/02_auditoria_p01_p04/triaje_epigrafico.md`, `analisis/03_gpu_escala/`)
+
+- **Bloqueo temporal de navegador:** Chrome DevTools devolvió `ENOENT` en `DevToolsActivePort` (depuración remota no activa en Chrome). En su lugar se ejecutó el triaje completo sobre los metadatos físicos y el ATF del JSONL oficial local (`cdli_uruk_raw.jsonl`), más un escaneo matricial exacto `6,642 × 6,642` (`22,054,761` pares) en `0.587 s`.
+- **Triaje físico P04:** `P325217` (`CUNES 50-11-001`, `58×46×11 mm`) y `P325487` (`CUNES 51-07-005`, `61×44×22 mm`) son **dos tablillas físicas distintas** (espesor doble), descartando duplicado de catálogo y dejando la dicotomía *recibo gemelo real vs. copy-paste del ATF*. `P003531` y `P003587` comparten cuadrícula exacta `Nc XVII,1` (`W 20274`). El trío de Jemdet Nasr (`MSVO 1, 163/165/169`) mide ~`50×45×19 mm` en los 3 casos.
+- **Triaje Top 20 discrepancias Tier A (P01):** Aislados **7 nuevos errores aritméticos de escriba / posibles erratas CDLI de alta confianza** adicionales a `P231788` y `P257531`:
+  - **Patrón cognitivo repetido ("columna final olvidada"):** `P006279 (MS 3887)` (`col 1 (8) + col 2 (10) = 18`, olvida la única línea de `col 3` → `19 vs 18`) y `P003706 (W 20423)` (`col 1 = 7`, olvida la única línea de `col 2` → `8 vs 7`).
+  - **Sub-casos hermanos exactos con 1 error:** `P006395 (CUSAS 31, 118)` (`1.a` y `2.a` exactos, `3.a` escribe `30` por `18+13=31`), `P003761 (W 20494,01)` (`col 2` exacto `84` en `S`, `col 3` escribe `35` por `45`, `-1 N14`), `P464165 (CUSAS 31, 082)` (`4.a` `21 vs 20` + nota editorial `# expect 4.0.1.5 ?`), `P387736 (CUSAS 31, 022)` (`6.a` sin `1(N01)` → `9 vs 10`), `P005422` (`17 vs 16`) y `P003504` (`18 vs 17`, mismo archivo `W 20274`).
+  - Separados `P006198` (exacto `3984=3984` + `1 ESZDA` aparte) y `P004430` (ledger cruzado por categoría).
+- **Escaneo completo `22.05M` pares (`analisis/03_gpu_escala/informe.md`):**
+  - **`P005476 (MSVO 4, 74, Kish, IM 002011 ?)` ↔ `P006429 (CUSAS 31, 005, Umma, Anonymous)`** (`cos_sign = 0.9742`, #2 de 22M): anverso prácticamente idéntico incluyendo `|ZATU651xEN~a|` y `ZATU697~a?` — **candidato mayor a duplicado de catálogo / proveniencia errónea Kish vs. Umma**.
+  - **`P005375 (MSVO 3, 64)` → `P005374 (MSVO 3, 63)`** (`cos_comb = 0.8582`, #8 de 22M, **archivo de Kushim `KU~b2 SZIM~a`**): `P005374` recopia **las 4 partidas exactas de `P005375`** (`324+49+42+198 = 613`) + 4 nuevas partidas (`95`) = **`708` exacto**. Revela consolidación *por partidas* (explicando el negativo escalar de P02 v2.0).
+  - Reconstruidos a ciegas 30 clústeres de archivo que recuperan lotes reales (`W 13946`, `W 20274`, `MSVO 1, 161–170` y el sellado `P274834 ↔ W 15770,i`).

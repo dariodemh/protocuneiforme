@@ -1,0 +1,1756 @@
+{
+  "device": "cpu",
+  "gpu_name": "cpu",
+  "gpu_elapsed_sec": 0.5869,
+  "total_elapsed_sec": 1.2658,
+  "admin_tablets": 6642,
+  "total_pairs_evaluated": 22054761,
+  "eligible_tablets_min4_signs": 2653,
+  "background_quantiles_cos_comb": {
+    "p50": 0.0268,
+    "p99": 0.2561,
+    "p999": 0.4167,
+    "p9999": 0.6159,
+    "max_200k": 0.8598
+  },
+  "threshold": {
+    "cos_comb_min": 0.72,
+    "cos_sign_min": 0.65,
+    "min_signs_each": 4
+  },
+  "high_similarity_pairs_count": 54,
+  "high_pairs_same_known_provenience": 41,
+  "high_pairs_same_excavation_lot": 24,
+  "connected_clusters_count": 30,
+  "top_clusters": [
+    {
+      "size": 6,
+      "members": [
+        {
+          "p_number": "P002287",
+          "designation": "ATU 6, pl. 063, W 15772,f",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 15772,f",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003559",
+          "designation": "ATU 7, pl. 047, W 20274,61",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20274,061",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003602",
+          "designation": "ATU 7, pl. 052, W 20274,104",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20274,104",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003628",
+          "designation": "IM 134309",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20274,130",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003645",
+          "designation": "IM 134316",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20274,147",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003782",
+          "designation": "IM 134403",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20494,23",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "members": [
+        {
+          "p_number": "P001919",
+          "designation": "ATU 6, pl. 027, W 13946,a",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 13946,a",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        },
+        {
+          "p_number": "P001920",
+          "designation": "ATU 6, pl. 027, W 13946,b",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 13946,b",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        },
+        {
+          "p_number": "P001922",
+          "designation": "ATU 6, pl. 028, W 13946,d",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 13946,d",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        },
+        {
+          "p_number": "P001931",
+          "designation": "ATU 6, pl. 030, W 13946,n1",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 13946,n1",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        },
+        {
+          "p_number": "P001993",
+          "designation": "ATU 6, pl. 037, W 14265",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 14265",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "members": [
+        {
+          "p_number": "P003504",
+          "designation": "W 20274,006",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20274,006",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003533",
+          "designation": "W 20274,035",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20274,035",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003538",
+          "designation": "ATU 7, pl. 044, W 20274,40",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20274,040",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003594",
+          "designation": "ATU 7, pl. 050, W 20274,96",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20274,096",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003712",
+          "designation": "ATU 7, pl. 061, W 20493,5",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20493,05",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "members": [
+        {
+          "p_number": "P005228",
+          "designation": "MSVO 1, 161",
+          "provenience": "uncertain (mod. Jemdet Nasr)",
+          "excavation_no": "Ashm 1926,591",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P005230",
+          "designation": "MSVO 1, 163",
+          "provenience": "uncertain (mod. Jemdet Nasr)",
+          "excavation_no": "Ashm 1926,608",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P005232",
+          "designation": "MSVO 1, 165",
+          "provenience": "uncertain (mod. Jemdet Nasr)",
+          "excavation_no": "Ashm 1926,607",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P005233",
+          "designation": "MSVO 1, 166",
+          "provenience": "uncertain (mod. Jemdet Nasr)",
+          "excavation_no": "Ashm 1926,658",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P005237",
+          "designation": "MSVO 1, 170",
+          "provenience": "uncertain (mod. Jemdet Nasr)",
+          "excavation_no": "Ashm 1926,740",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "members": [
+        {
+          "p_number": "P002239",
+          "designation": "IM 023434,f",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 15770,i",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P004679",
+          "designation": "BagM 22, 059, W 23968",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 23968",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P004873",
+          "designation": "BagM 22, 115, W 24025",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 24025",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P274834",
+          "designation": "CDLI Seals 001379 (physical)",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "p_number": "P000748",
+          "designation": "ATU 5, pl. 003, W 6150",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 06150",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        },
+        {
+          "p_number": "P001221",
+          "designation": "ATU 5, pl. 055, W 9335,s",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 09335,s",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        },
+        {
+          "p_number": "P001438",
+          "designation": "ATU 5, pl. 088, W 9656,t",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 09656,t",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "p_number": "P003531",
+          "designation": "W 20274,033",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20274,033",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003576",
+          "designation": "W 20274,078",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20274,078",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003587",
+          "designation": "W 20274,089",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20274,089",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "p_number": "P000775",
+          "designation": "ATU 5, pl. 008, W 6502,f",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 06502,f",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        },
+        {
+          "p_number": "P000926",
+          "designation": "ATU 5, pl. 023, W 6984,b",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 06984,b",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "p_number": "P001289",
+          "designation": "ATU 5, pl. 067, W 9579,aq",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 09579,aq",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        },
+        {
+          "p_number": "P001340",
+          "designation": "ATU 5, pl. 073, W 9579,cr",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 09579,cr",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "p_number": "P001424",
+          "designation": "ATU 5, pl. 086, W 9656,f",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 09656,f",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        },
+        {
+          "p_number": "P001536",
+          "designation": "ATU 5, pl. 100, W 9656,dr",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 09656,dr",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "p_number": "P001578",
+          "designation": "ATU 5, pl. 107, W 9656,fh",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 09656,fh",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        },
+        {
+          "p_number": "P200001",
+          "designation": "MS 2511/2",
+          "provenience": "Umma (mod. Tell Jokha)",
+          "excavation_no": "",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "p_number": "P002643",
+          "designation": "W 17729,q",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 17729,q",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P005043",
+          "designation": "ATU 6, pl. 090, VAT 17884,a",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W — ?",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "p_number": "P003054",
+          "designation": "ATU 7, pl. 008, W 19408,19",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 19408,19",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        },
+        {
+          "p_number": "P003060",
+          "designation": "ATU 7, pl. 009, W 19408,25",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 19408,25",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "p_number": "P003291",
+          "designation": "ATU 7, pl. 024, W 19639,a",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 19639,a",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003482",
+          "designation": "ATU 7, pl. 038, W 20237",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20237",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "p_number": "P003420",
+          "designation": "ATU 7, pl. 032, W 20044,19",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20044,19",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        },
+        {
+          "p_number": "P004157",
+          "designation": "IM 134629",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20999,2",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "p_number": "P003510",
+          "designation": "ATU 7, pl. 040, W 20274,12",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20274,012",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003561",
+          "designation": "ATU 7, pl. 048, W 20274,63",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20274,063",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "p_number": "P003635",
+          "designation": "ATU 7, pl. 054, W 20274,137",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20274,137",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003840",
+          "designation": "ATU 7, pl. 070, W 20513",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20513",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "p_number": "P003708",
+          "designation": "ATU 7, pl. 060, W 20493,1",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20493,01",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P003815",
+          "designation": "ATU 7, pl. 068, W 20511,9",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20511,09",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "p_number": "P003785",
+          "designation": "IM 134406",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20494,26",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        },
+        {
+          "p_number": "P004056",
+          "designation": "IM 134546",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20779,2",
+          "period": "Uruk III (ca. 3200-3000 BC)"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "p_number": "P003985",
+          "designation": "IM 073472",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20676,2",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        },
+        {
+          "p_number": "P003988",
+          "designation": "IM 134504",
+          "provenience": "Uruk (mod. Warka)",
+          "excavation_no": "W 20676,5",
+          "period": "Uruk IV (ca. 3350-3200 BC)"
+        }
+      ]
+    }
+  ],
+  "w20274_neighborhoods": {
+    "P003531": [
+      {
+        "p_number": "P003587",
+        "designation": "W 20274,089",
+        "excavation_no": "W 20274,089",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.9183,
+        "cos_comb": 0.9268,
+        "n_entries": 24
+      },
+      {
+        "p_number": "P003576",
+        "designation": "W 20274,078",
+        "excavation_no": "W 20274,078",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.7645,
+        "cos_comb": 0.7491,
+        "n_entries": 23
+      },
+      {
+        "p_number": "P003574",
+        "designation": "IM 134289",
+        "excavation_no": "W 20274,076",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.7423,
+        "cos_comb": 0.717,
+        "n_entries": 10
+      },
+      {
+        "p_number": "P003712",
+        "designation": "ATU 7, pl. 061, W 20493,5",
+        "excavation_no": "W 20493,05",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.6727,
+        "cos_comb": 0.6342,
+        "n_entries": 11
+      },
+      {
+        "p_number": "P003504",
+        "designation": "W 20274,006",
+        "excavation_no": "W 20274,006",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.6695,
+        "cos_comb": 0.6137,
+        "n_entries": 9
+      },
+      {
+        "p_number": "P003722",
+        "designation": "ATU 7, pl. 062, W 20493,15",
+        "excavation_no": "W 20493,15",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.6183,
+        "cos_comb": 0.5593,
+        "n_entries": 19
+      },
+      {
+        "p_number": "P003533",
+        "designation": "W 20274,035",
+        "excavation_no": "W 20274,035",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.6105,
+        "cos_comb": 0.5722,
+        "n_entries": 24
+      },
+      {
+        "p_number": "P003537",
+        "designation": "ATU 7, pl. 044-45, W 20274,39",
+        "excavation_no": "W 20274,039",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.574,
+        "cos_comb": 0.5616,
+        "n_entries": 82
+      },
+      {
+        "p_number": "P003514",
+        "designation": "W 20274,016",
+        "excavation_no": "W 20274,016",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.5509,
+        "cos_comb": 0.5489,
+        "n_entries": 20
+      },
+      {
+        "p_number": "P003679",
+        "designation": "W 20367,03",
+        "excavation_no": "W 20367,03",
+        "findspot_square": "Nc XVI,5",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.5195,
+        "cos_comb": 0.5038,
+        "n_entries": 12
+      },
+      {
+        "p_number": "P003769",
+        "designation": "W 20494,09",
+        "excavation_no": "W 20494,09",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.4997,
+        "cos_comb": 0.4944,
+        "n_entries": 38
+      },
+      {
+        "p_number": "P003709",
+        "designation": "ATU 7, pl. 060, W 20493,2",
+        "excavation_no": "W 20493,02",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.4933,
+        "cos_comb": 0.4569,
+        "n_entries": 7
+      },
+      {
+        "p_number": "P003648",
+        "designation": "IM 134319",
+        "excavation_no": "W 20274,150",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.4908,
+        "cos_comb": 0.4953,
+        "n_entries": 5
+      },
+      {
+        "p_number": "P003710",
+        "designation": "ATU 7, pl. 060, W 20493,3",
+        "excavation_no": "W 20493,03",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.485,
+        "cos_comb": 0.4833,
+        "n_entries": 8
+      }
+    ],
+    "P003587": [
+      {
+        "p_number": "P003531",
+        "designation": "W 20274,033",
+        "excavation_no": "W 20274,033",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.9183,
+        "cos_comb": 0.9268,
+        "n_entries": 24
+      },
+      {
+        "p_number": "P003576",
+        "designation": "W 20274,078",
+        "excavation_no": "W 20274,078",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.7641,
+        "cos_comb": 0.7477,
+        "n_entries": 23
+      },
+      {
+        "p_number": "P003574",
+        "designation": "IM 134289",
+        "excavation_no": "W 20274,076",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.7369,
+        "cos_comb": 0.7138,
+        "n_entries": 10
+      },
+      {
+        "p_number": "P003712",
+        "designation": "ATU 7, pl. 061, W 20493,5",
+        "excavation_no": "W 20493,05",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.7098,
+        "cos_comb": 0.6635,
+        "n_entries": 11
+      },
+      {
+        "p_number": "P003504",
+        "designation": "W 20274,006",
+        "excavation_no": "W 20274,006",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.7003,
+        "cos_comb": 0.641,
+        "n_entries": 9
+      },
+      {
+        "p_number": "P003722",
+        "designation": "ATU 7, pl. 062, W 20493,15",
+        "excavation_no": "W 20493,15",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.6338,
+        "cos_comb": 0.5733,
+        "n_entries": 19
+      },
+      {
+        "p_number": "P003533",
+        "designation": "W 20274,035",
+        "excavation_no": "W 20274,035",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.6334,
+        "cos_comb": 0.5931,
+        "n_entries": 24
+      },
+      {
+        "p_number": "P003709",
+        "designation": "ATU 7, pl. 060, W 20493,2",
+        "excavation_no": "W 20493,02",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.5673,
+        "cos_comb": 0.5216,
+        "n_entries": 7
+      },
+      {
+        "p_number": "P003514",
+        "designation": "W 20274,016",
+        "excavation_no": "W 20274,016",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.566,
+        "cos_comb": 0.5639,
+        "n_entries": 20
+      },
+      {
+        "p_number": "P003679",
+        "designation": "W 20367,03",
+        "excavation_no": "W 20367,03",
+        "findspot_square": "Nc XVI,5",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.56,
+        "cos_comb": 0.5384,
+        "n_entries": 12
+      },
+      {
+        "p_number": "P003648",
+        "designation": "IM 134319",
+        "excavation_no": "W 20274,150",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.5457,
+        "cos_comb": 0.5459,
+        "n_entries": 5
+      },
+      {
+        "p_number": "P003598",
+        "designation": "ATU 7, pl. 051, W 20274,100",
+        "excavation_no": "W 20274,100",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.5337,
+        "cos_comb": 0.5284,
+        "n_entries": 8
+      },
+      {
+        "p_number": "P003537",
+        "designation": "ATU 7, pl. 044-45, W 20274,39",
+        "excavation_no": "W 20274,039",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.5138,
+        "cos_comb": 0.5083,
+        "n_entries": 82
+      },
+      {
+        "p_number": "P003769",
+        "designation": "W 20494,09",
+        "excavation_no": "W 20494,09",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.4982,
+        "cos_comb": 0.4941,
+        "n_entries": 38
+      }
+    ],
+    "P003504": [
+      {
+        "p_number": "P003712",
+        "designation": "ATU 7, pl. 061, W 20493,5",
+        "excavation_no": "W 20493,05",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.8219,
+        "cos_comb": 0.7211,
+        "n_entries": 11
+      },
+      {
+        "p_number": "P003533",
+        "designation": "W 20274,035",
+        "excavation_no": "W 20274,035",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.7754,
+        "cos_comb": 0.6995,
+        "n_entries": 24
+      },
+      {
+        "p_number": "P003594",
+        "designation": "ATU 7, pl. 050, W 20274,96",
+        "excavation_no": "W 20274,096",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.7217,
+        "cos_comb": 0.6485,
+        "n_entries": 25
+      },
+      {
+        "p_number": "P003576",
+        "designation": "W 20274,078",
+        "excavation_no": "W 20274,078",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.712,
+        "cos_comb": 0.628,
+        "n_entries": 23
+      },
+      {
+        "p_number": "P003587",
+        "designation": "W 20274,089",
+        "excavation_no": "W 20274,089",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.7003,
+        "cos_comb": 0.641,
+        "n_entries": 24
+      },
+      {
+        "p_number": "P003538",
+        "designation": "ATU 7, pl. 044, W 20274,40",
+        "excavation_no": "W 20274,040",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.6713,
+        "cos_comb": 0.5686,
+        "n_entries": 4
+      },
+      {
+        "p_number": "P003531",
+        "designation": "W 20274,033",
+        "excavation_no": "W 20274,033",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.6695,
+        "cos_comb": 0.6137,
+        "n_entries": 24
+      },
+      {
+        "p_number": "P003574",
+        "designation": "IM 134289",
+        "excavation_no": "W 20274,076",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.6297,
+        "cos_comb": 0.5653,
+        "n_entries": 10
+      },
+      {
+        "p_number": "P003679",
+        "designation": "W 20367,03",
+        "excavation_no": "W 20367,03",
+        "findspot_square": "Nc XVI,5",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.5758,
+        "cos_comb": 0.5098,
+        "n_entries": 12
+      },
+      {
+        "p_number": "P003719",
+        "designation": "ATU 7, pl. 062, W 20493,12+",
+        "excavation_no": "W 20493,12 + W 20493,13 + frag",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.5535,
+        "cos_comb": 0.4617,
+        "n_entries": 8
+      },
+      {
+        "p_number": "P003717",
+        "designation": "ATU 7, pl. 062, W 20493,10",
+        "excavation_no": "W 20493,10",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.5466,
+        "cos_comb": 0.5023,
+        "n_entries": 4
+      },
+      {
+        "p_number": "P003772",
+        "designation": "IM 134392",
+        "excavation_no": "W 20494,12",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.537,
+        "cos_comb": 0.4527,
+        "n_entries": 4
+      },
+      {
+        "p_number": "P003514",
+        "designation": "W 20274,016",
+        "excavation_no": "W 20274,016",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.5347,
+        "cos_comb": 0.4898,
+        "n_entries": 20
+      },
+      {
+        "p_number": "P003709",
+        "designation": "ATU 7, pl. 060, W 20493,2",
+        "excavation_no": "W 20493,02",
+        "findspot_square": "Nc XVII,1",
+        "provenience": "Uruk (mod. Warka)",
+        "cos_sign": 0.5254,
+        "cos_comb": 0.4607,
+        "n_entries": 7
+      }
+    ]
+  },
+  "top_50_pairs": [
+    {
+      "p_a": "P325217",
+      "desig_a": "CUSAS 01, 031",
+      "prov_a": "uncertain (mod. uncertain)",
+      "exc_a": "",
+      "p_b": "P325487",
+      "desig_b": "CUSAS 01, 032",
+      "prov_b": "uncertain (mod. uncertain)",
+      "exc_b": "",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 9,
+      "n_signs_b": 9,
+      "cos_comb": 1.0,
+      "cos_sign": 1.0
+    },
+    {
+      "p_a": "P005476",
+      "desig_a": "MSVO 4, 74",
+      "prov_a": "Kish (mod. Tell Uhaimir)",
+      "exc_a": "Ashm 1926, 56",
+      "p_b": "P006429",
+      "desig_b": "CUSAS 31, 005",
+      "prov_b": "Umma (mod. Tell Jokha)",
+      "exc_b": "",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 15,
+      "n_signs_b": 11,
+      "cos_comb": 0.9503,
+      "cos_sign": 0.9742
+    },
+    {
+      "p_a": "P003531",
+      "desig_a": "W 20274,033",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 20274,033",
+      "p_b": "P003587",
+      "desig_b": "W 20274,089",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20274,089",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 58,
+      "n_signs_b": 52,
+      "cos_comb": 0.9268,
+      "cos_sign": 0.9183
+    },
+    {
+      "p_a": "P005230",
+      "desig_a": "MSVO 1, 163",
+      "prov_a": "uncertain (mod. Jemdet Nasr)",
+      "exc_a": "Ashm 1926,608",
+      "p_b": "P005232",
+      "desig_b": "MSVO 1, 165",
+      "prov_b": "uncertain (mod. Jemdet Nasr)",
+      "exc_b": "Ashm 1926,607",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 9,
+      "n_signs_b": 12,
+      "cos_comb": 0.9115,
+      "cos_sign": 0.9253
+    },
+    {
+      "p_a": "P002239",
+      "desig_a": "IM 023434,f",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 15770,i",
+      "p_b": "P274834",
+      "desig_b": "CDLI Seals 001379 (physical)",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 4,
+      "n_signs_b": 8,
+      "cos_comb": 0.8847,
+      "cos_sign": 0.8847
+    },
+    {
+      "p_a": "P005232",
+      "desig_a": "MSVO 1, 165",
+      "prov_a": "uncertain (mod. Jemdet Nasr)",
+      "exc_a": "Ashm 1926,607",
+      "p_b": "P005237",
+      "desig_b": "MSVO 1, 170",
+      "prov_b": "uncertain (mod. Jemdet Nasr)",
+      "exc_b": "Ashm 1926,740",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 12,
+      "n_signs_b": 7,
+      "cos_comb": 0.8605,
+      "cos_sign": 0.8652
+    },
+    {
+      "p_a": "P005362",
+      "desig_a": "MSVO 3, 51",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "",
+      "p_b": "P005363",
+      "desig_b": "MSVO 3, 52",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 8,
+      "n_signs_b": 5,
+      "cos_comb": 0.8598,
+      "cos_sign": 0.8598
+    },
+    {
+      "p_a": "P005374",
+      "desig_a": "MSVO 3, 63",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "",
+      "p_b": "P005375",
+      "desig_b": "MSVO 3, 64",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 20,
+      "n_signs_b": 18,
+      "cos_comb": 0.8582,
+      "cos_sign": 0.8489
+    },
+    {
+      "p_a": "P001920",
+      "desig_a": "ATU 6, pl. 027, W 13946,b",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 13946,b",
+      "p_b": "P001931",
+      "desig_b": "ATU 6, pl. 030, W 13946,n1",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 13946,n1",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 40,
+      "n_signs_b": 85,
+      "cos_comb": 0.8452,
+      "cos_sign": 0.8806
+    },
+    {
+      "p_a": "P000748",
+      "desig_a": "ATU 5, pl. 003, W 6150",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 06150",
+      "p_b": "P001221",
+      "desig_b": "ATU 5, pl. 055, W 9335,s",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 09335,s",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 6,
+      "n_signs_b": 6,
+      "cos_comb": 0.8282,
+      "cos_sign": 0.8752
+    },
+    {
+      "p_a": "P003510",
+      "desig_a": "ATU 7, pl. 040, W 20274,12",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 20274,012",
+      "p_b": "P003561",
+      "desig_b": "ATU 7, pl. 048, W 20274,63",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20274,063",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 16,
+      "n_signs_b": 18,
+      "cos_comb": 0.8201,
+      "cos_sign": 0.8394
+    },
+    {
+      "p_a": "P003635",
+      "desig_a": "ATU 7, pl. 054, W 20274,137",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 20274,137",
+      "p_b": "P003840",
+      "desig_b": "ATU 7, pl. 070, W 20513",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20513",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 4,
+      "n_signs_b": 9,
+      "cos_comb": 0.8169,
+      "cos_sign": 0.8936
+    },
+    {
+      "p_a": "P003533",
+      "desig_a": "W 20274,035",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 20274,035",
+      "p_b": "P003712",
+      "desig_b": "ATU 7, pl. 061, W 20493,5",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20493,05",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 31,
+      "n_signs_b": 17,
+      "cos_comb": 0.8149,
+      "cos_sign": 0.8496
+    },
+    {
+      "p_a": "P001289",
+      "desig_a": "ATU 5, pl. 067, W 9579,aq",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 09579,aq",
+      "p_b": "P001340",
+      "desig_b": "ATU 5, pl. 073, W 9579,cr",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 09579,cr",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 5,
+      "n_signs_b": 5,
+      "cos_comb": 0.8089,
+      "cos_sign": 0.7979
+    },
+    {
+      "p_a": "P006376",
+      "desig_a": "CUSAS 01, 149",
+      "prov_a": "uncertain (mod. uncertain)",
+      "exc_a": "",
+      "p_b": "P325192",
+      "desig_b": "CUSAS 01, 153",
+      "prov_b": "uncertain (mod. uncertain)",
+      "exc_b": "",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 36,
+      "n_signs_b": 31,
+      "cos_comb": 0.8082,
+      "cos_sign": 0.806
+    },
+    {
+      "p_a": "P003628",
+      "desig_a": "IM 134309",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 20274,130",
+      "p_b": "P003645",
+      "desig_b": "IM 134316",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20274,147",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 7,
+      "n_signs_b": 8,
+      "cos_comb": 0.8078,
+      "cos_sign": 0.8692
+    },
+    {
+      "p_a": "P005233",
+      "desig_a": "MSVO 1, 166",
+      "prov_a": "uncertain (mod. Jemdet Nasr)",
+      "exc_a": "Ashm 1926,658",
+      "p_b": "P005237",
+      "desig_b": "MSVO 1, 170",
+      "prov_b": "uncertain (mod. Jemdet Nasr)",
+      "exc_b": "Ashm 1926,740",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 4,
+      "n_signs_b": 7,
+      "cos_comb": 0.8002,
+      "cos_sign": 0.777
+    },
+    {
+      "p_a": "P326289",
+      "desig_a": "CUSAS 01, 038",
+      "prov_a": "uncertain (mod. uncertain)",
+      "exc_a": "",
+      "p_b": "P411603",
+      "desig_b": "CUSAS 21, 053",
+      "prov_b": "uncertain (mod. uncertain)",
+      "exc_b": "",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 15,
+      "n_signs_b": 14,
+      "cos_comb": 0.7999,
+      "cos_sign": 0.7575
+    },
+    {
+      "p_a": "P002287",
+      "desig_a": "ATU 6, pl. 063, W 15772,f",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 15772,f",
+      "p_b": "P003628",
+      "desig_b": "IM 134309",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20274,130",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 8,
+      "n_signs_b": 7,
+      "cos_comb": 0.7996,
+      "cos_sign": 0.8577
+    },
+    {
+      "p_a": "P003054",
+      "desig_a": "ATU 7, pl. 008, W 19408,19",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 19408,19",
+      "p_b": "P003060",
+      "desig_b": "ATU 7, pl. 009, W 19408,25",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 19408,25",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 5,
+      "n_signs_b": 6,
+      "cos_comb": 0.7861,
+      "cos_sign": 0.7948
+    },
+    {
+      "p_a": "P005230",
+      "desig_a": "MSVO 1, 163",
+      "prov_a": "uncertain (mod. Jemdet Nasr)",
+      "exc_a": "Ashm 1926,608",
+      "p_b": "P005237",
+      "desig_b": "MSVO 1, 170",
+      "prov_b": "uncertain (mod. Jemdet Nasr)",
+      "exc_b": "Ashm 1926,740",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 9,
+      "n_signs_b": 7,
+      "cos_comb": 0.7844,
+      "cos_sign": 0.8003
+    },
+    {
+      "p_a": "P002643",
+      "desig_a": "W 17729,q",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 17729,q",
+      "p_b": "P005043",
+      "desig_b": "ATU 6, pl. 090, VAT 17884,a",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W — ?",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 4,
+      "n_signs_b": 4,
+      "cos_comb": 0.7826,
+      "cos_sign": 0.8038
+    },
+    {
+      "p_a": "P001931",
+      "desig_a": "ATU 6, pl. 030, W 13946,n1",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 13946,n1",
+      "p_b": "P001993",
+      "desig_b": "ATU 6, pl. 037, W 14265",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 14265",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 85,
+      "n_signs_b": 84,
+      "cos_comb": 0.7789,
+      "cos_sign": 0.8123
+    },
+    {
+      "p_a": "P000775",
+      "desig_a": "ATU 5, pl. 008, W 6502,f",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 06502,f",
+      "p_b": "P000926",
+      "desig_b": "ATU 5, pl. 023, W 6984,b",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 06984,b",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 4,
+      "n_signs_b": 10,
+      "cos_comb": 0.7769,
+      "cos_sign": 0.9405
+    },
+    {
+      "p_a": "P003602",
+      "desig_a": "ATU 7, pl. 052, W 20274,104",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 20274,104",
+      "p_b": "P003645",
+      "desig_b": "IM 134316",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20274,147",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 12,
+      "n_signs_b": 8,
+      "cos_comb": 0.7706,
+      "cos_sign": 0.8039
+    },
+    {
+      "p_a": "P003420",
+      "desig_a": "ATU 7, pl. 032, W 20044,19",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 20044,19",
+      "p_b": "P004157",
+      "desig_b": "IM 134629",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20999,2",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 4,
+      "n_signs_b": 7,
+      "cos_comb": 0.7662,
+      "cos_sign": 0.7003
+    },
+    {
+      "p_a": "P003559",
+      "desig_a": "ATU 7, pl. 047, W 20274,61",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 20274,061",
+      "p_b": "P003602",
+      "desig_b": "ATU 7, pl. 052, W 20274,104",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20274,104",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 17,
+      "n_signs_b": 12,
+      "cos_comb": 0.7662,
+      "cos_sign": 0.8358
+    },
+    {
+      "p_a": "P000748",
+      "desig_a": "ATU 5, pl. 003, W 6150",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 06150",
+      "p_b": "P001438",
+      "desig_b": "ATU 5, pl. 088, W 9656,t",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 09656,t",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 6,
+      "n_signs_b": 4,
+      "cos_comb": 0.7651,
+      "cos_sign": 0.7709
+    },
+    {
+      "p_a": "P003533",
+      "desig_a": "W 20274,035",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 20274,035",
+      "p_b": "P003594",
+      "desig_b": "ATU 7, pl. 050, W 20274,96",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20274,096",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 31,
+      "n_signs_b": 26,
+      "cos_comb": 0.7563,
+      "cos_sign": 0.8188
+    },
+    {
+      "p_a": "P001919",
+      "desig_a": "ATU 6, pl. 027, W 13946,a",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 13946,a",
+      "p_b": "P001993",
+      "desig_b": "ATU 6, pl. 037, W 14265",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 14265",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 42,
+      "n_signs_b": 84,
+      "cos_comb": 0.7538,
+      "cos_sign": 0.7427
+    },
+    {
+      "p_a": "P001922",
+      "desig_a": "ATU 6, pl. 028, W 13946,d",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 13946,d",
+      "p_b": "P001993",
+      "desig_b": "ATU 6, pl. 037, W 14265",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 14265",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 26,
+      "n_signs_b": 84,
+      "cos_comb": 0.7538,
+      "cos_sign": 0.7552
+    },
+    {
+      "p_a": "P002239",
+      "desig_a": "IM 023434,f",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 15770,i",
+      "p_b": "P004679",
+      "desig_b": "BagM 22, 059, W 23968",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 23968",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 4,
+      "n_signs_b": 18,
+      "cos_comb": 0.7508,
+      "cos_sign": 0.7769
+    },
+    {
+      "p_a": "P001919",
+      "desig_a": "ATU 6, pl. 027, W 13946,a",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 13946,a",
+      "p_b": "P001931",
+      "desig_b": "ATU 6, pl. 030, W 13946,n1",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 13946,n1",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 42,
+      "n_signs_b": 85,
+      "cos_comb": 0.7504,
+      "cos_sign": 0.7636
+    },
+    {
+      "p_a": "P003531",
+      "desig_a": "W 20274,033",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 20274,033",
+      "p_b": "P003576",
+      "desig_b": "W 20274,078",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20274,078",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 58,
+      "n_signs_b": 38,
+      "cos_comb": 0.7491,
+      "cos_sign": 0.7645
+    },
+    {
+      "p_a": "P003291",
+      "desig_a": "ATU 7, pl. 024, W 19639,a",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 19639,a",
+      "p_b": "P003482",
+      "desig_b": "ATU 7, pl. 038, W 20237",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20237",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 5,
+      "n_signs_b": 5,
+      "cos_comb": 0.749,
+      "cos_sign": 0.7438
+    },
+    {
+      "p_a": "P003576",
+      "desig_a": "W 20274,078",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 20274,078",
+      "p_b": "P003587",
+      "desig_b": "W 20274,089",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20274,089",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 38,
+      "n_signs_b": 52,
+      "cos_comb": 0.7477,
+      "cos_sign": 0.7641
+    },
+    {
+      "p_a": "P005228",
+      "desig_a": "MSVO 1, 161",
+      "prov_a": "uncertain (mod. Jemdet Nasr)",
+      "exc_a": "Ashm 1926,591",
+      "p_b": "P005230",
+      "desig_b": "MSVO 1, 163",
+      "prov_b": "uncertain (mod. Jemdet Nasr)",
+      "exc_b": "Ashm 1926,608",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 10,
+      "n_signs_b": 9,
+      "cos_comb": 0.7467,
+      "cos_sign": 0.728
+    },
+    {
+      "p_a": "P001920",
+      "desig_a": "ATU 6, pl. 027, W 13946,b",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 13946,b",
+      "p_b": "P001993",
+      "desig_b": "ATU 6, pl. 037, W 14265",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 14265",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 40,
+      "n_signs_b": 84,
+      "cos_comb": 0.746,
+      "cos_sign": 0.7705
+    },
+    {
+      "p_a": "P002287",
+      "desig_a": "ATU 6, pl. 063, W 15772,f",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 15772,f",
+      "p_b": "P003782",
+      "desig_b": "IM 134403",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20494,23",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 8,
+      "n_signs_b": 5,
+      "cos_comb": 0.7417,
+      "cos_sign": 0.8286
+    },
+    {
+      "p_a": "P003708",
+      "desig_a": "ATU 7, pl. 060, W 20493,1",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 20493,01",
+      "p_b": "P003815",
+      "desig_b": "ATU 7, pl. 068, W 20511,9",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20511,09",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 5,
+      "n_signs_b": 7,
+      "cos_comb": 0.7403,
+      "cos_sign": 0.7162
+    },
+    {
+      "p_a": "P003985",
+      "desig_a": "IM 073472",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 20676,2",
+      "p_b": "P003988",
+      "desig_b": "IM 134504",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20676,5",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 7,
+      "n_signs_b": 4,
+      "cos_comb": 0.7385,
+      "cos_sign": 0.9118
+    },
+    {
+      "p_a": "P006298",
+      "desig_a": "MS 4495",
+      "prov_a": "Umma (mod. Tell Jokha)",
+      "exc_a": "",
+      "p_b": "P006328",
+      "desig_b": "MS 4559",
+      "prov_b": "Umma (mod. Tell Jokha)",
+      "exc_b": "",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 7,
+      "n_signs_b": 14,
+      "cos_comb": 0.7377,
+      "cos_sign": 0.809
+    },
+    {
+      "p_a": "P005279",
+      "desig_a": "MSVO 1, 212",
+      "prov_a": "uncertain (mod. Jemdet Nasr)",
+      "exc_a": "Ashm 1926,566",
+      "p_b": "P005280",
+      "desig_b": "MSVO 1, 213",
+      "prov_b": "uncertain (mod. Jemdet Nasr)",
+      "exc_b": "Ashm 1926,647",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 186,
+      "n_signs_b": 181,
+      "cos_comb": 0.7354,
+      "cos_sign": 0.7333
+    },
+    {
+      "p_a": "P001919",
+      "desig_a": "ATU 6, pl. 027, W 13946,a",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 13946,a",
+      "p_b": "P001920",
+      "desig_b": "ATU 6, pl. 027, W 13946,b",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 13946,b",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 42,
+      "n_signs_b": 40,
+      "cos_comb": 0.7334,
+      "cos_sign": 0.7496
+    },
+    {
+      "p_a": "P001424",
+      "desig_a": "ATU 5, pl. 086, W 9656,f",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 09656,f",
+      "p_b": "P001536",
+      "desig_b": "ATU 5, pl. 100, W 9656,dr",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 09656,dr",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 19,
+      "n_signs_b": 9,
+      "cos_comb": 0.7328,
+      "cos_sign": 0.7515
+    },
+    {
+      "p_a": "P005163",
+      "desig_a": "MSVO 1, 096",
+      "prov_a": "uncertain (mod. Jemdet Nasr)",
+      "exc_a": "Ashm 1926,599",
+      "p_b": "P005164",
+      "desig_b": "MSVO 1, 097",
+      "prov_b": "uncertain (mod. Jemdet Nasr)",
+      "exc_b": "Ashm 1926,616+729",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 52,
+      "n_signs_b": 31,
+      "cos_comb": 0.7324,
+      "cos_sign": 0.8122
+    },
+    {
+      "p_a": "P003538",
+      "desig_a": "ATU 7, pl. 044, W 20274,40",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 20274,040",
+      "p_b": "P003712",
+      "desig_b": "ATU 7, pl. 061, W 20493,5",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 20493,05",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 7,
+      "n_signs_b": 17,
+      "cos_comb": 0.7287,
+      "cos_sign": 0.7636
+    },
+    {
+      "p_a": "P004873",
+      "desig_a": "BagM 22, 115, W 24025",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 24025",
+      "p_b": "P274834",
+      "desig_b": "CDLI Seals 001379 (physical)",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 6,
+      "n_signs_b": 8,
+      "cos_comb": 0.7283,
+      "cos_sign": 0.7283
+    },
+    {
+      "p_a": "P002239",
+      "desig_a": "IM 023434,f",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 15770,i",
+      "p_b": "P004873",
+      "desig_b": "BagM 22, 115, W 24025",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 24025",
+      "period_a": "Uruk III (ca. 3200-3000 BC)",
+      "period_b": "Uruk III (ca. 3200-3000 BC)",
+      "n_signs_a": 4,
+      "n_signs_b": 6,
+      "cos_comb": 0.7282,
+      "cos_sign": 0.7282
+    },
+    {
+      "p_a": "P001919",
+      "desig_a": "ATU 6, pl. 027, W 13946,a",
+      "prov_a": "Uruk (mod. Warka)",
+      "exc_a": "W 13946,a",
+      "p_b": "P001922",
+      "desig_b": "ATU 6, pl. 028, W 13946,d",
+      "prov_b": "Uruk (mod. Warka)",
+      "exc_b": "W 13946,d",
+      "period_a": "Uruk IV (ca. 3350-3200 BC)",
+      "period_b": "Uruk IV (ca. 3350-3200 BC)",
+      "n_signs_a": 42,
+      "n_signs_b": 26,
+      "cos_comb": 0.7271,
+      "cos_sign": 0.7356
+    }
+  ]
+}
