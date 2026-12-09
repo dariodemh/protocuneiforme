@@ -1,0 +1,59 @@
+{
+ "p_number": "P004430",
+ "lector": "lote2",
+ "resolucion_foto": "744x1962",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "2.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "none",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P004430_obverse_c1_2a.png",
+   "nota": "Second horizontal band of the obverse (photo as given): 1 clear circle at the left + several signs (bird-like with hatching, hand/boot). Localization medium: inferred from the sign content (N14 alone + several signs)."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "2.b",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "a possible second, very faint wedge just below the first",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P004430_obverse_c1_2b.png",
+   "nota": "Same band, middle part: 1 clear dark wedge (wide end up) + hatched sign and 'tongue'-shaped sign. Localization low-medium."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "2.c",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "A grid of worn wedges continuing into the band below (2 rows of ~4).",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P004430_obverse_c1_2c.png",
+   "nota": "Right end of the band, worn area near the broken edge: about 4-5 worn wedges at the band's height, but I can't separate them from the grid in the band below or count them reliably."
+  }
+ ],
+ "nota_general": "The column layout of the obverse is ambiguous to me (long horizontal bands with sub-boxes). Alternative I considered and rejected: line 2 = second box of the top band (2 N14 + 2 large wedges + a column of ~5 horizontal impressions), which fits the sign content worse. If the evaluator's sub-case layout differs, these localizations may be wrong."
+}

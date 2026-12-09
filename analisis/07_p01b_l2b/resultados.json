@@ -1,0 +1,126 @@
+{
+ "n_candidates": 52,
+ "observed_l2b": 18,
+ "by_tier": {
+  "H": 11,
+  "A": 7
+ },
+ "observed_without_provisional": 18,
+ "hits": [
+  {
+   "p_number": "P005088",
+   "system": "S",
+   "tier": "H",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P005116",
+   "system": "SE",
+   "tier": "H",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P005379",
+   "system": "SE",
+   "tier": "A",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P005405",
+   "system": "SE",
+   "tier": "H",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P005410",
+   "system": "S",
+   "tier": "H",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P005447",
+   "system": "SE",
+   "tier": "H",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P005450",
+   "system": "SE",
+   "tier": "H",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P005460",
+   "system": "S",
+   "tier": "H",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P005469",
+   "system": "S",
+   "tier": "A",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P005573",
+   "system": "S",
+   "tier": "A",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P006055",
+   "system": "S",
+   "tier": "H",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P006064",
+   "system": "SE",
+   "tier": "A",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P006067",
+   "system": "S",
+   "tier": "H",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P006268",
+   "system": "S",
+   "tier": "A",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P006394",
+   "system": "S",
+   "tier": "H",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P325347",
+   "system": "S",
+   "tier": "H",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P325352",
+   "system": "S",
+   "tier": "A",
+   "uses_provisional": false
+  },
+  {
+   "p_number": "P325748",
+   "system": "S",
+   "tier": "A",
+   "uses_provisional": false
+  }
+ ],
+ "null_tables_mean": 3.077,
+ "null_tables_max": 15,
+ "p_tables": 0.000999000999000999,
+ "null_structural_mean": 3.442,
+ "null_structural_max": 10,
+ "p_structural": 0.000999000999000999,
+ "passes": true
+}

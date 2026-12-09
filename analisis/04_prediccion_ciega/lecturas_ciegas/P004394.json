@@ -1,0 +1,59 @@
+{
+ "p_number": "P004394",
+ "lector": "lote2",
+ "resolucion_foto": "502x853",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "3.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales_vistos": "none",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P004394_obverse_c1_3a_zoom.png",
+   "nota": "Leftmost box of the lower area (photo as given), next to the main horizontal line: a vertical chain of 3-5 tiny marks (~4 px each). Resolution is too low to be sure they are N01 or how many there are. Localization medium."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "3.c1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "none",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P004394_obverse_c1_3c1.png",
+   "nota": "Middle box (top): 1 dark, somewhat irregular impression at the left + hook and crescent signs."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "3.d1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "none",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P004394_obverse_c1_3d1.png",
+   "nota": "Right box (top): 1 large, clear D-shaped impression + cross sign and arrow sign (consistent with PAP + TI)."
+  }
+ ],
+ "nota_general": "Very small photo (tablet ~450 px). Mapping a / c1 / d1 = top boxes of the three strips in the lower area (left to right in the photo as given), supported by the PAP+TI signs in d1. The large impressions on the left edge of the tablet belong to another sector and were not counted."
+}

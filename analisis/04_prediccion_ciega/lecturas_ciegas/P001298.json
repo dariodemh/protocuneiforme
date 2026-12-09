@@ -1,0 +1,76 @@
+{
+ "p_number": "P001298",
+ "lector": "lote4",
+ "resolucion_foto": "368x1062",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P001298_obverse_c1_top.png",
+   "nota": "Recuadro con 1 cuna grande y un signo pequeno. Asignacion recuadro->sub-caso incierta (4 recuadros: 2 a la izquierda y 2 a la derecha del divisor vertical); los 4 contienen exactamente 1 cuna cada uno, asi que el conteo no depende de la asignacion."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1.b",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P001298_obverse_c1_top.png",
+   "nota": "Recuadro con 1 cuna grande y un signo pequeno. Asignacion recuadro->sub-caso incierta (4 recuadros: 2 a la izquierda y 2 a la derecha del divisor vertical); los 4 contienen exactamente 1 cuna cada uno, asi que el conteo no depende de la asignacion."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1.c",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P001298_obverse_c1_top.png",
+   "nota": "Recuadro con 1 cuna grande y un signo pequeno. Asignacion recuadro->sub-caso incierta (4 recuadros: 2 a la izquierda y 2 a la derecha del divisor vertical); los 4 contienen exactamente 1 cuna cada uno, asi que el conteo no depende de la asignacion."
+  },
+  {
+   "index": 3,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1.d",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P001298_obverse_c1_top.png",
+   "nota": "Recuadro con 1 cuna grande y un signo pequeno. Asignacion recuadro->sub-caso incierta (4 recuadros: 2 a la izquierda y 2 a la derecha del divisor vertical); los 4 contienen exactamente 1 cuna cada uno, asi que el conteo no depende de la asignacion."
+  }
+ ],
+ "nota_general": "Debajo de los 4 recuadros (mitad inferior del anverso, sin divisor) hay un grupo NO listado de 8 cunas del mismo tipo (filas de 3, 3 y 2), alta confianza (recorte P001298_obverse_lower.png). Reverso sin inscripcion visible (solo numero de museo)."
+}

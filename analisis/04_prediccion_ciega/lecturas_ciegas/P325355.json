@@ -1,0 +1,196 @@
+{
+ "p_number": "P325355",
+ "lector": "lote5",
+ "resolucion_foto": "1123x2365",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P325355_obverse_c1_1.png",
+   "nota": "Caja superior de la columna ancha (izquierda en la foto). 4 circulos claros y profundos en columna. A la izquierda la superficie esta dañada (zona marron rota arriba): veo 1 cuña grande somera razonablemente visible + 1 traza vertical debil a su derecha; la zona dañada superior podria haber contenido mas. Cuenta de N34 practicamente una conjetura (ver P325355_obverse_c1_1_eq.png y _N34.png)."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "2",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P325355_obverse_c1_2.png",
+   "nota": "Segunda caja: 2 circulos claros + 2 cuñas someras una sobre otra (cabeza arriba-izq). Su tamaño (~45-57 px alto x ~50 ancho) es parecido al de las cuñas grandes de la linea 4 (~68 px alto); la clasificacion como cuña pequeña vs grande no es segura por tamaño, pero la cuenta de 2 impresiones si (ver P325355_obverse_c1_2_N01eq.png). Signo de mano con dedos + signo con lineas a la derecha."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "3",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P325355_obverse_c1_3.png",
+   "nota": "Tercera caja (con signo largo horizontal + signo cuadrado con lineas). 2 cuñas grandes anchas y someras, cabeza arriba; superficie gastada, no veo una tercera."
+  },
+  {
+   "index": 3,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "4",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 3,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P325355_obverse_c1_4to6.png",
+   "nota": "Cuarta caja (signo triangular a la derecha). 3 cuñas grandes claras en fila. Debajo, una regla horizontal parcial que la separa de la linea siguiente."
+  },
+  {
+   "index": 4,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "5",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P325355_obverse_c1_5_6.png",
+   "nota": "Bajo la regla parcial: 1 cuña grande razonablemente clara (cabeza arriba); superficie muy gastada alrededor, podria haber mas perdidas. Localizacion de la linea media (regla solo parcial)."
+  },
+  {
+   "index": 5,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "6",
+   "localizada": false,
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "posible impresion muy somera debajo de la cuña de la linea 5, indistinguible",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P325355_obverse_c1_5_6.png",
+   "nota": "no_localizada: parte inferior izquierda del anverso muy erosionada; no distingo regla ni cuñas seguras para una sexta linea."
+  },
+  {
+   "index": 6,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N51",
+     "count": null,
+     "confianza": "ilegible"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales_vistos": "zona lisa ligeramente deprimida y ancha a la izquierda de la impresion redonda; podria ser una impresion grande somera (quizas el N51) o solo superficie",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P325355_obverse_c2_1_wide.png",
+   "nota": "Caja superior de la columna estrecha derecha, en la esquina curva. Signo compuesto con lineas paralelas (tipo KU3) abajo. Arriba-derecha una impresion redonda somera del tamaño de un circulo pequeño (~48 px), aunque podria ser parte del contorno del signo compuesto. No puedo identificar con seguridad ningun N51."
+  },
+  {
+   "index": 7,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "2",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P325355_obverse_c2_2.png",
+   "nota": "Segunda caja de la columna derecha (atravesada por una grieta). 2 circulos claros. A su izquierda una depresion vertical alargada y somera junto a la regla vertical, compatible con 1 cuña grande (podria ser solo el desnivel junto a la regla). Signos con lineas en el borde derecho."
+  },
+  {
+   "index": 8,
+   "surface": "reverse",
+   "column": "1",
+   "line_id": "1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 9,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "manchas beige redondeadas a la izquierda de las cuñas (encima y debajo de la altura del N48) que podrian ser impresiones borradas/muy someras; no contadas",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P325355_reverse_c1_1.png",
+   "nota": "Reverso: 1 cuña grande con circulo dentro (izq.). Cuñas grandes en 3 columnas x 3 filas = 9 (fila inferior mas somera, pero las 3 visibles en P325355_reverse_c1_1_N34eq.png). Derecha: 2 circulos profundos completos + 2 impresiones redondeadas mas someras y oblicuas (forma de D) a su derecha, de diametro similar: las cuento como N01 (cuñas pequeñas oblicuas) pero podrian ser circulos someros. Signo grande con lineas debajo."
+  }
+ ],
+ "nota_general": "Igual que en otras tablillas, la columna 1 de la hoja corresponde en la foto a la columna ancha IZQUIERDA del anverso (lineas 1-4 bien identificadas por signos), la columna 2 a la estrecha DERECHA. Parte inferior izquierda del anverso erosionada (lineas 5-6 inseguras). Reverso con buena lectura."
+}

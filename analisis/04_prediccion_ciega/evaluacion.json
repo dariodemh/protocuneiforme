@@ -1,0 +1,418 @@
+{
+ "primario": {
+  "n_tablillas": 20,
+  "por_clase": {
+   "coincide_con_atf": 3,
+   "coincide_con_atf_parcial": 6,
+   "discrepante_no_cierra": 2,
+   "errata_candidata": 1,
+   "no_evaluable": 8
+  },
+  "con_diferencias": 5,
+  "aciertos_estrictos": 2,
+  "aciertos_direccion": 3,
+  "cobertura_azar_media": 0.458,
+  "tasa_acierto_estricto": 0.4,
+  "H_detector_localizacion": false,
+  "H_detector_cierre": 0.5
+ },
+ "secundario": {
+  "n_no_ecuacion": 9,
+  "n_evaluables": 7,
+  "unidades_con_diferencias": 3,
+  "tabla_tokens": {
+   "predicho_difiere": 7,
+   "predicho_igual": 20,
+   "no_predicho_difiere": 1,
+   "no_predicho_igual": 25
+  },
+  "fisher_odds_ratio": 8.75,
+  "fisher_p_una_cola": 0.028554898474845585,
+  "H_detector_estado": "no_concluyente",
+  "por_estrato": {
+   "pendiente_humano": {
+    "evaluables": 3,
+    "con_diferencias": 1
+   },
+   "regla": {
+    "evaluables": 4,
+    "con_diferencias": 2
+   }
+  }
+ },
+ "tablillas": [
+  {
+   "p_number": "P003706",
+   "clase": "discrepante_no_cierra",
+   "tokens": 7,
+   "legibles": 5,
+   "fraccion_legible": 0.714,
+   "diferencias": [
+    {
+     "index": 6,
+     "sign": "N01",
+     "atf": 7,
+     "leida": 6,
+     "linea": "reverse c1 1"
+    }
+   ],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.4286,
+   "lector": "lote1",
+   "no_ecuacion": false,
+   "estrato": "pendiente_humano",
+   "unidad": "P003706"
+  },
+  {
+   "p_number": "P003761",
+   "clase": "no_evaluable",
+   "tokens": 5,
+   "legibles": 0,
+   "fraccion_legible": 0.0,
+   "diferencias": [],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.6,
+   "lector": "lote1",
+   "no_ecuacion": false,
+   "estrato": "pendiente_humano",
+   "unidad": "P003761"
+  },
+  {
+   "p_number": "P464165",
+   "clase": "no_evaluable",
+   "motivo": "sin_foto_o_sin_lectura",
+   "no_ecuacion": false,
+   "estrato": "pendiente_humano",
+   "unidad": "P464165"
+  },
+  {
+   "p_number": "P387736",
+   "clase": "coincide_con_atf_parcial",
+   "tokens": 8,
+   "legibles": 6,
+   "fraccion_legible": 0.75,
+   "diferencias": [],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.875,
+   "lector": "lote1",
+   "no_ecuacion": false,
+   "estrato": "pendiente_humano",
+   "unidad": "P387736"
+  },
+  {
+   "p_number": "P005422",
+   "clase": "coincide_con_atf_parcial",
+   "tokens": 9,
+   "legibles": 8,
+   "fraccion_legible": 0.889,
+   "diferencias": [],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.8889,
+   "lector": "lote1",
+   "no_ecuacion": false,
+   "estrato": "pendiente_humano",
+   "unidad": "P005422"
+  },
+  {
+   "p_number": "P001391",
+   "clase": "no_evaluable",
+   "tokens": 3,
+   "legibles": 1,
+   "fraccion_legible": 0.333,
+   "diferencias": [],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.3333,
+   "lector": "lote1",
+   "no_ecuacion": true,
+   "estrato": "regla",
+   "unidad": "P001391"
+  },
+  {
+   "p_number": "P003504",
+   "clase": "no_evaluable",
+   "tokens": 7,
+   "legibles": 3,
+   "fraccion_legible": 0.429,
+   "diferencias": [
+    {
+     "index": 2,
+     "sign": "N01",
+     "atf": 4,
+     "leida": 2,
+     "linea": "obverse c1 2.a1"
+    },
+    {
+     "index": 4,
+     "sign": "N01",
+     "atf": 5,
+     "leida": 3,
+     "linea": "obverse c1 3"
+    },
+    {
+     "index": 5,
+     "sign": "N01",
+     "atf": 7,
+     "leida": 6,
+     "linea": "reverse c1 1"
+    }
+   ],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": true,
+   "cobertura_azar": 0.5714,
+   "lector": "lote2",
+   "no_ecuacion": false,
+   "estrato": "regla",
+   "unidad": "P003504"
+  },
+  {
+   "p_number": "P003623",
+   "clase": "coincide_con_atf",
+   "tokens": 3,
+   "legibles": 3,
+   "fraccion_legible": 1.0,
+   "diferencias": [],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.3333,
+   "lector": "lote2",
+   "no_ecuacion": true,
+   "estrato": "regla",
+   "unidad": "P003623"
+  },
+  {
+   "p_number": "P004381",
+   "clase": "coincide_con_atf_parcial",
+   "tokens": 3,
+   "legibles": 2,
+   "fraccion_legible": 0.667,
+   "diferencias": [],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.3333,
+   "lector": "lote2",
+   "no_ecuacion": true,
+   "estrato": "regla",
+   "unidad": "P004381"
+  },
+  {
+   "p_number": "P004394",
+   "clase": "coincide_con_atf_parcial",
+   "tokens": 3,
+   "legibles": 2,
+   "fraccion_legible": 0.667,
+   "diferencias": [],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 1.0,
+   "lector": "lote2",
+   "no_ecuacion": false,
+   "estrato": "regla",
+   "unidad": "P004394"
+  },
+  {
+   "p_number": "P004430",
+   "clase": "discrepante_no_cierra",
+   "tokens": 3,
+   "legibles": 2,
+   "fraccion_legible": 0.667,
+   "diferencias": [
+    {
+     "index": 1,
+     "sign": "N01",
+     "atf": 2,
+     "leida": 1,
+     "linea": "obverse c1 2.b"
+    }
+   ],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.6667,
+   "lector": "lote2",
+   "no_ecuacion": false,
+   "estrato": "regla",
+   "unidad": "P004430"
+  },
+  {
+   "p_number": "P004439",
+   "clase": "no_evaluable",
+   "tokens": 3,
+   "legibles": 0,
+   "fraccion_legible": 0.0,
+   "diferencias": [],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.3333,
+   "lector": "lote3",
+   "no_ecuacion": true,
+   "estrato": "regla",
+   "unidad": "P004439"
+  },
+  {
+   "p_number": "P005481",
+   "clase": "coincide_con_atf",
+   "tokens": 3,
+   "legibles": 3,
+   "fraccion_legible": 1.0,
+   "diferencias": [],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.3333,
+   "lector": "lote3",
+   "no_ecuacion": true,
+   "estrato": "regla",
+   "unidad": "P005481"
+  },
+  {
+   "p_number": "P006291",
+   "clase": "no_evaluable",
+   "tokens": 3,
+   "legibles": 0,
+   "fraccion_legible": 0.0,
+   "diferencias": [],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.3333,
+   "lector": "lote3",
+   "no_ecuacion": true,
+   "estrato": "regla",
+   "unidad": "P006291"
+  },
+  {
+   "p_number": "P005279",
+   "clase": "no_evaluable",
+   "tokens": 3,
+   "legibles": 0,
+   "fraccion_legible": 0.0,
+   "diferencias": [],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.0,
+   "lector": "lote3",
+   "no_ecuacion": true,
+   "estrato": "regla",
+   "unidad": "MSVO1_212_213"
+  },
+  {
+   "p_number": "P005280",
+   "clase": "coincide_con_atf_parcial",
+   "tokens": 3,
+   "legibles": 2,
+   "fraccion_legible": 0.667,
+   "diferencias": [],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.0,
+   "lector": "lote3",
+   "no_ecuacion": true,
+   "estrato": "regla",
+   "unidad": "MSVO1_212_213"
+  },
+  {
+   "p_number": "P005469",
+   "clase": "coincide_con_atf_parcial",
+   "tokens": 13,
+   "legibles": 10,
+   "fraccion_legible": 0.769,
+   "diferencias": [],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.0,
+   "lector": "lote4",
+   "no_ecuacion": false,
+   "estrato": "regla",
+   "unidad": "P005469"
+  },
+  {
+   "p_number": "P005446",
+   "clase": "no_evaluable",
+   "tokens": 19,
+   "legibles": 9,
+   "fraccion_legible": 0.474,
+   "diferencias": [
+    {
+     "index": 0,
+     "sign": "N45",
+     "atf": 2,
+     "leida": 1,
+     "linea": "obverse c1 1"
+    },
+    {
+     "index": 2,
+     "sign": "N14",
+     "atf": 5,
+     "leida": 6,
+     "linea": "obverse c1 3"
+    }
+   ],
+   "cierra_con_lectura": false,
+   "acierto_estricto": true,
+   "acierto_direccion": true,
+   "cobertura_azar": 0.4211,
+   "lector": "lote4",
+   "no_ecuacion": false,
+   "estrato": "regla",
+   "unidad": "P005446"
+  },
+  {
+   "p_number": "P387744",
+   "clase": "errata_candidata",
+   "tokens": 10,
+   "legibles": 8,
+   "fraccion_legible": 0.8,
+   "diferencias": [
+    {
+     "index": 1,
+     "sign": "N45",
+     "atf": 2,
+     "leida": 1,
+     "linea": "obverse c1 2"
+    }
+   ],
+   "cierra_con_lectura": true,
+   "acierto_estricto": true,
+   "acierto_direccion": true,
+   "cobertura_azar": 0.2,
+   "lector": "lote4",
+   "no_ecuacion": false,
+   "estrato": "regla",
+   "unidad": "P387744"
+  },
+  {
+   "p_number": "P001298",
+   "clase": "coincide_con_atf",
+   "tokens": 4,
+   "legibles": 4,
+   "fraccion_legible": 1.0,
+   "diferencias": [],
+   "cierra_con_lectura": false,
+   "acierto_estricto": false,
+   "acierto_direccion": false,
+   "cobertura_azar": 0.25,
+   "lector": "lote4",
+   "no_ecuacion": true,
+   "estrato": "regla",
+   "unidad": "P001298"
+  }
+ ]
+}

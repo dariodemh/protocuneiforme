@@ -1,0 +1,59 @@
+{
+ "p_number": "P004381",
+ "lector": "lote2",
+ "resolucion_foto": "944x820",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "3.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "none",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P004381_obverse_c2_3a.png",
+   "nota": "Left photo, rotated 90 deg clockwise. Box with a pointed jar sign with an inner stroke (consistent with DUG with an inscribed sign) and one wide, deep impression at its upper right. It looks like a single wedge, but it is wide; two merged impressions can't be ruled out."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "3.b",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "below, a worn rough patch that could hide another impression",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P004381_obverse_c2_3bc.png",
+   "nota": "Box below 3.a, in the same strip: 1 clear N01 at the upper right. The 3.b assignment is low confidence (the dividing lines are hard to see)."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "3.c",
+   "localizada": false,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "A rough, encrusted spot to the right of a hatched Λ-shaped sign in the lower part of the strip; it may be a worn numeral.",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P004381_obverse_c2_3bc.png",
+   "nota": "I can't find a third sub-case with a clear numeral. The surface is very worn/encrusted."
+  }
+ ],
+ "nota_general": "Two views of the fragment (left = obverse in good light; right = other face, more worn). Column numbering is uncertain: the strip with the jar is the third strip from the right edge in the rotated view, and the strip between it and the right edge has no visible numerals (just encrusted knobs). Line 3.a was placed by the jar sign."
+}

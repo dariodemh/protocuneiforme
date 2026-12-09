@@ -1,0 +1,19 @@
+{"p_number": "P003761", "lector": "lote1", "resolucion_foto": "975x2581",
+ "lineas": [
+  {"index": 0, "surface": "obverse", "column": "3", "line_id": "1.a", "localizada": false,
+   "lecturas": [{"sign": "N14", "count": null, "confianza": "ilegible"}, {"sign": "N01", "count": null, "confianza": "ilegible"}],
+   "otros_numerales_vistos": "",
+   "recorte": "lectura_ciega/recortes/P003761_col3_area.png",
+   "nota": "No localizada: no pude determinar con seguridad cual es la columna 3 (ver nota_general)."},
+  {"index": 1, "surface": "obverse", "column": "3", "line_id": "1.b1", "localizada": false,
+   "lecturas": [{"sign": "N14", "count": null, "confianza": "ilegible"}],
+   "otros_numerales_vistos": "",
+   "recorte": "lectura_ciega/recortes/P003761_midband.png",
+   "nota": "No localizada (ver nota_general)."},
+  {"index": 2, "surface": "obverse", "column": "3", "line_id": "1.b2", "localizada": false,
+   "lecturas": [{"sign": "N14", "count": null, "confianza": "ilegible"}, {"sign": "N01", "count": null, "confianza": "ilegible"}],
+   "otros_numerales_vistos": "",
+   "recorte": "lectura_ciega/recortes/P003761_obverse_c3_1_area.png",
+   "nota": "No localizada (ver nota_general)."}
+ ],
+ "nota_general": "Foto buena (anverso arriba, reverso abajo muy erosionado), pero la disposicion de columnas del anverso es compleja y no pude fijar cual es la columna 3. Reglas verticales aprox. (px originales): x~820, ~740, ~540, ~415-420, ~200. Las franjas x740-820 y x820-940 comparten la regla horizontal y~510, por lo que parecen ser una sola columna 1 con subcasillas (una casilla alta con circulos+cunas y signo reticulado a la izquierda, dos casillas apiladas con circulos a la derecha), estructura parecida al patron 1.a/1.b1/1.b2 pedido. Si es asi, la columna 2 seria x540-740 y la columna 3 seria x415-540 o x200-540; en la zona superior de esa region los circulos (x~495-640, y~60-170) cruzan el limite x~540, que solo empieza hacia y~140-165, y la zona y~250-300 esta danada. Ninguna candidata muestra con claridad la estructura a / b1 / b2 con N14 en las tres subcasillas, asi que marco las tres lineas como no localizadas en vez de adivinar."}

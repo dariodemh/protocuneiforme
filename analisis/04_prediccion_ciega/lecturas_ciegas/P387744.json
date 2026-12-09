@@ -1,0 +1,106 @@
+{
+ "p_number": "P387744",
+ "lector": "lote4",
+ "resolucion_foto": "900x2625",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales_vistos": "Las 3 impresiones en cuna estan apiladas verticalmente; una de ellas (probablemente la inferior, junto al signo con escalera) podria ser el signo N57 listado tras la coma y no un N01.",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P387744_obverse_c1_1_wedges.png",
+   "nota": "2 circulos grandes (vistos como medialuna por la luz), 1 circulo pequeno profundo, luego 3 cunas profundas con cola hacia la derecha."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "2",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P387744_obverse_c1_2.png",
+   "nota": "1 circulo grande + 4 pequenos en 2x2. Muy claro."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "3",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales_vistos": "La impresion en cuna parece doble (cabeza triangular grande arriba con cola + segunda cabeza debajo); podria ser 1 sola cuna deformada. El N57 listado no lo identifico con seguridad (quiza el signo de 3 trazos al extremo derecho).",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P387744_obverse_c1_3_zoom.png",
+   "nota": "2 circulos pequenos profundos apilados + impresion(es) en cuna + espiga (SZE)."
+  },
+  {
+   "index": 3,
+   "surface": "reverse",
+   "column": "1",
+   "line_id": "1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 7,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P387744_reverse_c1_1_zoom.png",
+   "nota": "1 cuna grande alargada a la izquierda; 7 circulos pequenos (columna izq. 4, der. 3); 5 cunas triangulares (columna izq. 3, der. 2)."
+  }
+ ],
+ "nota_general": "Foto de buena resolucion. Numerales a la izquierda de cada caso. La fila 4 del anverso no tiene numerales (no listada). Unica ambiguedad: separar N01 de N57 en lineas 1 y 3 del anverso."
+}

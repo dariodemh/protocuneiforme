@@ -1,0 +1,19 @@
+{"p_number": "P001391", "lector": "lote1", "resolucion_foto": "400x1078",
+ "lineas": [
+  {"index": 0, "surface": "obverse", "column": "1", "line_id": "1", "localizada": true,
+   "lecturas": [{"sign": "N01", "count": 3, "confianza": "baja"}],
+   "otros_numerales_vistos": "abajo a la izquierda de la caja, junto a la grieta, hay una depresion oscura (x~90-140, y~190-225 px) que parece dano o desconchado, aunque podria ser otra impresion gastada",
+   "recorte": "lectura_ciega/recortes/P001391_obv_top_edge.png",
+   "nota": "Caja superior: en el centro del borde superior hay un grupo de impresiones curvas que se solapan (en el recorte ampliado distingo 3: izquierda, derecha-arriba y centro-abajo), parcialmente sobre el borde. Foto de baja resolucion; la cuenta es insegura (2-3)."},
+  {"index": 1, "surface": "obverse", "column": "1", "line_id": "2", "localizada": true,
+   "lecturas": [{"sign": "N01", "count": 1, "confianza": "media"}],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "lectura_ciega/recortes/P001391_obverse_c1_2.png",
+   "nota": "Segunda caja: una impresion grande y alargada en horizontal, con la cabeza oscura a la izquierda, justo a la izquierda del signo triangular. Parece una sola impresion, no dos fundidas."},
+  {"index": 2, "surface": "reverse", "column": "1", "line_id": "1", "localizada": true,
+   "lecturas": [{"sign": "N01", "count": null, "confianza": "ilegible"}],
+   "otros_numerales_vistos": "posible impresion muy gastada y redondeada justo encima de la grieta, en el borde izquierdo (x~100-130, y~760-785 px)",
+   "recorte": "lectura_ciega/recortes/P001391_rev_left.png",
+   "nota": "En el reverso se ven bien los signos (rectangulo escalonado arriba; signo ramificado, signo en arco y otros abajo), pero no hay ninguna impresion numeral clara. La zona izquierda junto a la grieta esta danada; como mucho hay 1 depresion gastada que podria ser N01. No se puede contar."}
+ ],
+ "nota_general": "Foto pequena (400x1078) de una tablilla diminuta; anverso arriba y reverso abajo, cada uno con una grieta horizontal. Una sola columna. La resolucion limita las cuentas."}

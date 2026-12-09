@@ -1,0 +1,223 @@
+{
+ "p_number": "P005446",
+ "lector": "lote4",
+ "resolucion_foto": "708x1912",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "Posible segundo circulo grande muy gastado arriba a la izquierda (solo un arco), no contado.",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005446_obverse_c1_1z.png",
+   "nota": "Circulo algo mayor a la izquierda (abajo) + 5 circulos pequenos (2+2+1). Diferencia de tamano N45/N14 pequena (~50 vs ~44 px)."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "2",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 8,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005446_obverse_c1_2z.png",
+   "nota": "2 circulos mayores a la izquierda (el superior tenue) + 8 pequenos en 2 filas de 4."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "3",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "Zona inferior de la caja muy danada; podria haber mas impresiones perdidas.",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005446_obverse_c1_3z.png",
+   "nota": "Circulo superior izquierdo algo mayor + 3 arriba + 3 abajo (el tercero de abajo menos claro)."
+  },
+  {
+   "index": 3,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "4",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005446_obverse_c1_4z.png",
+   "nota": "Circulo izquierdo gastado, separado y desplazado verticalmente (tamano casi igual) + 3 arriba + 3 abajo."
+  },
+  {
+   "index": 4,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N46",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N19",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales_vistos": "Posible un tercer circulo pequeno rayado muy tenue a la derecha.",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005446_obverse_c2_1s.png",
+   "nota": "Circulos con trazos horizontales incisos dentro (numerales 'rayados'): 2 mayores (arriba izq., abajo der.) y 2 menores; muy gastado, superficie granulosa."
+  },
+  {
+   "index": 5,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "2.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005446_obverse_c2_2s.png",
+   "nota": "Parte izquierda de la fila 2: 2 circulos grandes lisos apilados verticalmente."
+  },
+  {
+   "index": 6,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "2.b",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N46",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N19",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "Una impresion oscura adicional de tipo indeterminado.",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005446_obverse_c2_2b.png",
+   "nota": "Parte derecha de la fila 2: un circulo con trazos horizontales; el resto ilegible."
+  },
+  {
+   "index": 7,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "3.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 8,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales_vistos": "No pude separar 3.a de 3.b: los 8 circulos vistos son todos de tamano similar y sin rayado visible.",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005446_obverse_c2_3_full.png",
+   "nota": "Fila 3 derecha: 2x2 claros a la izquierda + 2 tenues en medio + 2 a la derecha (algo mas altos). Conteo de circulos totales de la caja, no necesariamente de 3.a."
+  },
+  {
+   "index": 8,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "3.b",
+   "localizada": false,
+   "lecturas": [
+    {
+     "sign": "N46",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "ver 3.a",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005446_obverse_c2_3_full.png",
+   "nota": "No identifico ningun circulo grande rayado ni el limite del sub-caso 3.b."
+  },
+  {
+   "index": 9,
+   "surface": "reverse",
+   "column": "1",
+   "line_id": "1.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N36",
+     "count": null,
+     "confianza": "ilegible"
+    },
+    {
+     "sign": "N34",
+     "count": null,
+     "confianza": "ilegible"
+    },
+    {
+     "sign": "N46",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N19",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "A la izquierda 2-3 impresiones alargadas grandes y someras (cunas grandes) con pequenas marcas oscuras en la cabeza; no puedo separar N36 de N34 ni contarlas con seguridad.",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005446_reverse_c1_1.a.png",
+   "nota": "2 circulos mayores con trazos incisos (izq.) y 2 menores con trazos (der.), en 2 filas."
+  }
+ ],
+ "nota_general": "Orientacion: como en otras fotos del lote, la mitad IZQUIERDA del anverso tiene 4 filas (= col 1) y la DERECHA 3 filas + caja vacia abajo (= col 2); numerales en el extremo izquierdo de cada caso. Distinguir N45 de N14 depende de diferencias de tamano pequenas (excepto col 2 fila 2.a, claramente grandes); N46/N19 identificados por trazos incisos dentro del circulo, dificiles a esta resolucion. Para recortes adicionales ver P005446_obverse_c1_full_eq.png."
+}

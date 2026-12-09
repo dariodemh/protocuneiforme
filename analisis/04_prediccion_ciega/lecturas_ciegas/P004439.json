@@ -1,0 +1,59 @@
+{
+ "p_number": "P004439",
+ "lector": "lote3",
+ "resolucion_foto": "900x1800",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "2.a",
+   "localizada": false,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P004439_obv_full.png",
+   "nota": "No localizada: no pude establecer con confianza que banda/caja corresponde a col. 2, caso 2, subcaso a (orientacion de la foto y division en columnas ambiguas; fragmento roto a la derecha)."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "2.b",
+   "localizada": false,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P004439_obv_full.png",
+   "nota": "No localizada: no pude establecer con confianza que banda/caja corresponde a col. 2, caso 2, subcaso b (orientacion de la foto y division en columnas ambiguas; fragmento roto a la derecha)."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "2.c",
+   "localizada": false,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P004439_obv_full.png",
+   "nota": "No localizada: no pude establecer con confianza que banda/caja corresponde a col. 2, caso 2, subcaso c (orientacion de la foto y division en columnas ambiguas; fragmento roto a la derecha)."
+  }
+ ],
+ "nota_general": "Foto b/n antigua, fragmento (W 21695). En el anverso hay bandas horizontales con impresiones numericas a la IZQUIERDA de cada caja y un divisor vertical (~x=500 px orig) en las bandas 3-5. No logre determinar cual region es la columna 2. Observaciones por banda (coordenadas de la foto original), por si sirven para un mapeo posterior: banda 2 (y~150-300): 1 circulo (N14) en x~130 + varias cunas oscuras (aprox. 3-4 N01, baja) en x~170-260, otro grupo en x~380-460 (1 impresion redonda + 1-2 cunas, baja); bandas 3, 4 y 5, parte izquierda (x<500): una impresion profunda oscura (tipo N01) en banda 3, una en banda 4, dos en banda 5 (una alargada horizontal y otra debajo), cada una seguida de un signo en forma de 'D' y otros signos (banda 4 contiene AN/estrella); banda 5, parte derecha (x~500-650): 1 circulo (N14) + ~3 cunas verticales arriba y 1-3 debajo (baja). Recortes: P004439_band2.png, P004439_bands3to5_left.png, P004439_right.png. Ninguna de estas observaciones se asigna a las lineas pedidas."
+}

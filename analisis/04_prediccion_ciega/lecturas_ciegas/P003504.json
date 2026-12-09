@@ -1,0 +1,115 @@
+{
+ "p_number": "P003504",
+ "lector": "lote2",
+ "resolucion_foto": "561x1665",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1.a1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "Two groups of impressions in the upper part of box 1. (i) In the photo as given: a row of 4 clear impressions plus 1-2 more possible inside a dark damaged/shadowed patch (vertical, wide end up as the photo is printed; in the 90-degree-rotated view they form a stack of horizontal impressions). (ii) 3 (maybe 4) narrow elongated impressions at right angles to group (i). I can't tell which group is N01, whether both are, or how they divide between a1 and a2.",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P003504_obverse_c1_1a1_eq.png",
+   "nota": "Box 1 = top box of the left strip in the photo as given (right box in the view rotated 90 deg clockwise). The line is placed by structure (box with a sub-box below, like box 2). I can't count: two perpendicular groups, damage and shadow. A raw count of visible impressions would be about 7-10, but that is not a reliable N01 count."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1.a2",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "none distinguishable",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P003504_obverse_c1_1a2_eq.png",
+   "nota": "Taken to be the lower sub-box of box 1 (hatched lens-shaped sign, possibly KU3~a). Where the numerals would go there is a deep dark pit (damage/shadow); no impression can be told apart. The a1/a2 assignment (upper/lower) is my inference."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "2.a1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "none",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P003504_obverse_c1_2_upper.png",
+   "nota": "Box 2 (middle), upper part: 2 large clear N01 side by side. The a1/a2 assignment within the box is inferred (upper = a1); line localization medium."
+  },
+  {
+   "index": 3,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "2.a2",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales_vistos": "none",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P003504_obverse_c1_2_lower.png",
+   "nota": "Lower sub-box of box 2 (hatched lens-shaped sign, as in box 1). At the edge there is one oval impression, partly in shadow; it may be one N01 or just damage."
+  },
+  {
+   "index": 4,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "3",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "none",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P003504_obverse_c1_3.png",
+   "nota": "Box 3 (bottom box of the left strip in the photo as given; several signs including an ear of barley). 3 large deep N01: 2 side by side + 1 below."
+  },
+  {
+   "index": 5,
+   "surface": "reverse",
+   "column": "1",
+   "line_id": "1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "The only N14 candidate is a deep elongated impression (not a clean circle), set apart and at right angles to the N01 group.",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P003504_reverse_c1_1_eq.png",
+   "nota": "Reverse, next to the jar sign (DUG) and the double sign. N01: two rows of 3 (5 clear + 1 probable, the middle one of the top row is faint), crossed by a crack. N14: 1 possible impression, shape doubtful."
+  }
+ ],
+ "nota_general": "The photo is presented rotated 90 deg relative to the 'upright' view of the numerals; I worked on both orientations. Lines placed by structure: box 3 is the only one with several signs and no sub-box; boxes 1 and 2 have a lower sub-box with the same hatched sign. The a1/a2 split is my inference. Low resolution (tablet ~500 px wide)."
+}

@@ -90,3 +90,18 @@ Inspección directa en Chrome sobre fotos/linearts oficiales de CDLI (señal de 
 - **Kish caliza vs. "Umma" arcilla (`P005476` vs. `P006429`):** `P005476` es la célebre **tablilla de piedra caliza pulida de Kish** (Langdon 1924), mientras `P006429 (CUSAS 31, 005)` es un **objeto físico distinto en arcilla clara agrietada** (solo anverso, trazos más toscos) que copia exactamente las 5 casillas de Kish. Descarta duplicado de catálogo y abre pregunta epigráfica/arqueométrica (¿copia antigua o réplica moderna?).
 - **Validación externa 100% de P04 contra asiriología publicada:** `P325217 / P325487` confirmadas visualmente como gemelas físicas (Monaco 2007: *"Duplicate of CUSAS 1, 032"*); `P003531 / P003587` confirmadas en Englund OBO 160/1 p. 163 fig. 57 (*"near duplicate of 20274,89"*).
 - **Confirmación visual de errores de escriba en arcilla intacta:** `P006279` (`19 vs. 18`, columna 3 solitaria olvidada, arcilla prístina), `P257531` (arcilla limpia donde falta el acarreo `1(N05)`), `P006395` (`30` limpio vs. `18+13=31`). `P231788` pasa a **`INCONCLUSO`** por desconchado visible junto al bloque `6(N14)`. `P006198` confirmada como **`ESTRUCTURA_SEPARADA`** (`1(N01) ESZDA` en casilla física independiente del gran total `3,984`).
+
+## Ronda 5 — Protocolo v2.1 congelado y ejecutado (`analisis/ronda5_informe.md`)
+
+- **Disciplina:** predicciones de P08 selladas antes de las fotos (`d680531`) y evaluador primario sellado antes de las lecturas (`c52ed52`). v2.1 congelado tras una auditoría adversarial independiente (`958d0d9`, SHA-256 `e91156ad…`, con hashes de código). Desviaciones D1–D11 de v2.0 documentadas en el protocolo.
+- **P07 (metrología sin valores):** sin ninguna tabla, la votación por unidades independientes recupera en S **N14 = 10, N34 = 60 y N48 = 600** (p < 10⁻⁴; estables; iguales en Uruk III y IV). **Ningún objetivo resuelto** (N50, B, S′, GAN2, fracciones de ŠE): ŠE no se reconstruye con ecuaciones simples, y GAN2/B/S′ tienen muy pocas ecuaciones. **El control negativo EN falló** por una fórmula 1 N07~a ↔ 1 N08 en 8 tablillas del lote W 9578/9579/9655: P07 confunde la sustitución de signo 1:1 con valor 1 (corregir en v2.2).
+- **P01b (L2b):** **bien_apoyado**. 18 tablillas frente a ~3 esperadas en dos nulos distintos (p = 0,001 en ambos).
+- **P02b:** **no_evaluable**. El par Kushim no comparte etiquetas (2 de 4 partidas cambian de signo), solo números. **Corrección:** el relato de la Ronda 3 ("re-copia exacta de las 4 partidas") era una sobreinterpretación.
+- **P08 (piloto):** H_detector no apoyada (primario: 2/5 frente a un 46 % de azar); el análisis secundario por token no es concluyente (OR = 8,75, p = 0,029, 3 unidades). Defecto propio: la regla de orientación dada a los lectores era errónea. **Errata candidata nueva: P387744** (obv 2, `2(N45)` → `1(N45)`; cierra 227 = 227).
+- **Corrección de la Ronda 4:** P006250 baja a **sin resolver**. Un lector ciego cuenta 6 N01 en obv 1.3 (= ATF); la lectura de 7–8 había sido no ciega (D11).
+- **Dossier para colación:** `analisis/08_dossier_colacion/dossier.md` (P006250 y P387744). No se ha enviado a nadie.
+
+### Pendiente (v2.2)
+- P08 confirmatorio: dos lectores de modelos distintos, orientación corregida, 20 controles a ciegas, κ ≥ 0,6.
+- P07: excluir ecuaciones "1 X = 1 Y"; modelar L2/L3/L2b sin tabla de valores para intentar ŠE.
+- P02b reformulado como eco numérico con etiquetas distintas; parser `( ... )a`; P04b con BH sobre p empíricas.

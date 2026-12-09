@@ -1,0 +1,64 @@
+{
+ "p_number": "P003623",
+ "lector": "lote2",
+ "resolucion_foto": "1269x1756",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "2.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N57",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "no other numeral impression is distinguishable",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P003623_obverse_c2_2a.png",
+   "nota": "View rotated 90 deg clockwise (museum number readable). Column 2 = middle strip; 2.a = upper box with 1 large deep N01 at the upper right, an hourglass sign with tufts, a fringed X-box sign and a vertical stroke. I see no impression I can identify as N57; it may be faint or merged into the signs."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "2.b1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "none",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P003623_obverse_c2_2b1.png",
+   "nota": "Right half of the lower box (split by a vertical line): 1 large, shallow, worn impression at the upper right; a crescent-with-strokes sign and a Λ-shaped sign."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "2.b2",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "none",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P003623_obverse_c2_2b2.png",
+   "nota": "Left half of the lower box: 1 large N01 at the upper right + fringed X-box sign (the same one as in 2.a)."
+  }
+ ],
+ "nota_general": "The column/sub-case mapping is consistent with the sign content (the fringed sign repeats in 2.a and 2.b2). The reverse is illegible/unwritten in the photo; not needed."
+}

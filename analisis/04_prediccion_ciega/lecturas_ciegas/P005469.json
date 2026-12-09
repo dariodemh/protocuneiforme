@@ -1,0 +1,234 @@
+{
+ "p_number": "P005469",
+ "lector": "lote4",
+ "resolucion_foto": "684x1456",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005469_obverse_c1_1.a.png",
+   "nota": "Fila 1 de la mitad izquierda; una sola impresion oscura poco profunda arriba a la izquierda de la caja; zona gastada en el borde superior."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "2.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N04",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "Ademas de la primera impresion hay una segunda marca oscura corta a su derecha y un trazo vertical; podrian ser N04 o parte del signo GI, no distinguible a esta resolucion.",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005469_obverse_c1_2.a.png",
+   "nota": "Fila 2 de la mitad izquierda."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "3.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005469_obverse_c1_3.a.png",
+   "nota": "Una impresion profunda arriba a la izquierda de la caja, seguida de signos."
+  },
+  {
+   "index": 3,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "4.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005469_obverse_c1_4.a.png",
+   "nota": "Una impresion arriba a la izquierda; a su derecha signo en forma de lazo/cruz."
+  },
+  {
+   "index": 4,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "5.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005469_obverse_c1_5.a.png",
+   "nota": "Una impresion arriba a la izquierda; signos con rectangulo y triangulo."
+  },
+  {
+   "index": 5,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "6.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005469_obverse_c1_6.a.png",
+   "nota": "Una impresion arriba a la izquierda; debajo signo con trazos tipo garra."
+  },
+  {
+   "index": 6,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "1.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno claro; trazos verticales cercanos parecen ser el divisor de columna y parte del signo",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005469_obverse_c2_1.a_z.png",
+   "nota": "Fila superior de la mitad derecha, cerca del borde; una impresion oscura poco profunda."
+  },
+  {
+   "index": 7,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "2.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005469_obverse_c2_2.a.png",
+   "nota": "Una impresion profunda arriba a la izquierda; debajo signo alargado tipo punta."
+  },
+  {
+   "index": 8,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "3.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005469_obverse_c2_3.a.png",
+   "nota": "Una impresion arriba a la izquierda; debajo signo cruzado."
+  },
+  {
+   "index": 9,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "4.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005469_obverse_c2_4.a.png",
+   "nota": "Una impresion arriba a la izquierda; debajo signo en forma de lente/rombo."
+  },
+  {
+   "index": 10,
+   "surface": "reverse",
+   "column": "1",
+   "line_id": "1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005469_reverse_c1_1.png",
+   "nota": "Caja superior derecha del reverso: 6 cunas oblicuas en 2 columnas x 3 filas, cabeza a la izquierda; luego triangulo y signo rayado."
+  },
+  {
+   "index": 11,
+   "surface": "reverse",
+   "column": "1",
+   "line_id": "2",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005469_reverse_c1_2_raw.png",
+   "nota": "Caja inferior derecha: 4 impresiones alargadas apiladas verticalmente (misma forma que las N01 de la linea 1, cabeza menos marcada). Revise por una 5a debajo: no la veo."
+  },
+  {
+   "index": 12,
+   "surface": "reverse",
+   "column": "2",
+   "line_id": "1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005469_reverse_c2.png",
+   "nota": "Mitad izquierda del reverso: un unico agujero circular pequeno a la izquierda, separado; resto de la caja con estrella (AN), rectangulo, triangulo y signo rayado."
+  }
+ ],
+ "nota_general": "Orientacion: la mitad IZQUIERDA del anverso de la foto tiene 6 filas y la DERECHA 4; se asigno col 1 = mitad izquierda (6 lineas) y col 2 = mitad derecha (4 lineas), filas de arriba abajo, por coincidencia de numero de casos y de signos (fila 5 izq. con triangulos tipo SAL, fila 6 izq. con signo tipo ave). En esta foto los numerales aparecen en el extremo IZQUIERDO de cada caso. Reverso: col 1 = mitad derecha (2 cajas con N01), col 2 = mitad izquierda (1 circulo), identificadas por contenido. En el anverso las cajas grandes inferiores de ambas mitades no tienen numerales (no listadas). Resolucion baja para el anverso: las N01 del anverso son impresiones unicas poco profundas; no se ven grupos."
+}

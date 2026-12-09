@@ -1,0 +1,59 @@
+{
+ "p_number": "P006291",
+ "lector": "lote3",
+ "resolucion_foto": "1622x3288",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1.a",
+   "localizada": false,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P006291_obv_topleft.png",
+   "nota": "No localizada: superficie del anverso muy erosionada, con incrustaciones blancas; no distingo la estructura de cajas lo suficiente para identificar la linea 1.a."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1.b1",
+   "localizada": false,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P006291_obv_leftstrip.png",
+   "nota": "No localizada: superficie del anverso muy erosionada, con incrustaciones blancas; no distingo la estructura de cajas lo suficiente para identificar la linea 1.b1."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1.b2",
+   "localizada": false,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P006291_obv_leftstrip.png",
+   "nota": "No localizada: superficie del anverso muy erosionada, con incrustaciones blancas; no distingo la estructura de cajas lo suficiente para identificar la linea 1.b2."
+  }
+ ],
+ "nota_general": "Anverso casi ilegible en esta resolucion. Se ve una reticula de cajas pequenas en filas horizontales y, a lo largo del borde izquierdo, una impresion redonda/oval por fila (filas 2-5 desde arriba, aparentemente una cada una; la fila superior solo muestra una pequena cuna horizontal dudosa en x~390,y~425 orig.). No se puede saber que fila/caja es 1.a, 1.b1 ni 1.b2, ni contar con fiabilidad."
+}

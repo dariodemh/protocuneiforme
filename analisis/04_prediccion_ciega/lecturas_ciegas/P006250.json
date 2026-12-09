@@ -1,0 +1,158 @@
+{
+ "p_number": "P006250",
+ "lector": "lote5",
+ "resolucion_foto": "1480x3041",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 5,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P006250_obverse_c1_1.png",
+   "nota": "Caja superior izquierda de la cara (contiene circulo grande + cuñas + signo rayado tipo SZE3). 1 circulo grande claro. Cuñas grandes en 2 filas: fila superior 3 (las dos primeras contiguas; separacion visible en recorte ecualizado P006250_obverse_c1_1_eq.png), fila inferior 2. La tercera de la fila superior esta rellena de sedimento blanco pero su contorno es claro."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "2",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N48",
+     "count": 3,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 3,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P006250_obverse_c1_2.png",
+   "nota": "Caja central izquierda. 1 circulo grande (izq.), columna de 3 cuñas grandes con circulo impreso dentro, columna de 3 cuñas grandes simples (la superior rellena de sedimento blanco), columna de 5 circulos pequeños profundos. Signo romboidal debajo del circulo grande (no numeral)."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "3",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 8,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno seguro; mancha oscura bajo la columna de cuñas pequeñas (prob. sedimento, no contada)",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P006250_obverse_c1_3.png",
+   "nota": "Caja inferior izquierda. 1 cuña grande con circulo (arriba izq.). Cuñas grandes en 3 filas: 3 + 3 + 2 (la fila inferior esta desgastada/manchada; 2 visibles, no descarto una 3a muy borrosa -> 8, posible 9; ver P006250_obverse_c1_3_N34eq.png). 3 circulos pequeños claros. Columna vertical de cuñas pequeñas junto a la regla vertical: 5 claras + 1 superior (junto al 1er circulo, con un hoyo/poro oscuro) que interpreto como cuña -> 6; abajo una mancha oscura que no cuento (ver P006250_obverse_c1_3_N01col.png). Signo en forma de C/ZATU debajo."
+  },
+  {
+   "index": 3,
+   "surface": "obverse",
+   "column": "2",
+   "line_id": "1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 8,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "En el canto derecho (foto de canto, a la altura de esta caja) hay 1 impresion redonda clara (podria ser el mismo circulo pequeño visto de canto o uno adicional) y 2 depresiones muy someras de tipo indeterminado (posibles cuñas pequeñas). Ver P006250_rightedge.png",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P006250_obverse_c2_1.png",
+   "nota": "Caja grande a la derecha de la regla vertical (con el signo rayado tipo SZE3 debajo de los numerales). 1 cuña grande con circulo a la izquierda. Cuñas grandes en 2 columnas x 4 filas: la columna derecha muestra 4 cuñas claramente separadas; en la columna izquierda las dos superiores parecen fundidas en una impresion alargada pero se distingue un escalon -> interpreto 4 (si fueran 3, total 7). 1 circulo pequeño en el borde derecho de la cara. En la cara NO veo cuñas pequeñas (N01); solo posibles en el canto derecho (2 depresiones someras dudosas), por eso N01 = ilegible."
+  },
+  {
+   "index": 4,
+   "surface": "reverse",
+   "column": "1",
+   "line_id": "1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 5,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "posible 6a cuña grande muy borrosa en la columna derecha de cuñas (fila inferior), no contada",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P006250_reverse_c1_1.png",
+   "nota": "Reverso sin rotar (mismo orden que el anverso: unidades mayores a la izquierda). Muchas impresiones rellenas de sedimento gris oscuro. Izquierda: 3 circulos grandes en columna (el superior relleno de sedimento; diametro ~70 px, algo menor que el N45 del anverso ~80 px pero mucho mayor que los pequeños ~40 px). Luego 1 impresion grande cuadrangular rellena de sedimento: no se ve si tiene circulo interior; la asigno a N48 con confianza baja (podria ser N34 relleno). Cuñas grandes: columna izq. 3 (la superior rellena de sedimento), columna der. 2 claras -> 5 (posible 6). Derecha: 4 circulos pequeños rellenos de sedimento en columna (los 2 superiores muy juntos pero separados). Ver tambien P006250_reverse_c1_1_mid_eq.png."
+  }
+ ],
+ "nota_general": "Foto buena para el anverso, reverso con sedimento. Localice las lineas por la estructura de signos (tipos de numerales y signos no numericos de cada caja), no por cuentas: la columna 1 de la hoja corresponde en la foto a las 3 cajas de la mitad IZQUIERDA del anverso (arriba->abajo) y la columna 2 a la caja grande de la DERECHA; o sea, la disposicion en la foto no es la de derecha-a-izquierda esperada (posible orientacion/convencion distinta de la foto). Las cuentas mas inseguras: N34 de obv c2 l1 (7 u 8), N34 de obv c1 l3 (8 o 9), N01 de obv c1 l3 (6, quizas 5 o 7), todo el reverso."
+}

@@ -1,0 +1,47 @@
+{
+ "p_number": "P005481",
+ "lector": "lote3",
+ "resolucion_foto": "1059x2007",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "1.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005481_obverse_c1_1.a.png",
+   "nota": "Caja superior izquierda del anverso (en la foto los numerales quedan a la izquierda). Un circulo nitido (N14) y a su derecha una sola impresion alargada horizontal, profunda y muy grande (~145x70 px orig.), que leo como un N01; su tamano es inusual (podria ser otra variante de cuna grande). Debajo, signo tipo espiga (SZE) y mas a la derecha un signo reticulado."
+  },
+  {
+   "index": 1,
+   "surface": "reverse",
+   "column": "1",
+   "line_id": "1.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "posible marca muy tenue en el borde izquierdo, junto a la tinta amarilla del numero de museo; no la cuento",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005481_reverse_c1_1.a.png",
+   "nota": "Caja superior izquierda del reverso: un circulo nitido (N14), luego un signo tipo espiga y debajo dos signos reticulados. No veo cunas N01."
+  }
+ ],
+ "nota_general": "Foto buena. Ambas cajas se localizan por posicion (arriba a la izquierda, donde estan los numerales en esta foto) y por los signos (espiga + reticulados). Lo unico dudoso es si la impresion grande del anverso es un N01 o una cuna de otro tipo/tamano."
+}

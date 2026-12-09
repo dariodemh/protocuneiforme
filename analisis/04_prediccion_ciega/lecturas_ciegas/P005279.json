@@ -1,0 +1,59 @@
+{
+ "p_number": "P005279",
+ "lector": "lote3",
+ "resolucion_foto": "1379x3047",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "4.a",
+   "localizada": false,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005279_obv_mid_zoom.png",
+   "nota": "No localizada en el anverso (fragmentado y erosionado)."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "4.b1",
+   "localizada": false,
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005279_obv_mid_zoom.png",
+   "nota": "No localizada en el anverso (fragmentado y erosionado)."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "4.b2",
+   "localizada": false,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": null,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales_vistos": "",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005279_obv_mid_zoom.png",
+   "nota": "No localizada en el anverso (fragmentado y erosionado)."
+  }
+ ],
+ "nota_general": "Anverso reconstruido de varios fragmentos con mucha perdida. No encontre ninguna caja con un circulo (N14) inmediatamente seguido de un signo circular con cruz (UDU), como en la tablilla hermana P005280. Candidatos que NO pude confirmar (coordenadas orig.): (a) caja ~(700-900, 840-970): impresion redonda gastada arriba (~x 800-830, y 845-895) y un signo circular con cruz debajo (~x 810-845, y 915-945); (b) caja ~(840-950, 710-835): signo reticulado arriba + una impresion redonda (~x 860-895, y 785-825); (c) fragmento superior izquierdo ~(305-640, 520-800): impresion oval a la izquierda + signo en media luna + reticulado + mano. No asigno conteos a las lineas pedidas."
+}

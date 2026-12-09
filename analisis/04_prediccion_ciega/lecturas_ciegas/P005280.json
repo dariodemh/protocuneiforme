@@ -1,0 +1,59 @@
+{
+ "p_number": "P005280",
+ "lector": "lote3",
+ "resolucion_foto": "1056x2330",
+ "lineas": [
+  {
+   "index": 0,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "4.a",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales_vistos": "La unica impresion numerica de la caja es redondeada (~30x38 px orig.), de tamano similar al N14 de la caja vecina; podria ser un N14 en vez de un N01.",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005280_obverse_c1_4.a.png",
+   "nota": "Localizacion media: caja grande a la izquierda (~x 280-440, y 810-955 orig.) contigua a la caja con N14+signo circular con cruz. Contiene una impresion profunda arriba a la izquierda, luego varios signos (uno con curvas tipo media luna, uno tipo mano con dedos, uno reticulado). No veo otras impresiones numericas."
+  },
+  {
+   "index": 1,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "4.b1",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005280_obverse_c1_4.b1.png",
+   "nota": "Subcaja superior derecha (~x 440-560, y 810-870 orig.): un circulo nitido (N14) seguido de un signo circular con cruz (compatible con UDU)."
+  },
+  {
+   "index": 2,
+   "surface": "obverse",
+   "column": "1",
+   "line_id": "4.b2",
+   "localizada": true,
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales_vistos": "ninguno",
+   "recorte": "C:/Users/D/AppData/Local/Temp/claude/s/930553590791/scratchpad/lectura_ciega/recortes/P005280_obverse_c1_4.b2.png",
+   "nota": "Subcaja inferior derecha (~x 440-560, y 870-955 orig.): una cuna alargada horizontal arriba a la izquierda (N01), luego un signo tipo mano y otro de trazos angulares."
+  }
+ ],
+ "nota_general": "Localice el caso por la combinacion N14 + signo circular con cruz, que es unica en lo visible del anverso, con la subcaja a la izquierda y b1/b2 apiladas a la derecha. En esta foto los numerales quedan a la izquierda de cada caja. Recorte con contraste: P005280_obverse_c1_4_ac.png. Que este caso sea el 4 de la columna 1 es inferencia (localizacion media), no certeza."
+}
