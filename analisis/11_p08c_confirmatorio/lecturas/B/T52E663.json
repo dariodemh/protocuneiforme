@@ -1,0 +1,77 @@
+{
+ "code": "T52E663",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T52E663.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0561542,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del anverso con grupo de signos; impresiones apiladas a su izquierda",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro impresiones alargadas apiladas verticalmente."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda fila del anverso, a la izquierda, junto al signo triangular",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos impresiones."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Cuarta fila del anverso, con signos de trazos incisos, debajo de la fila con signo de peine",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una impresión al borde izquierdo; asignación de fila por conteo desde arriba."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Reverso: único grupo de numerales junto a signos incisos",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 8,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos columnas de cuatro impresiones."
+  }
+ ],
+ "comentario_general": "Impresiones ovaladas alargadas, leídas como N01 según el esqueleto. Las filas del anverso se contaron de arriba abajo."
+}

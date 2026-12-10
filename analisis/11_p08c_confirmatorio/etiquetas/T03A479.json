@@ -1,0 +1,17 @@
+{
+ "code": "T03A479",
+ "sha256_imagen": "b6ab219be9f4f692958f94a10f26decdb4cd45b080a071f044406b5cd2c7e4cd",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.010242999999999999,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "VAT 14936 | 9656 ek"
+}

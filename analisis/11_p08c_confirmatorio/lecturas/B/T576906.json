@@ -1,0 +1,54 @@
+{
+ "code": "T576906",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T576906.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0548433,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del anverso, con el gran signo ovalado hundido y una fila de pequeñas impresiones debajo, junto a un círculo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Foto de baja resolución y relieve muy erosionado. Las cuñas pequeñas forman un peine y es difícil separarlas. El círculo de la izquierda podría ser una impresión de N14."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del reverso, con un círculo y bloques cuadriculados de impresiones junto al signo del tipo DUB.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los bloques cuadriculados parecen grupos de cuñas o signos, no círculos nítidos. Solo un círculo es razonablemente claro, así que la cuenta es una conjetura."
+  }
+ ],
+ "comentario_general": "Lectura muy incierta. La imagen es de resolución limitada y la superficie está desgastada. Las dos casillas se localizaron por su posición en la esquina superior izquierda de cada cara, no por los signos, que no pude leer. Todas las cuentas son conjeturas."
+}

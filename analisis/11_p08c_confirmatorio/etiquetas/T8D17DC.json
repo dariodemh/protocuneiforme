@@ -1,0 +1,17 @@
+{
+ "code": "T8D17DC",
+ "sha256_imagen": "ce3790a78290e83fa0fa98a76e499511a080b3c9ca1eaf39dc14c9b232babc31",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.011453,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "50-11-050"
+}

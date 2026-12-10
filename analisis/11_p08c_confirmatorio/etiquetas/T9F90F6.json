@@ -1,0 +1,17 @@
+{
+ "code": "T9F90F6",
+ "sha256_imagen": "1c04cce8e696ce325154986eb30005e197dea03a04ece7f1d3b06d8cde2132b3",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0109553,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "MS 2443"
+}

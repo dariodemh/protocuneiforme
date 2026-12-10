@@ -1,0 +1,17 @@
+{
+ "code": "T5E05EA",
+ "sha256_imagen": "8d3f0ff9faf6c8305e48baa1dc43a6333b72fb8f2e9e0539b27f45cef9e4954b",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.009023,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

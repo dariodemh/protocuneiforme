@@ -1,0 +1,17 @@
+{
+ "code": "TC0A27D",
+ "sha256_imagen": "87cf6e5726b3dec1940b17a729e0b9dbc06acb1437a185f90b1667187aeaeab1",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.009201,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "W. 2"
+}

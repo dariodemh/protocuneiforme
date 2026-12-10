@@ -1,0 +1,45 @@
+{
+ "code": "T24AFA9",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T24AFA9.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0675867,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "No pude identificar con seguridad la casilla con SZEN~b GAL~a. Las numeraciones de línea no se ven en la foto y los signos de la cara visible son pequeños y están muy erosionados.",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "No localizada. Sin una casilla segura no doy una cuenta de N01."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "Es una casilla sin signos acompañantes, con N05, N25 y N42~a (cuñas y medias impresiones con puntos alrededor). En la foto hay varias casillas parecidas, con impresiones borrosas, y no pude distinguir cuál es.",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "No localizada. No pude ver puntos añadidos con claridad en ninguna casilla candidata."
+  },
+  {
+   "index": 2,
+   "localizada": false,
+   "como_se_identifico": "Es una casilla sin signos acompañantes, con N03, N24~a y N40. Es probable que esté junto a la anterior, pero no pude fijar la posición.",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "No localizada. Las impresiones candidatas son demasiado someras para contarlas."
+  }
+ ],
+ "comentario_general": "No pude localizar con seguridad ninguna de las tres casillas. La cara visible es el anverso, que tiene muchas casillas pequeñas y erosionadas. En las casillas sin signos solo se ven impresiones someras y borrosas, y no hay puntos añadidos que distingan N05, N25 o N42~a de las demás. Prefiero no inventar cuentas."
+}

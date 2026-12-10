@@ -1,0 +1,45 @@
+{
+ "code": "TA87BA1",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "TA87BA1.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.052058499999999994,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "No logré identificar la casilla con los signos |SAGxMA| KUR~a SZA |MUSZENx2| E2~a. A esta resolución los signos no son legibles con seguridad.",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "No localizada con fiabilidad. El anverso tiene muchas casillas pequeñas y apretadas, y la superficie está dañada y erosionada. No puedo asignar ninguna cuenta a esta línea sin inventarla."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "No pude reconocer con seguridad el signo UDU~a ni una casilla de la columna 1 que lo contenga.",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "No localizada. Sin ubicar la casilla no puedo contar las impresiones circulares pequeñas (N14)."
+  },
+  {
+   "index": 2,
+   "localizada": false,
+   "como_se_identifico": "No pude reconocer con seguridad los signos KISZ KUR~a en una casilla concreta.",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "No localizada. La subdivisión 4.b2 no se distingue de las casillas vecinas, así que no doy ninguna cuenta de N01."
+  }
+ ],
+ "comentario_general": "No pude ubicar con seguridad ninguna de las tres casillas. Las casillas del anverso son muy pequeñas y numerosas, y hay fracturas y erosión. Los signos acompañantes no se leen con la nitidez necesaria para identificarlos, y prefiero no dar cuentas inventadas."
+}

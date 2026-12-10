@@ -1,0 +1,101 @@
+{
+ "code": "T45A61D",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T45A61D.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0290556,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del anverso, signos SZE y otros a la derecha; numerales a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos impresiones circulares a la izquierda, una superior parcialmente deformada."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla del anverso, con SZE y un signo a su derecha.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Tercera casilla del anverso, la más densa de signos.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Junto al círculo hay una impresión grande y borrosa, leída como N01 de forma dudosa."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Cuarta casilla del anverso, con signos triangulares a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del reverso, con SZE debajo de los numerales.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro círculos en una cuadrícula de 2×2 y una columna de cuñas a la derecha."
+  }
+ ],
+ "comentario_general": "Lectura hecha sobre la foto. Las cuentas del anverso son poco seguras porque las impresiones están desgastadas. Las del reverso son más claras."
+}

@@ -1,0 +1,17 @@
+{
+ "code": "T46179D",
+ "sha256_imagen": "49c1733c4d525c4ce03e58d69f19cda288b4f3b42443f04a7790166df0540f5c",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.010315,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

@@ -1,0 +1,97 @@
+{
+ "code": "T6CBACA",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T6CBACA.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.05464340000000001,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla de la columna izquierda del anverso, con el signo triangular (SAL) y una depresión grande a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Casilla identificada por posición. Las impresiones pequeñas son finas y poco claras."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Tercera casilla de la columna izquierda, con un signo grande y un peine de cuñas pequeñas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Es difícil separar las cuñas del signo de las cuñas numéricas."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Cuarta casilla de la columna izquierda, con un signo y un grupo de cuñas finas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Identificación por posición. Conteo incierto."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Última casilla del anverso, abajo a la izquierda, sin signos reconocibles aparte de una depresión y unas cuñas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conteo conjetural."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla izquierda del reverso, con la cruz (GAN2), cuatro cuñas verticales pequeñas bajo ella y un signo inferior.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [
+    {
+     "sign": "N45",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "nota": "Seis depresiones circulares grandes en dos columnas de tres, que podrían ser N45."
+  }
+ ],
+ "comentario_general": "Las líneas del anverso se asignaron por posición, de arriba abajo, en la columna izquierda: líneas 2 a 5 en las casillas segunda a quinta. Se supuso que la casilla superior es la línea 1. Esa asignación y los conteos del anverso son poco seguros. El reverso se lee mejor."
+}

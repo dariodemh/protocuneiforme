@@ -1,0 +1,150 @@
+{
+ "code": "T9ED2E3",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T9ED2E3.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0484454,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del anverso, con tres círculos junto a un signo",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los círculos parecen de tamaño medio; la distinción entre N14 y N45 es incierta."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior derecha del anverso, con dos círculos",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "nota": "Solo veo dos círculos, que no se parecen a N19. La asignación de esta casilla es dudosa."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Recuadro central con dos círculos a la izquierda y signos a la derecha",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Fila inferior izquierda de la parte central del anverso, con círculos",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos círculos pequeños y uno mayor."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla a la derecha de 3.a, con círculos parciales",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "nota": "No distingo ningún N19 claro."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Parte superior izquierda del reverso, con círculos encima del signo del grano",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior de la columna 1 del reverso",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No veo numerales claros."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha del reverso, con círculos y el signo del grano",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 6,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los seis círculos de arriba parecen mayores. Los cuatro de abajo son algo menores."
+  }
+ ],
+ "comentario_general": "Lectura aproximada. Los círculos están desgastados y la distinción entre tamaños es difícil. No identifiqué ningún N19 con claridad."
+}

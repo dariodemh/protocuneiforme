@@ -1,0 +1,17 @@
+{
+ "code": "T45F405",
+ "sha256_imagen": "fed7696db6baa683cc7195428112e63df70ef85fe4c8bae93bd8dcde17962bed",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.011367299999999999,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "VAT 14935 (en el lado derecho); en el centro, vertical junto al borde derecho: VAT 14935 (parcialmente legible); en el lado izquierdo: 9579 dd (rotulado, p. ej. \"9579 dd\" escrito en vertical); en el borde superior: 9579 dd (parcialmente visible)"
+}

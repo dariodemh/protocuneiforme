@@ -1,0 +1,63 @@
+{
+ "code": "T43FD9B",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T43FD9B.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.034651,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla estrecha del extremo izquierdo, segunda fila del anverso (y≈210 en el recorte 1), con un círculo pequeño y signos incisos a su derecha. La identificación es tentativa.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Veo un único círculo pequeño a la izquierda de la casilla. No puedo confirmar que los signos incisos sean U4, EN~a y SAG."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "No encontré con seguridad la casilla con NE~a. Los signos de esa zona están muy deteriorados o son poco claros.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No puedo asignar ninguna cuña pequeña a esta casilla con fundamento. La cuenta 0 no indica ausencia, sino que no pude leerla."
+  },
+  {
+   "index": 2,
+   "localizada": false,
+   "como_se_identifico": "No pude distinguir la casilla sin signos acompañantes de las casillas vecinas de la subdivisión 2.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No pude delimitar la casilla. La cuenta 0 no indica ausencia, sino que no pude leerla."
+  }
+ ],
+ "comentario_general": "La subdivisión 2.a/2.b/2.c del anverso no se deja delimitar con claridad en la foto. Solo propongo una lectura tentativa de la primera casilla, con confianza baja. Las otras dos casillas quedan sin leer."
+}

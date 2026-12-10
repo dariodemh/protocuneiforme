@@ -1,0 +1,73 @@
+{
+ "code": "TC47806",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "TC47806.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0647737,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "No pude identificar con seguridad la casilla 1.a: el anverso está muy fracturado y erosionado, y no distingo el signo SU~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    },
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No localizada. Las cuentas son marcadores de posición, no lecturas."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "No pude reconocer UTUA~a ni delimitar la casilla 1.b1 con las líneas incisas visibles.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No localizada. La cuenta es un marcador de posición."
+  },
+  {
+   "index": 2,
+   "localizada": false,
+   "como_se_identifico": "No pude reconocer MASZ ni delimitar la casilla 1.b3. Hay círculos en la zona inferior izquierda del anverso, pero no puedo asignarlos a esta casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    },
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No localizada. Las cuentas son marcadores de posición."
+  }
+ ],
+ "comentario_general": "No pude asociar con fiabilidad las casillas del esqueleto a regiones concretas del anverso. La superficie está fracturada y erosionada, y los signos acompañantes no son identificables a esta resolución. Por eso no doy cuentas fiables."
+}

@@ -1,0 +1,49 @@
+{
+ "code": "T46179D",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T46179D.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.1214056,
+  "num_turns": 2
+ },
+ "comentario_general": "La foto es una vista oblicua con una luz muy rasante. Parte del anverso está desgastada y fragmentada, y no pude identificar con seguridad los signos acompañantes de la línea 9 de la columna 1. Supongo que la columna 1 es la de la derecha del anverso y que la línea 9 corresponde a la parte inferior derecha, la zona ancha bajo la cavidad central. Esa ubicación es una hipótesis. Por eso las dos cuentas son conjeturas (confianza baja).",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "Posible ubicación (sin confirmar): la casilla de la parte inferior derecha del anverso, hacia x 830–1000, y 790–900 de la imagen original. Ahí hay un signo enrejado y varias impresiones alargadas. No pude reconocer GAR, |NI~a.RU| ni ME~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No se pudo confirmar la casilla. Las impresiones alargadas verticales podrían ser N01 o simples trazos de signos. La cuenta es una conjetura."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "Posible ubicación (sin confirmar): la subcasilla inferior derecha del anverso, hacia y 950–1050, donde hay un signo romboidal con trazos que podría ser SZITA~a1. La identificación no es segura.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No identifiqué con claridad ninguna impresión numérica junto al posible SZITA~a1. La cuenta es una conjetura."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "code": "T6C81FA",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T6C81FA.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.1146668,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, casilla superior (circa x 70-380, y 75-260 del recorte 1). Contiene círculos a la izquierda y signos incisos a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "El círculo de abajo a la izquierda (x~130, y~200) parece más grande y lo cuento como N45. Los otros 5 círculos son más pequeños (N14)."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, segunda casilla (y~265-490). Tiene dos filas de círculos.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 8,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los dos círculos de más a la izquierda de cada fila parecen más grandes. Los distingo de los demás solo por el tamaño."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, tercera casilla (y~495-690). Hay muchos signos y la superficie está dañada.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La superficie está erosionada y podría haber más impresiones."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, casilla inferior (y~695-880).",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 6,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha, casilla superior (y~70-270). Hay impresiones pequeñas en el borde superior y signos incisos debajo.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "El borde superior está gastado y no se distinguen bien los trazos añadidos."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha, segunda casilla, parte superior (círculo grande en x~415, y~320).",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La separación entre 2.a y 2.b no está clara."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha, segunda casilla, parte inferior (círculo grande en x~415, y~390, con signos incisos a la derecha).",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No se ven bien los trazos laterales."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha, tercera casilla (y~495-690). Hay dos filas de círculos.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 8,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay 4 círculos en cada fila. Algunos están parcialmente borrados."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha, tercera casilla, abajo a la izquierda (círculo en x~410, y~640).",
+   "lecturas": [
+    {
+     "sign": "N46",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna izquierda, casilla central con numerales (circa x 210-340, y 500-580 del recorte 2). También hay un círculo pequeño más abajo (x~355, y~750).",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N36",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los dos círculos de la derecha tienen trazos a su lado y los leo como N46. Asignar N34 y N36 a las impresiones de la izquierda es una conjetura."
+  }
+ ],
+ "comentario_general": "Identifico la columna 1 del anverso como la de la izquierda, por la abundancia de círculos y los signos ŠE. La columna 2 es la derecha, y su casilla inferior está vacía. En el anverso distingo N45 de N14 solo por el tamaño, lo que es poco fiable. El reverso está muy gastado."
+}

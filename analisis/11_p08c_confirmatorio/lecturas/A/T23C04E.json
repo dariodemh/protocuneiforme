@@ -1,0 +1,77 @@
+{
+ "code": "T23C04E",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T23C04E.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.1236241,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Upper box of column 1 on the obverse, above the large horizontal crack. At the top left there is a small round impression, and below it is the arrow-shaped sign I take to be KASZ~d.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "There is a single small circle at the top left of the box. The surface is a little worn."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "First sub-row below the large crack, column 1 of the obverse. It holds several signs, including one that looks like an arrow (KASZ~d), which fits AN AB KASZ~d.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "The impression at the left of the sub-row is damaged next to the crack, so the count is uncertain."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Second sub-row of the lower block. On the left there is a group of curved wedge-shaped impressions, and to their right a rectangular box with a grid inside (E2~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "The small wedges overlap and may be arranged in two rows. I count about 4."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Third sub-row of the lower block. There is a deep impression on the left, followed by signs that include one I take to be BU~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "The impression is deep and could be read as more than one. It is also possible that this line is the lowest sub-row instead, which has another hollow on its left."
+  }
+ ],
+ "comentario_general": "All the lines are in column 1, on the left of the obverse (front face). The large horizontal crack separates line 1.a, above it, from the sub-lines 1.b1 to 1.b3, below it. Inside the lower block it is hard to tell which sub-row belongs to which line, so the counts for lines 1.b1 to 1.b3 are tentative."
+}

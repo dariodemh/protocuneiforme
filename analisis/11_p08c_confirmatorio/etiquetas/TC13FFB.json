@@ -1,0 +1,17 @@
+{
+ "code": "TC13FFB",
+ "sha256_imagen": "e45a4259e3f5b69aa0ea15618ca70880f536c7d877b6b827a69ff3f1d278087d",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.009459,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

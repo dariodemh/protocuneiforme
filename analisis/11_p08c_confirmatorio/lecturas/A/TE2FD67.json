@@ -1,0 +1,103 @@
+{
+ "code": "TE2FD67",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TE2FD67.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0836903,
+  "num_turns": 2
+ },
+ "comentario_general": "El reverso (imagen inferior) tiene dos columnas separadas por una línea vertical. He tomado la columna izquierda como columna 1, porque sus casillas encajan mejor con los tipos de numeral del esqueleto. Esta atribución es dudosa: la columna derecha también tiene círculos y medias lunas (N39~a). El centro de la columna izquierda está muy dañado por una costra o desconchado, así que todas las cuentas son aproximadas. Ninguna supera la confianza media, y las de la línea 1.b2 son en su mayoría conjeturas.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Es la casilla superior de la columna izquierda del reverso. Tiene filas de círculos pequeños, una fila de cuñas pequeñas abajo y un signo con trazos horizontales a la izquierda, que puede ser GAN2 o SZE. El borde superior está dañado.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 7,
+     "confianza": "media"
+    },
+    {
+     "sign": "N34",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "El borde superior está roto: podría haberse perdido alguna impresión grande (N34 o N45)."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Es la segunda casilla de la columna izquierda del reverso. Tiene dos círculos grandes a la izquierda, círculos pequeños en el centro y medias lunas apiladas a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 6,
+     "confianza": "media"
+    },
+    {
+     "sign": "N34",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N39~a",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La parte inferior derecha está afectada por el daño. No he podido ver el signo SAG con claridad."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Es la casilla bajo la anterior en la columna izquierda, debajo de la zona dañada. Contiene signos en forma de '=O', que podrían ser BA o KI, y círculos pequeños.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N39~a",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La casilla está muy dañada y la localización es dudosa. Cuesta distinguir entre numerales y partes de signos."
+  }
+ ]
+}

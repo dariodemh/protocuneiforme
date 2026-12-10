@@ -1,0 +1,135 @@
+{
+ "sha256_mensaje": "5f11d209a368d8bef39268e5b7a8de97e8035fc3ac23008fb8561f8defe6df75",
+ "sha256_prompt_sistema": "58d77d2f32502ca3f1e14bc94836bdeabee431c79e641dea06042c5e8804a49b",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla TA6C34B. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"E2~b SZE~a KUR~a\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"2\",\n  \"signos_acompanantes\": \"ZATU628~a E2~b\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"3.a\",\n  \"signos_acompanantes\": \"SZU E2~b NANNA~a\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n },\n {\n  \"index\": 3,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"3.b1\",\n  \"signos_acompanantes\": \"ZATU751~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 4,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"3.b2\",\n  \"signos_acompanantes\": \"NAGAR~a AB~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 5,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"3.b3\",\n  \"signos_acompanantes\": \"KASKAL\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 6,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"E2~b GI\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n }\n]"
+  },
+  {
+   "type": "text",
+   "text": "Vista general (reducida de 546×1110 a 546×1110 píxeles):"
+  },
+  {
+   "type": "image",
+   "label": "vista_general",
+   "sha256": "b756a3da12e98c310427c3fa2b691e6f5552c15db0356cb70ddd820b8ee7b320",
+   "size": [
+    546,
+    1110
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 1 de 2: x 0–546, y 0–1000 de la imagen de 546×1110."
+  },
+  {
+   "type": "image",
+   "label": "recorte_1",
+   "sha256": "5d1e5f670faa8d0287579c90e327944214959f01f4caa9a3583e28efbca38bf9",
+   "size": [
+    546,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 2 de 2: x 0–546, y 110–1110 de la imagen de 546×1110."
+  },
+  {
+   "type": "image",
+   "label": "recorte_2",
+   "sha256": "1f173c4eb606a54e04e98cc546a5854490054d11edee6560363ef212b0e10c03",
+   "size": [
+    546,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Dibujos de referencia de los códigos que debes contar y de los numerales más comunes (no están a escala):"
+  },
+  {
+   "type": "text",
+   "text": "N01:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N01",
+   "sha256": "ede2a0316a88c9401d9815cfe125075c683b43374a343ef1f79c175de0324219",
+   "size": [
+    123,
+    89
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N14:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N14",
+   "sha256": "24e302a839c786c86c17d7f5b9415ef52791f1fd52771e3ffa2dc5e3d4ae58d3",
+   "size": [
+    88,
+    88
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N34:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N34",
+   "sha256": "103b5131828cfab7f9a375fdb1724ea1672c5ebb212b63c8f4bfb9de0ee02bd0",
+   "size": [
+    153,
+    118
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N45:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N45",
+   "sha256": "3da03cc47fd5e08536bd7fd62fa999c76929b26d80923084d607efcd720f801c",
+   "size": [
+    115,
+    115
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N48:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N48",
+   "sha256": "76b981cb63f0a034abda043004d8cb99ce9522f80a932541216237c701d14ef0",
+   "size": [
+    153,
+    118
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N50:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N50",
+   "sha256": "f66a2ea8b367580cedad6c5c9eaa378d73abb6adbf420b66f4dacb7ed598f929",
+   "size": [
+    115,
+    115
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Responde con el JSON del esquema: una entrada en `lineas` por cada línea del esqueleto, con su mismo `index`."
+  }
+ ]
+}

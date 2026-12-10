@@ -1,0 +1,110 @@
+{
+ "code": "T5E05EA",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T5E05EA.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0971434,
+  "num_turns": 2
+ },
+ "comentario_general": "En el anverso hay dos columnas separadas por una línea vertical. La columna izquierda tiene tres casillas: dos con A (trazos verticales) y una con SZA (signo en forma de peine). Es, por tanto, la columna 1. La columna derecha es la columna 2: arriba está la casilla de SANGA~a y abajo la de EZEN~a (signo de cruz con un círculo). En el reverso hay una sola casilla, con numerales bajo KISZ y KI. Su parte inferior está muy erosionada. Las coordenadas de las notas son píxeles de los recortes indicados.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda del anverso, casilla superior, con el signo A (dos trazos verticales) a la derecha de los numerales.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Veo unas tres filas de cuñas pequeñas: 2 + 2 + 1. La tercera fila está poco clara y podría tener una cuña más (6)."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda del anverso, casilla central, con A (trazos verticales ondulados) a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Veo dos columnas de cuñas en tres filas. La última cuña de la derecha (hacia x≈320, y≈665 del recorte 1) está poco marcada."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda del anverso, casilla inferior, con SZA (signo en forma de peine).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha del anverso, casilla superior, con un signo de trazos horizontales (SANGA~a) a la derecha de las cuñas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha del anverso, casilla inferior, con EZEN~a (cruz con un círculo) a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Reverso: grupo de numerales situado bajo los signos KISZ y KI, en la parte superior.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "A la izquierda hay un círculo pequeño claro (x≈265, y≈320 del recorte 3). Las zonas rugosas junto a las cuñas podrían ser más círculos dañados. Las cuñas están en unas tres filas, y la parte inferior y la derecha están erosionadas, así que puede haber impresiones perdidas."
+  }
+ ]
+}

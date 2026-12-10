@@ -1,0 +1,227 @@
+{
+ "code": "T287FF6",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T287FF6.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.13824370000000002,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda del anverso, casilla superior: el signo TE (triángulo con aspa) y GAL~a (signo rayado) están abajo; los numerales están arriba a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay una cuña grande vertical a la izquierda. Las impresiones pequeñas de arriba son difíciles de distinguir entre círculos, cuñas y medias impresiones."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, segunda casilla (con KINGAL); los numerales están a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos huellas grandes alargadas, una encima de la otra, en el borde izquierdo."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, tercera casilla (con SAL y EN~c); los numerales están a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos impresiones grandes en el borde izquierdo. Su forma (circulares u oblicuas) no es del todo clara."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, casilla inferior (con NAM2 y URU~a1, abajo a la derecha).",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay un círculo grande a la izquierda y varias impresiones pequeñas a su derecha."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, casilla superior: es la única de esa columna sin TE, y está encima de las dos casillas con TE.",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La huella grande en forma de C de la izquierda podría ser N45 o una media impresión."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, segunda casilla, con TE a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La impresión grande de la izquierda es poco profunda."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, tercera casilla, con TE a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 7,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos filas: 4 círculos arriba y 3 abajo."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, cuarta casilla (con ZAG, GAL~a y BARA3).",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 6,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N39~a",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay 6 círculos en dos filas y dos huellas alargadas verticales a su derecha."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Reverso, casilla grande de arriba a la izquierda, con los numerales; los signos acompañantes están abajo.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas grandes de la izquierda están solapadas y son difíciles de separar."
+  }
+ ],
+ "comentario_general": "Anverso con dos columnas. La columna 1 es la izquierda y la columna 2 la derecha; se identificaron por la posición del signo TE. La columna 2 es más legible que el resto."
+}

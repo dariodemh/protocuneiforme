@@ -1,0 +1,17 @@
+{
+ "code": "T0E384D",
+ "sha256_imagen": "3d625264a009236556f8acf75a82e0015c2ae9f7817687d78302388400c60257",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0090108,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

@@ -1,0 +1,180 @@
+{
+ "code": "TD3BC28",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TD3BC28.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.1412852,
+  "num_turns": 2
+ },
+ "comentario_general": "En el anverso hay dos columnas. La de la izquierda tiene 6 casillas y corresponde a la columna 1; la de la derecha tiene 5 casillas escritas y una vacía abajo, y corresponde a la columna 2. Identifiqué las casillas por sus signos: dos manos (SZU SZU) arriba a la derecha, la cuadrícula E2 y otros. En casi todas las casillas veo una sola cuña pequeña al principio. En el reverso hay un círculo y una cuña. No hice zoom adicional, así que la confianza es moderada.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, segunda casilla, con signos en forma de flecha (BU, MASZ).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay una impresión profunda a la izquierda."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, tercera casilla, con el signo de cuadrícula E2.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, cuarta casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, quinta casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, sexta casilla (la de abajo).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La impresión es poco clara."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, casilla superior, con dos signos de mano (SZU).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, segunda casilla, con un signo en forma de peine (TAK4) y una cabeza (SAG).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, tercera casilla, con mano, la cuadrícula E2 y PA.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, cuarta casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La impresión es débil."
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, quinta casilla, con el signo URU.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 10,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del reverso, con la cuadrícula E2.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay un círculo a la izquierda y una cuña a su derecha. El círculo parece algo grande, pero lo cuento como N14."
+  }
+ ]
+}

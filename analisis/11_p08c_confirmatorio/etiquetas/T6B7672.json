@@ -1,0 +1,17 @@
+{
+ "code": "T6B7672",
+ "sha256_imagen": "00ff3c8a2f3d0a9bbb5a44415d91257203fe75bc105eaf00df8e6c193517c826",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0170199,
+  "num_turns": 3
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "EC-TVAA / W 20274,9"
+}

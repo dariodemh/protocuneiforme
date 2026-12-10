@@ -1,0 +1,17 @@
+{
+ "code": "T2E98A4",
+ "sha256_imagen": "6a0da4bb6a6f6ed47ef0c5e3efe694897fc00064697c14b9cc14840e63e2cc5f",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0104853,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

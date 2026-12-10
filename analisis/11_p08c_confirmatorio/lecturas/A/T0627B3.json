@@ -1,0 +1,73 @@
+{
+ "code": "T0627B3",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T0627B3.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.12506019999999998,
+  "num_turns": 2
+ },
+ "comentario_general": "No pude identificar con seguridad la columna 3 del reverso. Supuse que es la columna estrecha del centro del reverso, la que tiene círculos pequeños (N14) arriba y abajo. Asigné las casillas por su posición vertical en esa columna. Todas las cuentas son tentativas: el reverso está gastado, y en esta resolución no distingo con seguridad las cuñas pequeñas (N01) de las huellas de los signos.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "La sitúo en la parte superior de la columna de círculos del reverso (recorte 5, x≈800–890, y≈330–600). Ahí hay dos círculos pequeños junto a un signo en forma de aspa, que podría ser AN, y otros signos debajo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La identificación de la columna es dudosa. No veo cuñas pequeñas claras."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "La sitúo en la parte inferior de la misma columna (recorte 5, y≈700–800), donde hay dos círculos pequeños.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No identifico el signo SI4~f con seguridad, y no queda claro dónde termina la casilla."
+  },
+  {
+   "index": 2,
+   "localizada": false,
+   "como_se_identifico": "Supongo que es la subcasilla final de esa columna, junto al borde inferior dañado.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No localicé la casilla con seguridad; la cuenta es una conjetura."
+  }
+ ]
+}

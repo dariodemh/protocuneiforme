@@ -1,0 +1,119 @@
+{
+ "code": "TC0A27D",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "TC0A27D.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0300901,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del anverso, con el signo circular y cuña a su derecha",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una impresión grande alargada a la izquierda; el tamaño es dudoso."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla del anverso, bajo la primera línea incisa horizontal",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos impresiones alargadas apiladas a la izquierda."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Tercera casilla con signos incisos complejos",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Solo una marca visible en el borde izquierdo."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Cuarta casilla con signo triangular",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una impresión a la izquierda."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior, al pie del anverso",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Muy difícil de leer."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Columna estrecha a la derecha, casilla superior",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresión oscura en el borde superior derecho."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Reverso, bloque de impresiones a la izquierda, junto a los signos incisos",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuadrícula de 2 columnas por 3 filas."
+  }
+ ],
+ "comentario_general": "Foto en blanco y negro con poco contraste. Las cuentas del anverso son conjeturas. La del reverso es más clara."
+}

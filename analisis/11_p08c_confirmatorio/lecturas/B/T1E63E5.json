@@ -1,0 +1,285 @@
+{
+ "code": "T1E63E5",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T1E63E5.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.08730589999999999,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "Anverso con casillas muy pequeñas y densas; no pude separar con seguridad las casillas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura. No localizada con seguridad."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "No identificable con seguridad.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 2,
+   "localizada": false,
+   "como_se_identifico": "No identificable con seguridad.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 3,
+   "localizada": false,
+   "como_se_identifico": "No identificable con seguridad.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 4,
+   "localizada": false,
+   "como_se_identifico": "No identificable con seguridad.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 5,
+   "localizada": false,
+   "como_se_identifico": "No identificable con seguridad.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 6,
+   "localizada": false,
+   "como_se_identifico": "No identificable con seguridad.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 7,
+   "localizada": false,
+   "como_se_identifico": "No identificable con seguridad.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 8,
+   "localizada": false,
+   "como_se_identifico": "No identificable con seguridad.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 9,
+   "localizada": false,
+   "como_se_identifico": "No identificable con seguridad.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 10,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna derecha, casilla superior: cuatro círculos apilados y cuñas a su derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 11,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla de la columna derecha del reverso.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Junto al círculo hay una cuña, quizá dos."
+  },
+  {
+   "index": 12,
+   "localizada": true,
+   "como_se_identifico": "Tercera casilla de la columna derecha del reverso, con cuñas en dos filas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 13,
+   "localizada": true,
+   "como_se_identifico": "Cuarta casilla de la columna derecha del reverso, con un círculo.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 14,
+   "localizada": true,
+   "como_se_identifico": "Quinta casilla de la columna derecha del reverso: un círculo y cuñas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 15,
+   "localizada": true,
+   "como_se_identifico": "Casilla grande de la columna izquierda del reverso, con el animal y varios signos.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La cuña grande está a la izquierda, dos círculos en el centro y cuñas pequeñas a la derecha."
+  }
+ ],
+ "comentario_general": "El reverso se lee con razonable claridad. El anverso es muy denso y su resolución es insuficiente para separar las casillas, así que sus cuentas son conjeturas de confianza baja y las marco como no localizadas."
+}

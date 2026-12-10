@@ -1,0 +1,63 @@
+{
+ "code": "T4DDB9B",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T4DDB9B.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0648743,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "No pude identificar con seguridad la casilla con KUR~a y MUSZENx2 en el anverso. Los recortes del anverso muestran signos muy pequeños y fragmentados, y no distingo las impresiones N01.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No localizada. No puedo contar impresiones N01 con fiabilidad en esta resolución, así que el 0 no significa que no haya ninguna."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "No pude reconocer el signo UDU~a ni delimitar la casilla 4.b1 en el anverso.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No localizada. La cuenta de N14 es ilegible para mí; el 0 es un valor de relleno."
+  },
+  {
+   "index": 2,
+   "localizada": false,
+   "como_se_identifico": "La casilla 4.b2 no tiene signos acompañantes, así que no hay un punto de referencia para localizarla. No pude fijar su posición respecto a 4.a y 4.b1.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No localizada. La cuenta de N01 es ilegible para mí; el 0 es un valor de relleno."
+  }
+ ],
+ "comentario_general": "No pude localizar con certeza las tres casillas de la columna 1 del anverso. Las impresiones numéricas grandes y claras están en el reverso (montaje inferior), que no corresponde a estas líneas. En el anverso, los numerales son muy pequeños y la superficie está fracturada. No quiero inventar cuentas, por eso marco las líneas como no localizadas y pongo count 0 con confianza ilegible. Esos ceros no son lecturas."
+}

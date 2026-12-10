@@ -1,0 +1,91 @@
+{
+ "code": "T17A60C",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T17A60C.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0871523,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Supuse que la última fila del anverso (y≈1010–1085 de la imagen completa) es la línea 9. Asigné 9.a a la casilla de la derecha, que tiene muchos signos.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Esta fila está muy erosionada y tiene la superficie desgastada. No se ven bien las divisiones entre casillas, así que la cuenta es una conjetura."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla con un solo signo (GI), a la izquierda de 9.a en la última fila del anverso.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No se distinguen con seguridad los límites de la casilla."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla en el centro de la última fila, con varios signos (SZITA, KAK, SZU, EN, TUR).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay varias cuñas pequeñas juntas en la zona central y no puedo asignarlas con seguridad a una casilla concreta."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla a la izquierda del centro en la última fila, con EN, TUR y GI.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Lectura conjetural."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla del extremo izquierdo de la última fila del anverso, con GI.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se ven dos cuñas pequeñas en el borde izquierdo (x≈95–170 en el recorte 2)."
+  }
+ ],
+ "comentario_general": "Tomé la última fila del anverso como la línea 9 y supuse que sus casillas se suceden de derecha a izquierda (9.a a 9.e). La fila está muy erosionada y las líneas de separación entre casillas apenas se ven. Por eso todas las cuentas son de confianza baja."
+}

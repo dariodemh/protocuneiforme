@@ -1,0 +1,73 @@
+{
+ "code": "TACF532",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TACF532.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0863556,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Reverso (tablilla inferior), casilla inferior izquierda (recorte 3, y≈440–730). Se identificó por sus signos: un cuadrado (LAGAB), un signo triangular con trazos (KASZ) y la espiga (SZE) abajo a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay tres impresiones circulares pequeñas: dos arriba, una al lado de la otra, y una debajo. La de arriba a la derecha tiene un borde algo irregular, pero parece un N14."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Subcasilla superior derecha de la línea 3 (recorte 3, x≈300–580, y≈430–610). Tiene el signo GU7 (cabeza con cuenco) debajo de los numerales.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 7,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay un círculo pequeño a la izquierda y, a su derecha, varias cuñas pequeñas en dos filas que se tocan. Es difícil separarlas, así que el total de N01 podría estar entre 7 y 9."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Subcasilla inferior derecha de la línea 3 (recorte 3, y≈620–740). Tiene el signo BA a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay un círculo pequeño a la izquierda, después una cuña alargada y profunda, y otra cuña menos marcada arriba a la derecha. La cuña alargada podría ser en realidad dos impresiones superpuestas."
+  }
+ ],
+ "comentario_general": "Las tres líneas están en la mitad inferior del reverso, en la tablilla de abajo. La subcasilla 3.a está a la izquierda, y las subcasillas 3.b1 y 3.b2 están a su derecha, una encima de la otra. Las cuentas de cuñas pequeñas (N01) en 3.b1 y 3.b2 son inseguras, porque las impresiones se juntan y se superponen."
+}

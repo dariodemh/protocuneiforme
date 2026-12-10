@@ -1,0 +1,115 @@
+{
+ "code": "T724D24",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T724D24.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0953411,
+  "num_turns": 2
+ },
+ "comentario_general": "Anverso con dos columnas: la columna 1 está a la derecha (signo enmarcado y signo tipo EN arriba, signo enmarcado y signo triangular abajo) y la columna 2 a la izquierda. La división de las casillas de la columna 1 es poco clara: hay una línea a y≈215 y una grieta a y≈340, por eso las asignaciones de numerales a las líneas 1–3 son inseguras. En la columna 2 hay una línea a y≈550 que parece subdividir la línea 2. Reverso: cuatro impresiones circulares en la columna izquierda.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, parte superior: signo enmarcado con rayado (x≈510, y≈120) y signo tipo EN (x≈410, y≈160); se incluye la fila de numerales en y≈270–310.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Contadas: una cuña arriba (x≈370, y≈100), dos cuñas en y≈290 y un círculo en x≈375, y≈310. El límite con la línea 2 no está claro."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, el signo enmarcado en x≈520, y≈505 se toma como ZATU729.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Atribuyo a esta línea las dos cuñas en y≈365 (x≈450 y x≈530); la atribución es dudosa."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, signo triangular abajo (x≈500, y≈640).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Solo veo una posible impresión débil hacia x≈440, y≈430; la superficie está muy gastada."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, zona superior con signos acompañantes en y≈200–330.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 7,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Unas 7 cuñas entre y≈90 y y≈260; puede haber alguna más, desgastada, cerca del borde superior."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, mitad inferior: signo en x≈270, y≈460 y signo enmarcado tipo UNUG en x≈220, y≈630.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro cuñas en dos filas (y≈435 y y≈505) y dos impresiones más redondeadas abajo (y≈605 y y≈675). Leo estas dos como N14, pero podrían ser cuñas."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Reverso: columna de impresiones circulares a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro círculos claros en vertical."
+  }
+ ]
+}

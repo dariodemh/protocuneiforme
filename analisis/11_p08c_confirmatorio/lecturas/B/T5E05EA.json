@@ -1,0 +1,110 @@
+{
+ "code": "T5E05EA",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T5E05EA.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0414374,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, casilla superior, con signo A a la derecha de las cuñas",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuñas apiladas en el borde izquierdo, parcialmente solapadas"
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, casilla central, con signo A",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos filas de cuñas escalonadas"
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, casilla inferior, con el signo SZA debajo",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, casilla superior, con signo de trazos paralelos",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, casilla inferior, con el signo circular con cruz (EZEN~a)",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Reverso, grupo de cuñas bajo los signos con trazos",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Superficie dañada; el hoyo redondo de la izquierda parece desperfecto, no un círculo numérico"
+  }
+ ],
+ "comentario_general": "Las cuñas son grandes en la foto, pero se leyeron como N01 según el esqueleto. El reverso está erosionado y su lectura es incierta."
+}

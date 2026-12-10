@@ -1,0 +1,135 @@
+{
+ "sha256_mensaje": "9ddb79930ac879d2406a819e48cfe7ea474d0b99c8727656d3e4a8cb0d504682",
+ "sha256_prompt_sistema": "58d77d2f32502ca3f1e14bc94836bdeabee431c79e641dea06042c5e8804a49b",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T1EEDB1. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"NA~a U2~b SZUBUR SZE~a\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"2\",\n  \"signos_acompanantes\": \"SZE~a EN~a ZATU703\",\n  \"numerales_a_contar\": [\n   \"N14\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"3\",\n  \"signos_acompanantes\": \"SZE~a SAL AB~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 3,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"4\",\n  \"signos_acompanantes\": \"SZE~a EN~a TI NA2~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 4,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"5\",\n  \"signos_acompanantes\": \"SZE~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 5,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"SZE~a ESZDA AN IM~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 6,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"2\",\n  \"signos_acompanantes\": \"SZE~a MEN~a NUNUZ~a1\",\n  \"numerales_a_contar\": [\n   \"N14\"\n  ]\n },\n {\n  \"index\": 7,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"3\",\n  \"signos_acompanantes\": \"ISZ~b\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 8,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"SZE~a EN~a PAP~a PAP~a@t E~a GAN2 GI\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n }\n]"
+  },
+  {
+   "type": "text",
+   "text": "Vista general (reducida de 592×1642 a 541×1500 píxeles):"
+  },
+  {
+   "type": "image",
+   "label": "vista_general",
+   "sha256": "f39be45ef08b318a42edbe5b205fbfa6077585f6c2fbe017acf2f92b6a32932c",
+   "size": [
+    541,
+    1500
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 1 de 2: x 0–592, y 0–1000 de la imagen de 592×1642."
+  },
+  {
+   "type": "image",
+   "label": "recorte_1",
+   "sha256": "6cb2ff63606e01314906972ceb056f3deb9b2c80e85b28df54202b34b3dd3370",
+   "size": [
+    592,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 2 de 2: x 0–592, y 642–1642 de la imagen de 592×1642."
+  },
+  {
+   "type": "image",
+   "label": "recorte_2",
+   "sha256": "7e4b3ce5089c3134ddbe8e05c6125abfc549fed699533156ac36605cebaba7cb",
+   "size": [
+    592,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Dibujos de referencia de los códigos que debes contar y de los numerales más comunes (no están a escala):"
+  },
+  {
+   "type": "text",
+   "text": "N01:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N01",
+   "sha256": "ede2a0316a88c9401d9815cfe125075c683b43374a343ef1f79c175de0324219",
+   "size": [
+    123,
+    89
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N14:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N14",
+   "sha256": "24e302a839c786c86c17d7f5b9415ef52791f1fd52771e3ffa2dc5e3d4ae58d3",
+   "size": [
+    88,
+    88
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N34:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N34",
+   "sha256": "103b5131828cfab7f9a375fdb1724ea1672c5ebb212b63c8f4bfb9de0ee02bd0",
+   "size": [
+    153,
+    118
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N45:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N45",
+   "sha256": "3da03cc47fd5e08536bd7fd62fa999c76929b26d80923084d607efcd720f801c",
+   "size": [
+    115,
+    115
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N48:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N48",
+   "sha256": "76b981cb63f0a034abda043004d8cb99ce9522f80a932541216237c701d14ef0",
+   "size": [
+    153,
+    118
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N50:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N50",
+   "sha256": "f66a2ea8b367580cedad6c5c9eaa378d73abb6adbf420b66f4dacb7ed598f929",
+   "size": [
+    115,
+    115
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Responde con el JSON del esquema: una entrada en `lineas` por cada línea del esqueleto, con su mismo `index`."
+  }
+ ]
+}

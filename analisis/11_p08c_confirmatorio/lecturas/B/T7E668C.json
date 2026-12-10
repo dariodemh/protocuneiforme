@@ -1,0 +1,92 @@
+{
+ "code": "T7E668C",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T7E668C.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.037589,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla izquierda del anverso, con las dos filas de círculos y los signos incisos en la parte baja",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 9,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos subcolumnas de círculos: 4 a la izquierda y 5 a la derecha. No tengo claro si ambas pertenecen a esta casilla."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla derecha del anverso, bajo el signo con trama (ZAR) y el signo en estrella (AN)",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro círculos en vertical bajo el signo en estrella."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla sin signos, a la derecha en el anverso; hay marcas alargadas tenues junto al borde",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Marcas alargadas poco nítidas, unas 4. La localización es dudosa."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Reverso, bajo el signo con trama (ZAR~b2)",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 0,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Tres círculos alineados en vertical sobre el signo con trama."
+  }
+ ],
+ "comentario_general": "Foto de contraste alto. Las huellas del anverso están poco definidas en la parte derecha, y la atribución de los círculos a las columnas 1 y 2 es aproximada. El reverso es el más claro."
+}

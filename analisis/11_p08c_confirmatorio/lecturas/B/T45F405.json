@@ -1,0 +1,91 @@
+{
+ "code": "T45F405",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T45F405.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0380854,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del anverso, con el signo de aspas/triángulo y una impresión grande a su izquierda",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La impresión es grande y borrosa, podría ser N34 en vez de N01."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla central izquierda, con el signo de escalera vertical y dos cuñas a su izquierda",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda, con el signo curvo y tres cuñas a su izquierda",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Columna estrecha de la derecha del anverso, con una impresión arriba y un signo debajo",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresión poco nítida."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Reverso, grupo de impresiones en la parte izquierda superior",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 7,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Disposición en filas de 3, 2 y 2."
+  }
+ ],
+ "comentario_general": "Lectura aproximada. En el anverso las impresiones de la columna izquierda son poco nítidas. La del reverso es más clara."
+}

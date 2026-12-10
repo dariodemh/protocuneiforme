@@ -1,0 +1,233 @@
+{
+ "code": "T287FF6",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T287FF6.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0665697,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, casilla superior (signo estrellado TE)",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Casilla densa y desgastada."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, segunda casilla",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Incierta."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, tercera casilla",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Incierta."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, cuarta casilla",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N39~a",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Muy incierta."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, casilla superior",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Tres círculos verticales y una media luna."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, segunda casilla",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos círculos grandes."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, tercera casilla",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Seis círculos en dos filas."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, cuarta casilla",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 6,
+     "confianza": "media"
+    },
+    {
+     "sign": "N39~a",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [
+    {
+     "sign": "N34",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "nota": "Cuñas grandes junto a los círculos."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Reverso, casilla grande arriba a la izquierda con círculos y cuñas",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "media"
+    },
+    {
+     "sign": "N34",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro cuñas grandes, cinco círculos."
+  }
+ ],
+ "comentario_general": "Lectura aproximada. La asignación de columnas se dedujo a partir de la posición del signo TE. Muchas cuentas son conjeturas."
+}

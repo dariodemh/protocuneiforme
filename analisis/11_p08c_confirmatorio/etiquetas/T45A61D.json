@@ -1,0 +1,17 @@
+{
+ "code": "T45A61D",
+ "sha256_imagen": "ed4b9224b8dcf5e4172daa0466bcb3cadae87187a7e00d25b6c8112ac711962f",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.008603,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

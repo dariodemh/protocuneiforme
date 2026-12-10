@@ -1,0 +1,77 @@
+{
+ "code": "T23C04E",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T23C04E.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0515546,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del anverso, con el círculo pequeño junto al signo KASZ~d; es la primera casilla de la columna, arriba.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Veo un círculo en la esquina superior izquierda, pero la resolución y el desgaste no permiten estar seguro."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla con AN AB~a KASZ~d, en la parte superior de la columna, bajo la primera línea y a la izquierda de la caja grande.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay una cuña oblicua a la izquierda, pero la identificación de la casilla es incierta."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla con E2~a, ubicada bajo la casilla de la línea 1.b1 dentro de la zona superior del anverso.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta conjetural, pues las impresiones están desgastadas."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla con BU~a, en la parte baja de la zona superior de la columna, bajo 1.b2.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta conjetural por mala visibilidad."
+  }
+ ],
+ "comentario_general": "Las cuentas son poco fiables. El anverso superior es pequeño y está desgastado, y no pude resolver con claridad las impresiones individuales. Informo mis mejores lecturas con confianza baja."
+}

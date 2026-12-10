@@ -1,0 +1,17 @@
+{
+ "code": "TD3BC28",
+ "sha256_imagen": "5da385a4bd31a84db21d214370378e2f8857eefcec674724f29b07674b1b0b62",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.011245,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "MS 2505"
+}

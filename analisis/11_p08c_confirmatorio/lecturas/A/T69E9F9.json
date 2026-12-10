@@ -1,0 +1,110 @@
+{
+ "code": "T69E9F9",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T69E9F9.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.07917170000000001,
+  "num_turns": 2
+ },
+ "comentario_general": "All six lines are located, but every count is low confidence. On the obverse, column 1 has three cases separated by horizontal lines: top (line 1), middle (line 2) and bottom (line 3, the one with many signs). The split between sub-cases a1 and a2 is not clearly visible in the photo, so the counts in those sub-cases are estimates. On the reverse, the surface is damaged and cracked, so there is real doubt about which marks are numerals.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Obverse, top case of column 1: row of wedges along the top edge, left of the short vertical line.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Row of about 5 or 6 wedges; it is unclear how they are split between 1.a1 and 1.a2."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Top case, the rest of the wedge row next to the sign below and to the right.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No clear dividing line between the sub-cases."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Middle case of column 1: wedges stacked vertically on the left.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "About 3 wedges in total in the case; how they are split between 2.a1 and 2.a2 is uncertain."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Middle case, lower wedge(s) next to the triangular signs.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Bottom case of column 1, which has several signs (fish/SZE etc.); wedges in the upper left.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "There may be a fourth wedge."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Reverse, column to the left of the vertical line: impressions above the signs in the lower part.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "The surface is cracked; the deep hole in the upper part might be N14."
+  }
+ ]
+}

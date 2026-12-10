@@ -1,0 +1,17 @@
+{
+ "code": "T43FD9B",
+ "sha256_imagen": "6a88fda4df3e0097012ef3422151bf9d1f1254d03df4373e0fd54df5a7b41965",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0094593,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

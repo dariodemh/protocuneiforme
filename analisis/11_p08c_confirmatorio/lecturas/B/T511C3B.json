@@ -1,0 +1,119 @@
+{
+ "code": "T511C3B",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T511C3B.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.041135700000000004,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "Anverso muy erosionado; no distingo los signos acompañantes.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Casilla no identificada con seguridad. La cuenta es una conjetura."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "Posición aproximada en la columna izquierda del anverso; los signos no se leen.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Superficie muy dañada. La cuenta es una conjetura."
+  },
+  {
+   "index": 2,
+   "localizada": false,
+   "como_se_identifico": "Posible casilla inferior de la columna izquierda del anverso, con una pila vertical de impresiones.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Pila de unas 3 impresiones junto a un signo. La localización es incierta."
+  },
+  {
+   "index": 3,
+   "localizada": false,
+   "como_se_identifico": "Columna derecha del anverso, muy erosionada.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No se ven impresiones claras."
+  },
+  {
+   "index": 4,
+   "localizada": false,
+   "como_se_identifico": "Columna derecha del anverso, zona central dañada.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No se ven impresiones claras."
+  },
+  {
+   "index": 5,
+   "localizada": false,
+   "como_se_identifico": "Columna derecha del anverso, zona inferior fracturada.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No se distingue ninguna impresión."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Reverso con una sola casilla. Junto al signo inscrito (rectángulo con aspas) hay grupos de impresiones horizontales a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 7,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro impresiones en la columna izquierda y unas tres en la derecha, parcialmente erosionadas. Son grandes y podrían ser N34, pero el esqueleto indica N01."
+  }
+ ],
+ "comentario_general": "El anverso está muy erosionado y fracturado. Casi no pude localizar ni contar nada con fiabilidad. Solo el reverso se lee con cierta claridad, y aun así con baja confianza."
+}

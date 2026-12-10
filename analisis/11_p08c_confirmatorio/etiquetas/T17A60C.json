@@ -1,0 +1,17 @@
+{
+ "code": "T17A60C",
+ "sha256_imagen": "071ec426e926115bdba4b4ff4706319ebdfd2efa38fd615bbb24b057e33613dd",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0096498,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "1997.72 (número de inventario escrito a tinta negra, en la parte inferior del fragmento de abajo, orientado en vertical; junto a él hay una marca pequeña tipo \"M\")"
+}

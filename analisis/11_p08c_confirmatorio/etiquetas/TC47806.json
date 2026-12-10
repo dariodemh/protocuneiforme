@@ -1,0 +1,17 @@
+{
+ "code": "TC47806",
+ "sha256_imagen": "105c3f02dfb81b7808455bbb7ab9f03bf123bfede7b88a597c6ca15ad87bdac2",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0102933,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "A10.01.15"
+}

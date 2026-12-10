@@ -1,0 +1,17 @@
+{
+ "code": "T775B4B",
+ "sha256_imagen": "bfa5866d35c11692e2387a4b670ac96b51ec3059d41f84a80327dd441d16bd31",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0108128,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "51-10-101"
+}

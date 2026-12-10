@@ -1,0 +1,187 @@
+{
+ "sha256_mensaje": "a60cf16e03f0ed71b68633b8fc9d42aa7e391efb9bc81a59e8c3a3f18f495b4f",
+ "sha256_prompt_sistema": "58d77d2f32502ca3f1e14bc94836bdeabee431c79e641dea06042c5e8804a49b",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla TD3BC28. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"2\",\n  \"signos_acompanantes\": \"EN~a KAL~b2 BU~a MASZ\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"3\",\n  \"signos_acompanantes\": \"E2~b\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"4\",\n  \"signos_acompanantes\": \"BU~a NAM2 PAP~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 3,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"5\",\n  \"signos_acompanantes\": \"UDU~a PIRIG~b1\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 4,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"6\",\n  \"signos_acompanantes\": \"KASZ~c EN~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 5,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"SZU SZU\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 6,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"2\",\n  \"signos_acompanantes\": \"TAK4~a SAG\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 7,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"3\",\n  \"signos_acompanantes\": \"SZU E2~a PA~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 8,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"4\",\n  \"signos_acompanantes\": \"PA~a TUR\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 9,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"5\",\n  \"signos_acompanantes\": \"BU~a PA~a URU~a1\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 10,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"E2~b PA~a BA\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n }\n]"
+  },
+  {
+   "type": "text",
+   "text": "Vista general (reducida de 1159×2105 a 826×1500 píxeles):"
+  },
+  {
+   "type": "image",
+   "label": "vista_general",
+   "sha256": "5da385a4bd31a84db21d214370378e2f8857eefcec674724f29b07674b1b0b62",
+   "size": [
+    826,
+    1500
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 1 de 6: x 0–1000, y 0–1000 de la imagen de 1159×2105."
+  },
+  {
+   "type": "image",
+   "label": "recorte_1",
+   "sha256": "1dd19be198eb6e7c7a13b365a36ee81ae02b00763111b4893d1b453a96584421",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 2 de 6: x 159–1159, y 0–1000 de la imagen de 1159×2105."
+  },
+  {
+   "type": "image",
+   "label": "recorte_2",
+   "sha256": "d7f823fbfb80bc1bd8bbe0928f0f3b84d70f6010abf9b3d9ba45780bd9134d6d",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 3 de 6: x 0–1000, y 850–1850 de la imagen de 1159×2105."
+  },
+  {
+   "type": "image",
+   "label": "recorte_3",
+   "sha256": "71f763274756f1d874116e3d9cc01af5118c91468b3b91b4876267371d28e34f",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 4 de 6: x 159–1159, y 850–1850 de la imagen de 1159×2105."
+  },
+  {
+   "type": "image",
+   "label": "recorte_4",
+   "sha256": "4ec7bdeca9d93a4884243a1557e0df50db9d5e96c97f149f7e07cdb3ece71b26",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 5 de 6: x 0–1000, y 1105–2105 de la imagen de 1159×2105."
+  },
+  {
+   "type": "image",
+   "label": "recorte_5",
+   "sha256": "5e59aaaad84f9fcc2ea7c1fe92122b3e028ccbd3dc176829483ccc137b480153",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 6 de 6: x 159–1159, y 1105–2105 de la imagen de 1159×2105."
+  },
+  {
+   "type": "image",
+   "label": "recorte_6",
+   "sha256": "e1f3dd6d70393ce1cfe276e24e3fdabc00d388c2c2da4ea67336b7a0b049b0c6",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Dibujos de referencia de los códigos que debes contar y de los numerales más comunes (no están a escala):"
+  },
+  {
+   "type": "text",
+   "text": "N01:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N01",
+   "sha256": "ede2a0316a88c9401d9815cfe125075c683b43374a343ef1f79c175de0324219",
+   "size": [
+    123,
+    89
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N14:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N14",
+   "sha256": "24e302a839c786c86c17d7f5b9415ef52791f1fd52771e3ffa2dc5e3d4ae58d3",
+   "size": [
+    88,
+    88
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N34:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N34",
+   "sha256": "103b5131828cfab7f9a375fdb1724ea1672c5ebb212b63c8f4bfb9de0ee02bd0",
+   "size": [
+    153,
+    118
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N45:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N45",
+   "sha256": "3da03cc47fd5e08536bd7fd62fa999c76929b26d80923084d607efcd720f801c",
+   "size": [
+    115,
+    115
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N48:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N48",
+   "sha256": "76b981cb63f0a034abda043004d8cb99ce9522f80a932541216237c701d14ef0",
+   "size": [
+    153,
+    118
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N50:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N50",
+   "sha256": "f66a2ea8b367580cedad6c5c9eaa378d73abb6adbf420b66f4dacb7ed598f929",
+   "size": [
+    115,
+    115
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Responde con el JSON del esquema: una entrada en `lineas` por cada línea del esqueleto, con su mismo `index`."
+  }
+ ]
+}

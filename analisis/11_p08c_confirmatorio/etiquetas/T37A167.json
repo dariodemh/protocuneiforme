@@ -1,0 +1,17 @@
+{
+ "code": "T37A167",
+ "sha256_imagen": "c4b7b6048cb0ef8eb1a6459db1fb28e55eb5547ab50d8d5eb41c6fb6037371ff",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.009219,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

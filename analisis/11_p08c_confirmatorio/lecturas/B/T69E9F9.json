@@ -1,0 +1,110 @@
+{
+ "code": "T69E9F9",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T69E9F9.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.026745700000000004,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del anverso, izquierda, fila de impresiones en el borde superior sin signo acompañante.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresiones borrosas y en sombra; cuenta aproximada."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla justo debajo de 1.a1 con el signo KU3~a, zona de trazos incisos.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Muy dudosa; las impresiones son poco nítidas."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla central del anverso, izquierda, columna de impresiones grandes sin signo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las impresiones parecen grandes, quizá otro tipo; lectura incierta."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "A la derecha de 2.a1, con signo KU3~a, entre las incisiones centrales.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior del anverso con signos complejos y grupo de impresiones a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresiones alargadas en columna a la izquierda; cuenta dudosa."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Reverso, única casilla visible con impresiones en la zona media e inferior.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Superficie dañada y agrietada; casi ilegible."
+  }
+ ],
+ "comentario_general": "Foto de baja resolución con sombras y daños; todas las cuentas son conjeturas."
+}

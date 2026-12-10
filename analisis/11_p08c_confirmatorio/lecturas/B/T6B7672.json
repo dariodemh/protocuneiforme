@@ -1,0 +1,97 @@
+{
+ "code": "T6B7672",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T6B7672.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0275063,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "No pude identificar con seguridad la casilla por sus signos acompañantes en el anverso, que está muy dañado y es poco legible a esta resolución.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No localizada con fiabilidad."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "No pude distinguir la casilla con los signos SU, KU6 y NUN.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No localizada con fiabilidad."
+  },
+  {
+   "index": 2,
+   "localizada": false,
+   "como_se_identifico": "No pude distinguir la casilla con los signos MIR y GA~a.ZATU753.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No localizada con fiabilidad."
+  },
+  {
+   "index": 3,
+   "localizada": false,
+   "como_se_identifico": "No pude distinguir la casilla con los signos GI&GI y DUG~c.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No localizada con fiabilidad."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "En el reverso hay una única columna con numerales a la izquierda y arriba: un bloque de impresiones circulares en dos columnas de 4 y, debajo, signos con cuñas grandes. Asigné la casilla por ser la única visible, pero no pude asociar N01 con claridad.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [
+    {
+     "sign": "N14",
+     "count": 8,
+     "confianza": "media"
+    }
+   ],
+   "nota": "Las impresiones del bloque superior parecen círculos o agujeros profundos, en dos columnas de 4. No veo cuñas pequeñas claras (N01). El valor 0 es conjetura."
+  }
+ ],
+ "comentario_general": "La foto está en baja resolución y el anverso tiene mucho daño y signos muy apretados. Por eso no pude localizar ni contar con fiabilidad las casillas del anverso. En el reverso, la única lectura posible es un bloque de 8 impresiones circulares, y no veo N01 claros."
+}

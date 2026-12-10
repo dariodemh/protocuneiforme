@@ -1,0 +1,17 @@
+{
+ "code": "TC3B9ED",
+ "sha256_imagen": "3f7f34ff1064f1fdcb343cc65d9756d0ce216ec02fe8b3fe7e0dbad678b2c428",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.006303,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

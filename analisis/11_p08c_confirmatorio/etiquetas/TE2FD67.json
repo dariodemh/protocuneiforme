@@ -1,0 +1,17 @@
+{
+ "code": "TE2FD67",
+ "sha256_imagen": "c7678d62a15d80b2959fe739989b660520a2c5bc6f6e14a8f3ac3fe5e4763c1a",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0116192,
+  "num_turns": 3
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "F"
+}

@@ -1,0 +1,123 @@
+{
+ "code": "T8D17DC",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T8D17DC.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.22512119999999997,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna izquierda (recortes 7 y 10): casilla superior con numerales en una retícula, seguidos de una espiga y signos grandes de tipo planta, arado y rombo (NAGA, APIN, EN).",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 7,
+     "confianza": "media"
+    },
+    {
+     "sign": "N48",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N49",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "N14: 2+2+2+1 círculos pequeños claros. En el borde izquierdo hay una columna de 4–5 huellas alargadas poco profundas, posiblemente cuñas grandes con círculo: no sé con seguridad cuántas son N48 y cuántas N49. A la derecha de los N14 hay huellas débiles, posiblemente N01."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda columna desde la izquierda, casilla superior, con el signo de espiga SZE debajo de los numerales.",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N34",
+     "count": 0,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Un círculo mayor junto a la grieta y tres círculos pequeños."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Segunda columna desde la izquierda, casilla central sin signos acompañantes: impresiones rodeadas de trazos incisos.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 5,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N04",
+     "count": 5,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N49",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La casilla está muy cargada y los trazos añadidos son difíciles de asignar a cada impresión. Las cuentas son aproximadas."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Segunda columna desde la izquierda, casilla inferior, con LAGAB (un cuadrado) y TE debajo de los numerales.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 8,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [
+    {
+     "sign": "N46",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "nota": "Ocho círculos pequeños en dos columnas de cuatro, más un círculo mayor a su izquierda, posiblemente N46 o N45. Los trazos de N19 no se distinguen con claridad."
+  }
+ ],
+ "comentario_general": "He asignado la columna 2 del reverso a las dos columnas de la izquierda del reverso: 1.a en la casilla de la izquierda y 1.b1–1.b3 en la siguiente. La asignación se basa en los signos acompañantes. Las variantes con trazos incisos (N04, N19, N46, N49) se distinguen mal en la foto."
+}

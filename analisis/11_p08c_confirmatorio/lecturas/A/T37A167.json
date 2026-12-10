@@ -1,0 +1,73 @@
+{
+ "code": "T37A167",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T37A167.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.08733729999999999,
+  "num_turns": 2
+ },
+ "comentario_general": "La lectura es muy incierta. Supuse que la columna 3 del anverso es la columna izquierda de la cara (x≈40–410 en el recorte 1), pero esa división de columnas es una suposición. No pude identificar con seguridad los signos que acompañan a los numerales en ninguna casilla, así que las líneas 1.b1 y 1.b2 se asignaron sobre todo por su posición. Hay otra casilla en el borde izquierdo con varios círculos y cuñas (x≈40–200, y≈300–520) que también podría corresponder a 1.b2. El reverso está muy erosionado y no lo usé.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Es la casilla superior de la columna izquierda del anverso (recorte 1, x≈190–410, y≈70–260). Tiene numerales en la franja de arriba y signos debajo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "En la franja superior hay unas 5 cuñas pequeñas y un posible círculo pequeño hacia x≈365. Están poco nítidas y la superficie está dañada."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Por su posición, es una subcasilla bajo 1.a en la columna izquierda (recorte 1, x≈320–410, y≈390–480), con dos círculos pequeños apilados.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los dos círculos se ven claros, pero no es seguro que esta casilla corresponda a la línea 1.b1."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Por su posición, es la subcasilla siguiente de la columna izquierda (recorte 1, x≈320–400, y≈680–720), con un círculo pequeño y una cuña pequeña.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La identificación es muy dudosa. Esta línea también podría ser la casilla del borde izquierdo (x≈40–200, y≈300–520), donde se ven unos 3 círculos pequeños y varias cuñas pequeñas."
+  }
+ ]
+}

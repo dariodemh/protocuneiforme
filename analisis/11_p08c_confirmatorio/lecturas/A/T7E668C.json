@@ -1,0 +1,92 @@
+{
+ "code": "T7E668C",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T7E668C.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.09505750000000002,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Mitad izquierda del anverso, a la izquierda de la línea divisoria vertical. Los signos de la parte inferior (el arco y el triángulo con trazo) corresponderían a SZA3~b y SZITA~a1. Los numerales son la fila vertical de huellas en x≈195 (y 110–370).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Son 5 huellas. Tienen la boca redondeada, pero a su derecha hay estelas claras que parecen colas de impresiones oblicuas. No puedo decidir con seguridad entre N01 y N14: si fueran circulares, serían 5 N14."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Mitad derecha del anverso. Arriba se ve el signo de cheurones (ZAR) y la estrella (AN). Debajo hay dos filas de numerales.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuento 4 huellas circulares en x≈350 (y≈295, 365, 430, 490). Más a la derecha, en x≈410 (y≈390, 440, 500, 580), hay huellas oscuras alargadas que interpreto como oblicuas, pero están poco nítidas."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Fila exterior izquierda del anverso (x≈100), sin signos acompañantes.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Son 4 huellas (y≈170, 245, 320, 405); la superior tiene forma clara de D. Su asignación como columna separada se basa solo en la posición."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Reverso. Abajo está el signo de cheurones (ZAR~b2); encima, los numerales.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuento 3 círculos en x≈250 (y≈950–1075). Interpreto como N34 la depresión grande en (330,880). Hay otras marcas pequeñas, en (285,930), (100,910) y (100,735), que pueden ser daño de la superficie."
+  }
+ ],
+ "comentario_general": "La foto es antigua y tiene poco contraste, así que la distinción entre huellas oblicuas y circulares es dudosa en varias filas. Hay dos puntos inseguros. En el anverso, la casilla con ZAR y AN (columna 2) está a la derecha, y asumí que las columnas 1 y 3 son dos filas de la mitad izquierda; eso es una suposición, no algo comprobado. La cuenta menos segura es la del índice 0: podrían ser 5 N01 o 5 N14."
+}

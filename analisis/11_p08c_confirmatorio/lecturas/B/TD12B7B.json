@@ -1,0 +1,148 @@
+{
+ "code": "TD12B7B",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "TD12B7B.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0664125,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del anverso, con dos círculos",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla de la columna izquierda, con círculos y cuñas",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresiones parcialmente solapadas por los signos."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Tercera casilla de la columna izquierda, con tres círculos",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior derecha del anverso",
+   "lecturas": [
+    {
+     "sign": "N05",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N20",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Casilla desgastada."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla de la columna derecha, sin signos",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Cuarta casilla de la columna derecha",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda de la columna derecha, subdividida",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Reverso, casilla superior con círculo grande y pila de cuñas",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  }
+ ],
+ "comentario_general": "Lectura aproximada; la asignación de columnas se dedujo por los signos acompañantes y es incierta. Varias casillas del anverso están desgastadas."
+}

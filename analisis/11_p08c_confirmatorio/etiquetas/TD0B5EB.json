@@ -1,0 +1,17 @@
+{
+ "code": "TD0B5EB",
+ "sha256_imagen": "b900b981f5ecd8d9c35440acd49832f80e6aeabef49b174e2ed304817801cf46",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.008383,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

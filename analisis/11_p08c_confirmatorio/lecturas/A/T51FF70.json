@@ -1,0 +1,87 @@
+{
+ "code": "T51FF70",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T51FF70.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.10272200000000001,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso: primera casilla de arriba (y≈300–440 en la imagen original), que está separada del resto por una línea incisa horizontal. Tiene signos de tipo edificio/caja que podrían ser E2~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay una sola impresión oblicua pequeña en el extremo izquierdo (x≈325, y≈355)."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso: segunda casilla (y≈450–615). Tiene un signo grande de forma de figura o ave, que tomo por NAR, y a la derecha un signo de caja (AB~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Veo dos depresiones a la izquierda (y≈490 e y≈600) que pueden ser cuñas pequeñas. La inferior está muy desgastada. Además, no es segura qué casilla corresponde a esta línea."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso: cuarta casilla desde arriba (y≈770–890), con un triángulo y un signo de caja. La identifico como la línea 4 solo por su orden, así que no es seguro.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N24",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Veo un par de impresiones desgastadas a la izquierda. No distingo ninguna impresión doble con forma de reloj de arena (N24). Tampoco es seguro qué casilla es la línea 4: podría ser la tercera o la quinta casilla."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Reverso: el bloque de signos de la derecha (BA, DUB, GI, AB, APIN) con impresiones circulares a su izquierda, en el centro de la cara.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N24",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay tres impresiones circulares (x≈415,y≈1640; x≈340,y≈1700; x≈410,y≈1745 en la imagen original). Por el tamaño podrían ser círculos grandes. No veo N24 con claridad."
+  }
+ ],
+ "comentario_general": "La superficie está muy desgastada y no se distinguen bien las impresiones. Además, la correspondencia entre las casillas del anverso y las etiquetas de línea es incierta."
+}

@@ -1,0 +1,17 @@
+{
+ "code": "T7D713D",
+ "sha256_imagen": "ba3c190c16cf026d35b80745d4bbf9583d708fc035753903ee7d3c2547027162",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0130853,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "50-08073"
+}

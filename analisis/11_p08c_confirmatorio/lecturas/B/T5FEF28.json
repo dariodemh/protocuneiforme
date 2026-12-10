@@ -1,0 +1,116 @@
+{
+ "code": "T5FEF28",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T5FEF28.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0591962,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior de la columna derecha del anverso, con signo de espiga (SZE) y caja SANGA",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Orden de columnas asumido por convención; lectura incierta."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla de la columna derecha, con signo ovalado",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No distingo numerales claros."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior de la columna derecha",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Identificación dudosa."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior de la columna izquierda, con espiga en el borde superior",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Lectura incierta."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Reverso, casilla superior izquierda con círculos y cuñas sobre el signo de espiga",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cinco círculos en 2-2-1; las cuñas están borrosas, de 3 a 4."
+  }
+ ],
+ "comentario_general": "Foto con buena resolución, pero la asignación de columnas y de casillas es incierta. Las cuentas del anverso son poco fiables; la del reverso es la más clara."
+}

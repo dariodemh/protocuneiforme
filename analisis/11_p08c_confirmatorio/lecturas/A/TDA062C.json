@@ -1,0 +1,143 @@
+{
+ "code": "TDA062C",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TDA062C.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.1845913,
+  "num_turns": 2
+ },
+ "comentario_general": "Obverse (top) and reverse (bottom) are well separated in the montage. On the obverse, column 2 is the right-hand column of the photo. It is identified by line 3, which has 4 small circles, the NUNUZ sign (vertical stroke with two small circles) and the grid sign. Column 1 is therefore the left-hand column, but there the numerals are worn and the cell dividers are hard to follow, so those counts are low confidence. The reverse is clear: line 1 is the top cell with ESZDA, line 2 is the large cell with wedges, circles, NUNUZ and NE~a. The bottom cell of the reverse is not in the skeleton.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Top cell of the left column of the obverse (column 1). It contains NUNUZ~a1 (vertical stroke with two circles) and, to its left, curved impressions arranged in rows.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 6,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "The curved impressions are worn and hard to tell apart from the strokes of the SZE~a sign. The cell boundary is also unclear, so the count is a rough guess."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Middle cell of the left column of the obverse, below the reddish band. It has stacked curved impressions on the left and a box sign (GA~a) on the right.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 5,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "The surface is damaged and stained, and the horizontal dividers are hard to locate."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Bottom cell of the left column of the obverse, near the lower edge. It has curved impressions on the left and box and branch signs.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "This cell is partly worn and continues onto the edge."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Top cell of the right column of the obverse. It has a large wedge on the left, then a diamond sign (DI) and stacked wedges (RAD~a).",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "The large wedge is very tall, so it looks like two N34 stacked on top of each other. It could be a single one."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Second cell of the right column of the obverse. It has a large D-shaped wedge on the left and the GIR3~c sign.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Third cell of the right column of the obverse. It has 4 circles in two rows of two, NUNUZ~a1 on the right edge and the grid sign |EN2.E2~b| below.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Top cell of the reverse. It has the ESZDA sign (circle on a stick) and a small wedge on the left.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Large central cell of the reverse. It has two columns of large wedges, a vertical column of 4 circles, NUNUZ~a1 (vertical stroke with two circles) and NE~a below.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N48",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "There are 4 large wedges in two columns of two. The left pair seem to have a circular depression inside them, so I read them as N48. The right pair look plain, so I read them as N34."
+  }
+ ]
+}

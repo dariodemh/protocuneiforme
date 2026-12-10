@@ -1,0 +1,49 @@
+{
+ "code": "T46179D",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T46179D.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.052217599999999996,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "No pude identificar con seguridad los signos GAR, |NI~a.RU| y ME~a. Un grupo de cuñas paralelas en la parte superior derecha del anverso (recorte 1, hacia x≈630–750, y≈460–500) podría corresponder a esta casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 7,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura. La casilla no está claramente localizada y el conteo es una estimación de las cuñas paralelas vistas."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "No pude identificar con seguridad el signo SZITA~a1. Un grupo de líneas paralelas en la casilla superior (recorte 1, hacia x≈690–770, y≈300–350) es un candidato posible.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura. La localización y el conteo son muy inciertos."
+  }
+ ],
+ "comentario_general": "La foto tiene iluminación rasante y la superficie está erosionada. No logré asociar con certeza las casillas del esqueleto con las que se ven en la imagen. Las cuentas son estimaciones de baja confianza."
+}

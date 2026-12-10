@@ -1,0 +1,320 @@
+{
+ "code": "TF80BEE",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TF80BEE.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.12678499999999998,
+  "num_turns": 2
+ },
+ "comentario_general": "Anverso con tres columnas de izquierda a derecha: la columna 1 a la izquierda (8 casillas), la columna 2 en el centro (8 casillas) y la columna 3 en el canto derecho (unas 4 casillas, solo se ve en parte). Asigné las casillas de cada columna en orden de arriba abajo y no pude confirmar con seguridad los signos que acompañan a los numerales. La foto se ve reducida y la luz es rasante, así que casi todas las cuentas tienen confianza media o baja. En el reverso hay un solo grupo de unas 9 impresiones que parecen circulares.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior de la columna izquierda, con un signo arriba a la derecha",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 8,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos hileras de cuñas pequeñas, unas 4 en cada una"
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla de la columna izquierda, con un signo grande",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Tercera casilla de la columna izquierda, con signos de trazos verticales",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Cuarta casilla de la columna izquierda",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Contiene un signo en forma de flecha, aunque el esqueleto dice que no hay signos; la asignación es dudosa"
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Quinta casilla de la columna izquierda",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Sexta casilla de la columna izquierda",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Séptima casilla de la columna izquierda",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior de la columna izquierda",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior de la columna central",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla de la columna central",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 10,
+   "localizada": true,
+   "como_se_identifico": "Tercera casilla de la columna central, con dos hileras de cuñas",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 9,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 11,
+   "localizada": true,
+   "como_se_identifico": "Cuarta casilla de la columna central",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 12,
+   "localizada": true,
+   "como_se_identifico": "Quinta casilla de la columna central",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 13,
+   "localizada": true,
+   "como_se_identifico": "Sexta casilla de la columna central",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 14,
+   "localizada": true,
+   "como_se_identifico": "Séptima casilla de la columna central",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 15,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior de la columna central",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 16,
+   "localizada": true,
+   "como_se_identifico": "Columna del canto derecho, primera casilla",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se ve de forma muy oblicua"
+  },
+  {
+   "index": 17,
+   "localizada": true,
+   "como_se_identifico": "Columna del canto derecho, segunda casilla",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se ve de forma muy oblicua"
+  },
+  {
+   "index": 18,
+   "localizada": true,
+   "como_se_identifico": "Columna del canto derecho, tercera casilla",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se ve de forma muy oblicua"
+  },
+  {
+   "index": 19,
+   "localizada": true,
+   "como_se_identifico": "Columna del canto derecho, cuarta casilla",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se ve de forma muy oblicua"
+  },
+  {
+   "index": 20,
+   "localizada": true,
+   "como_se_identifico": "Único grupo de numerales en el centro del reverso",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 9,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Unas 9 impresiones que parecen circulares, en tres hileras; alguna podría ser una cuña"
+  }
+ ]
+}

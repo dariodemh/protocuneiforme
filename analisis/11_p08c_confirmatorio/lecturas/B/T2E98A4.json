@@ -1,0 +1,110 @@
+{
+ "code": "T2E98A4",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T2E98A4.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.055411600000000005,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del anverso, a la izquierda de la parte alta, con un círculo grande con cuña (N18) junto a signos alargados.",
+   "lecturas": [
+    {
+     "sign": "N18",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Zona muy desgastada. Veo una huella circular con trazo a la izquierda del borde superior y una serie de trazos finos. La identificación es incierta."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla izquierda bajo la primera, con cuñas inclinadas con punta (N03) en el área rojiza.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 5,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresiones erosionadas y con sombras. La cuenta es aproximada."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla izquierda central, bajo la línea 2, con cuñas inclinadas largas.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuñas en diagonal con trazos cruzados. La cuenta es dudosa."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda del anverso, cuñas junto a signos cruzados.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta conjetural."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla de la columna derecha, a la derecha de la línea 2 de la columna 1, con cuñas horizontales.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresiones horizontales a la izquierda de la casilla. Cuenta incierta."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Reverso: casilla superior izquierda con tres círculos con cuña (N18) y cuñas con punta (N03) a su derecha.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N18",
+     "count": 3,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Tres círculos verticales claros con cuña incisa. Tres cuñas en diagonal a su derecha."
+  }
+ ],
+ "comentario_general": "El anverso está desgastado y con sombras, así que las cuentas son conjeturas. El reverso es claro y sus cuentas son más fiables."
+}

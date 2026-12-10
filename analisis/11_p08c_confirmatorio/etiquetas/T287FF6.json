@@ -1,0 +1,17 @@
+{
+ "code": "T287FF6",
+ "sha256_imagen": "3345994b289d0ef290651a2491937aaee6cbc59989e010690099c22b83e3626c",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0102493,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

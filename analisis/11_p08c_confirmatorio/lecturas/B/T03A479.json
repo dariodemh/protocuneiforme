@@ -1,0 +1,49 @@
+{
+ "code": "T03A479",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T03A479.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0264806,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso: casilla superior con signo BA arriba; dos filas de dos cuñas grandes sobre la línea inscrita, y una cuña bajo ella. Las cuñas parecen de tamaño grande (N34) pero se pide N01; las leo como N01 según el esqueleto.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro impresiones oblicuas en dos filas de dos arriba de la línea horizontal, más una aislada debajo. Si solo cuenta la casilla de BA, serían 4. Tomo 5 por la cuña aislada en la segunda casilla; hay duda sobre qué casilla corresponde a cada grupo."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Reverso: signos DA~a TE PIRIG~a1 arriba, bajo ellos el grupo de impresiones.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cinco impresiones ovaladas: dos, dos y una en disposición 2-2-1. Hay un agujero cercano pero no afecta el grupo."
+  }
+ ],
+ "comentario_general": "Las impresiones son ovaladas y gruesas, quizá de estilete grande, pero se informa N01 según el esqueleto. En el anverso la asignación de las 4 y 1 impresiones a la casilla es dudosa."
+}

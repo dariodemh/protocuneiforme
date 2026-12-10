@@ -1,0 +1,77 @@
+{
+ "code": "T79C509",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T79C509.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.024261000000000005,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del anverso, junto al signo BA, sobre la primera línea horizontal incisa.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Tres cuñas apiladas verticalmente."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla central izquierda del anverso, junto al signo con forma de rombo (NIM~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Grupo apretado de cuñas, parcialmente desgastado; la cuenta de 5 es dudosa."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda del anverso, junto al signo GI, bajo la segunda línea horizontal.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una sola impresión."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Reverso, sin signos; bloque de impresiones en el centro.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 8,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos columnas de cuatro impresiones."
+  }
+ ],
+ "comentario_general": "Anverso con tres casillas a la izquierda. La casilla central es la más incierta por el desgaste y por el apiñamiento de las impresiones. El reverso es claro."
+}

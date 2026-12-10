@@ -1,0 +1,63 @@
+{
+ "code": "TC3B9ED",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TC3B9ED.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0470333,
+  "num_turns": 2
+ },
+ "comentario_general": "La foto de arriba muestra el anverso: está gastado y tiene tres casillas separadas por dos líneas incisas horizontales. La de abajo muestra el reverso, que está bien conservado y en el que los signos se leen con claridad. El esqueleto da solo dos líneas para el anverso, pero la foto muestra tres casillas. Por eso no estoy seguro de qué casilla corresponde a cada línea. La casilla inferior del anverso, con una sola impresión, no la he asignado a ninguna línea. La cuenta del reverso es fiable.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del anverso, por encima de la primera línea incisa. Tiene un signo redondeado en el centro que podría ser SZU/IB~a, y las impresiones numéricas están en el borde izquierdo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La superficie está muy desgastada. Veo dos o tres huellas en forma de cuña en el borde izquierdo. Además, no estoy seguro de que esta casilla sea la línea 1."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla central del anverso. En el centro hay un signo alargado con forma de lazo que podría ser KU6~a (pez).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos impresiones claras en el borde izquierdo, una encima de la otra. Debajo, en la casilla inferior, hay otra impresión aislada; no la he contado porque no sé a qué línea pertenece."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "En el reverso los signos se distinguen bien: KISZ arriba a la izquierda, SI y KASKAL a la derecha, SANGA y EN+NUN abajo. Los numerales están en el lado izquierdo, colocados en tres filas de dos.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Son seis impresiones oblicuas pequeñas, colocadas en tres filas de dos."
+  }
+ ]
+}

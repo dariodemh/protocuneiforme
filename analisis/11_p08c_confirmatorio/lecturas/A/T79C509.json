@@ -1,0 +1,77 @@
+{
+ "code": "T79C509",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T79C509.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.057345,
+  "num_turns": 2
+ },
+ "comentario_general": "Anverso: la columna 1 es la columna izquierda y tiene tres casillas separadas por líneas horizontales. Asigné las casillas de arriba abajo a las líneas 1, 2 y 3, apoyándome en los signos acompañantes. El reverso tiene un único grupo de 8 cuñas pequeñas, en 4 filas de 2. La cuenta de la línea 2 del anverso es la menos segura, porque las cuñas se solapan.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior de la columna izquierda del anverso. A la derecha de los numerales hay un signo pequeño en forma de punta de flecha (BA).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay tres cuñas, cada una en su fila vertical. Puede que alguna fila tenga dos cuñas solapadas."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla central de la columna izquierda. A la derecha de los numerales hay un signo en forma de rombo con trazos (NIM~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos filas de cuñas solapadas: la primera parece tener 2 cuñas y la segunda 3. La cuenta total podría ser 6."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior de la columna izquierda. Tiene un signo en forma de caña con ramas (GI).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una sola cuña clara."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Grupo único de numerales en el centro del reverso, sin signos acompañantes.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 8,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Ocho cuñas pequeñas en 4 filas de 2."
+  }
+ ]
+}

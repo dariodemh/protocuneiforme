@@ -1,0 +1,103 @@
+{
+ "code": "TE2FD67",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "TE2FD67.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.032640300000000004,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda del reverso, con dos círculos grandes, círculos pequeños y cuñas; signos ilegibles por el desgaste.",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Identificación tentativa; los signos acompañantes no se leen con claridad."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla izquierda central del reverso, con dos círculos grandes, círculos pequeños y medias lunas (N39~a) a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 7,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N39~a",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuentas aproximadas."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla de la columna derecha del reverso con filas de círculos pequeños y medias lunas.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 8,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N39~a",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Localización muy incierta; la zona está dañada."
+  }
+ ],
+ "comentario_general": "Reverso con mucho desgaste y daño central. Las identificaciones de casillas y las cuentas son tentativas."
+}

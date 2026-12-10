@@ -1,0 +1,91 @@
+{
+ "code": "T9F90F6",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T9F90F6.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.1234949,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla de arriba a la izquierda del anverso (columna ancha de la izquierda, fila 1). Contiene un signo de retícula (DUB) arriba y el signo curvo en forma de G; los numerales están en el borde izquierdo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Veo una sola impresión alargada en el borde izquierdo. Está poco profunda y podría haber una segunda muy borrosa."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda fila de la columna izquierda del anverso, con el signo en forma de caja (URU) y el signo de pierna (DU). Los numerales están apilados en el borde izquierdo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuñas pequeñas apiladas en vertical, poco nítidas por la luz rasante. La cuenta va de 3 a 4."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Tercera fila de la columna izquierda del anverso, con NI y GIR3. Los numerales están en el borde izquierdo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos impresiones apiladas en el borde izquierdo."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Cuarta fila de la columna izquierda del anverso, con un signo de retícula y GA2/KISZIK. Hay una impresión profunda en el borde izquierdo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Es una sola impresión profunda y casi redonda. La interpreto como N01 hecho con el estilete muy vertical."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Reverso: grupo de cuñas apiladas a la izquierda de la primera línea de signos (EN, KU6 y otros).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas horizontales están apiladas en una sola columna. Cuento 5."
+  }
+ ],
+ "comentario_general": "Localicé las cinco casillas: las cuatro filas de la columna izquierda del anverso y la línea 1 del reverso. Todas las cuentas son de N01, con confianza media o baja. Las impresiones del anverso son poco profundas, y la cuenta menos segura es la de la línea 2.a (3, quizá 4). No vi numerales de otros tipos."
+}

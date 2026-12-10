@@ -1,0 +1,61 @@
+{
+ "code": "T17A60C",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T17A60C.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0330163,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "No se pudo identificar con seguridad la casilla por sus signos acompañantes a esta resolución.",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "No localizada: los signos LAM~a, SI, ME~a, KAB y NAM2 no se distinguen con claridad en la foto. No doy una cuenta para no inventarla."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "Casilla con solo GI; hay varias casillas parecidas y no pude fijar cuál es 9.b.",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "No localizada: GI es un signo demasiado genérico y la subdivisión 9.a–9.e no es identificable con seguridad."
+  },
+  {
+   "index": 2,
+   "localizada": false,
+   "como_se_identifico": "No identifiqué con seguridad SZITA~a1, KAK~a, SZU, EN~a y TUR.",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "No localizada con fiabilidad."
+  },
+  {
+   "index": 3,
+   "localizada": false,
+   "como_se_identifico": "No pude distinguir la casilla con EN~a, TUR y GI.",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "No localizada con fiabilidad."
+  },
+  {
+   "index": 4,
+   "localizada": false,
+   "como_se_identifico": "Casilla con solo GI; no pude distinguirla de otras.",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "No localizada con fiabilidad."
+  }
+ ],
+ "comentario_general": "No pude localizar con seguridad la columna 1 ni la subdivisión 9.a–9.e en el anverso. Las cuñas pequeñas (N01) son muy finas a esta resolución y los signos acompañantes no se leen con nitidez. Prefiero no dar cuentas conjeturales."
+}

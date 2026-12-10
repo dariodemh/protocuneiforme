@@ -1,0 +1,117 @@
+{
+ "code": "T8D17DC",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T8D17DC.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.09931970000000001,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda del reverso con signos complejos (planta) bajo un bloque de círculos",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 10,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N48",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N49",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Localización incierta; círculos algo erosionados y el bloque puede incluir una columna parcial."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla con signo de espiga (SZE) y rejilla de círculos con un círculo grande a la izquierda, en la parte inferior derecha",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 11,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Identificación aproximada."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla sin signos acompañantes con círculos con pequeñas cuñas laterales y un círculo grande central",
+   "lecturas": [
+    {
+     "sign": "N04",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N19",
+     "count": 5,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N49",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura basada en círculos con trazos añadidos."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla con columna de círculos con trazos añadidos junto a signos complejos",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Localización y cuenta inciertas."
+  }
+ ],
+ "comentario_general": "Lectura de baja confianza: no pude fijar con seguridad el orden de las columnas del reverso, y varias casillas tienen signos erosionados o difíciles de distinguir."
+}

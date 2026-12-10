@@ -1,0 +1,63 @@
+{
+ "code": "TC3B9ED",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "TC3B9ED.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.020223300000000003,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del anverso, con signo circular/enrevesado (SZU IB~a), numerales en el borde izquierdo",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresiones erosionadas en el borde izquierdo; cuenta incierta."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla central del anverso con signo en forma de pez (KU6~a), entre las dos líneas incisas",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos impresiones a la izquierda de la casilla. Debajo hay una tercera casilla con una impresión que no está en el esqueleto."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Reverso, casilla única con varios signos a la derecha y numerales a la izquierda",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Seis impresiones en dos columnas de tres, con forma de D o cuña."
+  }
+ ],
+ "comentario_general": "La foto es de baja resolución y el anverso está muy erosionado, por lo que las cuentas son aproximadas."
+}

@@ -1,0 +1,17 @@
+{
+ "code": "TA87BA1",
+ "sha256_imagen": "60e9047cd8436ca6eaee30f1538ba2ecefed594c95b7896fe582666c21dac4a7",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.010171,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "1926.641"
+}

@@ -1,0 +1,161 @@
+{
+ "code": "TC13FFB",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TC13FFB.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.08112230000000001,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda estrecha, casilla superior (y≈40–130), parcialmente dañada en el borde superior",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una cuña pequeña en x≈100, y≈85; el borde superior está desgastado."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, col. izquierda, segunda casilla (y≈130–265)",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuña en x≈100, y≈170."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, col. izquierda, tercera casilla (y≈265–470)",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuña en x≈100, y≈305."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, col. izquierda, casilla inferior (y≈470–600)",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuña en x≈90, y≈515."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna central, casilla superior (y≈40–130)",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuña en x≈290, y≈85; zona desgastada."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Anverso, col. central, segunda casilla (y≈130–265), con el signo enrejado (KASKAL)",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuña en x≈270, y≈180."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Anverso, col. central, tercera casilla (y≈265–415)",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos cuñas apiladas en y≈300 y y≈365; no se ve una línea divisoria entre ellas."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Anverso, col. central, cuarta casilla (y≈415–550)",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuña en x≈255, y≈460."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Anverso, col. central, casilla inferior (y≈550–640), junto al signo curvo",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuña en x≈260, y≈600."
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "Reverso: única casilla con signos ADAB y DUG; la impresión circular está a la izquierda",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay un círculo claro en x≈185, y≈1130. En el borde derecho (x≈460, y≈1095) se ve otra depresión oscura que puede ser un daño o formar parte de un signo; no la he contado."
+  }
+ ],
+ "comentario_general": "En el anverso, la columna 1 es la más estrecha, a la izquierda, con 4 casillas. La columna 2 está en el centro y tiene 5 casillas. La franja de la derecha no tiene inscripción. Las 9 casillas tienen cuñas pequeñas (N01). En el reverso solo hay una casilla, con una impresión circular pequeña (N14)."
+}

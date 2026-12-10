@@ -1,0 +1,17 @@
+{
+ "code": "T511C3B",
+ "sha256_imagen": "4533c77a8f235b2ee148229055be75791501d471933dc90717e1010038f32e9b",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.012267,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

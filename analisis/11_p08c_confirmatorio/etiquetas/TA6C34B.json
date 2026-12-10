@@ -1,0 +1,17 @@
+{
+ "code": "TA6C34B",
+ "sha256_imagen": "b756a3da12e98c310427c3fa2b691e6f5552c15db0356cb70ddd820b8ee7b320",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0106621,
+  "num_turns": 3
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "219.1924.613"
+}

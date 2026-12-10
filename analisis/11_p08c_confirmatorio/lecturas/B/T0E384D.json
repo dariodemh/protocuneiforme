@@ -1,0 +1,107 @@
+{
+ "code": "T0E384D",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T0E384D.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.05176820000000001,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del anverso, con signo de mano/haz de trazos y espiga de SZE a la derecha",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos círculos grandes a la izquierda, un círculo pequeño en el centro. Las rayas incisas del borde superior las leo como parte de signos, no como numerales."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla del anverso, bajo la primera, con espiga de SZE a la izquierda y signos a la derecha",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Un círculo grande a la izquierda y cuatro círculos pequeños en dos filas de dos."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Tercera casilla del anverso, con espiga de SZE en el centro",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos círculos pequeños apilados a la izquierda. La huella triangular junto a ellos la leo como signo, no como N01."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla grande del reverso, con la espiga de SZE bajo los círculos y signos a la derecha",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 7,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Siete círculos pequeños en columnas de 3 y 4. A la izquierda hay una impresión alargada, profunda y ovalada que leo como cuña grande."
+  }
+ ],
+ "comentario_general": "Lectura hecha sobre los recortes a resolución nativa. Los signos no numéricos y las rayas incisas no se han contado como numerales."
+}

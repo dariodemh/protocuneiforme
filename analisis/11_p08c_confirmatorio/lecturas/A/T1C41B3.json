@@ -1,0 +1,129 @@
+{
+ "code": "T1C41B3",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T1C41B3.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.1465428,
+  "num_turns": 2
+ },
+ "comentario_general": "El anverso tiene dos columnas separadas por una línea vertical. La columna izquierda tiene tres casillas. Las identifiqué como la columna 1, porque en dos de ellas se repite el signo circular con rayas (ZATU678). La columna derecha la tomé como la columna 2. Allí reconocí el triángulo de SAL en la casilla superior y el signo en forma de caja (URUDU~a) junto a un círculo en la tercera casilla. En el reverso hay una sola casilla: una columna de 4 círculos pequeños a la izquierda y cuñas pequeñas en filas de dos a la derecha. Las cuñas superpuestas hacen dudosas varias cuentas de N01.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Es la casilla superior de la columna izquierda del anverso. Tiene un círculo pequeño, cuñas arriba, el signo circular con rayas (ZATU678) y un signo en forma de 'I'.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Puede haber una cuarta cuña poco marcada junto a la segunda fila."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Es la casilla central de la columna izquierda. Tiene un círculo pequeño junto al signo circular con rayas (ZATU678) y, debajo, un signo en forma de caja.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Es la casilla inferior de la columna izquierda. Tiene dos filas de cuñas y, abajo, un signo en forma de flecha, que tomé como ZATU718.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 7,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conté 4 cuñas en la fila superior y 3 en la inferior. Las impresiones son profundas y se solapan."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Es la casilla superior de la columna derecha. Tiene cuñas y un triángulo (SAL).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas forman filas de dos, poco nítidas."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Es la casilla central de la columna derecha. Tiene cuñas y un signo en forma de cruz (PAP~a) debajo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas están solapadas y el signo en cruz se mezcla con ellas. La cuenta es dudosa: podrían ser 5."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Es la tercera casilla de la columna derecha. Tiene un círculo pequeño junto a un signo en forma de caja (URUDU~a).",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Es el reverso: una columna de círculos pequeños a la izquierda y filas de cuñas pequeñas a la derecha, sin otros signos.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 7,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas forman tres filas de dos y una cuarta fila con al menos una. Podrían ser 8."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "code": "T576906",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T576906.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.1111263,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del anverso: junto al signo en espiga (SZE~a), que está debajo de los numerales, y a los signos de la mitad derecha superior. Los numerales están en la esquina superior izquierda de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay una impresión circular pequeña (aprox. x 365, y 380 de la imagen original) y, a su derecha, una huella oblicua alargada y profunda. Por su tamaño, esa huella podría ser de estilete grande (N34), pero la leo como N01."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del reverso: junto a la espiga (SZE~a) y al signo reticulado (DUB~a), con E2~b y LAL2xNIM en la mitad derecha.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay una impresión circular pequeña en la esquina superior izquierda (aprox. x 395, y 1340 de la imagen original). La superficie está algo desgastada y no veo otras impresiones."
+  }
+ ],
+ "comentario_general": "Las dos casillas son la de arriba en cada cara. En las dos, los numerales son pocos y aparecen arriba a la izquierda, junto al signo en espiga. En el anverso cuento 1 N14 y 1 N01 (confianza media). La cuña alargada, al ser grande, podría ser en realidad un N34. En el reverso cuento 1 N14 (confianza media) y no veo otras impresiones, aunque la superficie está algo desgastada."
+}

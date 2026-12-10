@@ -1,0 +1,17 @@
+{
+ "code": "T1C41B3",
+ "sha256_imagen": "4f59c5b3d89060b23982da7ab28e99ef579cfcab95e6c6e32343e2a23cd32b98",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.011529,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "VAT 14942 / 6710.a"
+}

@@ -1,0 +1,101 @@
+{
+ "code": "T45A61D",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T45A61D.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.06442010000000001,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Primera casilla del anverso, arriba; contiene SZE (espiga) y el signo en forma de X (GIR3). Los numerales están en el borde izquierdo.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos impresiones redondeadas en el borde izquierdo. Parecen circulares, aunque la forma no es del todo nítida."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla del anverso; contiene la espiga SZE y el signo NIM.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Un círculo pequeño a la izquierda."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Tercera casilla del anverso, con el signo en forma de rejilla (UKKIN/PAP) y los signos complejos de la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "A la izquierda hay un círculo y, a su derecha, dos impresiones oblicuas, una sobre la otra."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Cuarta casilla del anverso, con la espiga y los signos triangulares (TU, NI, BA).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "En el extremo izquierdo hay impresiones con forma de 'F'. Las interpreto como dos cuñas pequeñas."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del reverso, con la espiga SZE debajo de los numerales.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay cuatro círculos en un bloque de 2×2 y, a su derecha, una columna de cuñas pequeñas. Cuento unas cinco cuñas, aunque es posible que haya una más o una menos."
+  }
+ ],
+ "comentario_general": "Las cinco casillas están localizadas. En el anverso, los numerales ocupan el borde izquierdo de cada casilla. En el reverso hay un bloque claro de círculos, y a su lado una columna de cuñas cuyo número exacto es dudoso. La lectura menos segura es la de la línea 4 del anverso, porque sus impresiones tienen forma de 'F'."
+}

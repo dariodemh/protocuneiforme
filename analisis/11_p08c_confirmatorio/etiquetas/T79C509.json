@@ -1,0 +1,17 @@
+{
+ "code": "T79C509",
+ "sha256_imagen": "865d56e08495844612b7dec518d920a8da0173c9f11ae8baad4f155494c03150",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0085013,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

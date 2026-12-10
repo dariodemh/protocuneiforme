@@ -1,0 +1,17 @@
+{
+ "code": "T6B4A9F",
+ "sha256_imagen": "3337611d7a024915c19fdcaf7d0e45776d0f0edbf2fa93494bb143184e3b49b0",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.011818299999999999,
+  "num_turns": 3
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "2"
+}

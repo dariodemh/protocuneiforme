@@ -1,0 +1,91 @@
+{
+ "code": "T45F405",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T45F405.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0801224,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla superior de la columna ancha (izquierda). Contiene el signo AB~a, de forma de X/triángulo inciso.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Arriba a la izquierda hay una huella oscura y ancha. Parece una sola cuña, pero podrían ser dos superpuestas."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla central de la columna izquierda. Contiene el signo ZATU758, alargado y en forma de escalera.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos cuñas, una encima de la otra, en el borde izquierdo."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla inferior de la columna izquierda. Contiene el signo curvo UH3~b.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos cuñas en la fila superior y una debajo."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, franja estrecha de la derecha (columna 2), en la parte alta. Contiene RU, el signo en forma de rombo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay una sola impresión encima del signo, cerca del borde derecho."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Reverso: grupo de numerales sin signos, a la izquierda y a media altura.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 7,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas forman filas de 3, 2 y 2."
+  }
+ ],
+ "comentario_general": "Encontré las cinco casillas y en todas solo hay cuñas pequeñas (N01): 1, 2, 3 y 1 en el anverso y 7 en el reverso. En el anverso, la columna 1 es la ancha de la izquierda, dividida en tres casillas, y la columna 2 es la franja estrecha de la derecha. Las cuentas más dudosas son la de la línea 1 de la columna 1, que podría ser de 2 en lugar de 1, y la de la columna 2. En el canto izquierdo también hay impresiones, pero no las conté porque no corresponden a ninguna línea del esqueleto."
+}

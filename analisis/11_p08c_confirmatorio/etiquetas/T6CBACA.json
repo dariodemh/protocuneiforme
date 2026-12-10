@@ -1,0 +1,17 @@
+{
+ "code": "T6CBACA",
+ "sha256_imagen": "ca7806023814c94e80b95ccd63eb2c15c1b3f2a165640224156251b558a53c87",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.008399,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

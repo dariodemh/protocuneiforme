@@ -1,0 +1,17 @@
+{
+ "code": "TDA062C",
+ "sha256_imagen": "fedc17e8dbeacd90fc3efe2e450654007b3f73825252f86ad84cc1f3a94aff11",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0107958,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "ms 2868"
+}

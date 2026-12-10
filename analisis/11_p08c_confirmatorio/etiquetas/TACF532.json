@@ -1,0 +1,17 @@
+{
+ "code": "TACF532",
+ "sha256_imagen": "3fc21b51932c7bf5828e44a769c00cf2274bc973f4d2675807741d64f169108f",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.009023,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

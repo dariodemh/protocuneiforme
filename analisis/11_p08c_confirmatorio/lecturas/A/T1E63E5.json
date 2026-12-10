@@ -1,0 +1,285 @@
+{
+ "code": "T1E63E5",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T1E63E5.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.2348859,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, mitad izquierda, casilla superior grande con impresiones circulares en el borde izquierdo y dos signos debajo (AL, MUN~a1).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Grupo de círculos apretados; no es claro si una de las huellas es una cuña."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, mitad izquierda, primera fila de cuñas bajo el bloque superior.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 9,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Unas tres filas de cuñas apretadas."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, mitad izquierda, segunda casilla de cuñas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, mitad izquierda, tercera casilla de cuñas (fila estrecha).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Anverso, mitad izquierda, casilla inferior.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Superficie gastada en la parte inferior."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Anverso, mitad derecha, casilla superior con dos círculos y el signo AL debajo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las posibles cuñas de la casilla inmediatamente inferior se asignaron a la línea 2."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Anverso, mitad derecha, primera casilla de cuñas bajo la superior.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La asignación de filas en esta columna es incierta."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Anverso, mitad derecha, segunda casilla de cuñas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Anverso, mitad derecha, tercera casilla de cuñas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "Anverso, mitad derecha, cuarta casilla de cuñas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay además una casilla estrecha al pie sin numerales claros."
+  },
+  {
+   "index": 10,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna derecha, casilla superior: cuatro círculos en vertical y cuñas a su derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 11,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna derecha, segunda casilla: un círculo y una cuña, junto a EN y TUR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 12,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna derecha, tercera casilla: dos filas de cuñas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 13,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna derecha, cuarta casilla: un círculo.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 14,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna derecha, casilla inferior: un círculo y cuñas en dos filas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 15,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna izquierda (casilla grande con muchos signos): una cuña grande, dos círculos y cuñas pequeñas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  }
+ ],
+ "comentario_general": "Asignación de columnas en el anverso: se tomó la mitad izquierda como columna 1, porque su casilla superior parece tener dos signos (AL y MUN~a1) y la derecha solo uno (AL). En la mitad derecha, la casilla 1.a podría continuar en la primera fila de cuñas; en ese caso las líneas 2 a 5 de la columna 2 se desplazarían una fila. Las cuentas de cuñas del anverso son aproximadas, porque las cuñas están muy apretadas. El reverso es mucho más legible."
+}

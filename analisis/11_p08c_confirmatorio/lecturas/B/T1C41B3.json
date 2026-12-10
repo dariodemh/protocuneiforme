@@ -1,0 +1,129 @@
+{
+ "code": "T1C41B3",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T1C41B3.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0631993,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior de la columna izquierda, con ZATU678 y ERIM~a",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuñas muy desgastadas arriba; círculo grande a la izquierda."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla central izquierda con círculo y signos ZATU678/ZATU765",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda, con impresiones grandes en filas y ZATU718 abajo",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresiones profundas y borrosas."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior de la columna derecha",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuñas desgastadas."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla central derecha con grupo de cuñas",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 8,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior derecha con círculo y signo",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Reverso, sin signos: círculos a la izquierda y cuñas a la derecha",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 8,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuñas en 4 filas de 2."
+  }
+ ],
+ "comentario_general": "Lectura aproximada; el anverso está desgastado y las cuentas de cuñas son poco seguras."
+}

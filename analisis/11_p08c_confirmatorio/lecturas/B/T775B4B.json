@@ -1,0 +1,49 @@
+{
+ "code": "T775B4B",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T775B4B.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0517497,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "No pude identificar con seguridad los signos SUHUR; solo propongo una casilla candidata en la columna izquierda del anverso, con medias impresiones (N39~a) junto a signos en forma de peine.",
+   "lecturas": [
+    {
+     "sign": "N39~a",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Localización dudosa. La cuenta es una conjetura basada en dos medias lunas visibles en la casilla candidata."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "No pude distinguir KU~b1 y SUHUR@t. La casilla candidata está debajo de la anterior en la misma columna.",
+   "lecturas": [
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Localización dudosa. La cuenta es una conjetura."
+  }
+ ],
+ "comentario_general": "La resolución y el relieve del anverso no me permitieron identificar con certeza los signos acompañantes. Las cuentas son tentativas y de baja confianza."
+}

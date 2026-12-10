@@ -1,0 +1,17 @@
+{
+ "code": "T7E668C",
+ "sha256_imagen": "cab572ee10ffe67bdb10eb52dc364ddd3717702649fcb5408db6191888041044",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.011103,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

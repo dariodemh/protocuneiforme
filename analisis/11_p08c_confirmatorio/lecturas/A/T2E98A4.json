@@ -1,0 +1,110 @@
+{
+ "code": "T2E98A4",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T2E98A4.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.1385736,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del anverso: un círculo pequeño a la izquierda, seguido de un signo con rayado (EN~a) y la estrella AN.",
+   "lecturas": [
+    {
+     "sign": "N18",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La única impresión circular con trazo que se ve está en el extremo izquierdo de la casilla."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla grande de la izquierda, debajo de la línea 1. Tiene un signo TE (aspa con trazos), igual que la casilla de la derecha (columna 2), y cuñas con trazo en la parte superior izquierda.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas de arriba a la izquierda están desgastadas y se superponen; la cuenta es dudosa."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla siguiente en la columna izquierda: cuñas con trazo a la izquierda y signos de pájaro y pez a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas son poco profundas y no se distinguen bien unas de otras."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior del anverso: cuñas a la izquierda y, a la derecha, el signo de casa E2 y otros.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La casilla está cerca del borde inferior y desgastada."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla de la columna derecha del anverso con MUD y TE, junto a la rotura.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No sé con certeza si los numerales son las marcas paralelas que están a la izquierda de TE o las cuñas de la parte superior derecha."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Reverso: tres círculos pequeños con trazo a la izquierda, cuñas con trazo a su derecha y el signo GU7 más abajo.",
+   "lecturas": [
+    {
+     "sign": "N18",
+     "count": 3,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N03",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los trazos de los círculos se confunden con las cuñas con trazo; es posible que haya una tercera N03."
+  }
+ ],
+ "comentario_general": "Solo la línea del reverso es claramente legible: hay 3 N18 seguros. En el anverso, los numerales están desgastados y las cuñas con trazo (N03) son poco profundas, así que esas cuentas son conjeturas. También es dudoso qué marcas son los numerales de la columna 2."
+}

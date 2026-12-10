@@ -1,0 +1,17 @@
+{
+ "code": "T5FEF28",
+ "sha256_imagen": "38b26baa9f4d7607cdc494c369f483049464f2b16c628d78ca373dad6db1f34c",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.011851,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

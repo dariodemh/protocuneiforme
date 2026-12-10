@@ -1,0 +1,49 @@
+{
+ "code": "T775B4B",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T775B4B.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.13663170000000002,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Supuse que la columna 1 del anverso es la columna más a la izquierda (x≈250–370 en el recorte 1). Debajo de la casilla superior, la línea 1, hay una casilla (y≈490–620) con un signo inciso parecido a un pez (SUHUR). La asignación de la columna es dudosa: la columna de la derecha también tiene un signo parecido a un pez.",
+   "lecturas": [
+    {
+     "sign": "N39~a",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La casilla está muy desgastada en el borde izquierdo. Parece haber un par de medias impresiones tenues junto al signo, pero no se distinguen bien."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Es la casilla inferior de la misma columna izquierda (y≈620–850 en el recorte 1). Tiene una fila vertical de medias impresiones en el borde izquierdo y un signo en forma de peine (KU~b1 o SUHUR@t) hacia y≈760–820.",
+   "lecturas": [
+    {
+     "sign": "N39~a",
+     "count": 5,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las medias impresiones están en el borde redondeado de la tablilla, que está desgastado. Puede que haya 4 o 6. Tampoco es seguro dónde está el límite con la casilla 2.b1."
+  }
+ ],
+ "comentario_general": "Ninguna de las dos lecturas es fiable: las dos cuentas tienen confianza baja. No pude confirmar qué columna del anverso es la columna 1. Tomé la de la izquierda, pero la columna de la derecha también tiene medias impresiones N39~a y un signo parecido a un pez. Además, en la columna izquierda el borde está desgastado."
+}

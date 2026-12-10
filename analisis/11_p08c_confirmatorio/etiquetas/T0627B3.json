@@ -1,0 +1,17 @@
+{
+ "code": "T0627B3",
+ "sha256_imagen": "621a747bed0fe81c01d36e213fa12148160ff5d14aafde6b7466863d68ffb4d7",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.012112999999999999,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "MS 2997"
+}

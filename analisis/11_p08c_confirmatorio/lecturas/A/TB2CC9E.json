@@ -1,0 +1,156 @@
+{
+ "code": "TB2CC9E",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TB2CC9E.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.1850442,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, casilla superior: tiene el signo rayado SZE3 bajo un círculo grande.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 5,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay 3 cuñas grandes en la fila superior y 2 en la inferior. Podría haber una tercera cuña muy tenue en la fila inferior."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, casilla central: tiene a la izquierda un signo en forma de rombo (ZATU837~a) y a su derecha hay columnas de cuñas con círculo, de cuñas y de círculos pequeños.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N48",
+     "count": 3,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "El círculo grande de arriba a la izquierda lo interpreto como N45, aunque podría formar parte del signo acompañante."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, casilla inferior, debajo de la línea divisoria horizontal.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 8,
+     "confianza": "media"
+    },
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas pequeñas de la columna vertical junto al divisor de columnas son difíciles de contar (entre 5 y 6). La tercera fila de cuñas grandes (2) está gastada y podrían ser N01."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha: hay una cuña grande con círculo dentro y una cuadrícula de cuñas; el signo rayado SZE3 está debajo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N34",
+     "count": 8,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La cuadrícula parece tener unas 4 filas de 2 cuñas. Algunas cuñas podrían ser pequeñas (N01). Los círculos pequeños están cerca del borde derecho."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Reverso: es el único grupo de impresiones, situado en la mitad superior.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N34",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La superficie está gastada y las impresiones rellenas de suciedad. Hay una columna de 3 círculos grandes a la izquierda y, a su lado, una impresión oscura grande que interpreto como N48, aunque podría ser N45. Las cuñas son finas y ambiguas."
+  }
+ ],
+ "comentario_general": "Anverso: la columna 1 está a la izquierda, con tres casillas, y la columna 2 a la derecha. El reverso está muy desgastado y la lectura es incierta. Algunas cuentas de cuñas pequeñas y grandes son dudosas por el desgaste."
+}

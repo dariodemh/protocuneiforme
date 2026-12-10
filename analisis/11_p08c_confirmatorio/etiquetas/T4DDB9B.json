@@ -1,0 +1,17 @@
+{
+ "code": "T4DDB9B",
+ "sha256_imagen": "7c209068e1b4449763fb13ed396d60be02bb68ba282cbd45c2aff522dd503dac",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0103013,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "1926 566"
+}

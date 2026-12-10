@@ -1,0 +1,17 @@
+{
+ "code": "T6C81FA",
+ "sha256_imagen": "0094dec8d6f09f006c9819320f3a8ff0f3b03dbad49f49833c3e88f4425c1799",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.009047,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

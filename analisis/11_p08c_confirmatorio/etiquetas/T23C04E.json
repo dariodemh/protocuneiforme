@@ -1,0 +1,17 @@
+{
+ "code": "T23C04E",
+ "sha256_imagen": "dd380cedc68e78eeb1d86d9143f97e1d0efee0b6535ec1e276e913e236972922",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.010299299999999999,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "51-06-004"
+}

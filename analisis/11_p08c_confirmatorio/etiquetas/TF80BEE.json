@@ -1,0 +1,17 @@
+{
+ "code": "TF80BEE",
+ "sha256_imagen": "a4e47764b8100e692aaff7a1c0da809e1fa24ae1c851edfa711df431265b9ada",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.007849,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "9"
+}

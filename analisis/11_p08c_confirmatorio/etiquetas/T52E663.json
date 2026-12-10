@@ -1,0 +1,17 @@
+{
+ "code": "T52E663",
+ "sha256_imagen": "55d5b9366ffff58c9c7d1acd603319a0bd8a500f04ba08aae7ea34d70777e0e1",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.010792999999999999,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "ms 2442"
+}

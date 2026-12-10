@@ -1,0 +1,17 @@
+{
+ "code": "T576906",
+ "sha256_imagen": "19803c8a751b574ead6fc6eef5f737ad258c7a7bf0080811064db129724797dc",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0120013,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "A12259 (amarillo, en el lado derecho); P3921 o similar (tinta negra, en el borde inferior, parcialmente legible: \"P3 .3921\"); A122.. (amarillo, borde izquierdo de la tablilla inferior, parcialmente legible)"
+}

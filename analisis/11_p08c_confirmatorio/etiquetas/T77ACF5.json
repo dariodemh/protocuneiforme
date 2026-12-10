@@ -1,0 +1,17 @@
+{
+ "code": "T77ACF5",
+ "sha256_imagen": "0806706b9abed130db36ce7dc0af00809162335c2ab37439a689349883299ff9",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.010120299999999999,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "W 20274-5 (rotulado en tinta negra, escrito en vertical); encima, otro rótulo en tinta: \"OVAVT-E3\" (aprox., leído girado)"
+}

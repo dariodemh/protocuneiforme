@@ -1,0 +1,105 @@
+{
+ "code": "TA6C34B",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "TA6C34B.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.026040300000000002,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del anverso: dos círculos a la izquierda y cuñas en filas a la derecha, sobre la línea incisa horizontal.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 8,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas se ven como cuatro filas de dos, pero el desgaste impide asegurar la cuenta. Los dos círculos grandes de la izquierda son claros y los he tomado como N14, aunque por tamaño podrían ser N45."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla bajo la línea incisa superior, con cuñas a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Superficie muy erosionada."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda, con un círculo y cuñas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Lectura incierta."
+  },
+  {
+   "index": 3,
+   "localizada": false,
+   "como_se_identifico": "",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "No pude localizarla con seguridad en la parte derecha, que está dañada."
+  },
+  {
+   "index": 4,
+   "localizada": false,
+   "como_se_identifico": "",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "No pude localizarla con seguridad."
+  },
+  {
+   "index": 5,
+   "localizada": false,
+   "como_se_identifico": "",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "No pude localizarla con seguridad."
+  },
+  {
+   "index": 6,
+   "localizada": false,
+   "como_se_identifico": "",
+   "lecturas": [],
+   "otros_numerales": [],
+   "nota": "El reverso está muy erosionado y no distingo impresiones numéricas."
+  }
+ ],
+ "comentario_general": "Foto en blanco y negro de una tablilla muy desgastada. Solo el anverso izquierdo es legible, y con baja confianza. El reverso no se puede leer. Ninguna cuenta se ajustó a ningún total."
+}

@@ -1,0 +1,17 @@
+{
+ "code": "T24AFA9",
+ "sha256_imagen": "22d5aa80e7e2b8fcf6a0dd893c3229ef437eff7367d57bbab23b0fa1191f6dbe",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.011207,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

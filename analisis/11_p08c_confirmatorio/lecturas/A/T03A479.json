@@ -1,0 +1,49 @@
+{
+ "code": "T03A479",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T03A479.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0579291,
+  "num_turns": 2
+ },
+ "comentario_general": "El anverso tiene dos casillas separadas por una línea incisa horizontal. La de arriba tiene 4 cuñas en dos filas de dos, con signos arriba y a la derecha. La de abajo tiene una sola cuña. El reverso tiene una única casilla con 5 impresiones (2+2+1). El signo alargado de arriba parece PIRIG; a la derecha hay otros signos.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Es la casilla superior del anverso, encima de la línea incisa horizontal. Arriba tiene un signo en forma de A, probablemente BA, y a la derecha hay más signos.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Son 4 cuñas oblicuas colocadas en 2×2, todas del mismo tamaño. Debajo de la línea incisa hay otra casilla con 1 cuña; esa no se ha leído aquí."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Es la única casilla del reverso. Arriba tiene un signo alargado, probablemente PIRIG, y en el lado derecho, junto al agujero, hay otros signos que podrían ser DA y TE.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Son 5 impresiones colocadas en filas de 2, 2 y 1. Son algo cortas, pero parecen hechas con el estilete pequeño en gesto oblicuo."
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "code": "TD0B5EB",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TD0B5EB.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.1296399,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda (la que tiene 3 casillas = col. 1), casilla superior; contiene el signo HASZHUR, un óvalo con tallo cruzado.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro cuñas pequeñas en dos filas de dos."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, casilla central, con signos en forma de pez u hoja.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos cuñas arriba y una debajo a la izquierda; debajo solo hay trazos incisos."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, casilla inferior, con un signo complejo grande (NAGA/KISAL).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos cuñas arriba y una debajo; el borde izquierdo está desgastado."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha (la que tiene 4 casillas = col. 2), casilla superior; contiene HASZHUR y otros signos.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Arriba a la izquierda hay una impresión circular pequeña, seguida de cuñas en dos filas."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha, segunda casilla, con un signo rectangular de espiga (LAGAR).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha, tercera casilla, con un signo grande en forma de peine o arco.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha, casilla inferior, con un signo de reja (E2).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna izquierda, casilla superior, con una barra con círculo (ESZDA) y el signo ERIM.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una sola cuña, arriba a la izquierda."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna izquierda, casilla central, con un signo en forma de pez (GI6).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos filas de dos cuñas."
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna izquierda, casilla inferior pequeña, con KASZ.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La huella es tenue, en el borde izquierdo."
+  },
+  {
+   "index": 10,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna derecha, casilla superior, con HASZHUR arriba a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos impresiones circulares y una columna de cuatro cuñas. Los círculos podrían ser algo grandes, pero se parecen más a N14."
+  }
+ ],
+ "comentario_general": "Asigné las columnas por el número de casillas: en el anverso, la columna izquierda tiene 3 casillas (col. 1) y la derecha tiene 4 (col. 2). En el reverso, la columna izquierda tiene 3 casillas y la derecha 1, con el resto sin escribir. La mayoría de las cuentas tienen confianza media. La lectura más dudosa es la de la línea del reverso col. 1, línea 3 (index 9), cuya huella es tenue. En las líneas 3 y 10, las impresiones circulares podrían ser algo grandes, pero las conté como N14. No anoté numerales de tipos fuera de la lista."
+}

@@ -1,0 +1,98 @@
+{
+ "code": "T7D713D",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T7D713D.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.051082999999999996,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del reverso, con el signo de escalera (SZE~a) y el signo de rayas, sobre la casilla de los cuatro círculos.",
+   "lecturas": [
+    {
+     "sign": "N20",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N42~a",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Casilla parcialmente dañada y de pequeño tamaño. Lectura muy incierta."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla central del reverso con cuatro impresiones circulares a la izquierda y el signo de escalera (SZE~a) a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N05",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N20",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N25",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N42~a",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los círculos no muestran claramente los puntos periféricos; podrían ser N45 si no hay puntos."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior del reverso, bajo la de los cuatro círculos, con un círculo aislado y un signo de escalera.",
+   "lecturas": [
+    {
+     "sign": "N05",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N20",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N25",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N42~a",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Identificación de la casilla incierta; hay otro posible círculo a la derecha."
+  }
+ ],
+ "comentario_general": "Lectura difícil del reverso. Solo se distinguen círculos grandes. No se ven con claridad los puntos o trazos añadidos que caracterizan a N20, N05, N25 y N42~a. Todas las cuentas son tentativas."
+}

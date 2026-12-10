@@ -1,0 +1,73 @@
+{
+ "code": "T6B4A9F",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T6B4A9F.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.025095799999999998,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla superior con cuñas pequeñas en cuadrícula y un círculo a la izquierda; signos DUG junto a los numerales a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 8,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Ocho cuñas en tres filas (3+3+2) y un círculo a la izquierda. Podrían ser N34 (grandes) por su tamaño, pero las leo como N01."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla inferior bajo la línea incisa horizontal, con signos KASZ/DA/BAR (pez/abanico) abajo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Tres cuñas a la izquierda, la tercera muy deteriorada por la fractura."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Reverso, con signos incisos DUG~c y BAR a la derecha y numerales a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos círculos a la izquierda y dos cuñas grandes en el centro. Estas últimas son muy grandes y podrían ser N34, aunque las he anotado como N01."
+  }
+ ],
+ "comentario_general": "La foto es de contraste alto y la superficie está dañada. Las cuentas de cuñas son aproximadas, sobre todo en la parte inferior del anverso y en el reverso. Los tamaños de estilete (pequeño o grande) son difíciles de distinguir sin escala."
+}

@@ -1,0 +1,63 @@
+{
+ "code": "T3CA040",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T3CA040.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.024403800000000003,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "No pude identificar con seguridad la casilla con ZATU753 AK~a en la resolución disponible.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los signos son demasiado pequeños y la superficie está erosionada; no localizo la casilla."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "No pude identificar con seguridad la casilla con ME~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No localizada con fiabilidad."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla del anverso con una fila de círculos pequeños arriba y un signo debajo (hacia x≈290, y≈190), posible ZATU759 SAG.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Identificación incierta; veo unos tres círculos pequeños alineados, pero la resolución es limitada."
+  }
+ ],
+ "comentario_general": "Foto de baja resolución y superficie desgastada. Solo la línea 2 se asigna a una casilla de forma tentativa. Las líneas 0 y 1 no se pudieron localizar."
+}

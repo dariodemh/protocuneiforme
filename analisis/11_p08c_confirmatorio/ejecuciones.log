@@ -1,2 +1,4 @@
 {"evento": "preparar_inicio", "utc": "2026-12-10T05:16:10.619609+00:00", "out_dir": "protocuneiforme_p08c_privado"}
 {"evento": "preparar_fin", "utc": "2026-12-10T05:19:49.502718+00:00", "verdad_sellada_sha256": "d0cc5024cda11dc90590c291eaefd672d462893820e7f353a10c0897bee1dd5a", "sal_sha256": "b017cdfe06bcc624fc1ac8bf3ef9de025f3ec2251f0f458b66235bcaffa3326c"}
+{"evento": "lectores_inicio", "utc": "2026-12-10T05:20:12.688781+00:00", "modo": "lecturas"}
+{"evento": "lectores_inicio", "utc": "2026-12-10T05:21:18.329539+00:00", "modo": "etiquetas"}

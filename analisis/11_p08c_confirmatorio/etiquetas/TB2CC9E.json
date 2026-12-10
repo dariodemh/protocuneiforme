@@ -1,0 +1,17 @@
+{
+ "code": "TB2CC9E",
+ "sha256_imagen": "ab82e9cfde2873dd96c4a6ed99a788eae7a85862dbf4657d06a92414b0ba74bf",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0107373,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": true,
+ "transcripcion": "ms2964"
+}

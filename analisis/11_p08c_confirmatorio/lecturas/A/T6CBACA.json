@@ -1,0 +1,91 @@
+{
+ "code": "T6CBACA",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T6CBACA.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.10683790000000001,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda con casillas horizontales: es la segunda casilla desde arriba. Tiene un signo triangular (SAL) y una impresión profunda a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay una sola impresión profunda junto al borde izquierdo. Debajo hay una pequeña marca que podría ser parte de un signo."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, tercera casilla desde arriba. Tiene un signo con trazos rayados (KISZ / PAP~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay una impresión clara a la izquierda. La pequeña depresión de debajo podría ser una segunda impresión, pero no está claro."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, cuarta casilla desde arriba. Tiene un signo con peine de trazos, que tomo como LUGAL.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay una impresión profunda junto al borde izquierdo."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, la casilla de más abajo en la columna izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La impresión del borde izquierdo es grande y podría corresponder a dos impresiones juntas. La casilla también tiene trazos incisos."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna izquierda. Hay un grupo de impresiones encima de los signos de cruz y peine (MASZ/GAN2) y del signo inferior.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay seis impresiones claras, en dos columnas de tres."
+  }
+ ],
+ "comentario_general": "Las líneas del anverso las identifiqué suponiendo que la columna 1 es la columna izquierda, dividida en casillas horizontales. Las líneas 2 a 5 corresponden a las casillas segunda a quinta contando desde arriba. Cada casilla tiene impresiones profundas junto al borde izquierdo. La línea del reverso es clara."
+}

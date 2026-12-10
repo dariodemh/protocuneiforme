@@ -1,0 +1,107 @@
+{
+ "code": "T0E384D",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T0E384D.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.08224040000000002,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del anverso: lleva la espiga SZE~a, la mano SZU y EN~a a la derecha y los numerales a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las huellas alargadas y profundas junto al círculo pequeño (x≈450–475) parecen dos cuñas pequeñas superpuestas en vertical; también podrían ser una sola."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla del anverso: lleva SZE~a abajo a la izquierda y PAP/EN a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Tercera casilla del anverso: solo lleva la espiga SZE~a.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La impresión oblicua junto a los círculos se interpreta como una sola N01."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla grande del reverso: lleva SZE~a bajo los numerales; SAL y E~a forman parte de la misma casilla.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 7,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay cinco cuñas pequeñas en dos columnas, de 3 y 2."
+  }
+ ],
+ "comentario_general": "La foto se ve con claridad. Encontré las cuatro casillas y todas las cuentas tienen confianza alta, salvo dos: las N01 de la primera línea del anverso (baja) y la N01 de la tercera línea del anverso (media)."
+}

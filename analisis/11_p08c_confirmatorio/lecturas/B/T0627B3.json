@@ -1,0 +1,73 @@
+{
+ "code": "T0627B3",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T0627B3.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0555787,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla probable en la columna del reverso con casillas subdivididas, con cuñas verticales arriba y un círculo. Identificación incierta.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Localización y cuentas conjeturales; la resolución y la ubicación de la casilla no permiten certeza."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Subcasilla contigua a la anterior en la misma columna; identificación por posición relativa, sin lectura clara de los signos.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Subcasilla pequeña inferior de la misma columna, supuestamente con TUR SI.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  }
+ ],
+ "comentario_general": "No pude identificar con seguridad las casillas del reverso, columna 3. Todas las cuentas son conjeturas de baja confianza."
+}

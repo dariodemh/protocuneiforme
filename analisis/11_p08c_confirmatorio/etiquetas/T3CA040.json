@@ -1,0 +1,17 @@
+{
+ "code": "T3CA040",
+ "sha256_imagen": "c14e6b5b7ececc84e7ecd9fe0f8f87d6aab5cb294bce697fd115f3ec7e07e558",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0095973,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

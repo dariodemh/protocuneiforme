@@ -1,0 +1,73 @@
+{
+ "code": "T37A167",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T37A167.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.039661300000000003,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "No pude identificar con certeza la casilla de la columna 3 con U2~a; la foto no permite distinguir los signos acompañantes.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura: casilla superior del anverso con cuñas pequeñas. No está localizada con seguridad."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "Posible casilla con círculos pequeños en la parte superior derecha del anverso. No pude leer MUD NUN~a.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta conjetural. Los círculos de esa zona parecen grandes (N45), no pequeños, y no puedo asignarlos con seguridad a esta casilla."
+  },
+  {
+   "index": 2,
+   "localizada": false,
+   "como_se_identifico": "No identifiqué SI U4 AB2. La casilla es probablemente contigua a la línea 1.b1.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta conjetural, sin localización fiable."
+  }
+ ],
+ "comentario_general": "No pude localizar con seguridad la columna 3 del anverso ni leer los signos acompañantes a esta resolución. Todas las cuentas son conjeturas de confianza baja y no deben usarse como lectura firme."
+}

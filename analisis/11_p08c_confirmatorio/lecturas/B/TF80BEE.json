@@ -1,0 +1,320 @@
+{
+ "code": "TF80BEE",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "TF80BEE.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.046871,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "Resolución insuficiente para asignar casillas con seguridad.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura; las cuñas pequeñas no se distinguen bien."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "No identificable con seguridad.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 2,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 3,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 4,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 5,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 6,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 7,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 8,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 9,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 10,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 11,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 12,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 13,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 14,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 15,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 16,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 17,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 18,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 19,
+   "localizada": false,
+   "como_se_identifico": "No identificable.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 20,
+   "localizada": true,
+   "como_se_identifico": "Casilla única del reverso: rejilla de círculos pequeños a la izquierda y signos a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 9,
+     "confianza": "media"
+    },
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Rejilla aproximada de 3x3 círculos pequeños; no veo cuñas pequeñas claras separadas de los signos."
+  }
+ ],
+ "comentario_general": "La resolución de la foto es baja. En el anverso no pude asignar con seguridad las casillas ni contar las cuñas pequeñas, así que las cuentas del anverso son conjeturas de confianza baja. La lectura del reverso es más fiable."
+}

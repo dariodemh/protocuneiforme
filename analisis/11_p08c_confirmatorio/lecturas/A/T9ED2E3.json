@@ -1,0 +1,138 @@
+{
+ "code": "T9ED2E3",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T9ED2E3.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.10186740000000001,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla superior izquierda: tres círculos pequeños junto al signo SAG.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, subcasilla superior derecha de la línea 1: dos círculos apilados, con NAM~c al lado.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los trazos añadidos de N19 casi no se distinguen."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, segunda casilla: dos círculos a la izquierda, seguidos de PAP, NAM2 y ERIM.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, tercera casilla, a la izquierda: tres círculos con PAP~a.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Anverso, tercera casilla, subcasilla derecha: dos círculos apilados sin signos.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Trazos poco visibles."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna derecha (col. 1): grupo de círculos encima del signo SZE~a.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresiones gastadas. Podría haber una más, muy tenue, en la parte superior."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna derecha, casilla bajo SZE~a: cuatro círculos con trazos a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna izquierda (col. 2): círculos arriba y, debajo, los signos SZE, GAL, SANGA, etc.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay tres círculos gastados. El de la izquierda parece algo mayor. La zona superior está erosionada y podría tener más impresiones."
+  }
+ ],
+ "comentario_general": "La cara superior de la foto es el anverso y la inferior, el reverso. En el reverso la columna 1 es la de la derecha. La superficie del reverso está gastada y por eso cuesta distinguir N14 de N45. La línea inferior del anverso no figura en el esqueleto y no se leyó."
+}

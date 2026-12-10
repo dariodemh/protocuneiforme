@@ -1,0 +1,17 @@
+{
+ "code": "T724D24",
+ "sha256_imagen": "20c93fce1e22ae23f9ae9ffcd9af85722b7140d81fb0ca32d8cafd2931fba6f0",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0093933,
+  "num_turns": 2
+ },
+ "hay_escritura_moderna": false,
+ "transcripcion": ""
+}

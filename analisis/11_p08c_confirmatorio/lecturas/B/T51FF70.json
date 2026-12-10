@@ -1,0 +1,93 @@
+{
+ "code": "T51FF70",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T51FF70.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.034678,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del anverso, separada por línea incisa; numerales a la derecha del signo E2~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuña vertical fina cerca del borde superior; lectura incierta."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla del anverso, con signos grandes a la izquierda y numerales a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresiones pequeñas cerca del borde derecho, poco claras."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Cuarta casilla del anverso, la inferior, con una impresión redondeada grande a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N24",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Casilla dañada; la impresión redonda grande podría ser otro numeral."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Reverso, casilla con varios signos en el centro-derecha.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N24",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "nota": "Superficie desgastada. Hay impresiones circulares grandes a la izquierda, pero no son claras."
+  }
+ ],
+ "comentario_general": "Lectura difícil por la resolución y el desgaste. Todas las cuentas son tentativas."
+}
