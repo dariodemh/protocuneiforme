@@ -1,0 +1,8280 @@
+{
+ "protocol": "P08c_v2_3",
+ "seed": 20261211,
+ "salt": "efe5ef3b427c36c8239e8f0bc8bb9fda",
+ "tablets": [
+  {
+   "p_number": "P004248",
+   "system": "SE",
+   "structure": "mismatch",
+   "case": null,
+   "omit": null,
+   "error_category": "small_unit_error",
+   "diff_atf": "-2",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 4,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 1,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 3,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 2,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 3,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 3,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 4,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 7,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 1,
+     "predicted_clay_count": 3
+    },
+    {
+     "entry_index": 8,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 4,
+     "predicted_clay_count": 6
+    },
+    {
+     "entry_index": 9,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 1,
+     "predicted_clay_count": 3
+    },
+    {
+     "entry_index": 10,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 4,
+     "predicted_clay_count": 6
+    },
+    {
+     "entry_index": 7,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 7,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 7,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 8,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 8,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 8,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 9,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 9,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 9,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 10,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 10,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 10,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    }
+   ],
+   "arm": "discrepancia_fresca",
+   "code": "TD0B5EB",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "UNUG~c HASZHUR",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "UNUG~c PA~a IB~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "NAGA~b HASZHUR UNUG~c KISAL~a1",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "SUKUD HASZHUR IB~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2",
+     "signos_acompanantes": "AK~a LAGAR~a MA",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "3",
+     "signos_acompanantes": "|ZATU651xMA|",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "4",
+     "signos_acompanantes": "E2~a GI6 MA",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 7,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "ESZDA ERIM~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 8,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "ZATU675~c GI6",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 9,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "KASZ~c E2~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 10,
+     "cara": "reverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "HASZHUR",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso",
+    "reverso",
+    "reverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 3,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 5,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 6,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 7,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 8,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 9,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 10,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 10,
+     "sign": "N14",
+     "count": 2
+    }
+   ],
+   "foto": {
+    "sha256_original": "9f982b029191980a4ba927fa11d7e8c48fd8c4258d8378da31b57232071ef459",
+    "size": [
+     679,
+     2183
+    ]
+   }
+  },
+  {
+   "p_number": "P005313",
+   "system": "SE",
+   "structure": "intra_case",
+   "case": {
+    "surface": "obverse",
+    "column": "1",
+    "case_id": "7"
+   },
+   "omit": null,
+   "error_category": "small_unit_error",
+   "diff_atf": "2",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 5,
+     "predicted_clay_count": 3
+    },
+    {
+     "entry_index": 1,
+     "kind": "count_change",
+     "sign": "N05",
+     "atf_count": 1,
+     "predicted_clay_count": 3
+    },
+    {
+     "entry_index": 2,
+     "kind": "count_change",
+     "sign": "N03",
+     "atf_count": 1,
+     "predicted_clay_count": 3
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 2,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 2,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 2,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    }
+   ],
+   "arm": "discrepancia_fresca",
+   "code": "T24AFA9",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "7.a",
+     "signos_acompanantes": "SZEN~b GAL~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "7.b1",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N05",
+      "N25",
+      "N42~a"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "7.b2",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N03",
+      "N24~a",
+      "N40"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 1,
+     "sign": "N05",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N25",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N42~a",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N03",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N24~a",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N40",
+     "count": 2
+    }
+   ],
+   "foto": {
+    "sha256_original": "3b302ca32a2f9f61a085580de84327166937fbceeb3b718b346e21e79cb61e8e",
+    "size": [
+     1628,
+     2933
+    ]
+   }
+  },
+  {
+   "p_number": "P325232",
+   "system": "SE",
+   "structure": "intra_case",
+   "case": {
+    "surface": "reverse",
+    "column": "2",
+    "case_id": "1"
+   },
+   "omit": null,
+   "error_category": "small_unit_error",
+   "diff_atf": "2",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 5,
+     "predicted_clay_count": 3
+    },
+    {
+     "entry_index": 2,
+     "kind": "count_change",
+     "sign": "N04",
+     "atf_count": 3,
+     "predicted_clay_count": 5
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 2,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 2,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 2,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 3,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 3,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 3,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 3,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    }
+   ],
+   "arm": "discrepancia_fresca",
+   "code": "T8D17DC",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "reverso",
+     "columna": "2",
+     "linea": "1.a",
+     "signos_acompanantes": "NAGA~a APIN~a EN~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14",
+      "N48",
+      "N49"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "reverso",
+     "columna": "2",
+     "linea": "1.b1",
+     "signos_acompanantes": "SZE~a",
+     "numerales_a_contar": [
+      "N14",
+      "N34",
+      "N45"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "reverso",
+     "columna": "2",
+     "linea": "1.b2",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N04",
+      "N19",
+      "N46",
+      "N49"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "reverso",
+     "columna": "2",
+     "linea": "1.b3",
+     "signos_acompanantes": "|LAGAB~b.TE|",
+     "numerales_a_contar": [
+      "N19"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida",
+    "partida",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 4
+    },
+    {
+     "line": 0,
+     "sign": "N48",
+     "count": 1
+    },
+    {
+     "line": 0,
+     "sign": "N49",
+     "count": 3
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 4
+    },
+    {
+     "line": 1,
+     "sign": "N34",
+     "count": 9
+    },
+    {
+     "line": 1,
+     "sign": "N45",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N04",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N19",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N46",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N49",
+     "count": 3
+    },
+    {
+     "line": 3,
+     "sign": "N19",
+     "count": 8
+    }
+   ],
+   "foto": {
+    "sha256_original": "4487925cc22a772788cb38efc97b41221dd3f2e8760cca9b9a839285240b3a48",
+    "size": [
+     2125,
+     3782
+    ]
+   }
+  },
+  {
+   "p_number": "P325452",
+   "system": "SE",
+   "structure": "intra_case",
+   "case": {
+    "surface": "obverse",
+    "column": "1",
+    "case_id": "1"
+   },
+   "omit": null,
+   "error_category": "small_unit_error",
+   "diff_atf": "-2",
+   "predicted_loci": [
+    {
+     "entry_index": 1,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 4,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    }
+   ],
+   "arm": "discrepancia_fresca",
+   "code": "T23C04E",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.a",
+     "signos_acompanantes": "KASZ~d",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.b1",
+     "signos_acompanantes": "AN AB~a KASZ~d",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.b2",
+     "signos_acompanantes": "E2~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.b3",
+     "signos_acompanantes": "BU~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida",
+    "partida",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 2
+    }
+   ],
+   "foto": {
+    "sha256_original": "b10e354edeb1983768bc8bbee2af97daf859f9026e78c7983640e34f109b7d27",
+    "size": [
+     1102,
+     2412
+    ]
+   }
+  },
+  {
+   "p_number": "P004871",
+   "system": "SE",
+   "structure": "intra_case",
+   "case": {
+    "surface": "obverse",
+    "column": "2",
+    "case_id": "2"
+   },
+   "omit": null,
+   "error_category": "missing_or_extra_entry",
+   "diff_atf": "-12",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N14",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N19",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N20",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N18",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    }
+   ],
+   "arm": "discrepancia_fresca",
+   "code": "T3CA040",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2.a",
+     "signos_acompanantes": "ZATU753 AK~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2.b",
+     "signos_acompanantes": "ME~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2.c",
+     "signos_acompanantes": "ZATU759 SAG",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N14",
+     "count": 2
+    }
+   ],
+   "foto": {
+    "sha256_original": "7cdc7fb7ba88ecd96e9249eab6e0cbafc237939db93c87670645b5657afd25d9",
+    "size": [
+     903,
+     1000
+    ]
+   }
+  },
+  {
+   "p_number": "P002179",
+   "system": "SE",
+   "structure": "intra_case",
+   "case": {
+    "surface": "obverse",
+    "column": "1",
+    "case_id": "9"
+   },
+   "omit": null,
+   "error_category": "carry_or_base_error",
+   "diff_atf": "-6",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N14",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N19",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N20",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N18",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    }
+   ],
+   "arm": "discrepancia_fresca",
+   "code": "T17A60C",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "9.a",
+     "signos_acompanantes": "LAM~a SI ME~a KAB NAM2",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "9.b",
+     "signos_acompanantes": "GI",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "9.c",
+     "signos_acompanantes": "SZITA~a1 KAK~a SZU EN~a TUR",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "9.d",
+     "signos_acompanantes": "EN~a TUR GI",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "9.e",
+     "signos_acompanantes": "GI",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida",
+    "partida",
+    "partida",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 3
+    }
+   ],
+   "foto": {
+    "sha256_original": "ac2b522a3f6660f5883781e8fb60949087bbd0d1cc1260a998a14dab6e2f246d",
+    "size": [
+     774,
+     2223
+    ]
+   }
+  },
+  {
+   "p_number": "P003504",
+   "system": "S",
+   "structure": "mismatch",
+   "case": null,
+   "omit": null,
+   "error_category": "off_by_one_wedge",
+   "diff_atf": "-1",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 7,
+     "predicted_clay_count": 6
+    },
+    {
+     "entry_index": 2,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 4,
+     "predicted_clay_count": 3
+    },
+    {
+     "entry_index": 4,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 5,
+     "predicted_clay_count": 4
+    },
+    {
+     "entry_index": 5,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 7,
+     "predicted_clay_count": 8
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "T69E9F9",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.a1",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.a2",
+     "signos_acompanantes": "KU3~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2.a1",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2.a2",
+     "signos_acompanantes": "KU3~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "SI4~a NE~a GI SZE~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "BA DUG~c |GI&GI|",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 7
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 5,
+     "sign": "N01",
+     "count": 7
+    },
+    {
+     "line": 5,
+     "sign": "N14",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "d51a08ede6f39c9257dc0839ba95cf4415143e1452d3c598f702de8586500d8c",
+    "size": [
+     561,
+     1665
+    ]
+   }
+  },
+  {
+   "p_number": "P003706",
+   "system": "SE",
+   "structure": "mismatch",
+   "case": null,
+   "omit": null,
+   "error_category": "off_by_one_wedge",
+   "diff_atf": "-1",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 2,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 1,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 2,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 6,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 7,
+     "predicted_clay_count": 8
+    },
+    {
+     "entry_index": 6,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 6,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 6,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "TC0A27D",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "NAM2 KAB",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "GESZTU~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "NUN~a SZU EN~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "EN~a AMAR",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "5",
+     "signos_acompanantes": "|NUN~a+EN~a|",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "AN |SZU2.EN~a|",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SI KAB NAM2",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 5,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 6,
+     "sign": "N01",
+     "count": 7
+    }
+   ],
+   "foto": {
+    "sha256_original": "292ad3a0278d77c63fc4c484fcd7e43cd063a8f77650b4acbb349b2a28804e4a",
+    "size": [
+     525,
+     1683
+    ]
+   }
+  },
+  {
+   "p_number": "P004430",
+   "system": "S",
+   "structure": "intra_case",
+   "case": {
+    "surface": "obverse",
+    "column": "1",
+    "case_id": "2"
+   },
+   "omit": null,
+   "error_category": "off_by_one_wedge",
+   "diff_atf": "1",
+   "predicted_loci": [
+    {
+     "entry_index": 1,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 2,
+     "predicted_clay_count": 3
+    },
+    {
+     "entry_index": 2,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 7,
+     "predicted_clay_count": 8
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "T43FD9B",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2.a",
+     "signos_acompanantes": "U4 EN~a SAG",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2.b",
+     "signos_acompanantes": "NE~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2.c",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 7
+    }
+   ],
+   "foto": {
+    "sha256_original": "18042f9f53042ef0b52da364e06624d877429097adc87d3946a5c9a83304e334",
+    "size": [
+     744,
+     1962
+    ]
+   }
+  },
+  {
+   "p_number": "P005481",
+   "system": "SE",
+   "structure": "mismatch",
+   "case": null,
+   "omit": null,
+   "error_category": "off_by_one_wedge",
+   "diff_atf": "-1",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 1,
+     "predicted_clay_count": 0
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "T576906",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.a",
+     "signos_acompanantes": "SZE~a E2~b |LAL2~axNIM~b2|",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1.a",
+     "signos_acompanantes": "SZE~a DUB~a E2~b |LAL2~axNIM~b2|",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "9d5816a175e54ffe8394cc26e2977624749d32964e799450936b76c0af839703",
+    "size": [
+     1059,
+     2007
+    ]
+   }
+  },
+  {
+   "p_number": "P006198",
+   "system": "SE",
+   "structure": "mismatch",
+   "case": null,
+   "omit": null,
+   "error_category": "off_by_one_wedge",
+   "diff_atf": "1",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 2,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 2,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 2,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 2,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 3,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 3,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 3,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 3,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 4,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 4,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 4,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 4,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 5,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 5,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 5,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 5,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 7,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 7,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 7,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 7,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "TDA062C",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "NUNUZ~a1 |SZE~a.NAM2|",
+     "numerales_a_contar": [
+      "N34"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "GA~a GAL~a",
+     "numerales_a_contar": [
+      "N34"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "NAM2 PA~a RAD~a",
+     "numerales_a_contar": [
+      "N34"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "DI RAD~a",
+     "numerales_a_contar": [
+      "N34"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2",
+     "signos_acompanantes": "GIR3~c",
+     "numerales_a_contar": [
+      "N34"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "3",
+     "signos_acompanantes": "NUNUZ~a1 |EN2.E2~b|",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "ESZDA",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 7,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "NUNUZ~a1 NE~a",
+     "numerales_a_contar": [
+      "N14",
+      "N34",
+      "N48"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N34",
+     "count": 8
+    },
+    {
+     "line": 1,
+     "sign": "N34",
+     "count": 8
+    },
+    {
+     "line": 2,
+     "sign": "N34",
+     "count": 3
+    },
+    {
+     "line": 3,
+     "sign": "N34",
+     "count": 2
+    },
+    {
+     "line": 4,
+     "sign": "N34",
+     "count": 1
+    },
+    {
+     "line": 5,
+     "sign": "N14",
+     "count": 4
+    },
+    {
+     "line": 6,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 7,
+     "sign": "N14",
+     "count": 4
+    },
+    {
+     "line": 7,
+     "sign": "N34",
+     "count": 2
+    },
+    {
+     "line": 7,
+     "sign": "N48",
+     "count": 2
+    }
+   ],
+   "foto": {
+    "sha256_original": "87bf8519fc4e640f4e79226986ba9d98acef56072ef3e2ca9aa6a079bc3589c0",
+    "size": [
+     1180,
+     2344
+    ]
+   }
+  },
+  {
+   "p_number": "P006279",
+   "system": "S",
+   "structure": "mismatch",
+   "case": null,
+   "omit": null,
+   "error_category": "off_by_one_wedge",
+   "diff_atf": "-1",
+   "predicted_loci": [
+    {
+     "entry_index": 19,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 8,
+     "predicted_clay_count": 9
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "T4211C8",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "(UNUG~a TE)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "(EN~a SAG AN)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "(EN~a HI RAD~a)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "(SZA TAK4~a A)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "5",
+     "signos_acompanantes": "(SZA DAR~b E2~b)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "6",
+     "signos_acompanantes": "(U2~b A)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "7",
+     "signos_acompanantes": "(GA2~a2 SZU)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 7,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "8",
+     "signos_acompanantes": "(GIR3~c)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 8,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "(EN~a KI)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 9,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2",
+     "signos_acompanantes": "(MUN~a1 AL TE A)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 10,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "3",
+     "signos_acompanantes": "(EN~a SZE~a SAG)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 11,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "4",
+     "signos_acompanantes": "(KID~b LAGAB~a)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 12,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "5",
+     "signos_acompanantes": "(EN~a PIRIG~b1)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 13,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "6",
+     "signos_acompanantes": "(LA2 SUG5)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 14,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "7",
+     "signos_acompanantes": "(BU~a PAP~a BU~a)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 15,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "8",
+     "signos_acompanantes": "(SZU SZU)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 16,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "9",
+     "signos_acompanantes": "(EN~a IB~a)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 17,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "10",
+     "signos_acompanantes": "(SI 5(N57))a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 18,
+     "cara": "anverso",
+     "columna": "3",
+     "linea": "1",
+     "signos_acompanantes": "(TUR3~a ZATU773~a SI)a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 19,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "BA MUN~a1 SU~a PAP~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 5,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 6,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 7,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 8,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 9,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 10,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 11,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 12,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 13,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 14,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 15,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 16,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 17,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 18,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 19,
+     "sign": "N01",
+     "count": 8
+    },
+    {
+     "line": 19,
+     "sign": "N14",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "b3dff4ca23621608d5f8b54144e065f21cb40361cb8c1ca96635e3c8b83213df",
+    "size": [
+     1232,
+     2468
+    ]
+   }
+  },
+  {
+   "p_number": "P006395",
+   "system": "S",
+   "structure": "intra_case",
+   "case": {
+    "surface": "reverse",
+    "column": "1",
+    "case_id": "3"
+   },
+   "omit": null,
+   "error_category": "off_by_one_wedge",
+   "diff_atf": "-1",
+   "predicted_loci": [
+    {
+     "entry_index": 1,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 8,
+     "predicted_clay_count": 7
+    },
+    {
+     "entry_index": 2,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 3,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "TACF532",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "3.a",
+     "signos_acompanantes": "LAGAB~b KASZ~a SZE~a",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "3.b1",
+     "signos_acompanantes": "GU7",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "3.b2",
+     "signos_acompanantes": "BA",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 3
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 8
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N14",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "07c89063538cd5751fc7fa7dfacc733c6bd785a557722d28d35e0cb603db18b0",
+    "size": [
+     858,
+     2401
+    ]
+   }
+  },
+  {
+   "p_number": "P257531",
+   "system": "SE",
+   "structure": "intra_case",
+   "case": {
+    "surface": "reverse",
+    "column": "1",
+    "case_id": "2"
+   },
+   "omit": null,
+   "error_category": "off_by_one_wedge",
+   "diff_atf": "-1",
+   "predicted_loci": [
+    {
+     "entry_index": 1,
+     "kind": "count_change",
+     "sign": "N05",
+     "atf_count": 3,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 2,
+     "kind": "count_change",
+     "sign": "N05",
+     "atf_count": 3,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N04",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N05",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N03",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "T7D713D",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "2.a",
+     "signos_acompanantes": "HI@g~a SZE~a",
+     "numerales_a_contar": [
+      "N20",
+      "N42~a"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "2.b1",
+     "signos_acompanantes": "HI@g~a SZE~a",
+     "numerales_a_contar": [
+      "N05",
+      "N20",
+      "N25",
+      "N42~a"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "2.b2",
+     "signos_acompanantes": "BA KI SZE~a",
+     "numerales_a_contar": [
+      "N05",
+      "N20",
+      "N25",
+      "N42~a"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N20",
+     "count": 7
+    },
+    {
+     "line": 0,
+     "sign": "N42~a",
+     "count": 3
+    },
+    {
+     "line": 1,
+     "sign": "N05",
+     "count": 3
+    },
+    {
+     "line": 1,
+     "sign": "N20",
+     "count": 5
+    },
+    {
+     "line": 1,
+     "sign": "N25",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N42~a",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N05",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N20",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N25",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N42~a",
+     "count": 4
+    }
+   ],
+   "foto": {
+    "sha256_original": "043ad816f776658f3c974f772cf57e5a965725ba2f7931438263e1197e6147dd",
+    "size": [
+     1116,
+     1604
+    ]
+   }
+  },
+  {
+   "p_number": "P003761",
+   "system": "SE",
+   "structure": "intra_case",
+   "case": {
+    "surface": "obverse",
+    "column": "3",
+    "case_id": "1"
+   },
+   "omit": null,
+   "error_category": "off_by_one_wedge",
+   "diff_atf": "-6",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "count_change",
+     "sign": "N14",
+     "atf_count": 3,
+     "predicted_clay_count": 4
+    },
+    {
+     "entry_index": 1,
+     "kind": "count_change",
+     "sign": "N14",
+     "atf_count": 3,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 2,
+     "kind": "count_change",
+     "sign": "N14",
+     "atf_count": 1,
+     "predicted_clay_count": 0
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N19",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N20",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N18",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "T37A167",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "3",
+     "linea": "1.a",
+     "signos_acompanantes": "U2~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "3",
+     "linea": "1.b1",
+     "signos_acompanantes": "MUD NUN~a",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "3",
+     "linea": "1.b2",
+     "signos_acompanantes": "SI U4 AB2",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 3
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 2,
+     "sign": "N14",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "2698c36b42bee5db7e6c2818be05c5e7b598bb25f0d75878555bcc37c16fa173",
+    "size": [
+     975,
+     2581
+    ]
+   }
+  },
+  {
+   "p_number": "P005279",
+   "system": "SE",
+   "structure": "intra_case",
+   "case": {
+    "surface": "obverse",
+    "column": "1",
+    "case_id": "4"
+   },
+   "omit": null,
+   "error_category": "off_by_one_wedge",
+   "diff_atf": "-6",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N14",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N19",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N20",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N18",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "T4DDB9B",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4.a",
+     "signos_acompanantes": "KUR~a |MUSZENx2(N57)|",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4.b1",
+     "signos_acompanantes": "UDU~a",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4.b2",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "4a12b5aa7d06117cf3a2b8fa8d19beaa66fd5e80fa2303fe0d1bb9c773e12bd1",
+    "size": [
+     1379,
+     3047
+    ]
+   }
+  },
+  {
+   "p_number": "P005280",
+   "system": "SE",
+   "structure": "intra_case",
+   "case": {
+    "surface": "obverse",
+    "column": "1",
+    "case_id": "4"
+   },
+   "omit": null,
+   "error_category": "off_by_one_wedge",
+   "diff_atf": "-6",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N14",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N19",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N20",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N18",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "TA87BA1",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4.a",
+     "signos_acompanantes": "|SAGxMA| KUR~a SZA |MUSZENx2(N57)| E2~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4.b1",
+     "signos_acompanantes": "UDU~a",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4.b2",
+     "signos_acompanantes": "KISZ KUR~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "7966ff8e36f446d64ed156576946e339049cd673990652740e1ae2a2535fb441",
+    "size": [
+     1056,
+     2330
+    ]
+   }
+  },
+  {
+   "p_number": "P231788",
+   "system": "SE",
+   "structure": "intra_case",
+   "case": {
+    "surface": "reverse",
+    "column": "1",
+    "case_id": "1"
+   },
+   "omit": null,
+   "error_category": "off_by_one_wedge",
+   "diff_atf": "-6",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "count_change",
+     "sign": "N14",
+     "atf_count": 6,
+     "predicted_clay_count": 7
+    },
+    {
+     "entry_index": 1,
+     "kind": "count_change",
+     "sign": "N14",
+     "atf_count": 1,
+     "predicted_clay_count": 0
+    },
+    {
+     "entry_index": 2,
+     "kind": "count_change",
+     "sign": "N14",
+     "atf_count": 6,
+     "predicted_clay_count": 5
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N19",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N20",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N18",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "TE2FD67",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1.a",
+     "signos_acompanantes": "GAN2 |URU~a1x3(N57)| SZE~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14",
+      "N34",
+      "N45"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1.b1",
+     "signos_acompanantes": "SAG",
+     "numerales_a_contar": [
+      "N14",
+      "N34",
+      "N39~a",
+      "N45"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1.b2",
+     "signos_acompanantes": "BA KI",
+     "numerales_a_contar": [
+      "N01",
+      "N14",
+      "N39~a"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 6
+    },
+    {
+     "line": 0,
+     "sign": "N34",
+     "count": 1
+    },
+    {
+     "line": 0,
+     "sign": "N45",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N34",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N39~a",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N45",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N14",
+     "count": 6
+    },
+    {
+     "line": 2,
+     "sign": "N39~a",
+     "count": 4
+    }
+   ],
+   "foto": {
+    "sha256_original": "53d46ab5fe00688617a0ea2cef171382befe755e5a62f5139b252152338412f5",
+    "size": [
+     668,
+     1784
+    ]
+   }
+  },
+  {
+   "p_number": "P005446",
+   "system": "SE",
+   "structure": "mismatch",
+   "case": null,
+   "omit": null,
+   "error_category": "off_by_one_wedge",
+   "diff_atf": "-60",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "count_change",
+     "sign": "N45",
+     "atf_count": 2,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 1,
+     "kind": "count_change",
+     "sign": "N45",
+     "atf_count": 2,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 2,
+     "kind": "count_change",
+     "sign": "N45",
+     "atf_count": 1,
+     "predicted_clay_count": 0
+    },
+    {
+     "entry_index": 3,
+     "kind": "count_change",
+     "sign": "N45",
+     "atf_count": 1,
+     "predicted_clay_count": 0
+    },
+    {
+     "entry_index": 4,
+     "kind": "count_change",
+     "sign": "N46",
+     "atf_count": 1,
+     "predicted_clay_count": 0
+    },
+    {
+     "entry_index": 5,
+     "kind": "count_change",
+     "sign": "N45",
+     "atf_count": 2,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 6,
+     "kind": "count_change",
+     "sign": "N46",
+     "atf_count": 1,
+     "predicted_clay_count": 0
+    },
+    {
+     "entry_index": 9,
+     "kind": "count_change",
+     "sign": "N46",
+     "atf_count": 2,
+     "predicted_clay_count": 3
+    },
+    {
+     "entry_index": 9,
+     "kind": "missing_sign",
+     "sign": "N45",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 9,
+     "kind": "missing_sign",
+     "sign": "N47",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "T6C81FA",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SZE~a E2~b DA~a",
+     "numerales_a_contar": [
+      "N14",
+      "N45"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "SZE~a PIRIG~b1 E2~b",
+     "numerales_a_contar": [
+      "N14",
+      "N45"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "SZE~a MA KU6~a UR5~a |GISZ.TE|",
+     "numerales_a_contar": [
+      "N14",
+      "N45"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "SZE~a BA PIRIG~b1",
+     "numerales_a_contar": [
+      "N14",
+      "N45"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "PAP~a BU~a NAM2",
+     "numerales_a_contar": [
+      "N19",
+      "N46"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2.a",
+     "signos_acompanantes": "SZE~a KASKAL SUKUD",
+     "numerales_a_contar": [
+      "N45"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2.b",
+     "signos_acompanantes": "|GISZ.TE|",
+     "numerales_a_contar": [
+      "N19",
+      "N46"
+     ]
+    },
+    {
+     "index": 7,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "3.a",
+     "signos_acompanantes": "EN~a SI SAL KU3~a",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 8,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "3.b",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N46"
+     ]
+    },
+    {
+     "index": 9,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1.a",
+     "signos_acompanantes": "SZE~a PA~a NAM2 RAD~a",
+     "numerales_a_contar": [
+      "N19",
+      "N34",
+      "N36",
+      "N46"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 5
+    },
+    {
+     "line": 0,
+     "sign": "N45",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 8
+    },
+    {
+     "line": 1,
+     "sign": "N45",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N14",
+     "count": 5
+    },
+    {
+     "line": 2,
+     "sign": "N45",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N14",
+     "count": 6
+    },
+    {
+     "line": 3,
+     "sign": "N45",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N19",
+     "count": 5
+    },
+    {
+     "line": 4,
+     "sign": "N46",
+     "count": 1
+    },
+    {
+     "line": 5,
+     "sign": "N45",
+     "count": 2
+    },
+    {
+     "line": 6,
+     "sign": "N19",
+     "count": 5
+    },
+    {
+     "line": 6,
+     "sign": "N46",
+     "count": 1
+    },
+    {
+     "line": 7,
+     "sign": "N14",
+     "count": 8
+    },
+    {
+     "line": 8,
+     "sign": "N46",
+     "count": 1
+    },
+    {
+     "line": 9,
+     "sign": "N19",
+     "count": 2
+    },
+    {
+     "line": 9,
+     "sign": "N34",
+     "count": 3
+    },
+    {
+     "line": 9,
+     "sign": "N36",
+     "count": 1
+    },
+    {
+     "line": 9,
+     "sign": "N46",
+     "count": 2
+    }
+   ],
+   "foto": {
+    "sha256_original": "767f2a4119d4e546a91201578465cda931c3fa7cb0bb1022c28a4e267dde2394",
+    "size": [
+     708,
+     1912
+    ]
+   }
+  },
+  {
+   "p_number": "P387744",
+   "system": "SE",
+   "structure": "mismatch",
+   "case": null,
+   "omit": null,
+   "error_category": "off_by_one_wedge",
+   "diff_atf": "-60",
+   "predicted_loci": [
+    {
+     "entry_index": 0,
+     "kind": "count_change",
+     "sign": "N45",
+     "atf_count": 2,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 1,
+     "kind": "count_change",
+     "sign": "N45",
+     "atf_count": 2,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 3,
+     "kind": "missing_sign",
+     "sign": "N45",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 3,
+     "kind": "missing_sign",
+     "sign": "N46",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    },
+    {
+     "entry_index": 3,
+     "kind": "missing_sign",
+     "sign": "N47",
+     "atf_count": 0,
+     "predicted_clay_count": 1
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "T0E384D",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SZU EN~a SZE~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14",
+      "N45"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "SZE~a EN~a PAP~a PAP~a@t",
+     "numerales_a_contar": [
+      "N14",
+      "N45"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "SZE~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SZE~a SAL E~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14",
+      "N34"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 0,
+     "sign": "N45",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 4
+    },
+    {
+     "line": 1,
+     "sign": "N45",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N14",
+     "count": 2
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 3,
+     "sign": "N14",
+     "count": 7
+    },
+    {
+     "line": 3,
+     "sign": "N34",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "1da396616fba5e1b6df4133740b30302328f50f7fea3a323467058f0e79c3fcf",
+    "size": [
+     900,
+     2625
+    ]
+   }
+  },
+  {
+   "p_number": "P006250",
+   "system": "S",
+   "structure": "mismatch",
+   "case": null,
+   "omit": null,
+   "error_category": "small_unit_error",
+   "diff_atf": "2",
+   "predicted_loci": [
+    {
+     "entry_index": 2,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 6,
+     "predicted_clay_count": 8
+    },
+    {
+     "entry_index": 3,
+     "kind": "count_change",
+     "sign": "N01",
+     "atf_count": 2,
+     "predicted_clay_count": 4
+    },
+    {
+     "entry_index": 0,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    },
+    {
+     "entry_index": 1,
+     "kind": "missing_sign",
+     "sign": "N01",
+     "atf_count": 0,
+     "predicted_clay_count": 2
+    }
+   ],
+   "arm": "discrepancia_previa",
+   "code": "TB2CC9E",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SZE3",
+     "numerales_a_contar": [
+      "N34",
+      "N45"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "ZATU837~a",
+     "numerales_a_contar": [
+      "N14",
+      "N34",
+      "N45",
+      "N48"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "ZATU837~b",
+     "numerales_a_contar": [
+      "N01",
+      "N14",
+      "N34",
+      "N48"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "SZE3",
+     "numerales_a_contar": [
+      "N01",
+      "N14",
+      "N34",
+      "N48"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N14",
+      "N34",
+      "N45",
+      "N48"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N34",
+     "count": 5
+    },
+    {
+     "line": 0,
+     "sign": "N45",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 5
+    },
+    {
+     "line": 1,
+     "sign": "N34",
+     "count": 3
+    },
+    {
+     "line": 1,
+     "sign": "N45",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N48",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 6
+    },
+    {
+     "line": 2,
+     "sign": "N14",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N34",
+     "count": 8
+    },
+    {
+     "line": 2,
+     "sign": "N48",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 3,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N34",
+     "count": 8
+    },
+    {
+     "line": 3,
+     "sign": "N48",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N14",
+     "count": 4
+    },
+    {
+     "line": 4,
+     "sign": "N34",
+     "count": 5
+    },
+    {
+     "line": 4,
+     "sign": "N45",
+     "count": 3
+    },
+    {
+     "line": 4,
+     "sign": "N48",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "424b534789688e7d4c48f454215350f73d073013f816be6ca43c24754f0309c1",
+    "size": [
+     1480,
+     3041
+    ]
+   }
+  },
+  {
+   "p_number": "P005326",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T2E98A4",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "EN~a AN RU",
+     "numerales_a_contar": [
+      "N18"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "KU6~a MUD TE",
+     "numerales_a_contar": [
+      "N03"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "MUSZEN TUR KU6~a BU~a",
+     "numerales_a_contar": [
+      "N03"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "SIG E2~a DU DA~a",
+     "numerales_a_contar": [
+      "N03"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "NIR~a MUD TE",
+     "numerales_a_contar": [
+      "N03"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "GU7",
+     "numerales_a_contar": [
+      "N03",
+      "N18"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N18",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N03",
+     "count": 5
+    },
+    {
+     "line": 2,
+     "sign": "N03",
+     "count": 4
+    },
+    {
+     "line": 3,
+     "sign": "N03",
+     "count": 3
+    },
+    {
+     "line": 4,
+     "sign": "N03",
+     "count": 3
+    },
+    {
+     "line": 5,
+     "sign": "N03",
+     "count": 3
+    },
+    {
+     "line": 5,
+     "sign": "N18",
+     "count": 3
+    }
+   ],
+   "foto": {
+    "sha256_original": "df42c0149f6f389567b728557456e169dbffddcb5847e544f512d44a66a3b882",
+    "size": [
+     1043,
+     2192
+    ]
+   }
+  },
+  {
+   "p_number": "P000813",
+   "system": "S",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T1C41B3",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "ZATU678 ERIM~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "ZATU678 ZATU765",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "ZATU718",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "SAL",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2",
+     "signos_acompanantes": "PAP~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "3",
+     "signos_acompanantes": "URUDU~a",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 5,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 6,
+     "sign": "N01",
+     "count": 8
+    },
+    {
+     "line": 6,
+     "sign": "N14",
+     "count": 4
+    }
+   ],
+   "foto": {
+    "sha256_original": "8f71013cc34919190fa01f9436525a10cce4124b05a8cae45a8536f9481084a1",
+    "size": [
+     1099,
+     1924
+    ]
+   }
+  },
+  {
+   "p_number": "P003503",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T77ACF5",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.a",
+     "signos_acompanantes": "SUHUR",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.b",
+     "signos_acompanantes": "|GA2~a1xU4|",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2.a",
+     "signos_acompanantes": "ZATU728",
+     "numerales_a_contar": [
+      "N34"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2.b",
+     "signos_acompanantes": "|GA2~a1xU4|",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "ZATU728 IB~a SZEN~a ZATU647",
+     "numerales_a_contar": [
+      "N34"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "3",
+     "linea": "1",
+     "signos_acompanantes": "|GA2~a1xU4| PAP~a URU~a1 SZAH2~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "anverso",
+     "columna": "3",
+     "linea": "2",
+     "signos_acompanantes": "SUHUR SI SAL",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 7,
+     "cara": "anverso",
+     "columna": "3",
+     "linea": "3",
+     "signos_acompanantes": "SUHUR |KA2xLAM|",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 8,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SUHUR",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 9,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "ZATU728",
+     "numerales_a_contar": [
+      "N34"
+     ]
+    },
+    {
+     "index": 10,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "|GA2~a1xU4|",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso",
+    "reverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N34",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N34",
+     "count": 1
+    },
+    {
+     "line": 5,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 6,
+     "sign": "N14",
+     "count": 2
+    },
+    {
+     "line": 7,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 8,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 8,
+     "sign": "N14",
+     "count": 4
+    },
+    {
+     "line": 9,
+     "sign": "N34",
+     "count": 2
+    },
+    {
+     "line": 10,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 10,
+     "sign": "N14",
+     "count": 3
+    }
+   ],
+   "foto": {
+    "sha256_original": "311438f616174fad4e603262f99f11f8387b62ed90b396739b9f835f9e595c53",
+    "size": [
+     592,
+     1582
+    ]
+   }
+  },
+  {
+   "p_number": "P001367",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T45F405",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "AB~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "ZATU758",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "UH3~b",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "RU",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 7
+    }
+   ],
+   "foto": {
+    "sha256_original": "5edbdbcb23daa3abf46c05a5ba1fddb943eb2a3f1c5098edd1ae8e89db34a44b",
+    "size": [
+     891,
+     1956
+    ]
+   }
+  },
+  {
+   "p_number": "P003985",
+   "system": "S",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T6B4A9F",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "DUG~c DUG~c@t",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "KASZ~a DA~a BAR",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "DUG~c BAR",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 7
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N14",
+     "count": 2
+    }
+   ],
+   "foto": {
+    "sha256_original": "91c242f64463e57a3949fb3ecbe1f15ac3d3a1114b75520c8db75e8f93d7d4d6",
+    "size": [
+     590,
+     1492
+    ]
+   }
+  },
+  {
+   "p_number": "P005138",
+   "system": "S",
+   "structure": "L1c",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "TA6C34B",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "E2~b SZE~a KUR~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "ZATU628~a E2~b",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3.a",
+     "signos_acompanantes": "SZU E2~b NANNA~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3.b1",
+     "signos_acompanantes": "ZATU751~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3.b2",
+     "signos_acompanantes": "NAGAR~a AB~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3.b3",
+     "signos_acompanantes": "KASKAL",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "E2~b GI",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 9
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 5,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 6,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 6,
+     "sign": "N14",
+     "count": 4
+    }
+   ],
+   "foto": {
+    "sha256_original": "4c3e6b45f3d84dbbc33947c7c86114e687212d2ccaa8e727fd9157597759ad55",
+    "size": [
+     546,
+     1110
+    ]
+   }
+  },
+  {
+   "p_number": "P006060",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T9F90F6",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.a",
+     "signos_acompanantes": "DUB~a EN~a ZATU697~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2.a",
+     "signos_acompanantes": "URU~a1 DU",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3.a",
+     "signos_acompanantes": "NI~a GIR3~c",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4.a",
+     "signos_acompanantes": "EN~a GA2~a1 KISZIK~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "EN~a KU6~a DUB~a RAD~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 8
+    }
+   ],
+   "foto": {
+    "sha256_original": "bcf58c2be3a7feca52d3a35d242f5b760356efd54cd13a5e9119b9230c8e8877",
+    "size": [
+     1341,
+     2584
+    ]
+   }
+  },
+  {
+   "p_number": "P005379",
+   "system": "SE",
+   "structure": "L2g",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T9ED2E3",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.a",
+     "signos_acompanantes": "SAG",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.b",
+     "signos_acompanantes": "NAM~c",
+     "numerales_a_contar": [
+      "N19"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "PAP~a NAM2 ERIM~a",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3.a",
+     "signos_acompanantes": "PAP~a",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3.b",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N19"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SZE~a",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N19"
+     ]
+    },
+    {
+     "index": 7,
+     "cara": "reverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "SZE~a GAL~a SANGA~a SANGA~a TUR3~a NIN NUN~a GU7",
+     "numerales_a_contar": [
+      "N14",
+      "N45"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso",
+    "reverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 3
+    },
+    {
+     "line": 1,
+     "sign": "N19",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N14",
+     "count": 2
+    },
+    {
+     "line": 3,
+     "sign": "N14",
+     "count": 3
+    },
+    {
+     "line": 4,
+     "sign": "N19",
+     "count": 2
+    },
+    {
+     "line": 5,
+     "sign": "N14",
+     "count": 8
+    },
+    {
+     "line": 6,
+     "sign": "N19",
+     "count": 4
+    },
+    {
+     "line": 7,
+     "sign": "N14",
+     "count": 2
+    },
+    {
+     "line": 7,
+     "sign": "N45",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "89483e2ffcf8b4424ef7c21389ce066fa54ae8c61a39f6f20f5cfef101664650",
+    "size": [
+     974,
+     2128
+    ]
+   }
+  },
+  {
+   "p_number": "P002599",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T79C509",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "BA",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "NIM~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "GI",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 8
+    }
+   ],
+   "foto": {
+    "sha256_original": "ebdb55f2d310e0cee41f7293a34bfccb0f7c8fa62da091868b47c6b0d153e988",
+    "size": [
+     472,
+     1500
+    ]
+   }
+  },
+  {
+   "p_number": "P235786",
+   "system": "S",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "TF80BEE",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "AM~b",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "ZATU703",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "TAK4~a RU",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "5",
+     "signos_acompanantes": "PAP~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "6",
+     "signos_acompanantes": "KU~b2 SZE~a@t",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "7",
+     "signos_acompanantes": "IB~a ADAB",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 7,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "8",
+     "signos_acompanantes": "SUKKAL",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 8,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 9,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2",
+     "signos_acompanantes": "PA~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 10,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "3",
+     "signos_acompanantes": "GISZ",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 11,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "4",
+     "signos_acompanantes": "HI SANGA~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 12,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "5",
+     "signos_acompanantes": "PAP~a MAR~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 13,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "6",
+     "signos_acompanantes": "ESZDA TAK4~a A",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 14,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "7",
+     "signos_acompanantes": "KI@n NAMESZDA",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 15,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "8",
+     "signos_acompanantes": "ERIN",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 16,
+     "cara": "anverso",
+     "columna": "3",
+     "linea": "1",
+     "signos_acompanantes": "PAP~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 17,
+     "cara": "anverso",
+     "columna": "3",
+     "linea": "2",
+     "signos_acompanantes": "EN~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 18,
+     "cara": "anverso",
+     "columna": "3",
+     "linea": "3",
+     "signos_acompanantes": "AB~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 19,
+     "cara": "anverso",
+     "columna": "3",
+     "linea": "4",
+     "signos_acompanantes": "SI4~f",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 20,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "KISZ SANGA~a SZU |DU8~cxAMAR|",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 8
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 5,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 6,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 7,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 8,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 9,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 10,
+     "sign": "N01",
+     "count": 9
+    },
+    {
+     "line": 11,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 12,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 13,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 14,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 15,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 16,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 17,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 18,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 19,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 20,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 20,
+     "sign": "N14",
+     "count": 5
+    }
+   ],
+   "foto": {
+    "sha256_original": "4f9134dae268f90ea4559e2917c2540703c427bf314738d87bccdcaf483e6c87",
+    "size": [
+     458,
+     1280
+    ]
+   }
+  },
+  {
+   "p_number": "P382662",
+   "system": "S",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T5E05EA",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "A",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "A",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "SZA",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "SANGA~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2",
+     "signos_acompanantes": "EZEN~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "KISZ KI",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 5,
+     "sign": "N01",
+     "count": 6
+    },
+    {
+     "line": 5,
+     "sign": "N14",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "3de594cbc9d7fba36d703f87804904f1540084cafd1d1e7f736f71bb498548d4",
+    "size": [
+     948,
+     2550
+    ]
+   }
+  },
+  {
+   "p_number": "P000998",
+   "system": "S",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "TC13FFB",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "KISAL~a1",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "SI4~a KU6~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "KISAL~a1 UNUG~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "SI4~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "KISAL~a1",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2",
+     "signos_acompanantes": "SI4~a KASKAL",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "3",
+     "signos_acompanantes": "GI6 BU~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 7,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "4",
+     "signos_acompanantes": "ERIM~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 8,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "5",
+     "signos_acompanantes": "ZATU623",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 9,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "ADAB |DUG~b&(DUG~bx1(N58))|",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 5,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 6,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 7,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 8,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 9,
+     "sign": "N14",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "9d1020dc46c8566c77b2b59ccb7638b5c189ad6a06595e39ad5def7b17128a47",
+    "size": [
+     597,
+     1515
+    ]
+   }
+  },
+  {
+   "p_number": "P003091",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T511C3B",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "KUR~a BARA2~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "TUR SANGA~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "NAM2 URI3~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "SI MUSZEN",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2",
+     "signos_acompanantes": "ZATU629",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "3",
+     "signos_acompanantes": "ZATU694~c",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "BARA2~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 5,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 6,
+     "sign": "N01",
+     "count": 7
+    }
+   ],
+   "foto": {
+    "sha256_original": "3d107f78a26d452bcfab95d6f7626465220271972be3a1064e05c8d7d655a929",
+    "size": [
+     996,
+     1548
+    ]
+   }
+  },
+  {
+   "p_number": "P006268",
+   "system": "S",
+   "structure": "L2g",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T1E63E5",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.a",
+     "signos_acompanantes": "AL MUN~a1",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2.a",
+     "signos_acompanantes": "EN~a TUR",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3.a",
+     "signos_acompanantes": "TUR",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4.a",
+     "signos_acompanantes": "TUR",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "5.a",
+     "signos_acompanantes": "TUR",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1.a",
+     "signos_acompanantes": "AL",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2.a",
+     "signos_acompanantes": "EN~a TUR",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 7,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "3.a",
+     "signos_acompanantes": "TUR",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 8,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "4.a",
+     "signos_acompanantes": "TUR",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 9,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "5.a",
+     "signos_acompanantes": "TUR",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 10,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "AL",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 11,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "EN~a TUR",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 12,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "TUR",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 13,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "TUR",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 14,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "5",
+     "signos_acompanantes": "TUR",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 15,
+     "cara": "reverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "MUN~a1 SU~a PAP~a |1(N58).BAD~a| SI AN AD~a GIR~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14",
+      "N34"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso",
+    "reverso",
+    "reverso",
+    "reverso",
+    "reverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 3
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 9
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 7
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 4,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 5,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 5,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 6,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 7,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 8,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 9,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 10,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 10,
+     "sign": "N14",
+     "count": 4
+    },
+    {
+     "line": 11,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 11,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 12,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 13,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 14,
+     "sign": "N01",
+     "count": 6
+    },
+    {
+     "line": 14,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 15,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 15,
+     "sign": "N14",
+     "count": 2
+    },
+    {
+     "line": 15,
+     "sign": "N34",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "e4b97c333c79ae5cdbf0ab7fe93f3f3e5f28acf1499ec7ec271d19f9f824b7e9",
+    "size": [
+     1837,
+     3123
+    ]
+   }
+  },
+  {
+   "p_number": "P005372",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T287FF6",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "GAL~a TE",
+     "numerales_a_contar": [
+      "N01",
+      "N14",
+      "N34",
+      "N39~a"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "KINGAL",
+     "numerales_a_contar": [
+      "N34"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "SAL EN~c",
+     "numerales_a_contar": [
+      "N45"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "NAM2 URU~a1",
+     "numerales_a_contar": [
+      "N01",
+      "N14",
+      "N39~a",
+      "N45"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "GAL~a SUKKAL",
+     "numerales_a_contar": [
+      "N01",
+      "N14",
+      "N39~a",
+      "N45"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2",
+     "signos_acompanantes": "NIR~a TE",
+     "numerales_a_contar": [
+      "N14",
+      "N45"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "3",
+     "signos_acompanantes": "KUR~a TE",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 7,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "4",
+     "signos_acompanantes": "ZAG~a GAL~a BARA3",
+     "numerales_a_contar": [
+      "N01",
+      "N14",
+      "N39~a"
+     ]
+    },
+    {
+     "index": 8,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SZE~a KU~b1 SZIM~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14",
+      "N34",
+      "N39~a",
+      "N45"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 3
+    },
+    {
+     "line": 0,
+     "sign": "N34",
+     "count": 2
+    },
+    {
+     "line": 0,
+     "sign": "N39~a",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N34",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N45",
+     "count": 2
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N14",
+     "count": 3
+    },
+    {
+     "line": 3,
+     "sign": "N39~a",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N45",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N14",
+     "count": 3
+    },
+    {
+     "line": 4,
+     "sign": "N39~a",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N45",
+     "count": 1
+    },
+    {
+     "line": 5,
+     "sign": "N14",
+     "count": 2
+    },
+    {
+     "line": 5,
+     "sign": "N45",
+     "count": 1
+    },
+    {
+     "line": 6,
+     "sign": "N14",
+     "count": 7
+    },
+    {
+     "line": 7,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 7,
+     "sign": "N14",
+     "count": 6
+    },
+    {
+     "line": 7,
+     "sign": "N39~a",
+     "count": 3
+    },
+    {
+     "line": 8,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 8,
+     "sign": "N14",
+     "count": 5
+    },
+    {
+     "line": 8,
+     "sign": "N34",
+     "count": 6
+    },
+    {
+     "line": 8,
+     "sign": "N39~a",
+     "count": 1
+    },
+    {
+     "line": 8,
+     "sign": "N45",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "ab70b12e795f57ed458552210e4c432ee4ee2c958cef6994987e2dcd0e13c4b0",
+    "size": [
+     906,
+     2016
+    ]
+   }
+  },
+  {
+   "p_number": "P387735",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T5FEF28",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SZE~a BU~a SANGA~a TUR",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "PAP~a SAL",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "E~a KI SANGA~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "|SZE~a.NAM2| PAP~a SAL",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SZE~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 3,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 4,
+     "sign": "N14",
+     "count": 5
+    }
+   ],
+   "foto": {
+    "sha256_original": "02e28e8d9273edfb8df8b988da7312f86921b3d2e6f0d6059bcc1cb180131f5a",
+    "size": [
+     1047,
+     1723
+    ]
+   }
+  },
+  {
+   "p_number": "P387742",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T1EEDB1",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "NA~a U2~b SZUBUR SZE~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "SZE~a EN~a ZATU703",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "SZE~a SAL AB~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "SZE~a EN~a TI NA2~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "5",
+     "signos_acompanantes": "SZE~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "SZE~a ESZDA AN IM~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2",
+     "signos_acompanantes": "SZE~a MEN~a NUNUZ~a1",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 7,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "3",
+     "signos_acompanantes": "ISZ~b",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 8,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SZE~a EN~a PAP~a PAP~a@t E~a GAN2 GI",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 5,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 6,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 7,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 8,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 8,
+     "sign": "N14",
+     "count": 5
+    }
+   ],
+   "foto": {
+    "sha256_original": "d2eb8ba8a88e4008e00c8ef1a3b4bde58c4ee2643097a0b608c82987434c5980",
+    "size": [
+     592,
+     1642
+    ]
+   }
+  },
+  {
+   "p_number": "P003249",
+   "system": "S",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T724D24",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "TUN3~a EN~b MUSZ3~a@g",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "ZATU729",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "ZATU764",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "BA AK~b",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2",
+     "signos_acompanantes": "ZAR~c UNUG~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 8
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 4,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 5,
+     "sign": "N14",
+     "count": 4
+    }
+   ],
+   "foto": {
+    "sha256_original": "26e98435d7a7a37be8ed87f25793266fb398a89bde54c95b70c733c9b27bc58c",
+    "size": [
+     627,
+     1647
+    ]
+   }
+  },
+  {
+   "p_number": "P387743",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T45A61D",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SZE~a GIR3~c SZAM2",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "SZE~a NIM~b1",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "U2~a UKKIN~a PAP~a DAR~b",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "TU~b NI~a BA",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SZE~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 4,
+     "sign": "N14",
+     "count": 4
+    }
+   ],
+   "foto": {
+    "sha256_original": "ac7e26c3e99e06d55bdd6ed5ba4c5e0e682549cca5745254ae4f15a9263ef8fe",
+    "size": [
+     513,
+     1545
+    ]
+   }
+  },
+  {
+   "p_number": "P003234",
+   "system": "S",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": null,
+   "arm": "control",
+   "code": "T7E668C",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SZA3~b SZITA~a1",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "ZAR~b1 AN",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "3",
+     "linea": "1",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "ZAR~b2",
+     "numerales_a_contar": [
+      "N14",
+      "N34"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 5
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 4
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 4
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 3,
+     "sign": "N14",
+     "count": 3
+    },
+    {
+     "line": 3,
+     "sign": "N34",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "f72a38037b4c3bdc42e219d677193323ed0feae66ed3ea73c2c433d797a3a4b2",
+    "size": [
+     886,
+     1386
+    ]
+   }
+  },
+  {
+   "p_number": "P001554",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": 1,
+   "arm": "sham",
+   "code": "T03A479",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "BA",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "DA~a TE PIRIG~a1",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 5
+    }
+   ],
+   "foto": {
+    "sha256_original": "638f8bc92a9a3e9003f84271f96fd45209519c67a535879bf837c4cdbe3c0a9b",
+    "size": [
+     819,
+     1797
+    ]
+   }
+  },
+  {
+   "p_number": "P387745",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": 0,
+   "arm": "sham",
+   "code": "T6CBACA",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "SAL BU~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "PAP~a KISZ",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "LUGAL",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "5",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "MASZ GAN2 |SIxKU~b1|",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 6
+    }
+   ],
+   "foto": {
+    "sha256_original": "b3dce1f7d827542651a33a933129dca60764cb09d70865b867db96e86d5bdd74",
+    "size": [
+     891,
+     2925
+    ]
+   }
+  },
+  {
+   "p_number": "P003507",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": 2,
+   "arm": "sham",
+   "code": "T6B7672",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.a",
+     "signos_acompanantes": "DUG~c ZABALAM~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2.a",
+     "signos_acompanantes": "SU~a KU6~a NUN~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "MIR~a |GA~a.ZATU753|",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "3.a",
+     "signos_acompanantes": "|GI&GI| DUG~c",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "DUG~c |GA~a.ZATU753| BAR",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 8
+    }
+   ],
+   "foto": {
+    "sha256_original": "3661f915bcfa292902ee63c8f0df272733e729bca1f4b4922d9a6ad175e246a2",
+    "size": [
+     598,
+     1566
+    ]
+   }
+  },
+  {
+   "p_number": "P005283",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": 5,
+   "arm": "sham",
+   "code": "TD12B7B",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "|SAL.KUR~a| SZE~a SZU",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "SZE~a KU~b1 SZIM~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "LAL2~a PA~a A KU3~a",
+     "numerales_a_contar": [
+      "N14"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "UR5~a",
+     "numerales_a_contar": [
+      "N05",
+      "N20"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2",
+     "signos_acompanantes": "(ninguno)",
+     "numerales_a_contar": [
+      "N03"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "4",
+     "signos_acompanantes": "TAK4~a A",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "5.a1",
+     "signos_acompanantes": "ME~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 7,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SZE~a GU7",
+     "numerales_a_contar": [
+      "N01",
+      "N45"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N14",
+     "count": 3
+    },
+    {
+     "line": 3,
+     "sign": "N05",
+     "count": 3
+    },
+    {
+     "line": 3,
+     "sign": "N20",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N03",
+     "count": 3
+    },
+    {
+     "line": 5,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 6,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 7,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 7,
+     "sign": "N45",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "12b7820a2d3ef6a1720fb6a8279568ea9b05f53d34082e378752a337af30191e",
+    "size": [
+     1010,
+     2118
+    ]
+   }
+  },
+  {
+   "p_number": "P006353",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": 2,
+   "arm": "sham",
+   "code": "TC3B9ED",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "SZU IB~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "KU6~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "KISZ SI KASKAL SANGA~a |EN~a+NUN~a|",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 6
+    }
+   ],
+   "foto": {
+    "sha256_original": "5eee604cad2ff1289c5a99aca4074b8f96d2d3ed4cf7d35c9e54762f3f6b45e4",
+    "size": [
+     335,
+     923
+    ]
+   }
+  },
+  {
+   "p_number": "P006073",
+   "system": "S",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": 0,
+   "arm": "sham",
+   "code": "TD3BC28",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "EN~a KAL~b2 BU~a MASZ",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "3",
+     "signos_acompanantes": "E2~b",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "BU~a NAM2 PAP~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "5",
+     "signos_acompanantes": "UDU~a PIRIG~b1",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 4,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "6",
+     "signos_acompanantes": "KASZ~c EN~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 5,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "1",
+     "signos_acompanantes": "SZU SZU",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 6,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "2",
+     "signos_acompanantes": "TAK4~a SAG",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 7,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "3",
+     "signos_acompanantes": "SZU E2~a PA~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 8,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "4",
+     "signos_acompanantes": "PA~a TUR",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 9,
+     "cara": "anverso",
+     "columna": "2",
+     "linea": "5",
+     "signos_acompanantes": "BU~a PA~a URU~a1",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 10,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "E2~b PA~a BA",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 4,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 5,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 6,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 7,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 8,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 9,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 10,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 10,
+     "sign": "N14",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "8c982203e05307e5f8f4c95f42fa6c7a10a7d0d5ca5dde806e8b3f33d4bd1fda",
+    "size": [
+     1159,
+     2105
+    ]
+   }
+  },
+  {
+   "p_number": "P005080",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": 2,
+   "arm": "sham",
+   "code": "T51FF70",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.a",
+     "signos_acompanantes": "E2~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2",
+     "signos_acompanantes": "NAR AB~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "ZATU659 AB~a",
+     "numerales_a_contar": [
+      "N01",
+      "N24"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1.a",
+     "signos_acompanantes": "BA DUB~a GI UB AB~a APIN~a",
+     "numerales_a_contar": [
+      "N14",
+      "N24"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N24",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N24",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "9c35f6ddba425faa9de9c4fa8d55f5ef86df3047e3d02564aeb54537332dfde7",
+    "size": [
+     975,
+     2198
+    ]
+   }
+  },
+  {
+   "p_number": "P006059",
+   "system": "SE",
+   "structure": "L1",
+   "case": null,
+   "predicted_loci": [],
+   "omit": 2,
+   "arm": "sham",
+   "code": "T52E663",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.a",
+     "signos_acompanantes": "BAHAR2~c KU6~a HAL DIN",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2.a",
+     "signos_acompanantes": "ZATU659",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "4",
+     "signos_acompanantes": "EN~a RU BU~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 3,
+     "cara": "reverso",
+     "columna": "1",
+     "linea": "1",
+     "signos_acompanantes": "HAL KU6~a DIN",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "anverso",
+    "anverso",
+    "anverso",
+    "reverso"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 4
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 3,
+     "sign": "N01",
+     "count": 8
+    }
+   ],
+   "foto": {
+    "sha256_original": "ce7fe63e265221d88424543579f7301a7506a69f90aac6fe11fe6338063b9bea",
+    "size": [
+     1323,
+     2558
+    ]
+   }
+  },
+  {
+   "p_number": "P325751",
+   "system": "S",
+   "structure": "intra_case",
+   "case": {
+    "surface": "obverse",
+    "column": "1",
+    "case_id": "1"
+   },
+   "predicted_loci": [],
+   "omit": 2,
+   "arm": "sham",
+   "code": "TC47806",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.a",
+     "signos_acompanantes": "SU~a",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.b1",
+     "signos_acompanantes": "UTUA~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "1.b3",
+     "signos_acompanantes": "MASZ",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 1
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 3
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 6
+    },
+    {
+     "line": 2,
+     "sign": "N14",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "64105ba8a411ed55946ca19340ea71a3726e8f5130d0b36479b0c6951c28285d",
+    "size": [
+     1471,
+     3159
+    ]
+   }
+  },
+  {
+   "p_number": "P005213",
+   "system": "SE",
+   "structure": "intra_case",
+   "case": {
+    "surface": "obverse",
+    "column": "1",
+    "case_id": "9"
+   },
+   "predicted_loci": [],
+   "omit": 1,
+   "arm": "sham",
+   "code": "T46179D",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "9.a",
+     "signos_acompanantes": "GAR |NI~a.RU| ME~a",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "9.b2",
+     "signos_acompanantes": "SZITA~a1",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 1
+    }
+   ],
+   "foto": {
+    "sha256_original": "1f6da6746a29c6082a1e349df86a0266958d156ab7a8b97f72dd3fce6ed5bf71",
+    "size": [
+     1092,
+     2301
+    ]
+   }
+  },
+  {
+   "p_number": "P325745",
+   "system": "SE",
+   "structure": "intra_case",
+   "case": {
+    "surface": "obverse",
+    "column": "1",
+    "case_id": "2"
+   },
+   "predicted_loci": [],
+   "omit": 1,
+   "arm": "sham",
+   "code": "T775B4B",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2.a",
+     "signos_acompanantes": "SUHUR",
+     "numerales_a_contar": [
+      "N39~a"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "anverso",
+     "columna": "1",
+     "linea": "2.b2",
+     "signos_acompanantes": "KU~b1 SUHUR@t",
+     "numerales_a_contar": [
+      "N39~a"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N39~a",
+     "count": 4
+    },
+    {
+     "line": 1,
+     "sign": "N39~a",
+     "count": 2
+    }
+   ],
+   "foto": {
+    "sha256_original": "66c424283851ef4b458e1ac8bb02576dd548c0d78926a595086129e4ae93b429",
+    "size": [
+     1102,
+     2187
+    ]
+   }
+  },
+  {
+   "p_number": "P006254",
+   "system": "SE",
+   "structure": "intra_case",
+   "case": {
+    "surface": "reverse",
+    "column": "3",
+    "case_id": "2"
+   },
+   "predicted_loci": [],
+   "omit": 2,
+   "arm": "sham",
+   "code": "T0627B3",
+   "lines": [
+    {
+     "index": 0,
+     "cara": "reverso",
+     "columna": "3",
+     "linea": "2.a",
+     "signos_acompanantes": "SI KU~b1 AN SAG",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 1,
+     "cara": "reverso",
+     "columna": "3",
+     "linea": "2.b1",
+     "signos_acompanantes": "SI4~f",
+     "numerales_a_contar": [
+      "N01",
+      "N14"
+     ]
+    },
+    {
+     "index": 2,
+     "cara": "reverso",
+     "columna": "3",
+     "linea": "2.b3",
+     "signos_acompanantes": "TUR SI",
+     "numerales_a_contar": [
+      "N01"
+     ]
+    }
+   ],
+   "roles": [
+    "total_de_caso",
+    "partida",
+    "partida"
+   ],
+   "atf_tokens": [
+    {
+     "line": 0,
+     "sign": "N01",
+     "count": 7
+    },
+    {
+     "line": 0,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 1,
+     "sign": "N01",
+     "count": 2
+    },
+    {
+     "line": 1,
+     "sign": "N14",
+     "count": 1
+    },
+    {
+     "line": 2,
+     "sign": "N01",
+     "count": 4
+    }
+   ],
+   "foto": {
+    "sha256_original": "58a35498c4db7d46884481b3b11e1c8d6523b7d67cccd97f9749dc6f4478d72c",
+    "size": [
+     1476,
+     2356
+    ]
+   }
+  }
+ ],
+ "descartadas": [
+  {
+   "p_number": "P009452",
+   "motivo": "sin_foto (404)"
+  },
+  {
+   "p_number": "P411609",
+   "motivo": "sin_foto (404)"
+  },
+  {
+   "p_number": "P464159",
+   "motivo": "sin_foto (404)"
+  },
+  {
+   "p_number": "P387747",
+   "motivo": "cierra_en_lectura_alternativa (L2g sin colapso, D20)"
+  }
+ ]
+}

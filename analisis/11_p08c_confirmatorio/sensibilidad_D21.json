@@ -1,0 +1,115 @@
+{
+ "excluidas_segunda_pasada": {
+  "A": [
+   "T24AFA9",
+   "T3CA040",
+   "T52E663",
+   "T5FEF28",
+   "T6B7672",
+   "T7D713D",
+   "TA6C34B",
+   "TA87BA1",
+   "TC0A27D",
+   "TD12B7B"
+  ],
+  "B": [
+   "T1EEDB1",
+   "T4211C8",
+   "T6C81FA",
+   "T77ACF5",
+   "TACF532",
+   "TB2CC9E",
+   "TC13FFB",
+   "TDA062C"
+  ]
+ },
+ "compuerta": {
+  "pasa": false,
+  "criterios": {
+   "aislamiento": true,
+   "kappa": true,
+   "exactitud": false,
+   "cobertura_controles": false,
+   "dc_en_controles": false,
+   "cierre_forzado_sham": true
+  }
+ },
+ "E1_exactitud_en_controles": {
+  "A": {
+   "valido": true,
+   "tokens_control": 205,
+   "evaluables": 112,
+   "extras_falsos": 0,
+   "tokens_mal_ubicados": 2,
+   "aciertos": 93,
+   "exactitud": 0.8158,
+   "ic95": [
+    0.7348,
+    0.8762
+   ]
+  },
+  "B": {
+   "valido": true,
+   "tokens_control": 205,
+   "evaluables": 60,
+   "extras_falsos": 0,
+   "tokens_mal_ubicados": 0,
+   "aciertos": 46,
+   "exactitud": 0.7667,
+   "ic95": [
+    0.6456,
+    0.8556
+   ]
+  }
+ },
+ "E2_kappa": {
+  "kappa": 0.7713,
+  "ic95_bootstrap_tablillas": [
+   0.6935,
+   0.8343
+  ],
+  "tokens_pareados": 74
+ },
+ "E_sham": {
+  "tablillas": 12,
+  "cierre_forzado": 0,
+  "clases": {
+   "sin_dc": 12
+  }
+ },
+ "dc_en_controles": {
+  "tablillas_con_dc": 3,
+  "de": 20
+ },
+ "E3_prueba_primaria": {
+  "frescas_positivas": "0/5",
+  "pseudo_positivas": "0/17",
+  "frescas_sin_loci_lineales": 1,
+  "aciertos_y_anti_frescas": [
+   0,
+   0
+  ],
+  "aciertos_y_anti_pseudo": [
+   0,
+   0
+  ],
+  "p_fisher_unilateral": 1.0,
+  "veredicto": "no_interpretable"
+ },
+ "E4_clasificacion": {
+  "discrepancia_fresca": {
+   "indeterminado": 6
+  },
+  "discrepancia_previa": {
+   "indeterminado": 14,
+   "errata_candidata": 1
+  },
+  "control": {
+   "fiel": 17,
+   "dc_en_control": 3
+  },
+  "sham": {
+   "sin_dc": 12
+  }
+ }
+}

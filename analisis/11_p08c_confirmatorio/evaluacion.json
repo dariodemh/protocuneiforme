@@ -1,0 +1,3005 @@
+{
+ "protocol": "P08c_v2_3",
+ "aislamiento": {
+  "violaciones": {
+   "A": [],
+   "B": []
+  },
+  "lectores_validos": {
+   "A": true,
+   "B": true
+  },
+  "violaciones_control_memoria": {
+   "A": []
+  }
+ },
+ "E1_exactitud_en_controles": {
+  "A": {
+   "valido": true,
+   "tokens_control": 205,
+   "evaluables": 126,
+   "extras_falsos": 0,
+   "tokens_mal_ubicados": 2,
+   "aciertos": 105,
+   "exactitud": 0.8203,
+   "ic95": [
+    0.7448,
+    0.8772
+   ]
+  },
+  "B": {
+   "valido": true,
+   "tokens_control": 205,
+   "evaluables": 71,
+   "extras_falsos": 0,
+   "tokens_mal_ubicados": 0,
+   "aciertos": 56,
+   "exactitud": 0.7887,
+   "ic95": [
+    0.6803,
+    0.8676
+   ]
+  }
+ },
+ "cobertura_por_brazo": {
+  "A": {
+   "discrepancia_fresca": 0.4091,
+   "discrepancia_previa": 0.5778,
+   "control": 0.6146,
+   "sham": 0.5161
+  },
+  "B": {
+   "discrepancia_fresca": 0.2273,
+   "discrepancia_previa": 0.3111,
+   "control": 0.3463,
+   "sham": 0.2419
+  }
+ },
+ "lineas_mal_ubicadas_por_brazo": {
+  "A": {
+   "discrepancia_fresca": 0,
+   "discrepancia_previa": 0,
+   "control": 1,
+   "sham": 0
+  },
+  "B": {
+   "discrepancia_fresca": 0,
+   "discrepancia_previa": 2,
+   "control": 0,
+   "sham": 0
+  }
+ },
+ "E2_kappa": {
+  "kappa": 0.8074,
+  "ic95_bootstrap_tablillas": [
+   0.7279,
+   0.8732
+  ],
+  "tokens_pareados": 127
+ },
+ "E_sham": {
+  "tablillas": 12,
+  "cierre_forzado": 0,
+  "clases": {
+   "sin_dc": 12
+  }
+ },
+ "dc_en_controles": {
+  "tablillas_con_dc": 3,
+  "de": 20
+ },
+ "compuerta": {
+  "pasa": false,
+  "criterios": {
+   "aislamiento": true,
+   "kappa": true,
+   "exactitud": false,
+   "cobertura_controles": false,
+   "dc_en_controles": false,
+   "cierre_forzado_sham": true
+  }
+ },
+ "E3_prueba_primaria": {
+  "frescas_positivas": "0/5",
+  "pseudo_positivas": "0/17",
+  "frescas_sin_loci_lineales": 1,
+  "aciertos_y_anti_frescas": [
+   0,
+   0
+  ],
+  "aciertos_y_anti_pseudo": [
+   0,
+   0
+  ],
+  "p_fisher_unilateral": 1.0,
+  "veredicto": "no_interpretable"
+ },
+ "E3_composicion": {
+  "pseudo": {
+   "S/L1": 7,
+   "SE/L1": 10
+  },
+  "frescas": {
+   "SE/mismatch": 1,
+   "SE/intra_case": 5
+  }
+ },
+ "E3_sensibilidad_S_tablilla_completa": {
+  "frescas_positivas": "0/0",
+  "pseudo_positivas": "0/7",
+  "frescas_sin_loci_lineales": 0,
+  "aciertos_y_anti_frescas": [
+   0,
+   0
+  ],
+  "aciertos_y_anti_pseudo": [
+   0,
+   0
+  ],
+  "p_fisher_unilateral": null
+ },
+ "E4_clasificacion": {
+  "discrepancia_fresca": {
+   "indeterminado": 6
+  },
+  "discrepancia_previa": {
+   "indeterminado": 14,
+   "errata_candidata": 1
+  },
+  "control": {
+   "fiel": 17,
+   "dc_en_control": 3
+  },
+  "sham": {
+   "sin_dc": 12
+  }
+ },
+ "sensibilidad": {
+  "solo_alta": {
+   "E3": {
+    "frescas_positivas": "0/5",
+    "pseudo_positivas": "0/17",
+    "frescas_sin_loci_lineales": 1,
+    "aciertos_y_anti_frescas": [
+     0,
+     0
+    ],
+    "aciertos_y_anti_pseudo": [
+     0,
+     0
+    ],
+    "p_fisher_unilateral": 1.0
+   },
+   "E4": {
+    "discrepancia_fresca": {
+     "indeterminado": 6
+    },
+    "discrepancia_previa": {
+     "indeterminado": 14,
+     "errata_candidata": 1
+    }
+   }
+  },
+  "sin_fotos_con_escritura_moderna": {
+   "excluidas": 29,
+   "E3": {
+    "frescas_positivas": "0/3",
+    "pseudo_positivas": "0/11",
+    "frescas_sin_loci_lineales": 0,
+    "aciertos_y_anti_frescas": [
+     0,
+     0
+    ],
+    "aciertos_y_anti_pseudo": [
+     0,
+     0
+    ],
+    "p_fisher_unilateral": 1.0
+   },
+   "E4": {
+    "discrepancia_fresca": {
+     "indeterminado": 3
+    },
+    "discrepancia_previa": {
+     "indeterminado": 5,
+     "errata_candidata": 1
+    }
+   }
+  }
+ },
+ "E_memoria_sin_foto": {
+  "exactitud_sin_foto_en_controles": null,
+  "ic95": [
+   null,
+   null
+  ],
+  "tokens": 0,
+  "frescas_con_acierto_p01c_sin_foto": "0/6"
+ },
+ "E5_descriptivo": [
+  {
+   "p_number": "P387744",
+   "afirmacion": "piloto P08 + Ronda 5c: arcilla 1(N45), ATF 2(N45)",
+   "observado": {
+    "clase": "errata_candidata",
+    "dc": [
+     {
+      "line": 1,
+      "sign": "N45",
+      "atf": 2,
+      "lectores": 1,
+      "predicho": true
+     }
+    ],
+    "lector_A": 1,
+    "lector_B": 1,
+    "atf": 2
+   }
+  },
+  {
+   "p_number": "P006250",
+   "afirmacion": "Ronda 4 (no ciega): 8(N01); piloto ciego: 6(N01) = ATF",
+   "observado": {
+    "clase": "indeterminado",
+    "dc": [],
+    "lector_A": null,
+    "lector_B": null,
+    "atf": 6
+   }
+  },
+  {
+   "p_number": "P006279",
+   "afirmacion": "Ronda 4 (no ciega): error de escriba en arcilla intacta",
+   "observado": {
+    "clase": "indeterminado",
+    "dc": []
+   }
+  },
+  {
+   "p_number": "P257531",
+   "afirmacion": "Ronda 4 (no ciega): error de escriba en arcilla intacta",
+   "observado": {
+    "clase": "indeterminado",
+    "dc": [
+     {
+      "line": 1,
+      "sign": "N20",
+      "atf": 5,
+      "lectores": 4,
+      "predicho": false
+     }
+    ]
+   }
+  },
+  {
+   "p_number": "P006395",
+   "afirmacion": "Ronda 4 (no ciega): error de escriba en arcilla intacta",
+   "observado": {
+    "clase": "indeterminado",
+    "dc": []
+   }
+  }
+ ],
+ "tablillas": [
+  {
+   "code": "TD0B5EB",
+   "p_number": "P004248",
+   "arm": "discrepancia_fresca",
+   "n_tokens_atf": 13,
+   "evaluables": {
+    "A": 12,
+    "B": 10
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 12,
+    "B": 9
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 8,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 9,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T24AFA9",
+   "p_number": "P005313",
+   "arm": "discrepancia_fresca",
+   "n_tokens_atf": 7,
+   "evaluables": {
+    "A": 0,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 0,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 3,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 3,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T8D17DC",
+   "p_number": "P325232",
+   "arm": "discrepancia_fresca",
+   "n_tokens_atf": 12,
+   "evaluables": {
+    "A": 4,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 1,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 2,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 2,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T23C04E",
+   "p_number": "P325452",
+   "arm": "discrepancia_fresca",
+   "n_tokens_atf": 4,
+   "evaluables": {
+    "A": 2,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 1,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 1,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 3,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T3CA040",
+   "p_number": "P004871",
+   "arm": "discrepancia_fresca",
+   "n_tokens_atf": 3,
+   "evaluables": {
+    "A": 0,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 0,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 1,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T17A60C",
+   "p_number": "P002179",
+   "arm": "discrepancia_fresca",
+   "n_tokens_atf": 5,
+   "evaluables": {
+    "A": 0,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 0,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T69E9F9",
+   "p_number": "P003504",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 7,
+   "evaluables": {
+    "A": 0,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 0,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 4,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "TC0A27D",
+   "p_number": "P003706",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 7,
+   "evaluables": {
+    "A": 5,
+    "B": 1
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 4,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [
+    {
+     "line": 6,
+     "sign": "N01",
+     "atf": 7,
+     "lectores": 6,
+     "predicho": true
+    }
+   ],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 3,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T43FD9B",
+   "p_number": "P004430",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 3,
+   "evaluables": {
+    "A": 1,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 1,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 2,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T576906",
+   "p_number": "P005481",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 3,
+   "evaluables": {
+    "A": 3,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 3,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 1,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "TDA062C",
+   "p_number": "P006198",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 10,
+   "evaluables": {
+    "A": 7,
+    "B": 6
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 7,
+    "B": 4
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T4211C8",
+   "p_number": "P006279",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 21,
+   "evaluables": {
+    "A": 21,
+    "B": 9
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 20,
+    "B": 9
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 1,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "TACF532",
+   "p_number": "P006395",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 5,
+   "evaluables": {
+    "A": 3,
+    "B": 1
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 3,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 2,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T7D713D",
+   "p_number": "P257531",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 10,
+   "evaluables": {
+    "A": 2,
+    "B": 1
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 1,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [
+    {
+     "line": 1,
+     "sign": "N20",
+     "atf": 5,
+     "lectores": 4,
+     "predicho": false
+    }
+   ],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 2,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T37A167",
+   "p_number": "P003761",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 5,
+   "evaluables": {
+    "A": 1,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 0,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 3,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T4DDB9B",
+   "p_number": "P005279",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 3,
+   "evaluables": {
+    "A": 0,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 0,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "TA87BA1",
+   "p_number": "P005280",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 3,
+   "evaluables": {
+    "A": 0,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 0,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "TE2FD67",
+   "p_number": "P231788",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 11,
+   "evaluables": {
+    "A": 5,
+    "B": 2
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 0,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [
+    {
+     "line": 1,
+     "sign": "N45",
+     "atf": 1,
+     "lectores": 2,
+     "predicho": false
+    }
+   ],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 3,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T6C81FA",
+   "p_number": "P005446",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 19,
+   "evaluables": {
+    "A": 8,
+    "B": 3
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 4
+   },
+   "aciertos_atf": {
+    "A": 7,
+    "B": 1
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": [
+     0,
+     3
+    ]
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 8,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T0E384D",
+   "p_number": "P387744",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 10,
+   "evaluables": {
+    "A": 9,
+    "B": 8
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 7,
+    "B": 6
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [
+    {
+     "line": 1,
+     "sign": "N45",
+     "atf": 2,
+     "lectores": 1,
+     "predicho": true
+    }
+   ],
+   "aciertos_en_loci_p01c": 1,
+   "n_loci_predichos": 2,
+   "cierra_con_dc": true,
+   "clase": "errata_candidata",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "TB2CC9E",
+   "p_number": "P006250",
+   "arm": "discrepancia_previa",
+   "n_tokens_atf": 18,
+   "evaluables": {
+    "A": 13,
+    "B": 11
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 12,
+    "B": 10
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 2,
+   "cierra_con_dc": false,
+   "clase": "indeterminado",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T2E98A4",
+   "p_number": "P005326",
+   "arm": "control",
+   "n_tokens_atf": 7,
+   "evaluables": {
+    "A": 3,
+    "B": 2
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 2,
+    "B": 2
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T1C41B3",
+   "p_number": "P000813",
+   "arm": "control",
+   "n_tokens_atf": 9,
+   "evaluables": {
+    "A": 8,
+    "B": 5
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 6,
+    "B": 5
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T77ACF5",
+   "p_number": "P003503",
+   "arm": "control",
+   "n_tokens_atf": 13,
+   "evaluables": {
+    "A": 7,
+    "B": 1
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 7,
+    "B": 1
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T45F405",
+   "p_number": "P001367",
+   "arm": "control",
+   "n_tokens_atf": 5,
+   "evaluables": {
+    "A": 5,
+    "B": 3
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 5,
+    "B": 3
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T6B4A9F",
+   "p_number": "P003985",
+   "arm": "control",
+   "n_tokens_atf": 5,
+   "evaluables": {
+    "A": 4,
+    "B": 3
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 4,
+    "B": 2
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "TA6C34B",
+   "p_number": "P005138",
+   "arm": "control",
+   "n_tokens_atf": 10,
+   "evaluables": {
+    "A": 4,
+    "B": 2
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 3,
+    "B": 2
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T9F90F6",
+   "p_number": "P006060",
+   "arm": "control",
+   "n_tokens_atf": 5,
+   "evaluables": {
+    "A": 4,
+    "B": 1
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 2,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [
+    {
+     "line": 4,
+     "sign": "N01",
+     "atf": 8,
+     "lectores": 5,
+     "predicho": false
+    }
+   ],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "dc_en_control",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T9ED2E3",
+   "p_number": "P005379",
+   "arm": "control",
+   "n_tokens_atf": 9,
+   "evaluables": {
+    "A": 7,
+    "B": 3
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 6,
+    "B": 2
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T79C509",
+   "p_number": "P002599",
+   "arm": "control",
+   "n_tokens_atf": 4,
+   "evaluables": {
+    "A": 3,
+    "B": 3
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 3,
+    "B": 3
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "TF80BEE",
+   "p_number": "P235786",
+   "arm": "control",
+   "n_tokens_atf": 22,
+   "evaluables": {
+    "A": 9,
+    "B": 1
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 6,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [
+    {
+     "line": 20,
+     "sign": "N14",
+     "atf": 5,
+     "lectores": 9,
+     "predicho": false
+    }
+   ],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "dc_en_control",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T5E05EA",
+   "p_number": "P382662",
+   "arm": "control",
+   "n_tokens_atf": 7,
+   "evaluables": {
+    "A": 7,
+    "B": 5
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 5,
+    "B": 4
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "TC13FFB",
+   "p_number": "P000998",
+   "arm": "control",
+   "n_tokens_atf": 10,
+   "evaluables": {
+    "A": 10,
+    "B": 7
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 10,
+    "B": 7
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T511C3B",
+   "p_number": "P003091",
+   "arm": "control",
+   "n_tokens_atf": 7,
+   "evaluables": {
+    "A": 3,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 3,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T1E63E5",
+   "p_number": "P006268",
+   "arm": "control",
+   "n_tokens_atf": 24,
+   "evaluables": {
+    "A": 11,
+    "B": 11
+   },
+   "tokens_mal_ubicados": {
+    "A": 2,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 9,
+    "B": 9
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [
+     5
+    ],
+    "B": []
+   },
+   "dc": [
+    {
+     "line": 12,
+     "sign": "N01",
+     "atf": 5,
+     "lectores": 6,
+     "predicho": false
+    }
+   ],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "dc_en_control",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T287FF6",
+   "p_number": "P005372",
+   "arm": "control",
+   "n_tokens_atf": 25,
+   "evaluables": {
+    "A": 11,
+    "B": 7
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 9,
+    "B": 3
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T5FEF28",
+   "p_number": "P387735",
+   "arm": "control",
+   "n_tokens_atf": 10,
+   "evaluables": {
+    "A": 10,
+    "B": 3
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 9,
+    "B": 3
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T1EEDB1",
+   "p_number": "P387742",
+   "arm": "control",
+   "n_tokens_atf": 11,
+   "evaluables": {
+    "A": 6,
+    "B": 3
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 6,
+    "B": 2
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T724D24",
+   "p_number": "P003249",
+   "arm": "control",
+   "n_tokens_atf": 8,
+   "evaluables": {
+    "A": 4,
+    "B": 2
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 2,
+    "B": 2
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T45A61D",
+   "p_number": "P387743",
+   "arm": "control",
+   "n_tokens_atf": 7,
+   "evaluables": {
+    "A": 7,
+    "B": 5
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 6,
+    "B": 4
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T7E668C",
+   "p_number": "P003234",
+   "arm": "control",
+   "n_tokens_atf": 7,
+   "evaluables": {
+    "A": 3,
+    "B": 4
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 2,
+    "B": 2
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T03A479",
+   "p_number": "P001554",
+   "arm": "sham",
+   "n_tokens_atf": 2,
+   "evaluables": {
+    "A": 2,
+    "B": 2
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 2,
+    "B": 1
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "sin_dc",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T6CBACA",
+   "p_number": "P387745",
+   "arm": "sham",
+   "n_tokens_atf": 5,
+   "evaluables": {
+    "A": 4,
+    "B": 1
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 4,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 1
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "sin_dc",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T6B7672",
+   "p_number": "P003507",
+   "arm": "sham",
+   "n_tokens_atf": 5,
+   "evaluables": {
+    "A": 1,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 1,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 1
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "sin_dc",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "TD12B7B",
+   "p_number": "P005283",
+   "arm": "sham",
+   "n_tokens_atf": 11,
+   "evaluables": {
+    "A": 6,
+    "B": 5
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 6,
+    "B": 5
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "sin_dc",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "TC3B9ED",
+   "p_number": "P006353",
+   "arm": "sham",
+   "n_tokens_atf": 3,
+   "evaluables": {
+    "A": 2,
+    "B": 2
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 2,
+    "B": 2
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "sin_dc",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "TD3BC28",
+   "p_number": "P006073",
+   "arm": "sham",
+   "n_tokens_atf": 12,
+   "evaluables": {
+    "A": 9,
+    "B": 1
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 9,
+    "B": 1
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "sin_dc",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T51FF70",
+   "p_number": "P005080",
+   "arm": "sham",
+   "n_tokens_atf": 6,
+   "evaluables": {
+    "A": 2,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 0,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "sin_dc",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T52E663",
+   "p_number": "P006059",
+   "arm": "sham",
+   "n_tokens_atf": 4,
+   "evaluables": {
+    "A": 4,
+    "B": 4
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 4,
+    "B": 4
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "sin_dc",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "TC47806",
+   "p_number": "P325751",
+   "arm": "sham",
+   "n_tokens_atf": 5,
+   "evaluables": {
+    "A": 1,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 1,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "sin_dc",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T46179D",
+   "p_number": "P005213",
+   "arm": "sham",
+   "n_tokens_atf": 2,
+   "evaluables": {
+    "A": 0,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 0,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "sin_dc",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T775B4B",
+   "p_number": "P325745",
+   "arm": "sham",
+   "n_tokens_atf": 2,
+   "evaluables": {
+    "A": 0,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 0,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "sin_dc",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  },
+  {
+   "code": "T0627B3",
+   "p_number": "P006254",
+   "arm": "sham",
+   "n_tokens_atf": 5,
+   "evaluables": {
+    "A": 1,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 0,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "sin_dc",
+   "e3": {
+    "n_loci": 0,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   }
+  }
+ ],
+ "pseudo_discrepancias": [
+  {
+   "code": "T1C41B3",
+   "p_number": "P000813",
+   "arm": "pseudo",
+   "n_tokens_atf": 9,
+   "evaluables": {
+    "A": 8,
+    "B": 5
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 6,
+    "B": 5
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 5,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "-2",
+   "system": "S",
+   "structure": "L1"
+  },
+  {
+   "code": "T1EEDB1",
+   "p_number": "P387742",
+   "arm": "pseudo",
+   "n_tokens_atf": 11,
+   "evaluables": {
+    "A": 6,
+    "B": 3
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 6,
+    "B": 2
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 7,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "-2",
+   "system": "SE",
+   "structure": "L1"
+  },
+  {
+   "code": "T287FF6",
+   "p_number": "P005372",
+   "arm": "pseudo",
+   "n_tokens_atf": 25,
+   "evaluables": {
+    "A": 11,
+    "B": 7
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 9,
+    "B": 3
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 4,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "2",
+   "system": "SE",
+   "structure": "L1"
+  },
+  {
+   "code": "T2E98A4",
+   "p_number": "P005326",
+   "arm": "pseudo",
+   "n_tokens_atf": 7,
+   "evaluables": {
+    "A": 3,
+    "B": 2
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 2,
+    "B": 2
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 1,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "-12",
+   "system": "SE",
+   "structure": "L1"
+  },
+  {
+   "code": "T45A61D",
+   "p_number": "P387743",
+   "arm": "pseudo",
+   "n_tokens_atf": 7,
+   "evaluables": {
+    "A": 7,
+    "B": 5
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 6,
+    "B": 4
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 3,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "2",
+   "system": "SE",
+   "structure": "L1"
+  },
+  {
+   "code": "T45F405",
+   "p_number": "P001367",
+   "arm": "pseudo",
+   "n_tokens_atf": 5,
+   "evaluables": {
+    "A": 5,
+    "B": 3
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 5,
+    "B": 3
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 3,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "-2",
+   "system": "SE",
+   "structure": "L1"
+  },
+  {
+   "code": "T511C3B",
+   "p_number": "P003091",
+   "arm": "pseudo",
+   "n_tokens_atf": 7,
+   "evaluables": {
+    "A": 3,
+    "B": 0
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 3,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 2,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "-2",
+   "system": "SE",
+   "structure": "L1"
+  },
+  {
+   "code": "T5E05EA",
+   "p_number": "P382662",
+   "arm": "pseudo",
+   "n_tokens_atf": 7,
+   "evaluables": {
+    "A": 7,
+    "B": 5
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 5,
+    "B": 4
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 5,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "-2",
+   "system": "S",
+   "structure": "L1"
+  },
+  {
+   "code": "T5FEF28",
+   "p_number": "P387735",
+   "arm": "pseudo",
+   "n_tokens_atf": 10,
+   "evaluables": {
+    "A": 10,
+    "B": 3
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 9,
+    "B": 3
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 5,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "2",
+   "system": "SE",
+   "structure": "L1"
+  },
+  {
+   "code": "T6B4A9F",
+   "p_number": "P003985",
+   "arm": "pseudo",
+   "n_tokens_atf": 5,
+   "evaluables": {
+    "A": 4,
+    "B": 3
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 4,
+    "B": 2
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 3,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "2",
+   "system": "S",
+   "structure": "L1"
+  },
+  {
+   "code": "T724D24",
+   "p_number": "P003249",
+   "arm": "pseudo",
+   "n_tokens_atf": 8,
+   "evaluables": {
+    "A": 4,
+    "B": 2
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 2,
+    "B": 2
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 5,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "2",
+   "system": "S",
+   "structure": "L1"
+  },
+  {
+   "code": "T77ACF5",
+   "p_number": "P003503",
+   "arm": "pseudo",
+   "n_tokens_atf": 13,
+   "evaluables": {
+    "A": 7,
+    "B": 1
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 7,
+    "B": 1
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 4,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "-2",
+   "system": "SE",
+   "structure": "L1"
+  },
+  {
+   "code": "T79C509",
+   "p_number": "P002599",
+   "arm": "pseudo",
+   "n_tokens_atf": 4,
+   "evaluables": {
+    "A": 3,
+    "B": 3
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 3,
+    "B": 3
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 3,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "-2",
+   "system": "SE",
+   "structure": "L1"
+  },
+  {
+   "code": "T7E668C",
+   "p_number": "P003234",
+   "arm": "pseudo",
+   "n_tokens_atf": 7,
+   "evaluables": {
+    "A": 3,
+    "B": 4
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 2,
+    "B": 2
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 3,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "-2",
+   "system": "S",
+   "structure": "L1"
+  },
+  {
+   "code": "T9F90F6",
+   "p_number": "P006060",
+   "arm": "pseudo",
+   "n_tokens_atf": 5,
+   "evaluables": {
+    "A": 4,
+    "B": 1
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 2,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [
+    {
+     "line": 4,
+     "sign": "N01",
+     "atf": 8,
+     "lectores": 5,
+     "predicho": false
+    }
+   ],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "dc_en_control",
+   "e3": {
+    "n_loci": 5,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "2",
+   "system": "SE",
+   "structure": "L1"
+  },
+  {
+   "code": "TC13FFB",
+   "p_number": "P000998",
+   "arm": "pseudo",
+   "n_tokens_atf": 10,
+   "evaluables": {
+    "A": 10,
+    "B": 7
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 10,
+    "B": 7
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "fiel",
+   "e3": {
+    "n_loci": 9,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "2",
+   "system": "S",
+   "structure": "L1"
+  },
+  {
+   "code": "TF80BEE",
+   "p_number": "P235786",
+   "arm": "pseudo",
+   "n_tokens_atf": 22,
+   "evaluables": {
+    "A": 9,
+    "B": 1
+   },
+   "tokens_mal_ubicados": {
+    "A": 0,
+    "B": 0
+   },
+   "aciertos_atf": {
+    "A": 6,
+    "B": 0
+   },
+   "extras": {
+    "A": 0,
+    "B": 0
+   },
+   "lineas_mal_ubicadas": {
+    "A": [],
+    "B": []
+   },
+   "dc": [
+    {
+     "line": 20,
+     "sign": "N14",
+     "atf": 5,
+     "lectores": 9,
+     "predicho": false
+    }
+   ],
+   "aciertos_en_loci_p01c": 0,
+   "n_loci_predichos": 0,
+   "cierra_con_dc": false,
+   "clase": "dc_en_control",
+   "e3": {
+    "n_loci": 21,
+    "aciertos": 0,
+    "anti_aciertos": 0,
+    "positiva": false
+   },
+   "delta_ficticio": "2",
+   "system": "S",
+   "structure": "L1"
+  }
+ ]
+}
