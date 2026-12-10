@@ -53,5 +53,41 @@
     "P005339"
    ]
   }
+ },
+ "p01c_vs_replica": {
+  "auditables": {
+   "original": 201,
+   "replica": 208,
+   "ambas": 201
+  },
+  "acuerdo_nivel_de_dano": "201/201",
+  "tabla": {
+   "discrepancia|discrepancia": 70,
+   "discrepancia|exacta": 4,
+   "exacta|discrepancia": 2,
+   "exacta|exacta": 125,
+   "no_auditable|discrepancia": 7
+  },
+  "desacuerdos": {
+   "no_auditable|discrepancia": [
+    "P001227",
+    "P003501",
+    "P004084",
+    "P004568",
+    "P005151",
+    "P006057",
+    "P325494"
+   ],
+   "exacta|discrepancia": [
+    "P005335",
+    "P005339"
+   ],
+   "discrepancia|exacta": [
+    "P006117",
+    "P325452",
+    "P387747",
+    "P464156"
+   ]
+  }
  }
 }
