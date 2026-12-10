@@ -1,0 +1,83 @@
+{
+ "protocol": "P08c_v2_3",
+ "nota": "Qué tablillas participan y en qué brazo. La correspondencia con los códigos anónimos está en verdad_sellada.json, sellado por hash y revelado tras las lecturas.",
+ "discrepancia_fresca": [
+  "P002179",
+  "P004248",
+  "P004871",
+  "P005313",
+  "P325232",
+  "P325452"
+ ],
+ "discrepancia_previa": [
+  "P003504",
+  "P003706",
+  "P003761",
+  "P004430",
+  "P005279",
+  "P005280",
+  "P005446",
+  "P005481",
+  "P006198",
+  "P006250",
+  "P006279",
+  "P006395",
+  "P231788",
+  "P257531",
+  "P387744"
+ ],
+ "control": [
+  "P000813",
+  "P000998",
+  "P001367",
+  "P002599",
+  "P003091",
+  "P003234",
+  "P003249",
+  "P003503",
+  "P003985",
+  "P005138",
+  "P005326",
+  "P005372",
+  "P005379",
+  "P006060",
+  "P006268",
+  "P235786",
+  "P382662",
+  "P387735",
+  "P387742",
+  "P387743"
+ ],
+ "sham": [
+  "P001554",
+  "P003507",
+  "P005080",
+  "P005213",
+  "P005283",
+  "P006059",
+  "P006073",
+  "P006254",
+  "P006353",
+  "P325745",
+  "P325751",
+  "P387745"
+ ],
+ "descartadas": [
+  {
+   "p_number": "P009452",
+   "motivo": "sin_foto (404)"
+  },
+  {
+   "p_number": "P411609",
+   "motivo": "sin_foto (404)"
+  },
+  {
+   "p_number": "P464159",
+   "motivo": "sin_foto (404)"
+  },
+  {
+   "p_number": "P387747",
+   "motivo": "cierra_en_lectura_alternativa (L2g sin colapso, D20)"
+  }
+ ]
+}
