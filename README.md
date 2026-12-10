@@ -8,7 +8,8 @@
 
 | Pregunta | Protocolo | Resultado | Nivel |
 |---|---|---|---|
-| ¿Cierran las cuentas más de lo que permite el azar? | P01 → **P01c** (v2.3) | **274** ecuaciones exactas no triviales frente a 146 (máx. 225) con tablas metrológicas aleatorias; p ≤ 0,005 (mínimo alcanzable). 115 cerrarían con cualquier tabla | bien apoyado |
+| ¿Cierran las cuentas más de lo que permite el azar? | P01 → P01c → **P01d** (v2.4) | **274** ecuaciones exactas no triviales frente a 147 (máx. 226) con tablas metrológicas aleatorias; p ≤ 0,005 (mínimo alcanzable). Solo Nivel A: 176 frente a máx. 152. 116 cerrarían con cualquier tabla | bien apoyado |
+| ¿Confirma la aritmética las fracciones de ŠE publicadas? | **P09** (v2.4) | **No se puede saber**: en 15 de las 16 ecuaciones donde aparecen, las fracciones se cancelan. Sus valores dependen solo de la literatura | no evaluable |
 | ¿Se recuperan los valores de los numerales sin tabla? | P07b | **N14 = 10, N34 = 60, N48 = 600** en el sistema S, idénticos a los publicados por Englund. Fuera de S falla: en GAN2 propone N14 = 10 (publicado: 18); ŠE no se recupera | S: bien apoyado (N48 con margen estrecho); fuera de S: no fiable |
 | ¿Hay copias y duplicados? | P04b | 4 pares; 2 ya registrados como duplicados en el CDLI. Exploratorio: **CUSAS 31, 005 copia signo por signo el anverso de la tablilla de Kish** (posible réplica moderna, copia antigua o error de datos; sin publicación que conozcamos) | apoyado |
 | ¿Hay cadenas de consolidación entre tablillas? | P02 / P02b | **No**: 12 enlaces frente a 22 esperados; 0 pares tras BH | negativo |
@@ -25,14 +26,14 @@ Todo lo que sigue se puede comprobar sin confiar en el texto:
 
 ```bash
 pip install -r requirements.txt
-pytest -q                          # 32 tests: controles sintéticos positivos y negativos de cada protocolo
+pytest -q                          # 44 tests: controles sintéticos positivos y negativos de cada protocolo
 python -m src.verify               # sellos SHA-256, código congelado, orden congelar → ejecutar en git
 python -m src.verify --rerun       # re-ejecuta los análisis sellados y compara byte a byte (requiere el corpus)
 ```
 
 1. **Pre-registro.** Cada hipótesis se congela en `protocolos/` antes de tocar el corpus. Desde v2.1 el sello incluye el SHA-256 de cada script. `src/verify.py` comprueba que el commit del sello sea anterior al de los resultados. La única excepción, v2.2 (sellada y ejecutada en el mismo commit), está declarada (D12), y sus resultados se reproducen byte a byte.
 2. **Modelos nulos.** Ningún positivo se informa sin compararlo con un nulo: tablas metrológicas aleatorias que preservan el orden de los signos, permutaciones, nulos emparejados por tamaño y BH.
-3. **Jueces externos.** Una **réplica en sala limpia** reimplementó P01 a partir del texto del protocolo y encontró un error de implementación que ningún test había visto (`analisis/10_replicacion_sala_limpia/`). Un **cotejo bibliográfico** confirmó los valores principales con Englund 2004a y mostró que las fracciones finas provisionales de ŠE no coinciden (D22) (`analisis/13_literatura/`). Un **verificador de hechos** contrastó cada cifra del manuscrito con los archivos. **Revisiones adversariales** precedieron a los congelamientos de v2.1 y v2.3 (`analisis/11_p08c_confirmatorio/revision_adversarial.md`).
+3. **Jueces externos.** Una **réplica en sala limpia** reimplementó P01 a partir del texto del protocolo y encontró un error de implementación que ningún test había visto (`analisis/10_replicacion_sala_limpia/`). Un **cotejo bibliográfico** confirmó los valores principales con Englund 2004a y mostró que las fracciones finas provisionales de ŠE no coinciden (D22) (`analisis/13_literatura/`). Un **verificador de hechos** contrastó cada cifra del manuscrito con los archivos. **Revisiones adversariales** precedieron a los congelamientos de v2.1, v2.3 y v2.4 (`analisis/11_p08c_confirmatorio/revision_adversarial.md`; v2.4: `protocolos/protocolos_v2_4.json`, campo `revision_adversarial`).
 4. **Lectura ciega.** Las afirmaciones sobre la arcilla se someten a lectores aislados (sin herramientas, sin contexto, sin la transliteración) con la verdad sellada por hash antes de leer.
 
 ## Lo que salió mal, y cómo se corrigió
@@ -45,9 +46,11 @@ python -m src.verify --rerun       # re-ejecuta los análisis sellados y compara
 | P006250: "8 cuñas vistas en la arcilla" | Lectura no ciega; un lector ciego contó 6 = ATF (D11) |
 | Kushim: "re-copia exacta de 4 partidas" | Coinciden los números, no las etiquetas: eco numérico |
 | v2.2: sello, umbral, BH y experimento "ciego" | Mismo commit (D12), umbral post hoc (D13), BH sobre 19 pares preseleccionados (D14), manifiesto con P-numbers (D15–D17) |
-| P01: estructura L2 | Implementada a medias desde v2.0; la réplica en sala limpia lo detectó (D18). El colapso de subcasos se dispara con igualdades casuales (D20) |
-| "Todos los valores metrológicos coinciden con lo publicado" | Falso para las fracciones finas provisionales de ŠE (D22); lo detectó el verificador de hechos |
+| P01: estructura L2 | Implementada a medias desde v2.0; la réplica en sala limpia lo detectó (D18). El colapso de subcasos se dispara con igualdades casuales (D20; corregido en P01d) |
+| "Todos los valores metrológicos coinciden con lo publicado" | Falso para las fracciones finas provisionales de ŠE (D22); lo detectó el verificador de hechos. Corregidas en v2.4: no cambian ninguna tablilla completa |
 | P08c: 18 lecturas | Cortadas por un límite de uso sin salida del modelo; completadas con una enmienda previa a la revelación (D21); misma conclusión sin ellas |
+| Cifras del verificador de hechos ("8 exactas y 22 discrepancias" con fracciones; "32" ecuaciones informativas) | No se reproducen: 5 y 13; 38. Las detectó el recálculo de v2.4 |
+| Criterio de P01 "en Nivel A" | El código siempre calculó Niveles A y H juntos (D24). Solo Nivel A, la conclusión es la misma |
 
 Detalle en `analisis/SINTESIS.md` y en la sección 6 del manuscrito (`paper/manuscrito.md`).
 
@@ -55,8 +58,8 @@ Detalle en `analisis/SINTESIS.md` y en la sección 6 del manuscrito (`paper/manu
 
 | Ruta | Contenido |
 |---|---|
-| `protocolos/` | Protocolos v2.0–v2.3 y sus sellos SHA-256 (`HASHES_NOTA.md`: CRLF frente a LF) |
-| `src/` | Parser ATF, metrología, P01 (`arithmetic_audit.py`), P01c (`p01c.py`), P02–P04, verificador (`verify.py`) |
+| `protocolos/` | Protocolos v2.0–v2.4 y sus sellos SHA-256 (`HASHES_NOTA.md`: CRLF frente a LF) |
+| `src/` | Parser ATF, metrología, P01 (`arithmetic_audit.py`), P01c (`p01c.py`), P01d (`p01d.py`), P09 (`p09.py`), P02–P04, verificador (`verify.py`) |
 | `analisis/` | Una carpeta por ronda, con su script, resultados e informe; `SINTESIS.md` es la bitácora |
 | `paper/` | Manuscrito (`manuscrito.md`) y figuras |
 | `docs/` | Lector web sin servidor (`index.html`), desplegable tal cual |

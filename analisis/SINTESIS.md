@@ -152,15 +152,34 @@ Esta ronda no busca hallazgos nuevos. Pone a prueba los que ya hay con jueces qu
 ### 7f. Verificación de hechos del manuscrito
 
 Un agente sin contexto contrastó cada cifra del manuscrito y del README con los archivos de resultados. Encontró 16 problemas; todos se corrigieron. Los principales:
-- **D22: las fracciones finas provisionales de ŠE no coinciden con Englund 2004a, fig. 7.** El código usa N26 = 1/60, N28 = 1/30, N29~a = 1/60 y N30~a = N30~c = 1/120; lo publicado es 1/15, 1/20, 1/25, 1/30 y 1/50 (N24 = 1/10 coincide). Afectan a 8 exactas y 22 discrepancias de P01c, todas marcadas como provisionales.
+- **D22: las fracciones finas provisionales de ŠE no coinciden con Englund 2004a, fig. 7.** El código usa N26 = 1/60, N28 = 1/30, N29~a = 1/60 y N30~a = N30~c = 1/120; lo publicado es 1/15, 1/20, 1/25, 1/30 y 1/50 (N24 = 1/10 coincide). Afectan a 5 exactas y 13 discrepancias de P01c (el verificador dijo 8 y 22; la cifra no se reproduce, ver Ronda 8).
 - 15 de los 18 casos de P01b son L2g: P01b queda subsumido en P01c.
 - 115 de las 274 ecuaciones de P01c cierran con cualquier tabla aleatoria; p = 0,005 es el mínimo alcanzable.
 - P07b falla fuera de S: GAN2 da N14 = 10 (publicado 18); en ŠE los votos favorecen 10 sobre 6. N48 no se recupera en Uruk III ni en IV por separado.
 - Los "duplicados publicados" de P04 se apoyan en metadatos del CDLI, no en las ediciones (no leídas). El control de memoria fue poco informativo. Uruk V está incluido en las 6.642.
 
-### Pendiente
+## Ronda 8: protocolo v2.4 (`analisis/14_v2_4/informe.md`)
 
-- **v2.4:** corregir las fracciones finas de ŠE según Englund 2004a (D22) y re-ejecutar P01; corregir la regla de colapso (D20) y la espera entre reintentos (D21).
+Protocolo `protocolos/protocolos_v2_4.json` sellado (`0286cf33…`, commit `7f49e63`) antes de ejecutar nada sobre el corpus, tras dos rondas de revisión adversarial. La primera encontró 4 bloqueantes, todos corregidos antes del sello:
+- La lectura sin colapso sumaba cabecera y partidas.
+- La compuerta de P09 no garantizaba una p alcanzable.
+- El criterio "Nivel A" no era el que calculaba el código (D24).
+- El nulo nuevo era más fácil de superar.
+
+Resultados:
+- **P01d** (fracciones de Englund y corrección de D20): **274 ecuaciones no triviales** frente a un nulo con media 147 y máximo 226 (p = 0,005); en Nivel A, 176 frente a un máximo de 152 (p = 0,005). Bien apoyado. Solo cambian cuatro ecuaciones:
+  - D20 convierte en exactas P387747 y P464156, las dos predichas.
+  - D22 no cambia ninguna tablilla completa.
+  - Dos grupos intra-caso dejan de ser auditables (N16, N29~c sin valor publicado).
+- **P09** (permutación exacta de las fracciones publicadas): **no evaluable por potencia**. 16 ecuaciones con fracción fina; en 15 se cancelan. La única sensible (P325235, rev. 1) no cierra con los valores publicados ni con los del código. Las fracciones finas de ŠE no son verificables con la aritmética de este corpus.
+- **Cifras del verificador de la Ronda 7 que no se reproducen:**
+  - Las ecuaciones con fracciones finas son 5 exactas y 13 discrepancias, no 8 y 22.
+  - Las ecuaciones que cierran en ≤ 5 % del nulo son 38, no 32.
+  - Corregidas en el manuscrito y el README.
+- **D23:** `src/verify.py` se amplió para registrar v2.4; su versión sellada en v2.3 es recuperable en git.
+- **D21:** la espera entre reintentos queda como requisito de cualquier lectura futura (v2.4 no hace lecturas).
+
+### Pendiente
 - Lector humano experto con el mismo protocolo P08c (esqueletos, verdad sellada, controles y sham ya construidos).
 - Colación del dossier por el CDLI (requiere decisión del responsable del proyecto).
 - Modelar las convenciones de Monaco 2005 (BA KI, valores de referencia) antes de cualquier estadística de errores de escriba.

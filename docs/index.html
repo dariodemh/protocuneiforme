@@ -134,10 +134,11 @@
         <span class="badge ok" id="badge-proto">PROTOCOLO v2.0.0 · SHA-256: cargando…</span>
         <span class="badge info" id="badge-proto-v22">v2.2.0 · SHA-256: cargando…</span>
         <span class="badge ok" id="badge-proto-v23">v2.3.0 · SHA-256: cargando…</span>
+        <span class="badge ok" id="badge-proto-v24">v2.4.0 · SHA-256: cargando…</span>
       </div>
       <h1>Auditoría Contable Computacional del Proto-Cuneiforme</h1>
       <p class="subtitle">
-        Protocolos congelados v2.0–v2.3, metrología verificada en el corpus y en la literatura, modelos nulos, una réplica independiente en sala limpia y lectura ciega de la arcilla. Los resultados negativos y las autocorrecciones se informan con la misma prominencia que los hallazgos. <a href="articulo.html" style="color:var(--accent);">Leer el artículo completo &rarr;</a>
+        Protocolos congelados v2.0–v2.4, metrología verificada en el corpus y en la literatura, modelos nulos, una réplica independiente en sala limpia y lectura ciega de la arcilla. Los resultados negativos y las autocorrecciones se informan con la misma prominencia que los hallazgos. <a href="articulo.html" style="color:var(--accent);">Leer el artículo completo &rarr;</a>
       </p>
     </div>
   </header>
@@ -172,8 +173,8 @@
     </section>
 
     <div class="honesty-banner" id="honesty-banner">
-      <strong>Nota de honestidad científica (v2.0–v2.3):</strong>
-      <strong>P01</strong> estaba implementado a medias (estructura L2, D18): lo detectó una réplica independiente; corregido en <strong>P01c</strong>, sigue bien apoyado. Las fracciones finas provisionales de ŠE no coinciden con Englund 2004a (<strong>D22</strong>; afectan a 30 ecuaciones marcadas como provisionales).
+      <strong>Nota de honestidad científica (v2.0–v2.4):</strong>
+      <strong>P01</strong> estaba implementado a medias (estructura L2, D18): lo detectó una réplica independiente; corregido en <strong>P01c</strong> y <strong>P01d</strong>, sigue bien apoyado. Las fracciones finas provisionales de ŠE no coincidían con Englund 2004a (<strong>D22</strong>); con las publicadas (v2.4) ninguna tablilla completa cambia, y <strong>P09</strong> muestra que la aritmética del corpus no puede verificarlas (se cancelan en 15 de 16 ecuaciones).
       <strong>P02</strong> es <strong>NEGATIVO</strong> (<code>0</code> pares sobreviven BH FDR; <code>P02b</code> quedó <code>no_evaluable</code> porque el par Kushim cambia 2/4 etiquetas).
       <strong>P03</strong> fue <strong>RETIRADO</strong> en v2.1 por artefacto editorial del ATF (<code>numeral , signo</code>).
       <strong>P006250</strong> bajó a <em>sin resolver</em> tras doble lectura ciega, y <strong>P387744</strong> (<code>CUSAS 31, 111</code>) es una errata <em>candidata</em> (dos lectores ciegos, ambos modelos Claude, leen <code>1 N45</code> en <code>obv 2</code> → <code>227 = 227</code>); el experimento confirmatorio v2.3 se informa en su pestaña. <span id="banner-p08c"></span>
@@ -181,7 +182,7 @@
 
     <div class="tabs">
       <button class="tab-btn active" data-tab="reader">Lector de Tablillas (P01)</button>
-      <button class="tab-btn" data-tab="v23">v2.3 · Integridad y lectura ciega</button>
+      <button class="tab-btn" data-tab="v23">v2.3–v2.4 · Integridad, lectura ciega y fracciones</button>
       <button class="tab-btn" data-tab="v22">Auditoría v2.1 / v2.2 &amp; Dossier</button>
       <button class="tab-btn" data-tab="copies">Copias y Duplicados (P04 / P04b)</button>
       <button class="tab-btn" data-tab="chains">Cadenas P02 (Negativo)</button>
@@ -219,7 +220,7 @@
     </section>
 
     <section class="panel card" id="panel-v23">
-      <h3 style="margin-top:0;color:var(--accent);">Protocolo v2.3: jueces externos, P01c y lectura ciega confirmatoria (P08c)</h3>
+      <h3 style="margin-top:0;color:var(--accent);">Protocolos v2.3 y v2.4: jueces externos, P01c/P01d, lectura ciega confirmatoria (P08c) y fracciones de ŠE (P09)</h3>
       <p style="color:var(--muted);margin-top:0;">Todo lo de esta pestaña se genera de archivos versionados con <code>python -m src.build_reader_v23</code>, y se puede comprobar con <code>python -m src.verify</code>.</p>
       <div id="v23-root"><p style="color:var(--muted);">Cargando v2.3…</p></div>
     </section>
@@ -563,6 +564,20 @@
       try { d = await (await fetch("data/v2_3.json")).json(); } catch (e) { return; }
       if (d.sello_v2_3) document.getElementById("badge-proto-v23").textContent = `v2.3.0 · SHA-256: ${d.sello_v2_3.slice(0, 16)}…`;
       const parts = [];
+      const v4 = d.v2_4;
+      if (v4) {
+        if (v4.sello) document.getElementById("badge-proto-v24").textContent = `v2.4.0 · SHA-256: ${v4.sello.slice(0, 16)}…`;
+        const o = v4.p01c, n = v4.p01d, a = v4.nivel_A || {}, q = v4.p09 || {};
+        parts.push(`<h4>v2.4: fracciones de ŠE publicadas y colapso de subcasos corregido (P01d, P09)</h4>
+          <p>Protocolo sellado antes de ejecutar, tras dos rondas de revisión adversarial. <strong>Ninguna conclusión cambia.</strong></p>
+          <table><thead><tr><th></th><th>P01c (v2.3)</th><th>P01d (v2.4)</th></tr></thead><tbody>
+          ${[["Tablillas exactas", "exact_matches"], ["Exactas en Nivel A", "exact_matches_tier_A"], ["Discrepancias", "discrepancies"], ["Grupos intra-caso exactos", "intracase_exact"], ["Ecuaciones no triviales (A+H)", "total_nontrivial_equations"], ["Nulo: media / máx.", null], ["p", "p_value"]].map(([lab, k]) =>
+            `<tr><td>${lab}</td><td class="mono">${k ? fmt(o[k]) : fmt(o.null_mean_equations, 1) + " / " + fmt(o.null_max_equations)}</td><td class="mono">${k ? fmt(n[k]) : fmt(n.null_mean_equations, 1) + " / " + fmt(n.null_max_equations)}</td></tr>`).join("")}
+          <tr><td>Solo Nivel A: observado / nulo máx. / p</td><td class="mono">—</td><td class="mono">${fmt(a.observado)} / ${fmt(a.nulo_maximo)} / ${fmt(a.p)}</td></tr>
+          </tbody></table>
+          <p style="color:var(--muted)">Cambian solo cuatro ecuaciones: ${Object.entries(v4.cambios_de_tablilla || {}).map(([pn, c]) => `<a href="https://cdli.earth/artifacts/${pn.replace(/^P0*/, "")}" target="_blank" rel="noopener">${esc(pn)}</a> pasa a exacta (${esc(c.v2_4[1])})`).join("; ")}; ${Object.keys(v4.cambios_intra_caso || {}).map(esc).join(" y ")} dejan de ser auditables (signos sin valor publicado).</p>
+          <p><strong>P09</strong>: <span class="pill-warn">${esc(q.veredicto)}</span>. De ${fmt(q.ecuaciones_con_signo_fino_auditables)} ecuaciones con una fracción fina de ŠE, solo ${fmt(q.ecuaciones_sensibles)} depende de los valores: en las demás, las fracciones se cancelan. La aritmética del corpus no puede verificar esas fracciones; sus valores vienen solo de la literatura (Englund 2004a).</p>`);
+      }
       const ic = d.integridad?.conteos || {};
       parts.push(`<h4>Integridad (<code>src/verify.py</code>)</h4>
         <p><span class="pill-ok">${fmt(ic.OK)} comprobaciones OK</span> · ${fmt(ic.ADVERTENCIA)} advertencias declaradas · <span class="${ic.FALLO ? "pill-warn" : "pill-ok"}">${fmt(ic.FALLO)} fallos</span>. ${esc(d.integridad?.reproduccion)}</p>
@@ -607,12 +622,12 @@
           ${(p8.discrepancias || []).map(r => `<tr><td class="mono"><a href="https://cdli.earth/artifacts/${String(r.p_number).replace(/^P0*/, "")}" target="_blank" rel="noopener">${esc(r.p_number)}</a></td><td class="mono">${esc(r.arm)}</td><td class="mono ${r.clase === "errata_candidata" ? "pill-ok" : ""}">${esc(r.clase)}</td><td class="mono" style="font-size:.8rem">${(r.dc || []).map(x => `${esc(x.donde || "línea " + x.line)} ${esc(x.sign)}: ATF ${x.atf} → ${x.lectores}`).join("; ") || "—"}</td></tr>`).join("")}
           </tbody></table>`);
       }
-      parts.push(`<h4>Desviaciones documentadas en v2.3</h4><ul>${(d.desviaciones || []).map(x => `<li><strong>${esc(x.id)}</strong> (${esc(x.protocolo)}): ${esc(x.hecho)}</li>`).join("")}</ul>`);
+      parts.push(`<h4>Desviaciones documentadas en v2.3 y v2.4</h4><ul>${(d.desviaciones || []).map(x => `<li><strong>${esc(x.id)}</strong> (${esc(x.protocolo)}): ${esc(x.hecho)}</li>`).join("")}</ul>`);
       document.getElementById("v23-root").innerHTML = parts.join("");
-      if (d.p01c) {
-        const n = d.p01c.p01c;
+      if (d.v2_4 || d.p01c) {
+        const n = d.v2_4 ? d.v2_4.p01d : d.p01c.p01c;
         document.getElementById("kpi-p01").textContent = `${n.total_nontrivial_equations} ec.`;
-        document.getElementById("kpi-p01-sub").textContent = `P01c · nulo ${fmt(n.null_mean_equations, 1)} (máx. ${n.null_max_equations}) · p=${fmt(n.p_value)}`;
+        document.getElementById("kpi-p01-sub").textContent = `${d.v2_4 ? "P01d" : "P01c"} · nulo ${fmt(n.null_mean_equations, 1)} (máx. ${n.null_max_equations}) · p=${fmt(n.p_value)}`;
       }
     }
     loadData().then(loadV23);

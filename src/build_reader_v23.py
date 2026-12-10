@@ -1,4 +1,5 @@
-"""Datos de la pestaña v2.3 del lector web (`docs/data/v2_3.json`): integridad, jueces externos, P01c y P08c.
+"""Datos de la pestaña v2.3–v2.4 del lector web (`docs/data/v2_3.json`): integridad, jueces externos, P01c, P08c,
+y v2.4 (P01d y P09).
 
 Uso: python -m src.build_reader_v23
 Lee solo resultados versionados; si P08c aún no se evaluó, la sección queda como pendiente.
@@ -51,7 +52,7 @@ def replication() -> dict[str, Any] | None:
 LITERATURE = [
     {"afirmacion": "S: N14 = 10, N34 = 60, N48 = 600, N45 = 3 600, N50 = 36 000", "veredicto": "CONFIRMADO", "fuente": "Englund 2004a, fig. 4a; wiki del CDLI"},
     {"afirmacion": "ŠE: N39~a = 1/5, N14 = 6, N45 = 60, N34 = 180, N48 = 1 800", "veredicto": "CONFIRMADO", "fuente": "Englund 2004a, fig. 4b"},
-    {"afirmacion": "Fracciones finas provisionales de ŠE (N26, N28, N29~a, N30~a, N30~c)", "veredicto": "NO COINCIDEN (D22)", "fuente": "Englund 2004a, fig. 7"},
+    {"afirmacion": "Fracciones finas provisionales de ŠE (N26, N28, N29~a, N30~a, N30~c)", "veredicto": "NO COINCIDÍAN (D22); corregidas en v2.4", "fuente": "Englund 2004a, fig. 7"},
     {"afirmacion": "ŠE′/ŠE″/ŠE* en la escala de ŠE (1:1)", "veredicto": "CONFIRMADO", "fuente": "Monaco 2005, n. 3"},
     {"afirmacion": "B: N51 = 120, N54 = 1 200, N56 = 7 200", "veredicto": "CONFIRMADO (N56 'probable')", "fuente": "Englund 2004a"},
     {"afirmacion": "GAN2: N22 = 6, N14 = 18, N50 = 180, N45 = 1 080 iku", "veredicto": "CONFIRMADO; N08 sin resolver", "fuente": "Englund 2004a; wiki del CDLI"},
@@ -88,8 +89,33 @@ def p08c() -> dict[str, Any]:
 
 
 def deviations() -> list[dict[str, str]]:
-    proto = _load("protocolos/protocolos_v2_3.json") or {}
-    return [{"id": d["id"], "protocolo": d["protocolo"], "hecho": d["hecho"]} for d in proto.get("desviaciones_documentadas_de_v2_2", [])]
+    out = []
+    for rel, key in (("protocolos/protocolos_v2_3.json", "desviaciones_documentadas_de_v2_2"),
+                     ("protocolos/protocolos_v2_4.json", "desviaciones_documentadas_de_v2_3")):
+        proto = _load(rel) or {}
+        out += [{"id": d["id"], "protocolo": d["protocolo"], "hecho": d["hecho"]} for d in proto.get(key, [])]
+    return out
+
+
+def v2_4() -> dict[str, Any] | None:
+    new, old = _load("analisis/14_v2_4/p01d/arithmetic_audit.json"), _load("analisis/12_p01c/arithmetic_audit.json")
+    if not new or not old:
+        return None
+    seal = _load("protocolos/SHA256SUMS_v2_4.json") or {}
+    cmp = _load("analisis/14_v2_4/p01d/comparacion_v2_3.json") or {}
+    p09 = _load("analisis/14_v2_4/p09/resultados.json") or {}
+    keys = ("exact_matches", "exact_matches_tier_A", "discrepancies", "intracase_exact", "total_nontrivial_equations",
+            "null_mean_equations", "null_max_equations", "p_value", "evidence_level")
+    return {
+        "sello": seal.get("sha256"),
+        "p01c": {k: old.get(k) for k in keys},
+        "p01d": {k: new.get(k) for k in keys},
+        "nivel_A": _load("analisis/14_v2_4/p01d/nivel_A.json"),
+        "cambios_de_tablilla": cmp.get("cambios_de_tablilla", {}),
+        "cambios_intra_caso": cmp.get("cambios_intra_caso", {}),
+        "p09": {k: p09.get(k) for k in ("ecuaciones_con_signo_fino_auditables", "ecuaciones_sensibles", "claves_sensibles",
+                                         "p_minima_alcanzable", "T_publicada", "T_maximo", "veredicto")},
+    }
 
 
 def main() -> None:
@@ -97,6 +123,7 @@ def main() -> None:
     payload = {
         "generado_utc": datetime.now(timezone.utc).isoformat(),
         "sello_v2_3": seal.get("sha256"),
+        "v2_4": v2_4(),
         "integridad": integrity(),
         "p01c": p01c(),
         "replicacion": replication(),

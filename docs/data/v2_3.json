@@ -1,14 +1,100 @@
 {
- "generado_utc": "2026-12-10T09:42:22.772700+00:00",
+ "generado_utc": "2026-12-10T14:55:59.784468+00:00",
  "sello_v2_3": "790bb74b2d11426394676de6eaed08b3dd1be5d6f58e9e888ea59afa0d9cd604",
+ "v2_4": {
+  "sello": "0286cf330fc38de395f494780f0f36de2b1b32465894cc60ec711aaff8fa4f50",
+  "p01c": {
+   "exact_matches": 127,
+   "exact_matches_tier_A": 77,
+   "discrepancies": 74,
+   "intracase_exact": 152,
+   "total_nontrivial_equations": 274,
+   "null_mean_equations": 146.325,
+   "null_max_equations": 225,
+   "p_value": 0.004975,
+   "evidence_level": "bien_apoyado"
+  },
+  "p01d": {
+   "exact_matches": 129,
+   "exact_matches_tier_A": 78,
+   "discrepancies": 72,
+   "intracase_exact": 150,
+   "total_nontrivial_equations": 274,
+   "null_mean_equations": 147.26,
+   "null_max_equations": 226,
+   "p_value": 0.004975,
+   "evidence_level": "bien_apoyado"
+  },
+  "nivel_A": {
+   "estadistico": "ecuaciones exactas no triviales de Nivel A (tablillas completas e intra-caso)",
+   "observado": 176,
+   "tablillas_nivel_A": 115,
+   "grupos_intra_caso_nivel_A": 216,
+   "nulo_media": 98.23,
+   "nulo_maximo": 152,
+   "p": 0.004975
+  },
+  "cambios_de_tablilla": {
+   "P387747": {
+    "v2_3": [
+     "disc",
+     "mismatch",
+     "SE",
+     null
+    ],
+    "v2_4": [
+     "exact",
+     "L2g_sin_colapso_1hoja",
+     "SE",
+     true
+    ]
+   },
+   "P464156": {
+    "v2_3": [
+     "disc",
+     "mismatch",
+     "SE",
+     null
+    ],
+    "v2_4": [
+     "exact",
+     "L2g_sin_colapso_1hoja",
+     "S",
+     true
+    ]
+   }
+  },
+  "cambios_intra_caso": {
+   "P283918:obverse:1:2": {
+    "v2_3": "exact",
+    "v2_4": "fuera"
+   },
+   "P325224:obverse:1:1": {
+    "v2_3": "exact",
+    "v2_4": "fuera"
+   }
+  },
+  "p09": {
+   "ecuaciones_con_signo_fino_auditables": 16,
+   "ecuaciones_sensibles": 1,
+   "claves_sensibles": [
+    "P325235:reverse:1:1"
+   ],
+   "p_minima_alcanzable": 0.016667,
+   "T_publicada": 3,
+   "T_maximo": 4,
+   "veredicto": "no_evaluable_potencia"
+  }
+ },
  "integridad": {
   "conteos": {
-   "OK": 56,
-   "ADVERTENCIA": 2,
+   "OK": 72,
+   "ADVERTENCIA": 3,
    "FALLO": 0,
    "OMITIDO": 0
   },
   "advertencias": [
+   "v2.3 src/verify.py: modificado después del sello; el código sellado es recuperable en 37ec4c8a",
    "v2.2 analisis/09_v2_2/p04b_resultados.json: sello y resultado en el MISMO commit a940db84: el orden no es verificable desde git",
    "v2.2 analisis/09_v2_2/p07b_resultados.json: sello y resultado en el MISMO commit a940db84: el orden no es verificable desde git"
   ],
@@ -155,7 +241,7 @@
   },
   {
    "afirmacion": "Fracciones finas provisionales de ŠE (N26, N28, N29~a, N30~a, N30~c)",
-   "veredicto": "NO COINCIDEN (D22)",
+   "veredicto": "NO COINCIDÍAN (D22); corregidas en v2.4",
    "fuente": "Englund 2004a, fig. 7"
   },
   {
@@ -918,6 +1004,26 @@
    "id": "D20",
    "protocolo": "P01 (v2.0, implementación del colapso L1c)",
    "hecho": "El colapso de subcasos se dispara también cuando subcasos PARALELOS coinciden por azar (p. ej. `1.a 1(N01) UDUNITA` = `1.b 1(N01) MASZ`, 1 = 1). Tras ese colapso espurio, una L2g genuina deja de detectarse: P387747 (CUSAS 31, 059: anverso 7 × 1; reverso 3 + 2 + 2 = 7 y gran total 7) y P464156."
+  },
+  {
+   "id": "D21",
+   "protocolo": "P08c (ejecución)",
+   "hecho": "El ejecutor sellado de los lectores no espera entre reintentos. Un límite de uso de varias horas agotó los 3 intentos de 18 lecturas sin que el modelo produjera ninguna salida (54 transcripciones *.429.jsonl)."
+  },
+  {
+   "id": "D22",
+   "protocolo": "metrología ŠE (v2.0–v2.3)",
+   "hecho": "Las fracciones finas provisionales de ŠE no coinciden con Englund 2004a, fig. 7. El código usa N26 = N27 = N29 = 1/60, N28 = 1/30 y N30~a = N30~c = N16 = 1/120; lo publicado es N26 = 1/15, N28 = 1/20, N29a = 1/25, N30a = 1/30, N30c = 1/50 y, en ŠE*, N27 = 1/15. N24 = 1/10 coincide. N16 y N29~c no tienen valor publicado."
+  },
+  {
+   "id": "D23",
+   "protocolo": "src/verify.py (sellado en v2.3)",
+   "hecho": "Para registrar v2.4 hay que añadirla a la lista de versiones de src/verify.py, que está sellado en v2.3. De paso se corrige una etiqueta que imprimía 'vv2.3'."
+  },
+  {
+   "id": "D24",
+   "protocolo": "P01 (v2.0), P01c (v2.3): criterio de aceptación",
+   "hecho": "El texto congelado de v2.0 y v2.3 dice 'ecuaciones exactas no triviales en Nivel A por encima del percentil 99 del nulo', pero el código siempre calculó el estadístico y el nulo con los Niveles A y H juntos (src/arithmetic_audit.py, total_nontrivial_equations y _evaluate_null_specificity). Todas las p publicadas de P01 y P01c (0,004975) son de A+H. Lo detectó la revisión adversarial de v2.4."
   }
  ]
 }
