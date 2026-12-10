@@ -136,6 +136,18 @@ def entries_and_check(t, structure: str, system: str, case: dict | None, omit: i
     return obv + rev, ["anverso"] * no + ["reverso"] * len(rev), (lambda m: p01c.closes_tablet_v23(m[:no], m[no:], table))
 
 
+def closes_raw_l2g(t) -> bool:
+    """Lectura alternativa (D20): L2g sobre las entradas SIN colapsar, en cualquier sistema auditado.
+
+    El colapso de v2.0 se dispara también por igualdades casuales entre subcasos paralelos (p. ej.
+    `1.a 1(N01)` = `1.b 1(N01)`), y entonces una L2g genuina deja de detectarse (P387747). P01c no la cuenta
+    como exacta, porque probar entradas crudas tras un colapso real contaría dos veces; P08c, por
+    prudencia, no usa como discrepancia nada que cierre con esta lectura."""
+    obv = [e for e in t.obverse_entries if e.numerals]
+    rev = [e for e in t.reverse_entries if e.numerals]
+    return any(p01c._l2g(obv, rev, METROLOGY_SYSTEMS[s]) for s in ("S", "SE", "B", "GAN2", "S'"))
+
+
 def tokens_of(entries) -> list[dict[str, Any]]:
     """Un token por (línea, signo); si el ATF repite un signo en la línea, se suman sus cuentas."""
     out = []
@@ -257,6 +269,9 @@ def select(tablets, errata_rows, exact_rows, has_photo, intracase_rows=()) -> di
         entries, _, check = entries_and_check(tm[p], row["structure"], row["primary_system"], case)
         assert [e.line_id for e in entries] == [ln["line_id"] for ln in rec["lines"]], f"líneas distintas en {p}"
         assert not check(entries), f"{p} figura como discrepancia pero su ecuación cierra"
+        if row["structure"] != "intra_case" and closes_raw_l2g(tm[p]):
+            dropped.append({"p_number": p, "motivo": "cierra_en_lectura_alternativa (L2g sin colapso, D20)"})
+            continue
         item = {
             "p_number": p,
             "system": row["primary_system"],

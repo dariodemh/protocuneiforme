@@ -44,3 +44,14 @@ El mismo revisor, con el contexto de la primera ronda: de los 7 bloqueantes orig
 - **7 parcial: `code_sha256` vacío; el ejecutor no comprobaba el sello; las salidas de P01c no se verificaban.** → **Aceptado.** El sellado se hace con `python -m src.protocol_lock freeze-v2.3` (14 archivos y directorios + `parsed_tablets.json`). El ejecutor llama a `verify_lock`. El preparador exige que `analisis/12_p01c` esté versionado y sin cambios, y registra sus hashes.
 - **Importantes.** Registro de solo-añadir `ejecuciones.log` con el hash de la sal; el preparador se niega a correr si ya existe un hash sellado (aceptado). Reintentos que descartaban contenido: ahora se guarda todo (aceptado). Líneas mal ubicadas: una línea con todos sus tokens desviados se descarta para ese lector y se informa (aceptado).
 - **Menores.** `sign` restringido a los códigos metrológicos (aceptado). Siempre se envían los glifos de los seis numerales básicos (aceptado). Control de memoria sin foto (aceptado, descriptivo). El hueco visible del sham queda declarado como límite.
+
+## Tercera ronda (acotada a E3 y a las correcciones de la segunda)
+
+Veredicto del revisor: no congelar hasta hacer dos cambios; después, congelar con los límites declarados.
+
+- **Bloqueante: regla de loci distinta para cada grupo.** Las frescas tomaban sus loci de todas las estructuras de P01c (un superconjunto); las pseudo, de una regla lineal. Eso inclinaba la prueba hacia el positivo. → **Aceptado.** Ambos grupos usan la misma regla lineal. Mapeo de lados de intra-caso corregido según la convención de P01: Δ = total − Σ partidas, así que partida +1 y total −1 (comprobado con P005313: total 5, partidas 3, Δ = 2, locus N01 → 3). Los loci de P01c quedan solo para la clasificación E4.
+- **Importante: la dificultad de las tablillas frescas seguía sin controlarse.** → **Aceptado.** Control de espejo dentro del mismo token: anti-acierto = desviación concordante con la cuenta ATF − d. Una tablilla es positiva si aciertos > anti-aciertos. Un error simétrico produce ambos por igual; el selftest lo comprueba.
+- **Límite: Δ, sistema y estructura no coinciden entre frescas y pseudo.** → **Declarado.** Se informan la composición y una sensibilidad restringida a S y tablilla completa.
+- **Importante: las líneas mal ubicadas inflaban E1.** → **Aceptado.** Sus tokens cuentan como errores en E1.
+- **Menor: el enum de signos podía bloquear variantes literales** (p. ej. N39~t). → **Aceptado.** El enum de cada llamada añade las variantes del esqueleto.
+- **Menor: las transcripciones del control de memoria no entran en la compuerta.** → Se mantiene así, porque el control de memoria es descriptivo. Se informan aparte.

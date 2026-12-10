@@ -105,6 +105,15 @@ SCHEMA = {
     "required": ["lineas", "comentario_general"],
     "additionalProperties": False,
 }
+def schema_for(codes: list[str]) -> dict:
+    """Esquema con el enum de signos ampliado con las variantes literales del esqueleto (p. ej. N39~t)."""
+    sch = json.loads(json.dumps(SCHEMA))
+    enum = sorted(set(SIGNS) | set(codes))
+    for key in ("lecturas", "otros_numerales"):
+        sch["properties"]["lineas"]["items"]["properties"][key]["items"]["properties"]["sign"]["enum"] = enum
+    return sch
+
+
 LABEL_SCHEMA = {
     "type": "object",
     "properties": {"hay_escritura_moderna": {"type": "boolean"}, "transcripcion": {"type": "string"}},
@@ -259,7 +268,8 @@ def log_attempt(path: Path, rec: dict) -> None:
         fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
 
 
-def _attempts(reader: str, code: str, msg: dict, manifest: dict, system_prompt: str, sub: str, workroot: Path, model: str) -> str:
+def _attempts(reader: str, code: str, msg: dict, manifest: dict, system_prompt: str, sub: str, workroot: Path, model: str,
+              schema: dict | None = None) -> str:
     """Hasta MAX_ATTEMPTS intentos; guarda la transcripción de cada uno y la lectura del primero válido."""
     dest = HERE / sub / reader / f"{code}.json"
     if dest.exists():
@@ -271,7 +281,7 @@ def _attempts(reader: str, code: str, msg: dict, manifest: dict, system_prompt: 
         wd = workroot / f"{sub}_{reader}_{code}_{attempt}"
         t0 = datetime.now(timezone.utc).isoformat()
         try:
-            rc, stdout, stderr = call_isolated(model, system_prompt, SCHEMA, msg, wd)
+            rc, stdout, stderr = call_isolated(model, system_prompt, schema or SCHEMA, msg, wd)
         except subprocess.TimeoutExpired:
             rc, stdout, stderr = -9, "", "timeout"
         tname = f"{code}.intento{attempt}.jsonl"
@@ -296,7 +306,8 @@ def _attempts(reader: str, code: str, msg: dict, manifest: dict, system_prompt: 
 def read_one(reader: str, code: str, out: Path, workroot: Path) -> str:
     packet = json.loads((out / "paquetes" / f"{code}.json").read_text(encoding="utf-8"))
     msg, manifest = build_message(packet, out / "imagenes" / f"{code}.png")
-    return _attempts(reader, code, msg, manifest, instructions(), "lecturas", workroot, READERS[reader])
+    codes = sorted({c for ln in packet["lineas"] for c in ln["numerales_a_contar"]})
+    return _attempts(reader, code, msg, manifest, instructions(), "lecturas", workroot, READERS[reader], schema_for(codes))
 
 
 MEMORY_NOTE = (
@@ -309,7 +320,9 @@ def memory_one(code: str, out: Path, workroot: Path) -> str:
     packet = json.loads((out / "paquetes" / f"{code}.json").read_text(encoding="utf-8"))
     t = f"Tablilla {packet['code']}. Esqueleto de las líneas que debes leer:\n" + json.dumps(packet["lineas"], ensure_ascii=False, indent=1)
     msg = {"type": "user", "message": {"role": "user", "content": [{"type": "text", "text": t}]}}
-    return _attempts("A", code, msg, {"partes": [{"type": "text", "text": t}]}, instructions() + MEMORY_NOTE, "memoria", workroot, READERS["A"])
+    codes = sorted({c for ln in packet["lineas"] for c in ln["numerales_a_contar"]})
+    return _attempts("A", code, msg, {"partes": [{"type": "text", "text": t}]}, instructions() + MEMORY_NOTE, "memoria", workroot,
+                     READERS["A"], schema_for(codes))
 
 
 def label_one(code: str, out: Path, workroot: Path) -> str:
@@ -353,6 +366,7 @@ def selftest() -> None:
     assert [p["label"] for p in imgs][:6] == ["vista_general", "recorte_1", "recorte_2", "recorte_3", "glifo_N01", "glifo_N14"]
     assert {p["label"] for p in imgs} >= {f"glifo_{c}" for c in BASE_GLYPHS}
     assert "N39~a" in SIGNS and "N01" in SIGNS
+    assert "N39~t" in json.dumps(schema_for(["N39~t"])) and "N39~t" not in json.dumps(SCHEMA)
     assert "--tools" in claude_cmd("m", "s", SCHEMA) and "" in claude_cmd("m", "s", SCHEMA)
     assert "cdli" not in instructions().lower(), "las instrucciones no deben nombrar la fuente de las fotos"
     print("p08c_lectores selftest OK: recortes, mensaje, comando aislado")

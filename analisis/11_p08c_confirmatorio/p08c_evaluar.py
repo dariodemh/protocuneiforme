@@ -14,21 +14,24 @@ cuentas se suman. Para cada lector:
 Desviación concordante (DC): ambos lectores evaluables, ambos ≠ ATF e iguales entre sí (incluye extras iguales).
 
 Puntos finales:
-- E1 exactitud por lector en CONTROLES = aciertos / (tokens evaluables + extras); los extras son errores.
+- E1 exactitud por lector en CONTROLES = aciertos / (tokens evaluables + extras + tokens de líneas mal
+  ubicadas); extras y líneas mal ubicadas cuentan como errores.
   IC de Wilson 95 %. Cobertura evaluable y líneas mal ubicadas por brazo.
 - E2 kappa de Cohen entre lectores (categorías = cuentas); IC 95 % por bootstrap de tablillas.
 - COMPUERTA: aislamiento verificado en todas las transcripciones de todos los intentos y cada lectura igual
   a la salida de su transcripción; κ ≥ 0.6; exactitud E1 ≥ 0.90 en ambos; cobertura en controles ≥ 0.50
   en ambos; controles con ≥ 1 DC ≤ 2 de 20; sham con cierre forzado ≤ 1 (de 12). Si falla: E3 =
   `no_interpretable` y E4 es exploratorio.
-- E3 (única prueba confirmatoria; nivel tablilla, calibrada). *Acierto* = DC en un token con un locus
-  predicho de cambio de cuenta y con una de las cuentas predichas (los loci de signo ausente no cuentan).
-  Se compara la proporción de discrepancias frescas con ≥ 1 acierto frente a la de **pseudo-discrepancias**:
-  cada control L1 recibe, por turno determinista, el Δ de una discrepancia fresca y sus loci predichos se
-  calculan con la misma regla (±1/±2 en un token que cierre ese Δ). Como el ATF de los controles es
-  correcto, un acierto en una pseudo-discrepancia es error del lector por construcción: la tasa pseudo
-  calibra exactamente el sesgo de contar mal, en la dirección "predicha", los signos pequeños de cuenta
-  alta. Fisher exacta unilateral (mayor), α = 0.05. Con < 3 frescas o < 5 pseudo: `no_evaluable`.
+- E3 (única prueba confirmatoria; nivel tablilla, calibrada dos veces). Para frescas y pseudo se usa la
+  MISMA regla lineal de loci: un token (línea, signo) con valor v en el lado s (anverso/partida = +1,
+  reverso/total de caso = −1) es locus con cuenta ATF + d si s·d·v = Δ, d ∈ {±1, ±2}. *Acierto* = DC con
+  la cuenta predicha; *anti-acierto* = DC con la cuenta espejo (ATF − d) en el mismo token. Una tablilla es
+  *positiva* si aciertos > anti-aciertos. Calibración 1 (dificultad y tipo de token): un error de lectura
+  simétrico produce aciertos y anti-aciertos por igual. Calibración 2 (sesgo direccional): las
+  **pseudo-discrepancias**, controles L1 que reciben por turno determinista el Δ de una discrepancia fresca;
+  su ATF es correcto, así que todo positivo en ellas es error del lector. Fisher exacta unilateral (mayor)
+  de positivas frescas frente a positivas pseudo, α = 0.05. Con < 3 frescas o < 5 pseudo: `no_evaluable`.
+  Sensibilidad: frescas de tablilla completa en el sistema S frente a pseudo en S.
 - E4 clasificación de cada discrepancia (sistema primario de P01c):
   `errata_candidata`: ≥ 1 acierto y, sustituyendo todas las DC, la ecuación cierra;
   `ATF_confirmado_por_foto`: todos los tokens con locus predicho de cambio de cuenta son evaluables por ambos
@@ -165,7 +168,7 @@ def reader_view(reading: dict | None, atf: dict[tuple[int, str], int], confident
                 lx[(i, s)] = c
         atf_keys = [(i, s) for s in lines_signs.get(i, set())]
         if len(atf_keys) >= 2 and all(k in lv for k in atf_keys) and all(lv[k] != atf[k] for k in atf_keys):
-            misplaced.add(i)
+            misplaced.add(i)  # en E1 sus tokens cuentan como errores (ver tablet_analysis)
             continue
         localized.add(i)
         vals.update(lv)
@@ -186,17 +189,29 @@ def predicted_absent(t: dict) -> set[tuple[int, str]]:
     return {(int(d["entry_index"]), str(d["sign"])) for d in t.get("predicted_loci", []) if d.get("kind") == "missing_sign"}
 
 
+def hits_and_mirror(loci: dict[tuple[int, str], set[int]], dc: dict[tuple[int, str], int], atf: dict) -> tuple[int, int]:
+    hits = anti = 0
+    for k, cs in loci.items():
+        if k not in dc:
+            continue
+        mirror = {2 * atf[k] - c for c in cs} - cs
+        hits += dc[k] in cs
+        anti += dc[k] in mirror
+    return hits, anti
+
+
 def tablet_analysis(t: dict, ra: dict | None, rb: dict | None, closes: Callable[[dict, dict], bool],
-                    confident=CONFIDENT, pred: dict | None = None) -> dict[str, Any]:
+                    confident=CONFIDENT, e3_loci: dict | None = None) -> dict[str, Any]:
     atf = _atf(t)
     va, xa, la, ma = reader_view(ra, atf, confident)
     vb, xb, lb, mb = reader_view(rb, atf, confident)
-    pred = predicted_count_changes(t) if pred is None else pred
+    pred = predicted_count_changes(t)  # loci de P01c (para E4)
     absent = predicted_absent(t)
 
     dc: dict[tuple[int, str], int] = {k: va[k] for k in va if k in vb and va[k] == vb[k] != atf[k]}
     dc.update({k: xa[k] for k in xa if xb.get(k) == xa[k]})
     hits = sum(1 for k, cs in pred.items() if k in dc and dc[k] in cs)
+    e3_hits, e3_anti = hits_and_mirror(e3_loci or {}, dc, atf)
     closes_after = bool(dc) and closes(t, dc)
     all_pred_confirmed = (
         bool(pred)
@@ -212,11 +227,13 @@ def tablet_analysis(t: dict, ra: dict | None, rb: dict | None, closes: Callable[
     return {
         "code": t["code"], "p_number": t["p_number"], "arm": t["arm"], "n_tokens_atf": len(atf),
         "evaluables": {"A": len(va), "B": len(vb)},
+        "tokens_mal_ubicados": {"A": sum(1 for k in atf if k[0] in ma), "B": sum(1 for k in atf if k[0] in mb)},
         "aciertos_atf": {"A": sum(va[k] == atf[k] for k in va), "B": sum(vb[k] == atf[k] for k in vb)},
         "extras": {"A": len(xa), "B": len(xb)},
         "lineas_mal_ubicadas": {"A": sorted(ma), "B": sorted(mb)},
         "dc": [{"line": k[0], "sign": k[1], "atf": atf.get(k, 0), "lectores": v, "predicho": k in pred} for k, v in sorted(dc.items())],
-        "aciertos_en_loci": hits, "n_loci_predichos": len(pred), "cierra_con_dc": closes_after, "clase": cls,
+        "aciertos_en_loci_p01c": hits, "n_loci_predichos": len(pred), "cierra_con_dc": closes_after, "clase": cls,
+        "e3": {"n_loci": len(e3_loci or {}), "aciertos": e3_hits, "anti_aciertos": e3_anti, "positiva": e3_hits > e3_anti},
         "_kappa_pairs": [(str(va[k]), str(vb[k])) for k in va if k in vb],
     }
 
@@ -224,14 +241,19 @@ def tablet_analysis(t: dict, ra: dict | None, rb: dict | None, closes: Callable[
 # --------------------------------------------------------------------------- pseudo-discrepancias
 
 
+SIDE = {"anverso": 1, "partida": 1, "reverso": -1, "total_de_caso": -1}
+
+
 def pseudo_loci(t: dict, delta: Fraction, values: dict[str, Fraction]) -> dict[tuple[int, str], set[int]]:
-    """Loci que 'cerrarían' un descuadre ficticio Δ = Σ reverso − Σ anverso en un control L1."""
+    """Loci lineales que cerrarían un descuadre Δ. Convención de P01: Δ = Σ reverso − Σ anverso en tablilla
+    completa y Δ = total de caso − Σ partidas en intra-caso; de ahí lado +1 para anverso/partida y −1 para
+    reverso/total. Se usa igual para frescas (Δ real) y pseudo (Δ ficticio)."""
     out: dict[tuple[int, str], set[int]] = {}
     for tk in t["atf_tokens"]:
         v = values.get(tk["sign"])
         if v is None:
             continue
-        side = 1 if t["roles"][tk["line"]] == "anverso" else -1
+        side = SIDE[t["roles"][tk["line"]]]
         for d in EDIT_DELTAS:
             if tk["count"] + d >= 0 and side * d * v == delta:
                 out.setdefault((tk["line"], tk["sign"]), set()).add(tk["count"] + d)
@@ -308,9 +330,13 @@ def isolation_audit(transcripts: dict[str, list[Path]], readings: dict[str, dict
 
 
 def _e3(fresh_rows: list[dict], pseudo_rows: list[dict]) -> dict[str, Any]:
-    a, n1 = sum(1 for r in fresh_rows if r["aciertos_en_loci"]), len(fresh_rows)
-    c, n2 = sum(1 for r in pseudo_rows if r["aciertos_en_loci"]), len(pseudo_rows)
-    return {"frescas_con_acierto": f"{a}/{n1}", "pseudo_con_acierto": f"{c}/{n2}",
+    fr = [r for r in fresh_rows if r["e3"]["n_loci"]]
+    a, n1 = sum(1 for r in fr if r["e3"]["positiva"]), len(fr)
+    c, n2 = sum(1 for r in pseudo_rows if r["e3"]["positiva"]), len(pseudo_rows)
+    return {"frescas_positivas": f"{a}/{n1}", "pseudo_positivas": f"{c}/{n2}",
+            "frescas_sin_loci_lineales": len(fresh_rows) - len(fr),
+            "aciertos_y_anti_frescas": [sum(r["e3"]["aciertos"] for r in fr), sum(r["e3"]["anti_aciertos"] for r in fr)],
+            "aciertos_y_anti_pseudo": [sum(r["e3"]["aciertos"] for r in pseudo_rows), sum(r["e3"]["anti_aciertos"] for r in pseudo_rows)],
             "p_fisher_unilateral": fisher_greater(a, n1, c, n2) if n1 and n2 else None}
 
 
@@ -323,6 +349,11 @@ def evaluate(truth: dict, readings: dict[str, dict[str, dict]], closes: Callable
     pseudo = assign_pseudo(truth, values_of)
     by_code = {t["code"]: t for t in truth["tablets"]}
 
+    def e3_loci_of(t: dict) -> dict | None:
+        if t["arm"] != "discrepancia_fresca":
+            return None
+        return pseudo_loci(t, Fraction(str(t["diff_atf"])), values_of(t["system"]))
+
     def run(confident=CONFIDENT, exclude=frozenset()):
         rows, prow = [], []
         for t in truth["tablets"]:
@@ -330,15 +361,16 @@ def evaluate(truth: dict, readings: dict[str, dict[str, dict]], closes: Callable
                 continue
             ra = readings.get("A", {}).get(t["code"]) if valid["A"] else None
             rb = readings.get("B", {}).get(t["code"]) if valid["B"] else None
-            rows.append(tablet_analysis(t, ra, rb, closes, confident))
+            rows.append(tablet_analysis(t, ra, rb, closes, confident, e3_loci=e3_loci_of(t)))
         for ps in pseudo:
             if ps["code"] in exclude:
                 continue
             t = by_code[ps["code"]]
             ra = readings.get("A", {}).get(t["code"]) if valid["A"] else None
             rb = readings.get("B", {}).get(t["code"]) if valid["B"] else None
-            r = tablet_analysis({**t, "arm": "pseudo"}, ra, rb, lambda *_: False, confident, pred=ps["loci"])
+            r = tablet_analysis({**t, "arm": "pseudo"}, ra, rb, lambda *_: False, confident, e3_loci=ps["loci"])
             r["delta_ficticio"] = ps["delta"]
+            r["system"], r["structure"] = t["system"], t["structure"]
             prow.append(r)
         return rows, prow
 
@@ -352,9 +384,11 @@ def evaluate(truth: dict, readings: dict[str, dict[str, dict]], closes: Callable
         ev = sum(r["evaluables"][rd] for r in controls)
         ok = sum(r["aciertos_atf"][rd] for r in controls)
         ex = sum(r["extras"][rd] for r in controls)
+        mt = sum(r["tokens_mal_ubicados"][rd] for r in controls)
+        den = ev + ex + mt
         e1[rd] = {"valido": valid[rd], "tokens_control": sum(r["n_tokens_atf"] for r in controls), "evaluables": ev,
-                  "extras_falsos": ex, "aciertos": ok, "exactitud": round(ok / (ev + ex), 4) if ev + ex else None,
-                  "ic95": wilson(ok, ev + ex)}
+                  "extras_falsos": ex, "tokens_mal_ubicados": mt, "aciertos": ok,
+                  "exactitud": round(ok / den, 4) if den else None, "ic95": wilson(ok, den)}
         cov[rd] = {arm: (round(sum(r["evaluables"][rd] for r in rs) / max(1, sum(r["n_tokens_atf"] for r in rs)), 4) if rs else None)
                    for arm, rs in by_arm.items()}
         mis[rd] = {arm: sum(len(r["lineas_mal_ubicadas"][rd]) for r in rs) for arm, rs in by_arm.items()}
@@ -401,6 +435,12 @@ def evaluate(truth: dict, readings: dict[str, dict[str, dict]], closes: Callable
                 "E4": {a: classes([r for r in rs if r["arm"] == a]) for a in ("discrepancia_fresca", "discrepancia_previa")}}
 
     labeled = frozenset(c for c, v in labels.items() if v)
+    fresh_s = [r for r in fresh if by_code[r["code"]]["system"] == "S" and by_code[r["code"]]["structure"] != "intra_case"]
+    pseudo_s = [r for r in prows if r["system"] == "S"]
+    composition = {
+        "pseudo": dict(Counter(f"{r['system']}/{r['structure']}" for r in prows)),
+        "frescas": dict(Counter(f"{by_code[r['code']]['system']}/{by_code[r['code']]['structure']}" for r in fresh)),
+    }
 
     mem = None
     if memory:
@@ -408,8 +448,8 @@ def evaluate(truth: dict, readings: dict[str, dict[str, dict]], closes: Callable
         mc = [r for r in mrows if r["arm"] == "control"]
         ev, ok = sum(r["evaluables"]["A"] for r in mc), sum(r["aciertos_atf"]["A"] for r in mc)
         mem = {"exactitud_sin_foto_en_controles": round(ok / ev, 4) if ev else None, "ic95": wilson(ok, ev), "tokens": ev,
-               "frescas_con_acierto_sin_foto": f"{sum(1 for r in mrows if r['arm'] == 'discrepancia_fresca' and r['aciertos_en_loci'])}/"
-                                               f"{sum(1 for r in mrows if r['arm'] == 'discrepancia_fresca')}"}
+               "frescas_con_acierto_p01c_sin_foto": f"{sum(1 for r in mrows if r['arm'] == 'discrepancia_fresca' and r['aciertos_en_loci_p01c'])}/"
+                                                    f"{sum(1 for r in mrows if r['arm'] == 'discrepancia_fresca')}"}
 
     e5 = []
     by_p = {r["p_number"]: r for r in rows}
@@ -443,6 +483,8 @@ def evaluate(truth: dict, readings: dict[str, dict[str, dict]], closes: Callable
         "dc_en_controles": {"tablillas_con_dc": control_dc, "de": len(controls)},
         "compuerta": {"pasa": gate, "criterios": criteria},
         "E3_prueba_primaria": e3,
+        "E3_composicion": composition,
+        "E3_sensibilidad_S_tablilla_completa": _e3(fresh_s, pseudo_s),
         "E4_clasificacion": {arm: classes(rs) for arm, rs in by_arm.items()},
         "sensibilidad": {"solo_alta": sens(confident=frozenset({"alta"})),
                          "sin_fotos_con_escritura_moderna": {"excluidas": len(labeled), **sens(exclude=labeled)}},
@@ -564,8 +606,8 @@ def selftest() -> None:
     truth, readings, closes, values_of = _synthetic()
     res = evaluate(truth, readings, closes, values_of)
     assert res["compuerta"]["pasa"], res["compuerta"]
-    assert res["E3_prueba_primaria"]["frescas_con_acierto"] == "5/8", res["E3_prueba_primaria"]
-    assert res["E3_prueba_primaria"]["pseudo_con_acierto"] == "0/20", res["E3_prueba_primaria"]
+    assert res["E3_prueba_primaria"]["frescas_positivas"] == "5/8", res["E3_prueba_primaria"]
+    assert res["E3_prueba_primaria"]["pseudo_positivas"] == "0/20", res["E3_prueba_primaria"]
     assert res["E3_prueba_primaria"]["veredicto"] == "apoyado"
     assert res["E4_clasificacion"]["discrepancia_fresca"] == {"errata_candidata": 5, "ATF_confirmado_por_foto": 3}
 
@@ -579,7 +621,18 @@ def selftest() -> None:
                         lec["count"] = 6  # sobrecuentan +1 la N01 del total
     res_b = evaluate(truth, biased, closes, values_of)
     assert res_b["E3_prueba_primaria"]["veredicto"] in ("no_apoyado", "no_interpretable"), res_b["E3_prueba_primaria"]
-    assert int(res_b["E3_prueba_primaria"]["pseudo_con_acierto"].split("/")[0]) >= 12
+    assert int(res_b["E3_prueba_primaria"]["pseudo_positivas"].split("/")[0]) >= 12
+
+    # Tablillas difíciles: error simétrico (±1 en el mismo token) en las frescas -> sin positivas netas
+    sym = json.loads(json.dumps(readings))
+    for i in range(8):
+        for r in ("A", "B"):
+            for ln in sym[r][f"D{i}"]["lineas"]:
+                for lec in ln["lecturas"]:
+                    if ln["index"] == 0 and lec["sign"] == "N01":
+                        lec["count"] = 3 if i < 5 else 4  # cuenta espejo (ATF − 1), no la predicha
+    res_s = evaluate(truth, sym, closes, values_of)
+    assert res_s["E3_prueba_primaria"]["frescas_positivas"] == "0/8" and res_s["E3_prueba_primaria"]["aciertos_y_anti_frescas"] == [0, 5]
 
     # Lectores que fuerzan sumas: los sham cierran -> la compuerta falla
     forced = json.loads(json.dumps(readings))
@@ -600,6 +653,15 @@ def selftest() -> None:
     assert evaluate(truth, extra, closes, values_of)["E1_exactitud_en_controles"]["A"]["exactitud"] < 0.90
 
     # Línea mal ubicada: todos los tokens de la línea distintos -> se descarta, no produce DC
+    # ...y en E1 cuenta como error
+    mres = json.loads(json.dumps(readings))
+    for i in range(20):
+        for ln in mres["A"][f"C{i:02d}"]["lineas"]:
+            if ln["index"] == 1:
+                for lec in ln["lecturas"]:
+                    lec["count"] += 3
+    e1m = evaluate(truth, mres, closes, values_of)["E1_exactitud_en_controles"]["A"]
+    assert e1m["tokens_mal_ubicados"] == 40 and e1m["exactitud"] < 0.90
     v, x, loc, mis = reader_view({"lineas": [{"index": 1, "localizada": True, "lecturas": [
         {"sign": "N14", "count": 3, "confianza": "alta"}, {"sign": "N01", "count": 7, "confianza": "alta"}], "otros_numerales": []}]},
         {(1, "N14"): 1, (1, "N01"): 2})

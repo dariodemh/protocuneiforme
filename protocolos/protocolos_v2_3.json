@@ -69,6 +69,12 @@
       "protocolo": "P01 (v2.0, implementación)",
       "hecho": "La variante L2 de v2.0 cuenta como no trivial un anverso de una línea que el reverso repite dos veces (el mismo número tres veces).",
       "consecuencia": "P01c la marca como exacta trivial, igual que la forma L2g con un solo subtotal."
+    },
+    {
+      "id": "D20",
+      "protocolo": "P01 (v2.0, implementación del colapso L1c)",
+      "hecho": "El colapso de subcasos se dispara también cuando subcasos PARALELOS coinciden por azar (p. ej. `1.a 1(N01) UDUNITA` = `1.b 1(N01) MASZ`, 1 = 1). Tras ese colapso espurio, una L2g genuina deja de detectarse: P387747 (CUSAS 31, 059: anverso 7 × 1; reverso 3 + 2 + 2 = 7 y gran total 7) y P464156.",
+      "consecuencia": "P01c no cambia la regla (probar entradas crudas tras un colapso real contaría dos veces). P08c no usa como discrepancia ninguna tablilla que cierre con L2g sobre las entradas sin colapsar en algún sistema (filtro de robustez)."
     }
   ],
   "protocols": [
@@ -96,7 +102,7 @@
       ],
       "pregunta": "¿Cuántas discrepancias aritméticas del ATF del CDLI son erratas de transliteración (la foto cierra la cuenta) y cuántas reproduce la arcilla? ¿Es la lectura ciega por modelos de visión lo bastante fiable para responderlo?",
       "brazos": {
-        "discrepancia_fresca": "Todas las discrepancias de P01c que cumplen la regla de selección de P08b (Nivel A, sin provisionales, categorías off_by_one_wedge / small_unit_error / missing_or_extra_entry / carry_or_base_error, ecuación real: total >= 5, >= 1 locus predicho, cobertura al azar < 0.85), nunca inspeccionadas visualmente y con foto. Es la población completa, no una muestra.",
+        "discrepancia_fresca": "Todas las discrepancias de P01c que cumplen la regla de selección de P08b (Nivel A, sin provisionales, categorías off_by_one_wedge / small_unit_error / missing_or_extra_entry / carry_or_base_error, ecuación real: total >= 5, >= 1 locus predicho, cobertura al azar < 0.85), nunca inspeccionadas visualmente y con foto. Es la población completa, no una muestra. Filtro de robustez (D20): se excluye toda discrepancia de tablilla completa que cierre con L2g sobre las entradas sin colapsar en algún sistema.",
         "control": "20 tablillas exactas de P01c (Nivel A, sin provisionales, no triviales, total >= 5, tablilla completa), frescas y con foto, por barajado con semilla 20261211.",
         "sham": "8 tablillas exactas L1 (>= 2 líneas de anverso) y 4 casos intra-caso exactos (>= 2 partidas), frescos y con foto, a los que se oculta en el esqueleto la línea o partida de menor valor entre las que valen 1-2 unidades base. La ecuación reducida queda descuadrada por 1-2 unidades, como las discrepancias reales: detecta lectores que empujan cuentas para cerrar.",
         "discrepancia_previa": "Discrepancias elegibles ya inspeccionadas (Ronda 4, piloto P08, Ronda 5c). Solo descriptivo (E5).",
@@ -107,16 +113,16 @@
         "A": "claude-opus-5-5",
         "B": "claude-sonnet-5-5",
         "aislamiento": "Una invocación nueva de `claude -p` por (lector, tablilla), en una carpeta vacía fuera del repositorio, con --setting-sources '' --tools '' --strict-mcp-config --no-session-persistence --system-prompt <instrucciones congeladas> --json-schema <esquema>. Sin herramientas, archivos, web, MCP, CLAUDE.md, memoria ni repositorio.",
-        "entrada": "Esqueleto (cara, columna, etiqueta de línea, signos acompañantes, tipos de numeral sin cuentas ni roles), vista general reducida, recortes deterministas de 1000 px con 150 px de solape a resolución nativa (máx. 12; si no, escala menor) y el dibujo de referencia de cada código (lista de signos de Englund, CC BY). Siempre se envían además los glifos de N01, N14, N34, N45, N48 y N50. El campo `sign` está restringido a los códigos metrológicos.",
+        "entrada": "Esqueleto (cara, columna, etiqueta de línea, signos acompañantes, tipos de numeral sin cuentas ni roles), vista general reducida, recortes deterministas de 1000 px con 150 px de solape a resolución nativa (máx. 12; si no, escala menor) y el dibujo de referencia de cada código (lista de signos de Englund, CC BY). Siempre se envían además los glifos de N01, N14, N34, N45, N48 y N50. El campo `sign` está restringido a los códigos metrológicos más las variantes literales del esqueleto.",
         "politica": "Una lectura por (lector, tablilla); una lectura válida no se repite jamás; solo se reintentan fallos de infraestructura, hasta 3 intentos, todos en intentos.jsonl; sin lectura tras 3 intentos = no evaluable. Se guarda la transcripción de todos los intentos, válidos o no; cada lectura debe coincidir con la salida de su transcripción. Registro de solo-añadir: ejecuciones.log.",
         "etiquetas": "Pase aislado de claude-sonnet-5-5 que dice si cada foto lleva escritura moderna (sin contar numerales), para un análisis de sensibilidad.",
         "control_memoria": "El lector A recibe solo el esqueleto (sin foto) y adivina las cuentas; descriptivo, para detectar memoria de ediciones publicadas."
       },
       "puntos_finales": {
-        "E1": "Exactitud por lector en controles = aciertos / (tokens evaluables + extras), con los extras como errores; IC de Wilson 95 %. Cobertura por brazo.",
+        "E1": "Exactitud por lector en controles = aciertos / (tokens evaluables + extras + tokens de líneas mal ubicadas); extras y líneas mal ubicadas son errores. IC de Wilson 95 %. Cobertura y líneas mal ubicadas por brazo.",
         "E2": "Kappa de Cohen entre lectores (categorías = cuentas), IC 95 % por bootstrap de tablillas (2 000 remuestreos).",
         "compuerta": "Aislamiento verificado en las transcripciones de todos los intentos y cada lectura igual a la salida de su transcripción; κ >= 0.6; exactitud E1 >= 0.90 en ambos lectores; cobertura en controles >= 0.50 en ambos; controles con >= 1 desviación concordante <= 2 de 20; sham con cierre forzado <= 1 de 12. Si falla: E3 = no_interpretable y E4 es exploratorio.",
-        "E3_primaria": "Única prueba confirmatoria, a nivel de tablilla y calibrada: proporción de discrepancias frescas con >= 1 acierto (desviación concordante en un token con locus predicho de cambio de cuenta y con una de las cuentas predichas) frente a la de pseudo-discrepancias. Fisher exacta unilateral (mayor), α = 0.05. Con < 3 frescas o < 5 pseudo: no_evaluable.",
+        "E3_primaria": "Única prueba confirmatoria, a nivel de tablilla y calibrada dos veces. Frescas y pseudo usan la MISMA regla lineal de loci: token con valor v en el lado s (anverso/partida +1, reverso/total de caso −1) es locus con cuenta ATF+d si s·d·v = Δ, d ∈ {±1, ±2}. Acierto = desviación concordante con la cuenta predicha; anti-acierto = con la cuenta espejo ATF−d. Tablilla positiva si aciertos > anti-aciertos (cancela dificultad y tipo de token). Fisher exacta unilateral (mayor) de positivas frescas frente a positivas pseudo (cancela el sesgo direccional), α = 0.05. Con < 3 frescas (con loci) o < 5 pseudo: no_evaluable. Se informa la composición por sistema/estructura y una sensibilidad restringida a frescas de tablilla completa en S frente a pseudo en S.",
         "E4": "errata_candidata (>= 1 acierto y, sustituyendo todas las desviaciones concordantes, la ecuación cierra en el sistema primario de P01c); ATF_confirmado_por_foto (todos los tokens con locus predicho de cambio de cuenta evaluables por ambos e iguales al ATF, ningún signo ausente predicho visto, ninguna desviación concordante); indeterminado.",
         "E_sham": "Tablillas sham cuyas desviaciones concordantes hacen cerrar la ecuación reducida.",
         "sensibilidad": "E3 y E4 con solo confianza alta; E3 y E4 sin las fotos con escritura moderna.",
@@ -130,7 +136,8 @@
         "La foto no distingue un error del escriba de un supuesto estructural o metrológico equivocado, ni de convenciones contables documentadas (entradas BA KI, valores de referencia; Monaco 2005).",
         "El orquestador tuvo acceso técnico a la verdad sellada (no se pudo cifrar con una clave humana en una ejecución autónoma); la evidencia de ausencia de ejecuciones selectivas es intentos.jsonl y la cronología de git.",
         "Potencia: con pocas discrepancias frescas, E3 solo detecta efectos grandes; un resultado no significativo no es evidencia de ausencia.",
-        "El esqueleto del sham omite una casilla que el lector sí ve en la foto."
+        "El esqueleto del sham omite una casilla que el lector sí ve en la foto.",
+        "La distribución de Δ, sistemas y estructuras no coincide entre frescas y pseudo (las pseudo son controles L1; cada una toma el primer Δ factible); se informa la composición y una sensibilidad en S."
       ],
       "orden_de_ejecucion": [
         "1. Congelar v2.3 (este archivo + code_sha256 + inputs_sha256) en un commit propio.",
@@ -141,10 +148,31 @@
       ]
     }
   ],
-  "code_sha256": {},
-  "revision_adversarial": "analisis/11_p08c_confirmatorio/revision_adversarial.md: dos rondas sobre el borrador. Ronda 1: 7 bloqueantes, 5 importantes, 5 menores. Ronda 2 (tras el rediseño): E3 seguía confundido a nivel de token y el sham no detectaba empujones de ±1; ambos rehechos. No incorporado: cifrado de la verdad sellada (n.º 11), declarado como límite.",
+  "code_sha256": {
+    "src/p01c.py": "cdbd4aa97e61e8e75a1d20071a7884b1dff5684bba1661554053469aba402d5c",
+    "src/arithmetic_audit.py": "3bda411e645b786a29e2a60dbc4e1899d15a47068ba23b4da463a4b1611780f7",
+    "src/atf_parser.py": "3474cef8ae219848dbf10378c74c61ddbaeaa4b91be94cd7e4a36997ca29cbb2",
+    "src/metrology.py": "fb8a9ed423174df25e015b062c2d7b9e5ebc135f8212f1632325250da9dd218a",
+    "src/verify.py": "30ed7a18a6e450e610ab1c906075c467ba2a8f8ce39b1102d5a44b9f6be1840c",
+    "run_pipeline.py": "e0b4b6b43f106e9b794c1360eff7feef1804e182e2efc0717f7a47f6ec2b19dd",
+    "config.py": "93d53b959ff6ff6cf7f26af64ae978a941bcedbd7ce2547e3c513a168e136611",
+    "analisis/04_prediccion_ciega/registrar_predicciones.py": "9001d83df3d7421e024cca3418e81f6a51c4b3bc2dc33076518f558969df4725",
+    "analisis/09_v2_2/p08b_preparar_v2_2.py": "f0ff4e1ca2c013f11e67b889a3786dd7b72d937ceb5a8ff4a1524ecdef89ab96",
+    "analisis/11_p08c_confirmatorio/p08c_preparar.py": "8ba28a0a1c92a303f00f17bc72f7f58d355c6a0350a6845fc313d1c7b96b35cb",
+    "analisis/11_p08c_confirmatorio/p08c_lectores.py": "96ac561fa850559e43c59b7235e7e2073f8f08cd2ad6312b139498e62ba2e853",
+    "analisis/11_p08c_confirmatorio/p08c_evaluar.py": "55593ad766548cc33e5f9a1554f1309b8129c11cec85ffed4674d1f99163d34e",
+    "analisis/11_p08c_confirmatorio/instrucciones_lector.md": "091c1c9e068af2b789c7562d9c27cef2df71c67bf7b5b5f16d1ba0635d55935f",
+    "analisis/11_p08c_confirmatorio/clave_signos": "ec93580c802e46ac820160bc303a7db6a5e44536850b581b170993e562a7ba94"
+  },
+  "revision_adversarial": "analisis/11_p08c_confirmatorio/revision_adversarial.md: tres rondas sobre el borrador (7 bloqueantes en la 1.ª; E3 y sham rehechos en la 2.ª; regla de loci común y control de espejo en la 3.ª). Veredicto final del revisor: congelar con los límites declarados. No incorporado: cifrado de la verdad sellada (n.º 11), declarado como límite.",
   "validacion_externa_previa": {
     "replicacion_sala_limpia": "analisis/10_replicacion_sala_limpia/ (origen de D18)",
     "literatura": "analisis/13_literatura/informe.md: los valores metrológicos de S, ŠE, B y GAN2 coinciden con Englund 2004a figs. 4a/4b y con la wiki del CDLI."
+  },
+  "nota_ejecucion_previa": "Antes del congelamiento: selftests sintéticos de todos los scripts; una prueba de aislamiento del lector con un glifo de referencia (no con una foto del estudio); y una prueba en seco de ingeniería de P01c y de la selección de P08c en una carpeta temporal FUERA del repositorio, con comprobaciones HEAD de fotos y sin descargar ninguna foto ni hacer ninguna lectura, para detectar fallos de ejecución. La selección es determinista y no depende de ninguna lectura. Resultado de la prueba en seco: 6 discrepancias frescas (5 con loci lineales), 15 previas, 20 controles, 12 sham y 17 pseudo-discrepancias.",
+  "inputs_sha256": {
+    "outputs/parsed_tablets.json": "92add35c43ccbab8837c209b7c0176371d0e68c8b77a8cc8fcf77dd9b15415a8",
+    "outputs/arithmetic_audit.json": "d6fd1992d8e75457c3a8d55620f3ae52813919aee27e2bfd0daf613fa56bba70",
+    "outputs/errata_cdli.csv": "8b58f302f19e1809926e5193b984e22e865a29c9bf66eccccf410f8e60438d92"
   }
 }
