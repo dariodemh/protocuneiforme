@@ -1,0 +1,75 @@
+{
+  "version": "2.3.0",
+  "project": "proto_cuneiforme_audit",
+  "estado": "BORRADOR (no congelado)",
+  "base_protocols": [
+    {"file": "protocolos_congelados.json", "version": "2.0.0", "sha256": "7d5959a17be8dcfe2184a56778aa591c883078ad5162a0d4eee664037efa523a"},
+    {"file": "protocolos_v2_1.json", "version": "2.1.0", "sha256": "e91156ad605d043872b1ca74e20bfe799a1dc7571964568a061dc959c2a4b3d5"},
+    {"file": "protocolos_v2_2.json", "version": "2.2.0", "sha256": "4007092142e2b5d7a37b1b4170058021965f176ab5e4b5ea34809a0d0b70d3dd"}
+  ],
+  "corpus_snapshot_sha256": "6d39080fff8e72365f5173e52d33603186da763b31e4bcb426b8a32a10416873",
+  "random_seed": 20261211,
+  "regla": "v2.0, v2.1 y v2.2 permanecen congelados e intactos. v2.3 corrige un fallo de implementación de P01 hallado por una replicación independiente (P01c) y sustituye a P08b, que nunca se ejecutó, por un experimento realmente ciego (P08c). Este archivo se congela en un commit propio, anterior a cualquier ejecución sobre el corpus; src/verify.py comprueba ese orden.",
+
+  "desviaciones_documentadas_de_v2_2": [
+    {"id": "D12", "protocolo": "v2.2 (todos)", "hecho": "El sello de v2.2 y sus resultados entraron en el mismo commit (a940db8). El orden congelar→ejecutar no es verificable desde git; descansa en marcas de tiempo internas (sello 17:08:50 UTC).", "mitigacion": "Los cinco análisis sellados de v2.1 y v2.2 se re-ejecutaron el 2026-12-09 y reproducen sus resultados byte a byte (src/verify.py --rerun). A partir de v2.3, el sello debe ser ancestro estricto de los resultados (src/verify.py lo exige)."},
+    {"id": "D13", "protocolo": "P04b", "hecho": "El umbral J_sign >= 0.35 se fijó después de observar el falso positivo de v2.0 (J_sign = 0.16) y los pares verdaderos (>= 0.67). Es un umbral post hoc sobre los mismos datos.", "consecuencia": "P04b no es una confirmación independiente de P04; es un re-análisis. Sus 4 pares ya contaban con validación externa (2 publicados como duplicados: Monaco 2007, Englund 1998) o con la guarda de universo."},
+    {"id": "D14", "protocolo": "P04b", "hecho": "La BH 'empírica' se aplicó solo a 19 pares preseleccionados por similitud entre 803 266 (selección y prueba sobre los mismos datos), y con N = 5 000 sorteos la p mínima posible es 1/5 001 = 0.0002 (de ahí q = p = 0.0002 en los 4 pares).", "consecuencia": "La significación de los 4 pares descansa en la guarda hipergeométrica sobre el universo completo (log10 q_univ = -4.59, -3.03, -2.21, -1.80), que es la cifra que debe citarse. Esa guarda supone líneas independientes; las fórmulas administrativas la hacen optimista."},
+    {"id": "D15", "protocolo": "P08b", "hecho": "El manifiesto 'ciego' (blind_manifest_without_labels) incluía el P-number y la URL de CDLI de cada tablilla, desde donde se lee la transliteración, y la verdad sellada estaba en el mismo archivo legible.", "consecuencia": "P08b no era ciego. Nunca se ejecutó; P08c lo sustituye."},
+    {"id": "D16", "protocolo": "P08b", "hecho": "Incluía P009452, sin fotografía en CDLI (el piloto ya la había descartado por eso), y 11 tablillas ya inspeccionadas en el piloto P08 o en el triaje visual no ciego de la Ronda 4, entre ellas P387744 y P006250, que generaron la hipótesis de errata.", "consecuencia": "En P08c las tablillas inspeccionadas antes no cuentan para la prueba primaria; forman un brazo secundario de replicación."},
+    {"id": "D17", "protocolo": "P08b", "hecho": "Los controles de P08b no traían las líneas de la ecuación, de modo que no podían leerse con el mismo procedimiento que las discrepancias.", "consecuencia": "P08c reconstruye las líneas de todas las tablillas con la misma función."},
+    {"id": "D18", "protocolo": "P01 (v2.0, implementación)", "hecho": "Una replicación en sala limpia (analisis/10_replicacion_sala_limpia/) encontró 23 tablillas que P01 v2.0 clasifica como discrepancia y que cierran exactas. El texto congelado define L2 como 'subtotal + gran total en reverso', pero el código implementa solo la variante 'una línea del reverso = Σ anverso y otra = Σ resto del reverso'. La forma canónica (gran total G = Σ anverso = Σ subtotales del reverso; p. ej. P005379: 72 = 48 + 24) no se detectaba y aparecía como Σ reverso = 2 × Σ anverso.", "consecuencia": "errata_cdli.csv de v2.0 contiene discrepancias que no lo son. Las conclusiones de P01 no dependen de ello (es un recuento conservador). P01c corrige la implementación; la evidencia de errata y de errores de escriba se recalcula con P01c."},
+    {"id": "D19", "protocolo": "P01 (v2.0, implementación)", "hecho": "La variante L2 de v2.0 cuenta como no trivial un anverso de una línea que el reverso repite dos veces (el mismo número tres veces).", "consecuencia": "P01c la marca como exacta trivial, igual que la forma L2g con un solo subtotal."}
+  ],
+
+  "protocols": [
+    {
+      "id": "P01c",
+      "name": "Auditoria_Aritmetica_con_L2_Canonica_v2_3",
+      "script": "src/p01c.py",
+      "tipo": "corrección de implementación (no es una hipótesis nueva)",
+      "cambio": "Idéntico a P01 v2.0 (mismo parser, metrología, niveles de daño, estructuras L1/L1c/L2/L3, intra-caso, nulo de 200 tablas aleatorias con orden de signos y semilla 20261208) más la estructura L2g, evaluada solo si v2.0 no encontró ninguna, y la regla de trivialidad de D19.",
+      "prediccion_declarada": "Ya se sabe por la replicación que unas 23 tablillas pasarán de discrepancia a exacta. Por eso P01c no se presenta como confirmación: se presenta como recuento corregido. Se informa la comparación completa con v2.0 y con la réplica, incluidas las tablillas que la réplica y P01c sigan clasificando distinto.",
+      "pass_criterion": "El mismo de P01 v2.0 (ecuaciones exactas no triviales en Nivel A por encima del percentil 99 del nulo, p <= 0.01).",
+      "outputs": ["analisis/12_p01c/arithmetic_audit.json", "analisis/12_p01c/errata_cdli.csv", "analisis/12_p01c/comparacion_v2_0.json"]
+    },
+    {
+      "id": "P08c",
+      "name": "Lectura_Ciega_Confirmatoria_v2_3",
+      "scripts": ["analisis/11_p08c_confirmatorio/p08c_preparar.py", "analisis/11_p08c_confirmatorio/p08c_evaluar.py"],
+      "pregunta": "¿Cuántas de las discrepancias aritméticas del ATF del CDLI son erratas de transliteración (la foto cierra la cuenta) y cuántas son errores del escriba (la foto reproduce el error)? ¿Y es la lectura ciega por modelos de visión lo bastante fiable para responderlo?",
+      "brazos": {
+        "discrepancia_fresca": "Todas las discrepancias de P01c que cumplen la regla de selección de P08b (Nivel A, sin signos provisionales, categorías off_by_one_wedge / small_unit_error / missing_or_extra_entry / carry_or_base_error, ecuación real con total >= 5, >= 1 locus predicho y cobertura al azar < 0.85), nunca inspeccionadas visualmente y con foto en CDLI. Es la población completa, no una muestra.",
+        "control": "20 tablillas exactas de P01c (Nivel A, sin provisionales, no triviales, total >= 5, estructura de tablilla completa), frescas y con foto, por barajado con semilla 20261211. Allí el ATF cierra la cuenta y es correcto con probabilidad muy alta: miden la exactitud real de los lectores.",
+        "discrepancia_previa": "Las discrepancias elegibles que ya se inspeccionaron (Ronda 4, piloto P08, Ronda 5c). Solo análisis secundario de replicación (E5)."
+      },
+      "exclusion_previa": "Tablillas inspeccionadas visualmente antes de v2.3: las 12 del triaje de la Ronda 4 y todas las del piloto P08 y la Ronda 5c (analisis/04_prediccion_ciega/lectura*/).",
+      "declaracion_orquestador": "Antes del congelamiento, el orquestador vio una miniatura (270x900 px) de la foto de P004248 para comprobar que las fotos de CDLI no llevan rótulos impresos. No contó numerales. P004248 no se excluye.",
+      "ceguera": [
+        "Fotos re-codificadas solo con los píxeles (sin EXIF/XMP/IPTC) y renombradas con un código derivado de una sal secreta de 128 bits.",
+        "Fotos, paquetes y verdad sellada viven FUERA del repositorio hasta la revelación; en el repositorio solo entra el SHA-256 de verdad_sellada.json, en un commit anterior a la primera lectura.",
+        "El lector recibe, por línea de la ecuación: cara, columna, etiqueta de línea, signos no numéricos acompañantes y los TIPOS de numeral a contar, nunca las cuentas. Con eso no puede saber si la suma cierra.",
+        "Instrucciones congeladas en instrucciones_lector.md. Los lectores no reciben el repositorio, ni el ATF, ni la hipótesis, ni la proporción de brazos."
+      ],
+      "lectores": "Dos lectores de modelos distintos (A = Claude Opus 5.5, B = Claude Sonnet 5.5), sin contexto previo, cada uno en lotes de 12 tablillas en orden aleatorio propio.",
+      "auditoria_de_fuga": "Antes de revelar la verdad se buscan en la transcripción completa de cada lector las cadenas de p08c_evaluar.FORBIDDEN (rutas del corpus, de resultados, de la verdad sellada y dominios de CDLI). Un lector con coincidencias queda excluido; con un solo lector válido la compuerta falla.",
+      "puntos_finales": {
+        "E1": "Exactitud por lector en los controles: tokens evaluables (confianza alta o media) con cuenta = ATF; IC de Wilson 95 %.",
+        "E2": "Kappa de Cohen entre lectores sobre los tokens que ambos evalúan (categorías = cuentas).",
+        "compuerta": "κ >= 0.6, exactitud E1 >= 0.80 en ambos lectores y cobertura evaluable en controles >= 0.50 en ambos. Si falla: E3 = no_interpretable y E4 es exploratorio.",
+        "E3_primaria": "Fisher exacta unilateral (mayor): proporción de tablillas con >= 1 desviación concordante (ambos lectores difieren del ATF y coinciden entre sí) en discrepancias frescas frente a controles. α = 0.05. Es la única prueba confirmatoria.",
+        "E4": "Clasificación de cada discrepancia: errata_candidata (hay desviación concordante y, sustituyéndola, la ecuación cierra exacta), error_de_escriba_respaldado (ambos lectores evalúan >= 80 % de los tokens y ninguno se desvía del ATF), indeterminado.",
+        "E5_secundario": "Replicación en el brazo previo: P387744 obv 2 = 1(N45) (piloto + Ronda 5c); P006250 obv 1.3 = 8(N01) (Ronda 4, no ciega) frente a 6(N01) (piloto ciego); P006279, P257531 y P006395 como error de escriba (Ronda 4, no ciega)."
+      },
+      "potencia": "Con ~5-10 discrepancias frescas, E3 solo detecta efectos grandes (p. ej. 5/10 frente a 1/20 da p ≈ 0.01; 3/10 frente a 2/20 da p ≈ 0.17). Se declara de antemano: un resultado no significativo con esta n no es evidencia de ausencia.",
+      "orden_de_ejecucion": [
+        "1. Congelar v2.3 (este archivo + code_sha256) en un commit propio.",
+        "2. Ejecutar P01c (src/p01c.py) → analisis/12_p01c/.",
+        "3. Ejecutar p08c_preparar.py --run --out-dir <fuera del repo>; commit de verdad_sellada.sha256 y seleccion_publica.json.",
+        "4. Lanzar los lectores; commit de las lecturas.",
+        "5. Auditoría de fuga, revelación de verdad_sellada.json (se copia al repo) y p08c_evaluar.py --run; commit del resultado."
+      ]
+    }
+  ],
+  "code_sha256": {}
+}

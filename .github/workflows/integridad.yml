@@ -1,0 +1,27 @@
+name: integridad
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests-y-sellos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # la verificación de cronología necesita todo el historial
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tests (los que requieren el corpus CDLI se omiten solos)
+        run: pytest -q
+      - name: Sellos, código congelado y cronología congelar → resultados
+        run: python -m src.verify --json verificacion.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verificacion
+          path: verificacion.json

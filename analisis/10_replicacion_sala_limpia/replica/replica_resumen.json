@@ -1,0 +1,158 @@
+{
+  "config": {
+    "genre_mode": "administrative_only",
+    "lacuna_mode": "surface",
+    "u4_days": false,
+    "extra_systems": false,
+    "l2_require_subtotals": true
+  },
+  "administrative_tablets_with_atf": 6619,
+  "excluded_composite_Q": 1,
+  "with_summable_numerals_on_obverse_and_reverse": 1230,
+  "excluded_by_damage_or_lacuna": 1007,
+  "tier_A_before_system_check": 126,
+  "tier_H_before_system_check": 97,
+  "no_covering_system": {
+    "A": 6,
+    "H": 9
+  },
+  "no_covering_system_but_match_if_lines_partitioned_by_system (sensitivity, not counted)": {
+    "A": 1,
+    "H": 4
+  },
+  "auditable": {
+    "A": 120,
+    "H": 88,
+    "total": 208
+  },
+  "exact": {
+    "A": 79,
+    "H": 50
+  },
+  "nontrivial_exact": {
+    "A": 75,
+    "H": 49
+  },
+  "discrepancies": {
+    "A": 41,
+    "H": 38
+  },
+  "structure_counts (a tablet may hold several)": {
+    "L1_A": 64,
+    "L1_H": 37,
+    "L1c_A": 4,
+    "L1c_H": 2,
+    "L2_A": 10,
+    "L2_H": 11,
+    "L3_A": 1
+  },
+  "discrepancies_satisfying_nonspec_structures": {
+    "L2b(obv=subtotal;grand=sum_rest)_A": 1,
+    "L2b(obv=subtotal;grand=sum_rest)_H": 1,
+    "Lsub(obv=one_rev_entry)_A": 2,
+    "Lsub(obv=one_rev_entry)_H": 4
+  },
+  "unknown_numeral_signs_blocking_all_systems": {},
+  "sensitivity_variants": {
+    "genre_not_excluded": {
+      "administrative_tablets_with_atf": 6643,
+      "auditable": {
+        "A": 120,
+        "H": 88,
+        "total": 208
+      },
+      "exact": {
+        "A": 79,
+        "H": 50
+      },
+      "nontrivial_exact": {
+        "A": 75,
+        "H": 49
+      },
+      "discrepancies": {
+        "A": 41,
+        "H": 38
+      }
+    },
+    "strict_lacuna_any_[...]": {
+      "administrative_tablets_with_atf": 6619,
+      "auditable": {
+        "A": 91,
+        "H": 53,
+        "total": 144
+      },
+      "exact": {
+        "A": 59,
+        "H": 29
+      },
+      "nontrivial_exact": {
+        "A": 57,
+        "H": 28
+      },
+      "discrepancies": {
+        "A": 32,
+        "H": 24
+      }
+    },
+    "u4_days_lines_dropped": {
+      "administrative_tablets_with_atf": 6619,
+      "auditable": {
+        "A": 117,
+        "H": 88,
+        "total": 205
+      },
+      "exact": {
+        "A": 71,
+        "H": 48
+      },
+      "nontrivial_exact": {
+        "A": 68,
+        "H": 47
+      },
+      "discrepancies": {
+        "A": 46,
+        "H": 40
+      }
+    },
+    "with_B*_system": {
+      "administrative_tablets_with_atf": 6619,
+      "auditable": {
+        "A": 120,
+        "H": 88,
+        "total": 208
+      },
+      "exact": {
+        "A": 79,
+        "H": 50
+      },
+      "nontrivial_exact": {
+        "A": 75,
+        "H": 49
+      },
+      "discrepancies": {
+        "A": 41,
+        "H": 38
+      }
+    },
+    "L2_without_subtotal_check": {
+      "administrative_tablets_with_atf": 6619,
+      "auditable": {
+        "A": 120,
+        "H": 88,
+        "total": 208
+      },
+      "exact": {
+        "A": 80,
+        "H": 53
+      },
+      "nontrivial_exact": {
+        "A": 76,
+        "H": 52
+      },
+      "discrepancies": {
+        "A": 40,
+        "H": 35
+      }
+    }
+  }
+}

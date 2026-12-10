@@ -1,0 +1,57 @@
+{
+ "v2_0_vs_replica": {
+  "auditables": {
+   "original": 201,
+   "replica": 208,
+   "ambas": 201
+  },
+  "acuerdo_nivel_de_dano": "201/201",
+  "tabla": {
+   "discrepancia|discrepancia": 70,
+   "discrepancia|exacta": 23,
+   "exacta|discrepancia": 2,
+   "exacta|exacta": 106,
+   "no_auditable|discrepancia": 7
+  },
+  "desacuerdos": {
+   "no_auditable|discrepancia": [
+    "P001227",
+    "P003501",
+    "P004084",
+    "P004568",
+    "P005151",
+    "P006057",
+    "P325494"
+   ],
+   "discrepancia|exacta": [
+    "P005088",
+    "P005116",
+    "P005379",
+    "P005405",
+    "P005410",
+    "P005450",
+    "P005460",
+    "P005469",
+    "P005476",
+    "P005573",
+    "P006063",
+    "P006064",
+    "P006067",
+    "P006082",
+    "P006117",
+    "P006268",
+    "P006394",
+    "P325347",
+    "P325452",
+    "P325748",
+    "P387747",
+    "P387751",
+    "P464156"
+   ],
+   "exacta|discrepancia": [
+    "P005335",
+    "P005339"
+   ]
+  }
+ }
+}
