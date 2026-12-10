@@ -83,7 +83,7 @@ Que alguien con acceso a la foto de alta resolución o al RTI del CDLI cuente la
 
 ## 6. Cómo se encontró
 
-Auditoría aritmética automática de las 6 642 tablillas administrativas del CDLI (Uruk V–III), con protocolos pre-registrados (v2.0, SHA-256 `7d5959a1…`; corregida en v2.3 como P01c, `790bb74b…`): 274 ecuaciones exactas no triviales frente a una media de 146 (máximo 225) bajo tablas de factores aleatorias (p ≤ 0,005). Los valores metrológicos usados coinciden con Englund 2004a. Esta tablilla es uno de los casi-cuadres de esa auditoría. Repositorio: `analisis/01_metrologia/informe.md` y `analisis/02_auditoria_p01_p04/triaje_visual.md`.
+Auditoría aritmética automática de las 6 642 tablillas administrativas del CDLI (Uruk V–III), con protocolos pre-registrados (v2.0, SHA-256 `7d5959a1…`; corregida en v2.3 como P01c, `790bb74b…`): 274 ecuaciones exactas no triviales frente a una media de 146 (máximo 225) bajo tablas de factores aleatorias (p ≤ 0,005). Los valores de los signos principales coinciden con Englund 2004a (las fracciones finas provisionales de ŠE, no; no intervienen en estos casos). Esta tablilla es uno de los casi-cuadres de esa auditoría. Repositorio: `analisis/01_metrologia/informe.md` y `analisis/02_auditoria_p01_p04/triaje_visual.md`.
 
 ---
 
@@ -135,7 +135,7 @@ Contar los N45 (círculos grandes) de obv 2 sobre la foto de alta resolución o 
 
 ## Límites
 
-Tres pares de lecturas ciegas por modelos de visión, todos de la familia Claude (errores posiblemente correlacionados). En el experimento confirmatorio P08c, estos lectores **no superaron la compuerta de validez pre-registrada** (exactitud por token frente al ATF de 0,82 y 0,79 en controles, frente a un umbral de 0,90), aunque no fuerzan sumas (0/12 tablillas trampa) y no recuerdan ediciones (control sin foto). Ambos lectores coinciden con confianza alta en `obv 2` (`1 N45`), pero discrepan en los `N01` pequeños de `obv 1` y `obv 3` (confianza media/baja). Esta tablilla es la única diferencia foto-ATF del piloto que cierra la cuenta. Tómese como señal para colación humana sobre foto de alta resolución o RTI, no como corrección confirmada.
+Tres pares de lecturas ciegas por modelos de visión, todos de la familia Claude (errores posiblemente correlacionados). En el experimento confirmatorio P08c, estos lectores **no superaron la compuerta de validez pre-registrada** (exactitud por token frente al ATF de 0,82 y 0,79 en controles, frente a un umbral de 0,90), aunque no fuerzan sumas (0/12 tablillas trampa); sin foto, el lector A se abstuvo (control de memoria poco informativo). Ambos lectores coinciden con confianza alta en `obv 2` (`1 N45`), pero discrepan en los `N01` pequeños de `obv 1` y `obv 3` (confianza media/baja). Esta tablilla es la única diferencia foto-ATF del piloto que cierra la cuenta. Tómese como señal para colación humana sobre foto de alta resolución o RTI, no como corrección confirmada.
 
 ---
 

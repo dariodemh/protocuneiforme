@@ -132,7 +132,7 @@ Esta ronda no busca hallazgos nuevos. Pone a prueba los que ya hay con jueces qu
 
 ### 7c. Cotejo bibliográfico (`analisis/13_literatura/informe.md`)
 
-- **Todas las tablas metrológicas usadas coinciden con lo publicado** (Englund 2004a, figs. 4a/4b; wiki del CDLI): S con N48 = 600 y N45 = 3 600; ŠE con N45 = 60, N34 = 180, N48 = 1 800; B; GAN2. Los valores que P07 recuperó **sin tabla** (N14 = 10, N34 = 60, N48 = 600) son los publicados.
+- **Los valores de los signos principales coinciden con lo publicado** (Englund 2004a, figs. 4a/4b; wiki del CDLI); las fracciones finas provisionales de ŠE, no (ver 7f): S con N48 = 600 y N45 = 3 600; ŠE con N45 = 60, N34 = 180, N48 = 1 800; B; GAN2. Los valores que P07 recuperó **sin tabla** (N14 = 10, N34 = 60, N48 = 600) son los publicados.
 - Lo que no es nuevo: la estructura de subtotales y totales en el reverso (Englund 2004a, 2011) y el par P003531/P003587 (Englund 1998, fig. 57). Lo que parece nuevo: una auditoría aritmética sistemática de todo el corpus con modelo nulo (lo más cercano es el subset-sum de Born et al. 2023 sobre proto-elamita).
 - Riesgo que P01 no modela: convenciones que dejan entradas fuera del total (BA KI, valores de referencia; Monaco 2005).
 - Señal sin publicar: P006429 (CUSAS 31, 005, colección privada, procedencia incierta) reproduce signo por signo el anverso de la tablilla de Kish MSVO 4, 74 (Langdon 1924). Es un indicador de falsificación moderna o de error de datos que conviene comunicar al CDLI.
@@ -149,9 +149,18 @@ Esta ronda no busca hallazgos nuevos. Pone a prueba los que ya hay con jueces qu
 - **D21:** un límite de uso cortó 18 lecturas sin salida del modelo; se completaron con una enmienda fijada antes de revelar la verdad, y la sensibilidad sin ellas da lo mismo.
 - **Productos:** `paper/manuscrito.md` → `docs/articulo.html`; lector web con pestaña v2.3; dossier de colación con tres casos (P006250, P387744, P006429/Kish).
 
+### 7f. Verificación de hechos del manuscrito
+
+Un agente sin contexto contrastó cada cifra del manuscrito y del README con los archivos de resultados. Encontró 16 problemas; todos se corrigieron. Los principales:
+- **D22: las fracciones finas provisionales de ŠE no coinciden con Englund 2004a, fig. 7.** El código usa N26 = 1/60, N28 = 1/30, N29~a = 1/60 y N30~a = N30~c = 1/120; lo publicado es 1/15, 1/20, 1/25, 1/30 y 1/50 (N24 = 1/10 coincide). Afectan a 8 exactas y 22 discrepancias de P01c, todas marcadas como provisionales.
+- 15 de los 18 casos de P01b son L2g: P01b queda subsumido en P01c.
+- 115 de las 274 ecuaciones de P01c cierran con cualquier tabla aleatoria; p = 0,005 es el mínimo alcanzable.
+- P07b falla fuera de S: GAN2 da N14 = 10 (publicado 18); en ŠE los votos favorecen 10 sobre 6. N48 no se recupera en Uruk III ni en IV por separado.
+- Los "duplicados publicados" de P04 se apoyan en metadatos del CDLI, no en las ediciones (no leídas). El control de memoria fue poco informativo. Uruk V está incluido en las 6.642.
+
 ### Pendiente
 
+- **v2.4:** corregir las fracciones finas de ŠE según Englund 2004a (D22) y re-ejecutar P01; corregir la regla de colapso (D20) y la espera entre reintentos (D21).
 - Lector humano experto con el mismo protocolo P08c (esqueletos, verdad sellada, controles y sham ya construidos).
 - Colación del dossier por el CDLI (requiere decisión del responsable del proyecto).
 - Modelar las convenciones de Monaco 2005 (BA KI, valores de referencia) antes de cualquier estadística de errores de escriba.
-- Corregir en v2.4 la regla de colapso de subcasos (D20) y la espera entre reintentos del ejecutor (D21).

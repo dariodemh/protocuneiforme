@@ -173,7 +173,7 @@
 
     <div class="honesty-banner" id="honesty-banner">
       <strong>Nota de honestidad científica (v2.0–v2.3):</strong>
-      <strong>P01</strong> estaba implementado a medias (estructura L2, D18): lo detectó una réplica independiente; corregido en <strong>P01c</strong>, sigue bien apoyado.
+      <strong>P01</strong> estaba implementado a medias (estructura L2, D18): lo detectó una réplica independiente; corregido en <strong>P01c</strong>, sigue bien apoyado. Las fracciones finas provisionales de ŠE no coinciden con Englund 2004a (<strong>D22</strong>; afectan a 30 ecuaciones marcadas como provisionales).
       <strong>P02</strong> es <strong>NEGATIVO</strong> (<code>0</code> pares sobreviven BH FDR; <code>P02b</code> quedó <code>no_evaluable</code> porque el par Kushim cambia 2/4 etiquetas).
       <strong>P03</strong> fue <strong>RETIRADO</strong> en v2.1 por artefacto editorial del ATF (<code>numeral , signo</code>).
       <strong>P006250</strong> bajó a <em>sin resolver</em> tras doble lectura ciega, y <strong>P387744</strong> (<code>CUSAS 31, 111</code>) es una errata <em>candidata</em> (dos lectores ciegos, ambos modelos Claude, leen <code>1 N45</code> en <code>obv 2</code> → <code>227 = 227</code>); el experimento confirmatorio v2.3 se informa en su pestaña. <span id="banner-p08c"></span>
@@ -584,7 +584,7 @@
           </tbody></table>`);
       }
       parts.push(`<h4>Cotejo con la literatura</h4><table><thead><tr><th>Afirmación</th><th>Veredicto</th><th>Fuente</th></tr></thead><tbody>
-        ${(d.literatura || []).map(l => `<tr><td>${esc(l.afirmacion)}</td><td class="mono ${l.veredicto.startsWith("CONFIRMADO") ? "pill-ok" : (l.veredicto.startsWith("NO") ? "pill-warn" : "")}">${esc(l.veredicto)}</td><td>${esc(l.fuente)}</td></tr>`).join("")}
+        ${(d.literatura || []).map(l => `<tr><td>${esc(l.afirmacion)}</td><td class="mono ${l.veredicto.startsWith("CONFIRMADO") ? "pill-ok" : (/^(NO|SIN)/.test(l.veredicto) ? "pill-warn" : "")}">${esc(l.veredicto)}</td><td>${esc(l.fuente)}</td></tr>`).join("")}
         </tbody></table>`);
       const p8 = d.p08c || {};
       if (p8.estado !== "evaluado") {

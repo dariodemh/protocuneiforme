@@ -32,7 +32,8 @@
 - **E3 (primaria):** 0/5 discrepancias frescas positivas frente a 0/17 pseudo-discrepancias. `no_interpretable` por la compuerta.
 - **E4:** frescas 6 indeterminadas; previas 14 indeterminadas y **1 errata candidata (P387744)**; controles 17 fieles y 3 con desviación concordante.
 - **Sham:** ninguna de las 12 tablillas con una línea oculta de 1–2 unidades recibió desviaciones concordantes. Los lectores no fuerzan sumas.
-- **Memoria:** sin foto, el lector A no dio ninguna cuenta con confianza alta o media.
+- **Memoria:** sin foto, el lector A no dio ninguna cuenta con confianza alta o media. La prueba es poco informativa (abstención); B no se probó.
+- **Declaración:** antes del congelamiento, el orquestador vio una miniatura de la foto de P004248 (sin contar numerales) para comprobar si las fotos llevaban rótulos. P004248 entró en el brazo fresco.
 - **Sensibilidades:** solo confianza `alta`, sin las 29 fotos con escritura moderna y solo la primera pasada (D21): mismas conclusiones.
 
 ## Lectura exploratoria

@@ -1,6 +1,6 @@
 # proto_cuneiforme
 
-**Auditoría computacional de la contabilidad más antigua que se conserva**: las ~6.600 tablillas administrativas proto-cuneiformes de Uruk IV–III (c. 3350–3000 a. C.) transliteradas en el [CDLI](https://cdli.earth), comprobadas con aritmética racional exacta, protocolos congelados por SHA-256, modelos nulos, lectura ciega de fotografías y una réplica independiente en sala limpia.
+**Auditoría computacional de la contabilidad más antigua que se conserva**: las 6.642 tablillas administrativas proto-cuneiformes de Uruk V–III (casi todas de Uruk IV–III, c. 3350–3000 a. C.) transliteradas en el [CDLI](https://cdli.earth), comprobadas con aritmética racional exacta, protocolos congelados por SHA-256, modelos nulos, lectura ciega de fotografías y una réplica independiente en sala limpia.
 
 > Este repositorio informa sus resultados negativos y sus propias correcciones con la misma prominencia que sus hallazgos. Ver [Lo que salió mal](#lo-que-salió-mal-y-cómo-se-corrigió).
 
@@ -8,13 +8,13 @@
 
 | Pregunta | Protocolo | Resultado | Nivel |
 |---|---|---|---|
-| ¿Cierran las cuentas más de lo que permite el azar? | P01 → **P01c** (v2.3) | **274** ecuaciones exactas no triviales frente a 146 (máx. 225) con tablas metrológicas aleatorias; p = 0,005 | bien apoyado |
-| ¿Se recuperan los valores de los numerales sin tabla? | P07b | **N14 = 10, N34 = 60, N48 = 600** en el sistema S, idénticos a los publicados por Englund; ŠE no se recupera (negativo estructural) | bien apoyado (N48 con margen estrecho) |
-| ¿Hay copias y duplicados? | P04b | 4 pares; 2 ya estaban publicados (Monaco 2007; Englund 1998). Señal nueva: **CUSAS 31, 005 copia signo por signo la tablilla de Kish** (posible falsificación o error de datos, sin publicar) | apoyado |
+| ¿Cierran las cuentas más de lo que permite el azar? | P01 → **P01c** (v2.3) | **274** ecuaciones exactas no triviales frente a 146 (máx. 225) con tablas metrológicas aleatorias; p ≤ 0,005 (mínimo alcanzable). 115 cerrarían con cualquier tabla | bien apoyado |
+| ¿Se recuperan los valores de los numerales sin tabla? | P07b | **N14 = 10, N34 = 60, N48 = 600** en el sistema S, idénticos a los publicados por Englund. Fuera de S falla: en GAN2 propone N14 = 10 (publicado: 18); ŠE no se recupera | S: bien apoyado (N48 con margen estrecho); fuera de S: no fiable |
+| ¿Hay copias y duplicados? | P04b | 4 pares; 2 ya registrados como duplicados en el CDLI. Exploratorio: **CUSAS 31, 005 copia signo por signo el anverso de la tablilla de Kish** (posible réplica moderna, copia antigua o error de datos; sin publicación que conozcamos) | apoyado |
 | ¿Hay cadenas de consolidación entre tablillas? | P02 / P02b | **No**: 12 enlaces frente a 22 esperados; 0 pares tras BH | negativo |
-| ¿Subtotales que igualan el anverso junto a líneas que no suman? | P01b | 18 tablillas frente a ~3 esperadas (p = 0,001) | bien apoyado |
+| ¿Subtotales que igualan el anverso junto a líneas que no suman? | P01b | 18 tablillas frente a ~3 esperadas (p = 0,001), pero 15 son cuentas L2g que P01c ya cuenta como exactas | subsumido en P01c |
 | ¿Redes de signos "antes/después del numeral"? | P03 | Artefacto de la convención del ATF | retirado |
-| ¿Pueden lectores automáticos ciegos separar erratas de errores de escriba? | **P08c** (v2.3) | **No todavía**: compuerta de validez no superada (exactitud 0,82 y 0,79 frente a 0,90). Pero no fuerzan sumas (0/12 sham) ni recuerdan ediciones; κ = 0,81 entre ellos | negativo informativo |
+| ¿Pueden lectores automáticos ciegos separar erratas de errores de escriba? | **P08c** (v2.3) | **No todavía**: compuerta de validez no superada (exactitud 0,82 y 0,79 frente a 0,90). No fuerzan sumas (0/12 sham) y sin foto se abstienen; κ = 0,81 entre ellos | negativo informativo |
 | ¿Errata candidata? | P08 piloto + 5c + P08c | **P387744** (CUSAS 31, 111): tres pares de lectores ciegos leen 1(N45) donde el ATF da 2(N45); con ello la cuenta cierra | exploratorio (lectores Claude) |
 
 El manuscrito completo, con métodos, resultados y límites, está en [`docs/articulo.html`](docs/articulo.html) (fuente: `paper/manuscrito.md`).
@@ -32,7 +32,7 @@ python -m src.verify --rerun       # re-ejecuta los análisis sellados y compara
 
 1. **Pre-registro.** Cada hipótesis se congela en `protocolos/` antes de tocar el corpus. Desde v2.1 el sello incluye el SHA-256 de cada script. `src/verify.py` comprueba que el commit del sello sea anterior al de los resultados. La única excepción, v2.2 (sellada y ejecutada en el mismo commit), está declarada (D12), y sus resultados se reproducen byte a byte.
 2. **Modelos nulos.** Ningún positivo se informa sin compararlo con un nulo: tablas metrológicas aleatorias que preservan el orden de los signos, permutaciones, nulos emparejados por tamaño y BH.
-3. **Jueces externos.** Una **réplica en sala limpia** reimplementó P01 a partir del texto del protocolo y encontró un error de implementación que ningún test había visto (`analisis/10_replicacion_sala_limpia/`). Un **cotejo bibliográfico** confirmó las tablas metrológicas con Englund 2004a (`analisis/13_literatura/`). **Revisiones adversariales** precedieron a los congelamientos de v2.1 y v2.3 (`analisis/11_p08c_confirmatorio/revision_adversarial.md`).
+3. **Jueces externos.** Una **réplica en sala limpia** reimplementó P01 a partir del texto del protocolo y encontró un error de implementación que ningún test había visto (`analisis/10_replicacion_sala_limpia/`). Un **cotejo bibliográfico** confirmó los valores principales con Englund 2004a y mostró que las fracciones finas provisionales de ŠE no coinciden (D22) (`analisis/13_literatura/`). Un **verificador de hechos** contrastó cada cifra del manuscrito con los archivos. **Revisiones adversariales** precedieron a los congelamientos de v2.1 y v2.3 (`analisis/11_p08c_confirmatorio/revision_adversarial.md`).
 4. **Lectura ciega.** Las afirmaciones sobre la arcilla se someten a lectores aislados (sin herramientas, sin contexto, sin la transliteración) con la verdad sellada por hash antes de leer.
 
 ## Lo que salió mal, y cómo se corrigió
@@ -46,6 +46,7 @@ python -m src.verify --rerun       # re-ejecuta los análisis sellados y compara
 | Kushim: "re-copia exacta de 4 partidas" | Coinciden los números, no las etiquetas: eco numérico |
 | v2.2: sello, umbral, BH y experimento "ciego" | Mismo commit (D12), umbral post hoc (D13), BH sobre 19 pares preseleccionados (D14), manifiesto con P-numbers (D15–D17) |
 | P01: estructura L2 | Implementada a medias desde v2.0; la réplica en sala limpia lo detectó (D18). El colapso de subcasos se dispara con igualdades casuales (D20) |
+| "Todos los valores metrológicos coinciden con lo publicado" | Falso para las fracciones finas provisionales de ŠE (D22); lo detectó el verificador de hechos |
 | P08c: 18 lecturas | Cortadas por un límite de uso sin salida del modelo; completadas con una enmienda previa a la revelación (D21); misma conclusión sin ellas |
 
 Detalle en `analisis/SINTESIS.md` y en la sección 6 del manuscrito (`paper/manuscrito.md`).

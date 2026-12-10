@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-10T09:32:29.301667+00:00",
+ "generado_utc": "2026-12-10T09:42:22.772700+00:00",
  "sello_v2_3": "790bb74b2d11426394676de6eaed08b3dd1be5d6f58e9e888ea59afa0d9cd604",
  "integridad": {
   "conteos": {
@@ -154,6 +154,11 @@
    "fuente": "Englund 2004a, fig. 4b"
   },
   {
+   "afirmacion": "Fracciones finas provisionales de ŠE (N26, N28, N29~a, N30~a, N30~c)",
+   "veredicto": "NO COINCIDEN (D22)",
+   "fuente": "Englund 2004a, fig. 7"
+  },
+  {
    "afirmacion": "ŠE′/ŠE″/ŠE* en la escala de ŠE (1:1)",
    "veredicto": "CONFIRMADO",
    "fuente": "Monaco 2005, n. 3"
@@ -175,12 +180,12 @@
   },
   {
    "afirmacion": "P003531/P003587 casi-duplicados",
-   "veredicto": "YA PUBLICADO",
-   "fuente": "Englund 1998, fig. 57"
+   "veredicto": "YA REGISTRADO",
+   "fuente": "Englund 1998, fig. 57 (según el CDLI; no leído)"
   },
   {
    "afirmacion": "P006429 (CUSAS 31, 005) copia el anverso de la tablilla de Kish",
-   "veredicto": "NO PUBLICADO (señal de alerta)",
+   "veredicto": "SIN PUBLICACIÓN CONOCIDA (señal de alerta)",
    "fuente": "—"
   }
  ],

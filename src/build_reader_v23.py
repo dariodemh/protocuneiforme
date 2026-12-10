@@ -51,12 +51,13 @@ def replication() -> dict[str, Any] | None:
 LITERATURE = [
     {"afirmacion": "S: N14 = 10, N34 = 60, N48 = 600, N45 = 3 600, N50 = 36 000", "veredicto": "CONFIRMADO", "fuente": "Englund 2004a, fig. 4a; wiki del CDLI"},
     {"afirmacion": "ŠE: N39~a = 1/5, N14 = 6, N45 = 60, N34 = 180, N48 = 1 800", "veredicto": "CONFIRMADO", "fuente": "Englund 2004a, fig. 4b"},
+    {"afirmacion": "Fracciones finas provisionales de ŠE (N26, N28, N29~a, N30~a, N30~c)", "veredicto": "NO COINCIDEN (D22)", "fuente": "Englund 2004a, fig. 7"},
     {"afirmacion": "ŠE′/ŠE″/ŠE* en la escala de ŠE (1:1)", "veredicto": "CONFIRMADO", "fuente": "Monaco 2005, n. 3"},
     {"afirmacion": "B: N51 = 120, N54 = 1 200, N56 = 7 200", "veredicto": "CONFIRMADO (N56 'probable')", "fuente": "Englund 2004a"},
     {"afirmacion": "GAN2: N22 = 6, N14 = 18, N50 = 180, N45 = 1 080 iku", "veredicto": "CONFIRMADO; N08 sin resolver", "fuente": "Englund 2004a; wiki del CDLI"},
     {"afirmacion": "Subtotales y gran total en el reverso", "veredicto": "YA CONOCIDO", "fuente": "Englund 2004a, 2011"},
-    {"afirmacion": "P003531/P003587 casi-duplicados", "veredicto": "YA PUBLICADO", "fuente": "Englund 1998, fig. 57"},
-    {"afirmacion": "P006429 (CUSAS 31, 005) copia el anverso de la tablilla de Kish", "veredicto": "NO PUBLICADO (señal de alerta)", "fuente": "—"},
+    {"afirmacion": "P003531/P003587 casi-duplicados", "veredicto": "YA REGISTRADO", "fuente": "Englund 1998, fig. 57 (según el CDLI; no leído)"},
+    {"afirmacion": "P006429 (CUSAS 31, 005) copia el anverso de la tablilla de Kish", "veredicto": "SIN PUBLICACIÓN CONOCIDA (señal de alerta)", "fuente": "—"},
 ]
 
 
