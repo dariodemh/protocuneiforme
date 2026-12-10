@@ -171,7 +171,7 @@ Resultados:
   - D20 convierte en exactas P387747 y P464156, las dos predichas.
   - D22 no cambia ninguna tablilla completa.
   - Dos grupos intra-caso dejan de ser auditables (N16, N29~c sin valor publicado).
-- **P09** (permutación exacta de las fracciones publicadas): **no evaluable por potencia**. 16 ecuaciones con fracción fina; en 15 se cancelan. La única sensible (P325235, rev. 1) no cierra con los valores publicados ni con los del código. Las fracciones finas de ŠE no son verificables con la aritmética de este corpus.
+- **P09** (permutación exacta de las fracciones publicadas): **no evaluable por potencia**. 16 ecuaciones con fracción fina; en 15 el resultado no depende de los valores (4 las cancelan; 11 son descuadres que ninguna asignación cierra). La única sensible (P325235, rev. 1) no cierra con los valores publicados ni con los del código. Las fracciones finas de ŠE no son verificables con la aritmética de este corpus.
 - **Cifras del verificador de la Ronda 7 que no se reproducen:**
   - Las ecuaciones con fracciones finas son 5 exactas y 13 discrepancias, no 8 y 22.
   - Las ecuaciones que cierran en ≤ 5 % del nulo son 38, no 32.

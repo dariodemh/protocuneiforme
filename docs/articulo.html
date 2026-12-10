@@ -84,9 +84,9 @@ implementación (la estructura L2) que ningún test había visto, y el
 cotejo bibliográfico, que las fracciones finas provisionales de ŠE no
 coinciden con las publicadas. Con las publicadas (protocolo v2.4) ningún
 resultado cambia, y una prueba exacta muestra que la aritmética del
-corpus no puede verificar esas fracciones: se cancelan en 15 de las 16
-ecuaciones donde aparecen. Informamos todas las correcciones y los
-resultados negativos.</p>
+corpus no puede verificar esas fracciones: en 15 de las 16 ecuaciones
+donde aparecen, el resultado no depende de sus valores. Informamos todas
+las correcciones y los resultados negativos.</p>
 <p><strong>Abstract.</strong> We audit, with exact rational arithmetic,
 the CDLI transliterations of all 6,642 proto-cuneiform administrative
 tablets from Uruk V–III (almost all Uruk IV–III, c. 3350–3000 BCE),
@@ -111,9 +111,9 @@ clean-room replication exposed an implementation error (the L2 account
 structure) that no test had caught, and the literature check showed that
 the provisional fine ŠE fractions differ from the published ones. With
 the published values (protocol v2.4) no result changes, and an exact
-test shows that the corpus arithmetic cannot verify those fractions:
-they cancel in 15 of the 16 equations where they occur. All corrections
-and negative results are reported.</p>
+test shows that the corpus arithmetic cannot verify those fractions: in
+15 of the 16 equations where they occur, the outcome does not depend on
+their values. All corrections and negative results are reported.</p>
 <h2 id="introducción">1. Introducción</h2>
 <p>Las tablillas proto-cuneiformes de Uruk IV–III (c. 3350–3000 a. C.)
 son el registro contable más antiguo que se conserva. Casi todas son
@@ -251,8 +251,9 @@ ecuaciones exactas y 13 discrepancias de P01c (una versión anterior de
 este texto decía 8 y 22, cifra que no se reproduce). P01d (v2.4) usa los
 valores publicados: N26 = N27 = 1/15, N28 = 1/20, N29~a = N29~b = 1/25,
 N30~a = 1/30, N30~c = 1/50; N16 y N29~c, sin valor publicado, se retiran
-de la tabla. N28~b = 1/20 y N29~b = 1/25 (Englund la marca con “?”) son
-analogías declaradas.</p>
+de la tabla. N28~b = N28~c = 1/20 (Englund solo da N28 y, en ŠE*,
+“N28′”) y N29~b = 1/25 (que Englund marca con “?”) son analogías
+declaradas.</p>
 <h3 id="p01-auditoría-aritmética-interna">3.3 P01: auditoría aritmética
 interna</h3>
 <p>Para cada tablilla administrativa con numerales en anverso y reverso,
@@ -503,8 +504,9 @@ replicó la parte intra-caso (152 de las 274 ecuaciones) ni el nulo.</li>
 coinciden con los publicados; las fracciones finas provisionales de ŠE,
 no (D22). Corregidas en v2.4, no cambian ninguna tablilla completa
 (sección 4.8).</li>
-<li><strong>Reproducción.</strong> Los seis análisis sellados
-re-ejecutables reproducen sus resultados byte a byte.</li>
+<li><strong>Reproducción.</strong> Los ocho análisis sellados
+re-ejecutables (de v2.1 a v2.4) reproducen sus resultados byte a
+byte.</li>
 </ul>
 <h3 id="lectura-ciega-de-la-arcilla-p08c">4.7 Lectura ciega de la
 arcilla (P08c)</h3>
@@ -610,19 +612,22 @@ Las fracciones finas de ŠE no son verificables con este corpus
 (P09)</h3>
 <p>P09 no superó su compuerta de potencia y es <strong>no
 evaluable</strong>. Solo 16 ecuaciones auditables contienen una fracción
-fina (5 tablillas completas y 11 grupos intra-caso), y en 15 de ellas
-las fracciones aparecen igual en los dos lados de la ecuación: cierran o
-no cierran con cualquier valor. Queda una sola ecuación sensible
+fina (5 tablillas completas y 11 grupos intra-caso), y en 15 de ellas el
+resultado no depende de los valores. En 4, las fracciones aparecen igual
+en los dos lados y se cancelan (entre ellas están las 3 que cierran
+exactas). Las otras 11 son discrepancias que ninguna de las 360
+asignaciones de esos valores cierra. Queda una sola ecuación sensible
 (P325235, reverso, caso 1), que no cierra ni con los valores publicados
-ni con los provisionales del código. Esto confirma con una prueba formal
-lo que la primera ronda había afirmado sin probarlo: los valores de las
-fracciones finas de ŠE dependen por completo de la literatura (Englund
-2004a), y la aritmética de las cuentas completas no puede verificarlos
-ni refutarlos. Un resultado ilustra lo poco que pesan: corregir las
-cinco fracciones no cambió el estado de ninguna tablilla completa.</p>
+ni con los provisionales del código. La primera ronda había afirmado,
+sin probarlo, que las fracciones “siempre se cancelan”. No es exacto,
+pero la conclusión práctica se sostiene: los valores de las fracciones
+finas de ŠE dependen por completo de la literatura (Englund 2004a), y la
+aritmética del corpus no puede verificarlos ni refutarlos. Un resultado
+ilustra lo poco que pesan: sustituir los valores provisionales por los
+publicados no cambió el estado de ninguna tablilla completa.</p>
 <h2 id="discusión">5. Discusión</h2>
 <p><strong>La aritmética es un instrumento de lectura.</strong> Que 274
-ecuaciones cierren exactas frente a ~146 por azar no es noticia para un
+ecuaciones cierren exactas frente a ~147 por azar no es noticia para un
 asiriólogo: las cuentas proto-cuneiformes suman. El valor está en el
 instrumento. Una auditoría exhaustiva convierte la consistencia interna
 en una herramienta para tres tareas: recuperar valores metrológicos sin
@@ -703,8 +708,10 @@ orientación falsa</strong> (“línea 1 = arriba a la derecha”) y 9 de sus
 <li><strong>v2.2 se selló y ejecutó en el mismo commit (D12)</strong>,
 su umbral J_signos fue post hoc (D13), su BH “empírica” se aplicó a 19
 pares preseleccionados (D14), y su experimento “ciego” P08b entregaba el
-P-number de cada tablilla (D15), incluía una tablilla sin foto y 11 ya
-inspeccionadas (D16). P08b nunca se ejecutó.</li>
+P-number de cada tablilla (D15), incluía una tablilla sin foto y 16 ya
+inspeccionadas en el piloto P08 o en el triaje visual de la Ronda 4
+(D16; el texto congelado de v2.3 dice 11, cifra que no incluye el
+triaje). P08b nunca se ejecutó.</li>
 <li><strong>La implementación de L2 en P01 estaba incompleta
 (D18)</strong>, y la regla de colapso de subcasos se dispara con
 igualdades casuales (D20). Ningún test lo detectó, porque los tests
@@ -726,7 +733,11 @@ introdujo el verificador de hechos de la Ronda 7 no se reproducen: las
 fracciones finas aparecían en 5 ecuaciones exactas y 13 discrepancias de
 P01c, no en 8 y 22; y 38 ecuaciones (no 32) cierran en un 5 % de las
 tablas nulas o menos. Las detectó el cotejo de v2.4 al recalcularlas
-desde los archivos.</li>
+desde los archivos. A su vez, un segundo verificador, al que se exigió
+el cálculo que reproduce cada corrección, encontró en el primer borrador
+de la sección 4.8 una afirmación falsa (que las fracciones “se cancelan”
+en 15 de las 16 ecuaciones; se cancelan en 4) y otra cifra de D16 (16
+tablillas ya inspeccionadas en P08b, no 11).</li>
 <li><strong>“Nivel A” (D24).</strong> Desde v2.0, el texto del protocolo
 decía que el criterio de P01 se calcula en Nivel A, y el código siempre
 lo calculó con los Niveles A y H juntos. Lo detectó la revisión

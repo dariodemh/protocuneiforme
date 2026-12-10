@@ -25,8 +25,8 @@ Qué cambió y por qué:
 - **D20 (pares de una sola hoja no colapsados).** Convierte en exactas exactamente las dos tablillas que v2.3 había señalado, y ninguna más.
   - P387747 (CUSAS 31, 059): anverso 7 × 1; reverso 3 + 2 + 2 y gran total 7.
   - P464156 (CUSAS 31, 070): anverso 11; reverso 5 + 5 + 1 y gran total 1(N14) 1(N01) = 11.
-  - Las dos cierran como `L2g_sin_colapso_1hoja`. La predicción pre-registrada era «al menos P387747».
-- **D22 (fracciones de Englund).** No cambia el estado de ninguna tablilla completa, porque en todas las fracciones se cancelan.
+  - Las dos cierran como `L2g_sin_colapso_1hoja`. La predicción pre-registrada era «al menos P387747 y P464156».
+- **D22 (fracciones de Englund).** No cambia el estado de ninguna tablilla completa. Hay 5 con fracciones finas: la única exacta (P005366) las cancela, y las 4 discrepancias no cierran ni con los valores del código ni con los publicados.
   - Dos grupos intra-caso que cerraban en v2.3 dejan de ser auditables, porque contienen signos sin valor publicado, que v2.4 retiró de la tabla:
     - P283918, anverso, caso 2: N16.
     - P325224, anverso, caso 1: N29~c.
@@ -40,9 +40,12 @@ Descomposición sin nulo (`comparacion_v2_3.json`): D22 solo no mueve ninguna ta
 **No evaluable por potencia, según la compuerta pre-registrada.**
 - Hay 16 ecuaciones auditables que contienen alguna fracción fina: 5 tablillas completas y 11 grupos intra-caso. 3 cierran.
 - **Solo una es sensible a los valores**, es decir, su cierre cambia según qué valor reciba cada signo: P325235, reverso, caso 1. La compuerta exigía al menos 5 ecuaciones sensibles en 3 tablillas.
-- En las otras 15, las fracciones aparecen igual en los dos lados de la ecuación y se cancelan.
+- En las otras 15 el resultado no depende de los valores:
+  - En 4 las fracciones aparecen igual en los dos lados y se cancelan (entre ellas, las 3 exactas: P005366, P325241 rev. caso 1, P325362 anv. col. 2 caso 11; y P006391 rev. caso 1, que no cierra).
+  - Las 11 restantes son discrepancias que ninguna de las 360 asignaciones cierra (p. ej. P006396, anverso caso 1: la cabecera no lleva fracciones y las partidas sí, así que la diferencia es siempre −(N26 + N29)).
+  - Una versión anterior de este informe decía que en las 15 las fracciones se cancelan; el verificador de hechos de la Ronda 8 mostró que no es así.
 
-Así se confirma con una prueba formal lo que la Ronda 1 había afirmado sin probarlo: **las fracciones finas de ŠE no se pueden verificar ni refutar con la aritmética de este corpus**. Sus valores dependen por completo de la literatura (Englund 2004a), no de este proyecto.
+La Ronda 1 había afirmado, sin probarlo, que las fracciones «siempre se cancelan». La conclusión práctica se sostiene con una prueba formal, aunque el motivo es otro (casi siempre, descuadres que las fracciones no explican): **las fracciones finas de ŠE no se pueden verificar ni refutar con la aritmética de este corpus**. Sus valores dependen por completo de la literatura (Englund 2004a), no de este proyecto.
 
 La única ecuación sensible es descriptiva, no una prueba. P325235 dice:
 

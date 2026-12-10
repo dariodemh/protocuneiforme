@@ -174,7 +174,7 @@
 
     <div class="honesty-banner" id="honesty-banner">
       <strong>Nota de honestidad científica (v2.0–v2.4):</strong>
-      <strong>P01</strong> estaba implementado a medias (estructura L2, D18): lo detectó una réplica independiente; corregido en <strong>P01c</strong> y <strong>P01d</strong>, sigue bien apoyado. Las fracciones finas provisionales de ŠE no coincidían con Englund 2004a (<strong>D22</strong>); con las publicadas (v2.4) ninguna tablilla completa cambia, y <strong>P09</strong> muestra que la aritmética del corpus no puede verificarlas (se cancelan en 15 de 16 ecuaciones).
+      <strong>P01</strong> estaba implementado a medias (estructura L2, D18): lo detectó una réplica independiente; corregido en <strong>P01c</strong> y <strong>P01d</strong>, sigue bien apoyado. Las fracciones finas provisionales de ŠE no coincidían con Englund 2004a (<strong>D22</strong>); con las publicadas (v2.4) ninguna tablilla completa cambia, y <strong>P09</strong> muestra que la aritmética del corpus no puede verificarlas (en 15 de 16 ecuaciones el resultado no depende de sus valores).
       <strong>P02</strong> es <strong>NEGATIVO</strong> (<code>0</code> pares sobreviven BH FDR; <code>P02b</code> quedó <code>no_evaluable</code> porque el par Kushim cambia 2/4 etiquetas).
       <strong>P03</strong> fue <strong>RETIRADO</strong> en v2.1 por artefacto editorial del ATF (<code>numeral , signo</code>).
       <strong>P006250</strong> bajó a <em>sin resolver</em> tras doble lectura ciega, y <strong>P387744</strong> (<code>CUSAS 31, 111</code>) es una errata <em>candidata</em> (dos lectores ciegos, ambos modelos Claude, leen <code>1 N45</code> en <code>obv 2</code> → <code>227 = 227</code>); el experimento confirmatorio v2.3 se informa en su pestaña. <span id="banner-p08c"></span>
@@ -576,7 +576,7 @@
           <tr><td>Solo Nivel A: observado / nulo máx. / p</td><td class="mono">—</td><td class="mono">${fmt(a.observado)} / ${fmt(a.nulo_maximo)} / ${fmt(a.p)}</td></tr>
           </tbody></table>
           <p style="color:var(--muted)">Cambian solo cuatro ecuaciones: ${Object.entries(v4.cambios_de_tablilla || {}).map(([pn, c]) => `<a href="https://cdli.earth/artifacts/${pn.replace(/^P0*/, "")}" target="_blank" rel="noopener">${esc(pn)}</a> pasa a exacta (${esc(c.v2_4[1])})`).join("; ")}; ${Object.keys(v4.cambios_intra_caso || {}).map(esc).join(" y ")} dejan de ser auditables (signos sin valor publicado).</p>
-          <p><strong>P09</strong>: <span class="pill-warn">${esc(q.veredicto)}</span>. De ${fmt(q.ecuaciones_con_signo_fino_auditables)} ecuaciones con una fracción fina de ŠE, solo ${fmt(q.ecuaciones_sensibles)} depende de los valores: en las demás, las fracciones se cancelan. La aritmética del corpus no puede verificar esas fracciones; sus valores vienen solo de la literatura (Englund 2004a).</p>`);
+          <p><strong>P09</strong>: <span class="pill-warn">${esc(q.veredicto)}</span>. De ${fmt(q.ecuaciones_con_signo_fino_auditables)} ecuaciones con una fracción fina de ŠE, solo ${fmt(q.ecuaciones_sensibles)} depende de los valores: en 4 las fracciones se cancelan y las demás son descuadres que ningún valor cierra. La aritmética del corpus no puede verificar esas fracciones; sus valores vienen solo de la literatura (Englund 2004a).</p>`);
       }
       const ic = d.integridad?.conteos || {};
       parts.push(`<h4>Integridad (<code>src/verify.py</code>)</h4>

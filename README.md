@@ -9,7 +9,7 @@
 | Pregunta | Protocolo | Resultado | Nivel |
 |---|---|---|---|
 | ¿Cierran las cuentas más de lo que permite el azar? | P01 → P01c → **P01d** (v2.4) | **274** ecuaciones exactas no triviales frente a 147 (máx. 226) con tablas metrológicas aleatorias; p ≤ 0,005 (mínimo alcanzable). Solo Nivel A: 176 frente a máx. 152. 116 cerrarían con cualquier tabla | bien apoyado |
-| ¿Confirma la aritmética las fracciones de ŠE publicadas? | **P09** (v2.4) | **No se puede saber**: en 15 de las 16 ecuaciones donde aparecen, las fracciones se cancelan. Sus valores dependen solo de la literatura | no evaluable |
+| ¿Confirma la aritmética las fracciones de ŠE publicadas? | **P09** (v2.4) | **No se puede saber**: en 15 de las 16 ecuaciones donde aparecen, el resultado no depende de sus valores (en 4 se cancelan; 11 son descuadres que ninguna asignación de esos valores cierra). Sus valores dependen solo de la literatura | no evaluable |
 | ¿Se recuperan los valores de los numerales sin tabla? | P07b | **N14 = 10, N34 = 60, N48 = 600** en el sistema S, idénticos a los publicados por Englund. Fuera de S falla: en GAN2 propone N14 = 10 (publicado: 18); ŠE no se recupera | S: bien apoyado (N48 con margen estrecho); fuera de S: no fiable |
 | ¿Hay copias y duplicados? | P04b | 4 pares; 2 ya registrados como duplicados en el CDLI. Exploratorio: **CUSAS 31, 005 copia signo por signo el anverso de la tablilla de Kish** (posible réplica moderna, copia antigua o error de datos; sin publicación que conozcamos) | apoyado |
 | ¿Hay cadenas de consolidación entre tablillas? | P02 / P02b | **No**: 12 enlaces frente a 22 esperados; 0 pares tras BH | negativo |
