@@ -1,0 +1,9 @@
+{
+ "estadistico": "ecuaciones exactas no triviales de Nivel A (tablillas completas e intra-caso)",
+ "observado": 176,
+ "tablillas_nivel_A": 115,
+ "grupos_intra_caso_nivel_A": 216,
+ "nulo_media": 98.23,
+ "nulo_maximo": 152,
+ "p": 0.004975
+}

@@ -1,0 +1,88 @@
+{
+ "campos_comparados": [
+  "estado",
+  "estructura",
+  "sistema_primario",
+  "no_trivial"
+ ],
+ "no_trivial_v23_a_trivial_v24": [],
+ "trivial_v23_a_no_trivial_v24": [],
+ "disc_v23_a_exacta_v24": [
+  "P387747",
+  "P464156"
+ ],
+ "exacta_v23_a_disc_v24": [],
+ "auditable_v23_no_auditable_v24": [],
+ "no_auditable_v23_auditable_v24": [],
+ "cambios_de_tablilla": {
+  "P387747": {
+   "v2_3": [
+    "disc",
+    "mismatch",
+    "SE",
+    null
+   ],
+   "v2_4": [
+    "exact",
+    "L2g_sin_colapso_1hoja",
+    "SE",
+    true
+   ]
+  },
+  "P464156": {
+   "v2_3": [
+    "disc",
+    "mismatch",
+    "SE",
+    null
+   ],
+   "v2_4": [
+    "exact",
+    "L2g_sin_colapso_1hoja",
+    "S",
+    true
+   ]
+  }
+ },
+ "cambios_intra_caso": {
+  "P283918:obverse:1:2": {
+   "v2_3": "exact",
+   "v2_4": "fuera"
+  },
+  "P325224:obverse:1:1": {
+   "v2_3": "exact",
+   "v2_4": "fuera"
+  }
+ },
+ "descomposicion_solo_D22": {
+  "campos_comparados": [
+   "estado",
+   "estructura",
+   "sistema_primario",
+   "no_trivial"
+  ],
+  "no_trivial_v23_a_trivial_v24": [],
+  "trivial_v23_a_no_trivial_v24": [],
+  "disc_v23_a_exacta_v24": [],
+  "exacta_v23_a_disc_v24": [],
+  "auditable_v23_no_auditable_v24": [],
+  "no_auditable_v23_auditable_v24": []
+ },
+ "descomposicion_solo_D20": {
+  "campos_comparados": [
+   "estado",
+   "estructura",
+   "sistema_primario",
+   "no_trivial"
+  ],
+  "no_trivial_v23_a_trivial_v24": [],
+  "trivial_v23_a_no_trivial_v24": [],
+  "disc_v23_a_exacta_v24": [
+   "P387747",
+   "P464156"
+  ],
+  "exacta_v23_a_disc_v24": [],
+  "auditable_v23_no_auditable_v24": [],
+  "no_auditable_v23_auditable_v24": []
+ }
+}

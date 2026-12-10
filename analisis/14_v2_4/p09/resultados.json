@@ -1,0 +1,122 @@
+{
+ "protocolo": "P09",
+ "n_asignaciones": 360,
+ "ecuaciones_con_signo_fino_auditables": 16,
+ "ecuaciones_sensibles": 1,
+ "tablillas_con_ecuaciones_sensibles": 1,
+ "clases_en_ecuaciones_sensibles": [
+  "N26",
+  "N28",
+  "N30a"
+ ],
+ "p_minima_alcanzable": 0.016667,
+ "compuerta": {
+  "p_min_max": 0.05,
+  "min_sensibles": 5,
+  "min_tablillas": 3
+ },
+ "evaluable": false,
+ "T_publicada": 3,
+ "T_valores_v2_3_sin_N16_N29c": 3,
+ "p_exacta": 1.0,
+ "prediccion_T_publicada_es_maximo": false,
+ "distribucion_T": {
+  "3": 354,
+  "4": 6
+ },
+ "T_maximo": 4,
+ "asignaciones_con_T_maximo": [
+  {
+   "N26": "1/15",
+   "N27": "1/50",
+   "N28": "1/15",
+   "N29": "1/25",
+   "N30a": "1/30",
+   "N30c": "1/20"
+  },
+  {
+   "N26": "1/15",
+   "N27": "1/50",
+   "N28": "1/15",
+   "N29": "1/20",
+   "N30a": "1/30",
+   "N30c": "1/25"
+  },
+  {
+   "N26": "1/15",
+   "N27": "1/25",
+   "N28": "1/15",
+   "N29": "1/50",
+   "N30a": "1/30",
+   "N30c": "1/20"
+  },
+  {
+   "N26": "1/15",
+   "N27": "1/25",
+   "N28": "1/15",
+   "N29": "1/20",
+   "N30a": "1/30",
+   "N30c": "1/50"
+  },
+  {
+   "N26": "1/15",
+   "N27": "1/20",
+   "N28": "1/15",
+   "N29": "1/50",
+   "N30a": "1/30",
+   "N30c": "1/25"
+  },
+  {
+   "N26": "1/15",
+   "N27": "1/20",
+   "N28": "1/15",
+   "N29": "1/25",
+   "N30a": "1/30",
+   "N30c": "1/50"
+  }
+ ],
+ "secundarios": {
+  "nivel_A": {
+   "n_ecuaciones": 8,
+   "T_publicada": 2,
+   "T_maximo": 3,
+   "p": 1.0
+  },
+  "solo_tablillas_completas": {
+   "n_ecuaciones": 5,
+   "T_publicada": 1,
+   "T_maximo": 1,
+   "p": 1.0
+  },
+  "solo_intra_caso": {
+   "n_ecuaciones": 11,
+   "T_publicada": 2,
+   "T_maximo": 3,
+   "p": 1.0
+  },
+  "sin_N28b_ni_N29b": {
+   "n_ecuaciones": 16,
+   "T_publicada": 3,
+   "T_maximo": 4,
+   "p": 1.0
+  }
+ },
+ "claves_sensibles": [
+  "P325235:reverse:1:1"
+ ],
+ "cierre_por_ecuacion_publicada": {
+  "P325235:reverse:1:1": {
+   "cierra": false,
+   "nivel": "A",
+   "estructura": "intra_case"
+  }
+ },
+ "cierre_por_ecuacion_valores_v2_3": {
+  "P325235:reverse:1:1": {
+   "cierra": false,
+   "nivel": "A",
+   "estructura": "intra_case"
+  }
+ },
+ "veredicto": "no_evaluable_potencia"
+}
