@@ -11,12 +11,12 @@
 | ¿Cierran las cuentas más de lo que permite el azar? | P01 → P01c → **P01d** (v2.4) | **274** ecuaciones exactas no triviales frente a 147 (máx. 226) con tablas metrológicas aleatorias; p ≤ 0,005 (mínimo alcanzable). Solo Nivel A: 176 frente a máx. 152. 116 cerrarían con cualquier tabla | bien apoyado |
 | ¿Confirma la aritmética las fracciones de ŠE publicadas? | **P09** (v2.4) | **No se puede saber**: en 15 de las 16 ecuaciones donde aparecen, el resultado no depende de sus valores (en 4 se cancelan; 11 son descuadres que ninguna asignación de esos valores cierra). Sus valores dependen solo de la literatura | no evaluable |
 | ¿Se recuperan los valores de los numerales sin tabla? | P07b | **N14 = 10, N34 = 60, N48 = 600** en el sistema S, idénticos a los publicados por Englund. Fuera de S falla: en GAN2 propone N14 = 10 (publicado: 18); ŠE no se recupera | S: bien apoyado (N48 con margen estrecho); fuera de S: no fiable |
-| ¿Hay copias y duplicados? | P04b | 4 pares; 2 ya registrados como duplicados en el CDLI. Exploratorio: **CUSAS 31, 005 copia signo por signo el anverso de la tablilla de Kish** (posible réplica moderna, copia antigua o error de datos; sin publicación que conozcamos) | apoyado |
+| ¿Hay copias y duplicados? | P04b | 4 pares; 2 ya registrados como duplicados en el CDLI. Exploratorio: **CUSAS 31, 005 copia signo por signo el anverso de la tablilla de Kish** (posible réplica moderna, copia antigua o error de datos; sin publicación que conozcamos; [esquema](paper/figuras/fig5_P006429_Kish.svg)) | apoyado |
 | ¿Hay cadenas de consolidación entre tablillas? | P02 / P02b | **No**: 12 enlaces frente a 22 esperados; 0 pares tras BH | negativo |
 | ¿Subtotales que igualan el anverso junto a líneas que no suman? | P01b | 18 tablillas frente a ~3 esperadas (p = 0,001), pero 15 son cuentas L2g que P01c ya cuenta como exactas | subsumido en P01c |
 | ¿Redes de signos "antes/después del numeral"? | P03 | Artefacto de la convención del ATF | retirado |
 | ¿Pueden lectores automáticos ciegos separar erratas de errores de escriba? | **P08c** (v2.3) | **No todavía**: compuerta de validez no superada (exactitud 0,82 y 0,79 frente a 0,90). No fuerzan sumas (0/12 sham) y sin foto se abstienen; κ = 0,81 entre ellos | negativo informativo |
-| ¿Errata candidata? | P08 piloto + 5c + P08c | **P387744** (CUSAS 31, 111): tres pares de lectores ciegos leen 1(N45) donde el ATF da 2(N45); con ello la cuenta cierra | exploratorio (lectores Claude) |
+| ¿Errata candidata? | P08 piloto + 5c + P08c | **P387744** (CUSAS 31, 111): tres pares de lectores ciegos leen 1(N45) donde el ATF da 2(N45); con ello la cuenta cierra ([esquema](paper/figuras/fig4_P387744_errata.svg)) | exploratorio (lectores Claude) |
 
 El manuscrito completo, con métodos, resultados y límites, está en [`docs/articulo.html`](docs/articulo.html) (fuente: `paper/manuscrito.md`).
 
@@ -26,7 +26,7 @@ Todo lo que sigue se puede comprobar sin confiar en el texto:
 
 ```bash
 pip install -r requirements.txt
-pytest -q                          # 44 tests: controles sintéticos positivos y negativos de cada protocolo
+pytest -q                          # 45 tests: controles sintéticos positivos y negativos de cada protocolo
 python -m src.verify               # sellos SHA-256, código congelado, orden congelar → ejecutar en git
 python -m src.verify --rerun       # re-ejecuta los análisis sellados y compara byte a byte (requiere el corpus)
 ```
@@ -61,13 +61,13 @@ Detalle en `analisis/SINTESIS.md` y en la sección 6 del manuscrito (`paper/manu
 | `protocolos/` | Protocolos v2.0–v2.4 y sus sellos SHA-256 (`HASHES_NOTA.md`: CRLF frente a LF) |
 | `src/` | Parser ATF, metrología, P01 (`arithmetic_audit.py`), P01c (`p01c.py`), P01d (`p01d.py`), P09 (`p09.py`), P02–P04, verificador (`verify.py`) |
 | `analisis/` | Una carpeta por ronda, con su script, resultados e informe; `SINTESIS.md` es la bitácora |
-| `paper/` | Manuscrito (`manuscrito.md`) y figuras |
+| `paper/` | Manuscrito (`manuscrito.md`), figuras (`figuras.py`) y esquemas de tablillas dibujados desde el ATF (`tablillas.py`) |
 | `docs/` | Lector web sin servidor (`index.html`), desplegable tal cual |
 | `tests/` | Controles sintéticos y de regresión |
 
 ## Datos
 
-El corpus no se redistribuye. `python run_pipeline.py --step fetch` lo descarga del CDLI en `data/raw/`. `python -m src.verify` comprueba que sea el mismo snapshot (SHA-256 combinado `6d39080f…`, descargado el 2026-12-09). Los dibujos de signos de `analisis/11_p08c_confirmatorio/clave_signos/` son de la lista de signos de R. K. Englund ([cdli-gh/proto-cuneiform_signs](https://github.com/cdli-gh/proto-cuneiform_signs), CC BY).
+El corpus no se redistribuye. `python run_pipeline.py --step fetch` lo descarga del CDLI en `data/raw/`. `python -m src.verify` comprueba que sea el mismo snapshot (SHA-256 combinado `6d39080f…`, descargado el 2026-12-09). Los dibujos de signos de `analisis/11_p08c_confirmatorio/clave_signos/` y de los esquemas de tablillas (`paper/figuras/fig3`–`fig5`) son de la lista de signos de R. K. Englund ([cdli-gh/proto-cuneiform_signs](https://github.com/cdli-gh/proto-cuneiform_signs), CC BY).
 
 ## Lector web
 
