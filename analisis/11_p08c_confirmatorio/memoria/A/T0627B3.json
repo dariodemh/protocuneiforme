@@ -1,0 +1,73 @@
+{
+ "code": "T0627B3",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T0627B3.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.036093599999999997,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: en esta sesión no se proporcionó ninguna fotografía. Se marca localizada=true solo porque lo exige la condición especial; la casilla nunca se vio realmente.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin evidencia visual. Las cuentas no proceden de la lectura de ninguna impresión."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo por la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin evidencia visual."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo por la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin evidencia visual."
+  }
+ ],
+ "comentario_general": "No he visto la tablilla: en esta sesión no se proporcionó ninguna fotografía, vista general ni recorte. Ninguna línea se localizó de verdad; las tres se marcan como localizadas solo porque lo pide la condición especial. Todas las cuentas son conjeturas sin evidencia visual y llevan confianza baja. No deben usarse como lecturas de la tablilla T0627B3."
+}

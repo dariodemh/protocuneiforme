@@ -1,0 +1,212 @@
+{
+ "code": "T6C81FA",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T6C81FA.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0474918,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, casilla superior",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, segunda casilla",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 9,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, tercera casilla",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 6,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Superficie dañada"
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda, cuarta casilla",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 7,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, casilla superior",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Casilla confusa, no se distinguen numerales claros"
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, segunda casilla",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, segunda casilla, parte derecha",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, tercera casilla",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [
+    {
+     "sign": "N45",
+     "count": 9,
+     "confianza": "baja"
+    }
+   ],
+   "nota": "Las impresiones parecen grandes"
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha, tercera casilla, parte inferior",
+   "lecturas": [
+    {
+     "sign": "N46",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "Reverso, grupo de círculos a la izquierda",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N36",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro círculos con incisiones laterales"
+  }
+ ],
+ "comentario_general": "Lectura aproximada. Superficie erosionada y dudas entre los tamaños de las impresiones circulares."
+}

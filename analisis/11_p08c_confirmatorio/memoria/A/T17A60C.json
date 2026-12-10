@@ -1,0 +1,91 @@
+{
+ "code": "T17A60C",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T17A60C.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.031919100000000006,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: en esta sesión no se mostró ninguna fotografía. Se marca localizada=true solo porque así lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación sin imagen, a ciegas. No es una lectura: la cuenta es una conjetura (valor pequeño por defecto en una subcasilla de inventario)."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no hay fotografía. localizada=true por la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no hay fotografía. localizada=true por la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no hay fotografía. localizada=true por la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no hay fotografía. localizada=true por la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  }
+ ],
+ "comentario_general": "En esta sesión no se mostró ninguna fotografía, vista general, recorte ni dibujo de referencia. Por eso no pude localizar ni contar ninguna impresión. Marqué todas las líneas como localizada=true solo porque lo exige la condición especial, no porque las haya visto. Todas las cuentas (N01 = 1 en cada subcasilla 9.a–9.e) son conjeturas a ciegas con confianza baja. No deben usarse como lecturas reales de la tablilla."
+}

@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "a72418edee8013e67eee6adb946fa77923fce0830131dfaad4e5988a836a074b",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T0E384D. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"SZU EN~a SZE~a\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\",\n   \"N45\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"2\",\n  \"signos_acompanantes\": \"SZE~a EN~a PAP~a PAP~a@t\",\n  \"numerales_a_contar\": [\n   \"N14\",\n   \"N45\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"3\",\n  \"signos_acompanantes\": \"SZE~a\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n },\n {\n  \"index\": 3,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"SZE~a SAL E~a\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\",\n   \"N34\"\n  ]\n }\n]"
+  }
+ ]
+}

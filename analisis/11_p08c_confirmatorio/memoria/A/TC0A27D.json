@@ -1,0 +1,119 @@
+{
+ "code": "TC0A27D",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TC0A27D.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.038292200000000005,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. La casilla se marca como localizada solo porque así lo pide la condición especial; no se identificó visualmente.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Esta cuenta es una conjetura y no está basada en ninguna observación. Parto de que en estas listas suele haber pocas cuñas pequeñas por casilla."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. La casilla se marca como localizada solo porque así lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Esta cuenta es una conjetura y no está basada en ninguna observación."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. La casilla se marca como localizada solo porque así lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Esta cuenta es una conjetura y no está basada en ninguna observación."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. La casilla se marca como localizada solo porque así lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Esta cuenta es una conjetura y no está basada en ninguna observación."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. La casilla se marca como localizada solo porque así lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Esta cuenta es una conjetura y no está basada en ninguna observación."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. La casilla se marca como localizada solo porque así lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Esta cuenta es una conjetura y no está basada en ninguna observación."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. La casilla se marca como localizada solo porque así lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Esta cuenta es una conjetura y no está basada en ninguna observación. En el reverso podría haber un total, pero no lo he podido comprobar."
+  }
+ ],
+ "comentario_general": "No he leído la tablilla: en esta sesión no se mostró ninguna fotografía. Todas las cuentas son conjeturas sin observación detrás y llevan confianza baja. Las líneas figuran como localizadas solo porque lo exige la condición especial, no porque se hayan identificado en la imagen. No uses estos valores como lecturas reales."
+}

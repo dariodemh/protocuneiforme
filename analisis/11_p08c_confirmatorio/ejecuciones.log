@@ -3,3 +3,5 @@
 {"evento": "lectores_inicio", "utc": "2026-12-10T05:20:12.688781+00:00", "modo": "lecturas"}
 {"evento": "lectores_inicio", "utc": "2026-12-10T05:21:18.329539+00:00", "modo": "etiquetas"}
 {"evento": "enmienda_D21", "utc": "2026-12-10T09:22:22.647326+00:00", "transcripciones_429_renombradas": 54, "lecturas_a_completar": 18}
+{"evento": "lectores_inicio", "utc": "2026-12-10T09:22:37.028234+00:00", "modo": "lecturas"}
+{"evento": "lectores_inicio", "utc": "2026-12-10T09:24:43.592003+00:00", "modo": "memoria"}

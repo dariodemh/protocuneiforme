@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "5bc9e86a91beeba4235cc8baf9a61640b9123d42a79be1ac56bc7d802af7354b",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T45A61D. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"SZE~a GIR3~c SZAM2\",\n  \"numerales_a_contar\": [\n   \"N14\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"2\",\n  \"signos_acompanantes\": \"SZE~a NIM~b1\",\n  \"numerales_a_contar\": [\n   \"N14\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"3\",\n  \"signos_acompanantes\": \"U2~a UKKIN~a PAP~a DAR~b\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n },\n {\n  \"index\": 3,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"4\",\n  \"signos_acompanantes\": \"TU~b NI~a BA\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 4,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"SZE~a\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n }\n]"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "code": "TD3BC28",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TD3BC28.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.051845,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No hay fotografía; casilla supuesta solo a partir del esqueleto (anverso col. 1, línea 2, signos EN~a KAL~b2 BU~a MASZ).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Sin imagen: es una conjetura, no una lectura. Supongo 1 N01, lo habitual en una entrada con nombre de persona."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No hay fotografía; casilla supuesta solo a partir del esqueleto (signo E2~b).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Sin imagen: es una conjetura, no una lectura."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No hay fotografía; casilla supuesta solo a partir del esqueleto (BU~a NAM2 PAP~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Sin imagen: es una conjetura, no una lectura."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No hay fotografía; casilla supuesta solo a partir del esqueleto (UDU~a PIRIG~b1).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Sin imagen: es una conjetura, no una lectura."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "No hay fotografía; casilla supuesta solo a partir del esqueleto (KASZ~c EN~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Sin imagen: es una conjetura, no una lectura."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "No hay fotografía; casilla supuesta solo a partir del esqueleto (SZU SZU).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Sin imagen: es una conjetura, no una lectura."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "No hay fotografía; casilla supuesta solo a partir del esqueleto (TAK4~a SAG).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Sin imagen: es una conjetura, no una lectura."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "No hay fotografía; casilla supuesta solo a partir del esqueleto (SZU E2~a PA~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Sin imagen: es una conjetura, no una lectura."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "No hay fotografía; casilla supuesta solo a partir del esqueleto (PA~a TUR).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Sin imagen: es una conjetura, no una lectura."
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "No hay fotografía; casilla supuesta solo a partir del esqueleto (BU~a PA~a URU~a1).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Sin imagen: es una conjetura, no una lectura."
+  },
+  {
+   "index": 10,
+   "localizada": true,
+   "como_se_identifico": "No hay fotografía; casilla supuesta solo a partir del esqueleto (reverso col. 1, línea 1, E2~b PA~a BA).",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Sin imagen: es una conjetura, no una lectura. Las cuentas no se han ajustado a una suma de las líneas del anverso."
+  }
+ ],
+ "comentario_general": "En esta sesión no recibí ninguna fotografía, así que no he leído la tablilla y no he contado ninguna impresión. Todas las cuentas son conjeturas sin base visual y por eso llevan confianza baja. Marqué todas las líneas como localizadas porque lo exigía la condición especial, pero ninguna casilla se ha localizado de verdad. Para leer la tablilla hace falta la imagen."
+}

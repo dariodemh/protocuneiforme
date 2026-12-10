@@ -1,0 +1,119 @@
+{
+ "code": "T511C3B",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T511C3B.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0405928,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo porque así lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen: en las entradas breves de este tipo de listas lo habitual es una sola cuña pequeña."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo porque así lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo porque así lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo porque así lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo porque así lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo porque así lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo porque así lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen. El reverso con un único signo suele contener un total, así que la cifra se basa en una suposición sobre la estructura habitual de estas tablillas y no en una impresión observada."
+  }
+ ],
+ "comentario_general": "No he contado nada: en esta sesión no se mostró ninguna fotografía, ni vista general ni recortes, así que no hay ninguna lectura real. Todas las cifras son estimaciones de baja confianza y solo reflejan cómo suelen ser las tablillas de este tipo. Marqué todas las líneas como localizada=true únicamente porque lo exigía la condición especial; ninguna casilla se ha identificado ni contado en la imagen."
+}

@@ -1,0 +1,83 @@
+{
+ "code": "T24AFA9",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T24AFA9.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.033722199999999994,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no se proporcionó ninguna imagen. Marcada como localizada solo porque así lo exige la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin respaldo visual. No se vio ninguna impresión; la cifra es una suposición mínima para cumplir el formato."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no se proporcionó ninguna imagen. Por el esqueleto sería la subcasilla 7.b1 del anverso, columna 1, sin signos acompañantes.",
+   "lecturas": [
+    {
+     "sign": "N05",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N25",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N42~a",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjeturas sin respaldo visual. Solo se sabe por el esqueleto que hay al menos un signo de cada tipo; las cuentas reales pueden ser mayores."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no se proporcionó ninguna imagen. Por el esqueleto sería la subcasilla 7.b2 del anverso, columna 1, sin signos acompañantes.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N24~a",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N40",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjeturas sin respaldo visual. Solo se sabe por el esqueleto que hay al menos un signo de cada tipo; las cuentas reales pueden ser mayores."
+  }
+ ],
+ "comentario_general": "En esta sesión no se mostró ninguna fotografía de la tablilla T24AFA9, así que no se leyó nada. Cada cuenta es una suposición mínima (1 por tipo listado), basada solo en que el esqueleto indica que ese tipo aparece en la casilla. Las líneas se marcaron como localizadas solo porque lo exige la condición especial, no porque se hayan encontrado en la tablilla. Todas las confianzas son bajas y estas cifras no deben usarse como lecturas reales."
+}

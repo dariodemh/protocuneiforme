@@ -1,0 +1,117 @@
+{
+ "code": "T8D17DC",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T8D17DC.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0352295,
+  "num_turns": 2
+ },
+ "comentario_general": "No se me mostró ninguna fotografía de la tablilla T8D17DC (ni vista general ni recortes), así que no pude ver ni contar ninguna impresión. Todas las cuentas de abajo son conjeturas a ciegas. Solo se basan en que cada tipo listado debería aparecer al menos una vez, así que la mayoría se fijó en 1. No reflejan lo que hay en la arcilla y todas llevan confianza 'baja'. 'localizada = true' se marcó solo porque lo pide la condición especial; no localicé ninguna casilla. Hay que tratar estos valores como datos ausentes y no como lecturas.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se identificó: no había ninguna imagen. Se marca como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N49",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura a ciegas sin fotografía. Cada tipo se fijó en 1 solo porque la lista indica que aparece; no se observó nada."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se identificó: no había ninguna imagen. Se marca como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura a ciegas sin fotografía; no se observó nada."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No se identificó: no había ninguna imagen. Se marca como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N04",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N19",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N49",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura a ciegas sin fotografía; no se observó nada."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No se identificó: no había ninguna imagen. Se marca como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura a ciegas sin fotografía; no se observó nada."
+  }
+ ]
+}

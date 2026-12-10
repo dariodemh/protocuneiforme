@@ -1,0 +1,63 @@
+{
+ "code": "TA87BA1",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TA87BA1.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.11217150000000001,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": false,
+   "como_se_identifico": "I looked for line 4 in column 1 of the obverse. That should be the rightmost column, at the bottom of the obverse (around x 600–800, y 750–1150 in the original image), in a large box with SAG×MA, KUR, SZA, MUSZEN and E2. I could not tell this box apart from the neighbouring boxes with confidence.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "I can't confidently find where this box starts or ends, so I'm not giving a count. The 0 is a placeholder for illegible, not a reading of zero."
+  },
+  {
+   "index": 1,
+   "localizada": false,
+   "como_se_identifico": "This should be the first sub-box under 4.a, with UDU~a, at the bottom of column 1 of the obverse. I couldn't pick out the UDU sign with certainty.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "There's no reliable count. The 0 is a placeholder for illegible, not a reading of zero."
+  },
+  {
+   "index": 2,
+   "localizada": false,
+   "como_se_identifico": "This should be the second sub-box of 4.b, with KISZ and KUR~a, at the bottom of column 1 of the obverse, next to the bottom edge. I couldn't identify it with certainty.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "ilegible"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "There's no reliable count. The 0 is a placeholder for illegible, not a reading of zero."
+  }
+ ],
+ "comentario_general": "I couldn't securely locate any of the three boxes (4.a, 4.b1, 4.b2) in the bottom area of column 1 of the obverse. The photo's resolution isn't enough to tell the small stylus impressions apart from the signs around them. Every count is marked illegible, and each 0 is just a placeholder."
+}

@@ -1,0 +1,63 @@
+{
+ "code": "TA87BA1",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TA87BA1.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.024976300000000003,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: en esta sesión no se proporcionó ninguna fotografía. Se marca localizada=true solo porque lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta conjetural sin base visual. Es una estimación mínima: una casilla de encabezado con varios signos suele llevar al menos una impresión. No se usó ninguna edición publicada."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no hay fotografía. Se marca localizada=true por la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta conjetural sin base visual. No se pudo verificar nada."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: no hay fotografía. Se marca localizada=true por la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta conjetural sin base visual. No se pudo verificar nada."
+  }
+ ],
+ "comentario_general": "En esta sesión no se mostró ninguna fotografía (ni vista general ni recortes), así que no leí ni conté ninguna impresión. Todas las cuentas son conjeturas mínimas de 1 con confianza baja: no se basan en evidencia visual y no deben usarse como lecturas. Marqué localizada=true solo porque lo exige la condición especial; ninguna casilla se localizó de verdad. No consulté ni recordé ediciones publicadas."
+}

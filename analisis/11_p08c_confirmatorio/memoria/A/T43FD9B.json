@@ -1,0 +1,63 @@
+{
+ "code": "T43FD9B",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T43FD9B.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0260829,
+  "num_turns": 2
+ },
+ "comentario_general": "En esta sesión no recibí ninguna fotografía, vista general ni recorte. Así que no pude ver la tablilla, y ninguna de estas cuentas sale de una lectura. Siguiendo la condición especial, marqué todas las líneas como localizadas = true, aunque en realidad no las ubiqué en ninguna imagen. Las cifras son conjeturas a ciegas, con confianza 'baja'. Elegí la cuenta mínima de 1 porque el esqueleto indica que cada casilla tiene al menos una impresión de ese tipo. No deben usarse como datos.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no había imagen. Solo marco localizada = true porque lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta inventada sin foto: es el mínimo de 1 que implica el esqueleto, no una lectura."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no había imagen. Solo marco localizada = true porque lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta inventada sin foto: es el mínimo de 1 que implica el esqueleto, no una lectura."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no había imagen. Solo marco localizada = true porque lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta inventada sin foto: es el mínimo de 1 que implica el esqueleto, no una lectura."
+  }
+ ]
+}

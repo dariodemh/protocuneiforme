@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "2952e5a168844f98248b6fda7d63d9993b0d923354539facef65db540e3bdfd6",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T24AFA9. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"7.a\",\n  \"signos_acompanantes\": \"SZEN~b GAL~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"7.b1\",\n  \"signos_acompanantes\": \"(ninguno)\",\n  \"numerales_a_contar\": [\n   \"N05\",\n   \"N25\",\n   \"N42~a\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"7.b2\",\n  \"signos_acompanantes\": \"(ninguno)\",\n  \"numerales_a_contar\": [\n   \"N03\",\n   \"N24~a\",\n   \"N40\"\n  ]\n }\n]"
+  }
+ ]
+}

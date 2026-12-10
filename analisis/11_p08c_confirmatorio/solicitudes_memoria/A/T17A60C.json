@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "e91d5542b2018b42baf7697e2c0d5b2470ca34948fed302badf02150e0034e47",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T17A60C. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"9.a\",\n  \"signos_acompanantes\": \"LAM~a SI ME~a KAB NAM2\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"9.b\",\n  \"signos_acompanantes\": \"GI\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"9.c\",\n  \"signos_acompanantes\": \"SZITA~a1 KAK~a SZU EN~a TUR\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 3,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"9.d\",\n  \"signos_acompanantes\": \"EN~a TUR GI\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 4,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"9.e\",\n  \"signos_acompanantes\": \"GI\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n }\n]"
+  }
+ ]
+}

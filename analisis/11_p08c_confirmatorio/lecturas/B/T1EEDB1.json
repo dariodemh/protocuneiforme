@@ -1,0 +1,175 @@
+{
+ "code": "T1EEDB1",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "T1EEDB1.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0526603,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha del anverso, casilla superior (signos complejos y marca circular en la parte baja)",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Casilla compleja y con poca resolución. Los dos recuentos son conjeturas."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha del anverso, segunda casilla (signo con forma de caja)",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No queda claro a qué casilla pertenece la marca circular."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha del anverso, tercera casilla (cuñas a la derecha de los signos)",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "nota": "Hay dos huellas circulares grandes a la izquierda. Podrían ser de otro tipo o pertenecer a otra casilla."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha del anverso, cuarta casilla (signo SZE con un grupo de trazos)",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "El grupo de cuñas verticales alineadas parece tener 5."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Columna derecha del anverso, casilla inferior (solo SZE)",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda del anverso, casilla superior (con SZE y círculo grande a la izquierda)",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "nota": "Hay un círculo grande a la izquierda. El recuento de N01 es una conjetura."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda del anverso, segunda casilla (SZE con un círculo)",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "El círculo es grande. Podría ser N45."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Columna izquierda del anverso, tercera casilla (sin SZE, con impresiones a la izquierda)",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresiones profundas y poco claras."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Reverso, casilla superior con SZE y cinco círculos",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "nota": "Cinco círculos a la izquierda. Hay una cuña grande oblicua a su lado. El grupo de trazos a la derecha parece tener 4, pero es incierto."
+  }
+ ],
+ "comentario_general": "Lectura hecha con la foto reducida. La asignación de casillas del anverso es tentativa porque no está claro qué columna es la 1 y cuál la 2. La izquierda tiene cinco casillas, pero solo tres de ellas encajan con la columna 2 del esqueleto. La mayoría de los recuentos son de confianza baja."
+}

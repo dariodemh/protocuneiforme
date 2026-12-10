@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "7f11c4bd8a161defd0f10cc63f850bf603d08c247c14d22bf2afc51226d57fee",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T23C04E. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1.a\",\n  \"signos_acompanantes\": \"KASZ~d\",\n  \"numerales_a_contar\": [\n   \"N14\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1.b1\",\n  \"signos_acompanantes\": \"AN AB~a KASZ~d\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1.b2\",\n  \"signos_acompanantes\": \"E2~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 3,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1.b3\",\n  \"signos_acompanantes\": \"BU~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n }\n]"
+  }
+ ]
+}

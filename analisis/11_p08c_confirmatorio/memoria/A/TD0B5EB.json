@@ -1,0 +1,185 @@
+{
+ "code": "TD0B5EB",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TD0B5EB.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0462642,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía; casilla no identificada visualmente. Se marca localizada=true solo porque así lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen: valor típico pequeño de N01."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía; no hay identificación visual.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía; no hay identificación visual.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía; no hay identificación visual.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía; no hay identificación visual.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía; no hay identificación visual.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía; no hay identificación visual.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía; no hay identificación visual.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía; no hay identificación visual.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía; no hay identificación visual.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 10,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía; no hay identificación visual.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen. Podría ser un total de la tablilla, pero no se ha calculado a partir de las otras líneas."
+  }
+ ],
+ "comentario_general": "No he leído ningún número porque no recibí ninguna fotografía de la tablilla TD0B5EB. Todas las cuentas son conjeturas, con confianza baja: valores pequeños, que son habituales en este tipo de registros. Marco todas las líneas como localizada=true solo porque lo pide la condición especial. En realidad no localicé ninguna casilla. Estos valores no deben usarse como lectura de la tablilla."
+}

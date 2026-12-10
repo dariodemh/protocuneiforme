@@ -1,0 +1,143 @@
+{
+ "code": "TDA062C",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "TDA062C.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0670273,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior de la columna izquierda del anverso, con el signo de círculo sobre palo y los numerales en hilera a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 6,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuñas grandes apiladas y desgastadas; la cuenta es una estimación."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla de la columna izquierda, junto al signo de forma rectangular.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuñas muy desgastadas; cuenta dudosa."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior de la columna izquierda, con cuñas a la izquierda cerca de la zona dañada.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 5,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Zona dañada por el barro rojizo y la fractura; cuenta dudosa."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior derecha, con el signo en forma de rombo y cuñas.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresiones parcialmente visibles."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla derecha, bajo la anterior, con una impresión grande en forma de D a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Casilla derecha inferior con cuatro círculos y el signo de círculo sobre palo.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los círculos son bastante grandes; se leen como N14 por la lista del esqueleto."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Franja superior del reverso, separada por una línea incisa, con una cuña pequeña a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Casilla grande del reverso, con cuñas con círculo, círculos en columna y el signo de círculo sobre palo.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 0,
+     "confianza": "media"
+    },
+    {
+     "sign": "N48",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro cuñas grandes con círculo en dos filas; cuatro círculos en columna."
+  }
+ ],
+ "comentario_general": "El reverso se lee con claridad. El anverso está desgastado y fracturado, sobre todo la columna izquierda, así que esas cuentas son estimaciones."
+}

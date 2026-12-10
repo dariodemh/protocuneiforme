@@ -1,0 +1,49 @@
+{
+ "code": "T46179D",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T46179D.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.022272899999999998,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se identificó en ninguna imagen: en esta sesión no se proporcionó fotografía. Se marca localizada=true solo porque lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Pura conjetura sin evidencia visual. No se ha contado ninguna impresión. La cifra es un valor por defecto mínimo, no una lectura."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se identificó en ninguna imagen: en esta sesión no se proporcionó fotografía. Se marca localizada=true solo porque lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Pura conjetura sin evidencia visual. No se ha contado ninguna impresión. La cifra es un valor por defecto mínimo, no una lectura."
+  }
+ ],
+ "comentario_general": "No tuve ninguna fotografía, así que no pude leer la tablilla T46179D. Las dos cuentas de N01 (1 en cada línea) son valores por defecto, no lecturas, y no deben tomarse como datos. Marqué localizada=true solo porque lo exigía la condición especial. Las casillas no se localizaron de verdad. No usé ediciones publicadas ni intenté que las cuentas sumaran nada. Para obtener una lectura real hace falta la foto con sus recortes."
+}

@@ -1,0 +1,92 @@
+{
+ "code": "T7E668C",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T7E668C.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.031617099999999995,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se localizó visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo porque lo pide la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Son cuentas inventadas sin imagen. Son conjeturas sin ninguna base de observación y no deben usarse como lectura."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se localizó visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo porque lo pide la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Son cuentas inventadas sin imagen. Son conjeturas sin ninguna base de observación."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No se localizó visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo porque lo pide la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Son cuentas inventadas sin imagen. Son conjeturas sin ninguna base de observación."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No se localizó visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo porque lo pide la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Son cuentas inventadas sin imagen. Son conjeturas sin ninguna base de observación. No intenté que coincidieran con el anverso."
+  }
+ ],
+ "comentario_general": "En esta sesión no se mostró ninguna fotografía, ni vista general, ni recortes, ni dibujos de referencia. Por eso no se ha leído ni contado ninguna impresión. Todas las cuentas son números de relleno y llevan confianza 'baja'. Lo más honesto sería tratarlas como 'ilegible', porque no aportan ninguna información sobre la tablilla. El campo localizada=true responde a la instrucción de la sesión, no a una localización real. No deben usarse como lectura de T7E668C."
+}

@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "a754f10a3a78928c491b70d92e400c966de5952d70ddcd1bff3c47a01629dd81",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T46179D. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"9.a\",\n  \"signos_acompanantes\": \"GAR |NI~a.RU| ME~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"9.b2\",\n  \"signos_acompanantes\": \"SZITA~a1\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n }\n]"
+  }
+ ]
+}

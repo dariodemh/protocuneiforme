@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "3813800c9428fdd545920812a69a30add7652848c10811f961d147d9a2d34286",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T775B4B. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"2.a\",\n  \"signos_acompanantes\": \"SUHUR\",\n  \"numerales_a_contar\": [\n   \"N39~a\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"2.b2\",\n  \"signos_acompanantes\": \"KU~b1 SUHUR@t\",\n  \"numerales_a_contar\": [\n   \"N39~a\"\n  ]\n }\n]"
+  }
+ ]
+}

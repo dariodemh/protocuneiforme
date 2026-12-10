@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "63ca1622a6efb94ebbecf48346cde94a08711b5c077e05ec7ef4107c7b26ef7e",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T37A167. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"3\",\n  \"linea\": \"1.a\",\n  \"signos_acompanantes\": \"U2~a\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"3\",\n  \"linea\": \"1.b1\",\n  \"signos_acompanantes\": \"MUD NUN~a\",\n  \"numerales_a_contar\": [\n   \"N14\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"3\",\n  \"linea\": \"1.b2\",\n  \"signos_acompanantes\": \"SI U4 AB2\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n }\n]"
+  }
+ ]
+}

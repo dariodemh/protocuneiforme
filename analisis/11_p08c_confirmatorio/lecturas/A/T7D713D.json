@@ -1,0 +1,98 @@
+{
+ "code": "T7D713D",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T7D713D.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.1116025,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Reverso: casilla izquierda grande; tiene el rombo rayado (HI@g~a) junto a la columna de huellas y la espiga SZE~a abajo.",
+   "lecturas": [
+    {
+     "sign": "N20",
+     "count": 7,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N42~a",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos columnas de impresiones circulares: unas 4 en la de la izquierda (las dos de arriba parciales) y 3 en la de la derecha. A su lado, una pila de medias impresiones horizontales. Los puntos añadidos alrededor no se distinguen en la foto."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Reverso, subcasilla superior del centro; HI@g~a (rombo) y SZE~a (espiga) en el extremo derecho.",
+   "lecturas": [
+    {
+     "sign": "N05",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N20",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N25",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N42~a",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro impresiones circulares en grupo y una pila de unas 4–5 medias impresiones horizontales a su derecha. No distingo con seguridad huellas de los tipos N05 ni N25."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Reverso, subcasilla inferior del centro, debajo de 2.b1; tiene signos no numéricos (BA, KI, SZE~a) a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N05",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N20",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N25",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N42~a",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una impresión circular clara. A su derecha, unas medias impresiones horizontales cortadas por grietas. La superficie está dañada."
+  }
+ ],
+ "comentario_general": "Las tres casillas están en el reverso (la cara de abajo del montaje), pero las cuentas son poco fiables: la foto no deja ver bien los puntos ni los trazos que distinguen estas variantes (N20, N42~a, N05, N25). He contado como N20 las huellas circulares y como N42~a las medias impresiones horizontales apiladas. No he visto con seguridad ninguna huella de N05 ni de N25, pero no puedo descartarlas, por eso su cuenta de 0 va con confianza baja."
+}

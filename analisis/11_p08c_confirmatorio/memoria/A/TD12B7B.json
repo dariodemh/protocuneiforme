@@ -1,0 +1,148 @@
+{
+ "code": "TD12B7B",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TD12B7B.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.044245599999999996,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no había fotografía. Marcada como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin base visual; no es una lectura."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no había fotografía. Marcada como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin base visual; no es una lectura."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no había fotografía. Marcada como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin base visual; no es una lectura."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no había fotografía. Marcada como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N05",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N20",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin base visual; no es una lectura."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no había fotografía. Marcada como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin base visual; no es una lectura."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no había fotografía. Marcada como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin base visual; no es una lectura."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no había fotografía. Marcada como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin base visual; no es una lectura."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no había fotografía. Marcada como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin base visual; no es una lectura."
+  }
+ ],
+ "comentario_general": "En esta sesión no había fotografía, así que no se leyó ninguna impresión. Todas las cuentas son conjeturas sin base visual, casi siempre una por cada tipo listado, y tienen confianza baja. Las líneas aparecen como localizadas solo porque lo pide la condición especial, no porque se hayan identificado en una imagen. Estas cifras no deben tratarse como lecturas de la tablilla TD12B7B."
+}

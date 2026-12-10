@@ -1,0 +1,49 @@
+{
+ "code": "T775B4B",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T775B4B.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.024034399999999997,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo porque así lo exige la condición especial de la sesión; la ubicación se basa únicamente en el esqueleto (anverso, columna 1, línea 2.a, junto a SUHUR).",
+   "lecturas": [
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Esto es una conjetura, no una lectura: no había imagen. Elegí 1 porque los signos fraccionarios como N39~a suelen aparecer en cantidades pequeñas, pero la cuenta real puede ser distinta."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no se proporcionó ninguna fotografía. Se marca localizada=true solo porque así lo exige la condición especial de la sesión; la ubicación se basa únicamente en el esqueleto (anverso, columna 1, línea 2.b2, junto a KU~b1 SUHUR@t).",
+   "lecturas": [
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Esto es una conjetura, no una lectura: no había imagen. Elegí 1 porque los signos fraccionarios como N39~a suelen aparecer en cantidades pequeñas, pero la cuenta real puede ser distinta."
+  }
+ ],
+ "comentario_general": "No pude leer esta tablilla porque en esta sesión no se mostró ninguna fotografía. Ambas cuentas son conjeturas de confianza baja, no observaciones. Las líneas se marcan como localizadas solo porque la condición especial lo pide, no porque las haya encontrado en una imagen."
+}

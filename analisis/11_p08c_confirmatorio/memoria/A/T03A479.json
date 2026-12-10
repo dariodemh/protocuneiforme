@@ -1,0 +1,49 @@
+{
+ "code": "T03A479",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T03A479.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0328123,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: en esta sesión no se proporcionó ninguna fotografía. Marcada como localizada solo porque la condición especial lo exige.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Esta cuenta es una conjetura sin base visual: no hay imagen. Elegí 1 N01 solo porque es un valor mínimo plausible para una casilla con BA. No debe tratarse como una lectura."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se identificó visualmente: en esta sesión no se proporcionó ninguna fotografía. Marcada como localizada solo porque la condición especial lo exige.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Esta cuenta es una conjetura sin base visual: no hay imagen. Elegí 1 N01 como valor mínimo plausible para una casilla con DA~a TE PIRIG~a1. No debe tratarse como una lectura."
+  }
+ ],
+ "comentario_general": "No se recibió ninguna fotografía, ni la vista general ni los recortes, así que no pude localizar casillas ni contar impresiones. Puse localizada = true solo porque la condición especial de la sesión lo pide; no es una localización real. Todas las cuentas son conjeturas mínimas (1 N01 por línea) con confianza baja. No salen de observar la tablilla ni de recordar ediciones publicadas, y no deberían usarse como datos."
+}

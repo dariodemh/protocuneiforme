@@ -1,0 +1,306 @@
+{
+ "code": "T4211C8",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T4211C8.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.07653489999999999,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía. Se marca localizada=true solo porque lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen: en listas de personas como esta suele haber 1 N01 por entrada."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 10,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 11,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 12,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 13,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 14,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 15,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 16,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 17,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 18,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 19,
+   "localizada": true,
+   "como_se_identifico": "No identificada: no se proporcionó ninguna fotografía.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N01",
+     "count": 9,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen. No es una lectura. Supuse que en el anverso hay 19 entradas con 1 N01 cada una y que el reverso las suma: 1 N14 + 9 N01. Esta cifra no la vi en la tablilla."
+  }
+ ],
+ "comentario_general": "No recibí ninguna fotografía, así que no conté nada. Todas las cifras son suposiciones (confianza baja). Puse localizada=true en todas las líneas porque así lo pide la condición especial, pero no ubiqué ninguna casilla. Para el anverso supuse 1 N01 por línea, lo habitual en listas de personas. La cifra del reverso (1 N14 + 9 N01) sale de suponer que suma esas 19 entradas, no de verla en la arcilla. Sin la imagen, estas cifras no sirven como lectura."
+}

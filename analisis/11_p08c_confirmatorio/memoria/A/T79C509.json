@@ -1,0 +1,77 @@
+{
+ "code": "T79C509",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T79C509.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.032020599999999996,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: en esta sesión no se mostró ninguna fotografía. Se marca localizada=true solo porque la condición especial lo pide; la posición se toma del esqueleto (anverso, col. 1, línea 1, con BA).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta sin ninguna base visual. Es una conjetura sin evidencia y no debe usarse como lectura."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no se mostró ninguna fotografía. Posición tomada del esqueleto (anverso, col. 1, línea 2, con NIM~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta sin ninguna base visual. Es una conjetura sin evidencia."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no se mostró ninguna fotografía. Posición tomada del esqueleto (anverso, col. 1, línea 3, con GI).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta sin ninguna base visual. Es una conjetura sin evidencia."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no se mostró ninguna fotografía. Posición tomada del esqueleto (reverso, col. 1, línea 1, sin signos acompañantes).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta sin ninguna base visual. Es una conjetura sin evidencia. No se ha hecho cuadrar con las líneas del anverso."
+  }
+ ],
+ "comentario_general": "En esta sesión no recibí ninguna imagen: ni la vista general, ni los recortes, ni los dibujos de referencia. Por eso no pude localizar ninguna casilla ni contar ninguna impresión. Marqué localizada=true solo porque la condición especial lo pide; en realidad no se localizó ninguna línea. Todas las cuentas son números inventados, sin base en la tablilla, y llevan confianza 'baja'. No deben tomarse como lectura de T79C509. Para obtener cuentas reales hace falta la fotografía."
+}

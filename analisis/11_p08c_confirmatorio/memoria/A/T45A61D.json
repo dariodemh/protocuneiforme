@@ -1,0 +1,101 @@
+{
+ "code": "T45A61D",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T45A61D.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0326107,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. Marco localizada = true solo porque lo pide la condición especial; no he localizado la casilla visualmente.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin ninguna base visual. La cuenta no se ha observado."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. Marco localizada = true solo porque lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin ninguna base visual."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. Marco localizada = true solo porque lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin ninguna base visual."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. Marco localizada = true solo porque lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin ninguna base visual."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. Marco localizada = true solo porque lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin ninguna base visual. A propósito, no he hecho que esta cuenta coincida con la suma de las líneas del anverso."
+  }
+ ],
+ "comentario_general": "En esta sesión no recibí ninguna imagen: ni vista general, ni recortes, ni dibujos de referencia. No he leído ni contado ninguna impresión. Todas las cuentas son suposiciones sobre lo que suele aparecer en estas tablillas, y por eso todas tienen confianza baja. 'localizada = true' se ha puesto solo porque lo pide la condición especial; no significa que haya encontrado ninguna casilla. Estos valores no deben tomarse como lecturas de la tablilla T45A61D."
+}

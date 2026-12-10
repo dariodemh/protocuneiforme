@@ -1,0 +1,156 @@
+{
+ "code": "TB2CC9E",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TB2CC9E.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0382315,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no se ha proporcionado ninguna fotografía. Se marca localizada=true solo porque así lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuentas conjeturales sin imagen; no son una lectura de la tablilla."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no hay fotografía. Se marca localizada=true solo por la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuentas conjeturales sin imagen; no son una lectura de la tablilla."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no hay fotografía. Se marca localizada=true solo por la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuentas conjeturales sin imagen; no son una lectura de la tablilla."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no hay fotografía. Se marca localizada=true solo por la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuentas conjeturales sin imagen; no son una lectura de la tablilla."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente: no hay fotografía. Se marca localizada=true solo por la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N48",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuentas conjeturales sin imagen; no son una lectura de la tablilla. No se han forzado sumas entre las líneas."
+  }
+ ],
+ "comentario_general": "En esta sesión no se ha mostrado ninguna fotografía, vista general, recorte ni dibujo de referencia. Por eso todas las cuentas son conjeturas con confianza baja y no salen de ninguna observación. Solo se basan en los tipos de numeral que da el esqueleto, con cuentas pequeñas puestas a ojo. Se marca localizada=true únicamente porque lo pide la condición especial. En realidad no se ha localizado ninguna casilla. No deben usarse como lectura de la tablilla TB2CC9E."
+}

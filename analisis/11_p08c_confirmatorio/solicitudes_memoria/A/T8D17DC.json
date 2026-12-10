@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "d5fa2adde86d3f1e1df734c52a5a2d9898c05cd7553969dc940a840c5da950e7",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T8D17DC. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"reverso\",\n  \"columna\": \"2\",\n  \"linea\": \"1.a\",\n  \"signos_acompanantes\": \"NAGA~a APIN~a EN~a\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\",\n   \"N48\",\n   \"N49\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"reverso\",\n  \"columna\": \"2\",\n  \"linea\": \"1.b1\",\n  \"signos_acompanantes\": \"SZE~a\",\n  \"numerales_a_contar\": [\n   \"N14\",\n   \"N34\",\n   \"N45\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"reverso\",\n  \"columna\": \"2\",\n  \"linea\": \"1.b2\",\n  \"signos_acompanantes\": \"(ninguno)\",\n  \"numerales_a_contar\": [\n   \"N04\",\n   \"N19\",\n   \"N46\",\n   \"N49\"\n  ]\n },\n {\n  \"index\": 3,\n  \"cara\": \"reverso\",\n  \"columna\": \"2\",\n  \"linea\": \"1.b3\",\n  \"signos_acompanantes\": \"|LAGAB~b.TE|\",\n  \"numerales_a_contar\": [\n   \"N19\"\n  ]\n }\n]"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "code": "T6B4A9F",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T6B4A9F.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0275604,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente. No se proporcionó fotografía; la casilla se marca como localizada solo porque lo exige la condición especial. La posición se supone a partir del esqueleto (anverso, col. 1, línea 1, con DUG~c y DUG~c@t).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin evidencia visual. Las cuentas no se basan en ninguna observación; ninguna impresión se vio ni se contó."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente. No se proporcionó fotografía; se supone por el esqueleto (anverso, col. 1, línea 2, con KASZ~a DA~a BAR).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin evidencia visual. La cuenta no se basa en ninguna observación."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No identificada visualmente. No se proporcionó fotografía; se supone por el esqueleto (reverso, col. 1, línea 1, con DUG~c BAR).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin evidencia visual. Las cuentas no se basan en ninguna observación."
+  }
+ ],
+ "comentario_general": "En esta sesión no se mostró ninguna imagen: ni vista general, ni recortes, ni dibujos de referencia. Por eso todas las cuentas son conjeturas sin base visual y llevan confianza 'baja'. El campo 'localizada = true' cumple la condición especial, pero no significa que haya localizado ninguna casilla. No deben usarse estas cifras como lectura de la tablilla T6B4A9F."
+}

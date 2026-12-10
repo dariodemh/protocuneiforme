@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "22da1ce2b78b66447848a01afae4ecc72805908c26b7970b82ee1ed6982f8bd5",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T7D713D. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"2.a\",\n  \"signos_acompanantes\": \"HI@g~a SZE~a\",\n  \"numerales_a_contar\": [\n   \"N20\",\n   \"N42~a\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"2.b1\",\n  \"signos_acompanantes\": \"HI@g~a SZE~a\",\n  \"numerales_a_contar\": [\n   \"N05\",\n   \"N20\",\n   \"N25\",\n   \"N42~a\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"2.b2\",\n  \"signos_acompanantes\": \"BA KI SZE~a\",\n  \"numerales_a_contar\": [\n   \"N05\",\n   \"N20\",\n   \"N25\",\n   \"N42~a\"\n  ]\n }\n]"
+  }
+ ]
+}

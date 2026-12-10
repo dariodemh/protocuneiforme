@@ -1,0 +1,91 @@
+{
+ "code": "T45F405",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T45F405.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.033539299999999994,
+  "num_turns": 2
+ },
+ "comentario_general": "No había ninguna fotografía en esta sesión. No vi la tablilla, así que nada de esto se ha leído en ella. Siguiendo la condición especial, marqué todas las líneas como localizadas = true, pero ninguna se localizó en una imagen. Todas las cuentas son conjeturas a ciegas con confianza baja y no deben usarse como lectura de la tablilla. Para el reverso supuse que una casilla sin signos acompañantes podría ser un total, pero no comprobé ni forcé ninguna suma.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se identificó en ninguna imagen porque no había foto. Solo se sitúa por el esqueleto: anverso, col. 1, línea 1, con AB~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin foto; ninguna impresión se vio ni se contó."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se identificó en ninguna imagen porque no había foto. Solo se sitúa por el esqueleto: anverso, col. 1, línea 2, con ZATU758.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin foto; ninguna impresión se vio ni se contó."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No se identificó en ninguna imagen porque no había foto. Solo se sitúa por el esqueleto: anverso, col. 1, línea 3, con UH3~b.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin foto; ninguna impresión se vio ni se contó."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No se identificó en ninguna imagen porque no había foto. Solo se sitúa por el esqueleto: anverso, col. 2, línea 1, con RU.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin foto; ninguna impresión se vio ni se contó."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "No se identificó en ninguna imagen porque no había foto. Solo se sitúa por el esqueleto: reverso, col. 1, línea 1, sin signos acompañantes.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin foto. Supuse que podría ser un total, pero no se comprobó."
+  }
+ ]
+}

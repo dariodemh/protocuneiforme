@@ -1,0 +1,206 @@
+{
+ "code": "T6C81FA",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T6C81FA.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.050417500000000004,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se vio ninguna fotografía. La casilla no se localizó visualmente; se marca como localizada solo porque lo pide la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación hecha sin imagen; no es una lectura."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se vio ninguna fotografía. La casilla no se localizó visualmente.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación hecha sin imagen; no es una lectura."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No se vio ninguna fotografía. La casilla no se localizó visualmente.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación hecha sin imagen; no es una lectura."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No se vio ninguna fotografía. La casilla no se localizó visualmente.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación hecha sin imagen; no es una lectura."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "No se vio ninguna fotografía. La casilla no se localizó visualmente.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación hecha sin imagen; no es una lectura."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "No se vio ninguna fotografía. La casilla no se localizó visualmente.",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación hecha sin imagen; no es una lectura."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "No se vio ninguna fotografía. La casilla no se localizó visualmente.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación hecha sin imagen; no es una lectura."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "No se vio ninguna fotografía. La casilla no se localizó visualmente.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación hecha sin imagen; no es una lectura."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "No se vio ninguna fotografía. La casilla no se localizó visualmente.",
+   "lecturas": [
+    {
+     "sign": "N46",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación hecha sin imagen; no es una lectura."
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "No se vio ninguna fotografía. La casilla no se localizó visualmente.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N36",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación hecha sin imagen; no es una lectura. No se ajustó para que sume con el anverso."
+  }
+ ],
+ "comentario_general": "En esta sesión no recibí ninguna fotografía de la tablilla T6C81FA, así que no he contado ninguna impresión. Todas las cuentas son conjeturas basadas solo en los tipos de numeral que trae el esqueleto, y por eso todas tienen confianza baja. Marqué todas las líneas como localizadas solo porque lo exigía la condición especial: en realidad no se localizó visualmente ninguna casilla. No intenté que los totales cuadraran ni recurrí a ediciones publicadas. Estos valores no deben usarse como lectura de la tablilla."
+}

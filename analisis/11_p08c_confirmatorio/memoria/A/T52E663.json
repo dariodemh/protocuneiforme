@@ -1,0 +1,77 @@
+{
+ "code": "T52E663",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T52E663.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.026792499999999997,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía; la línea se marca como localizada solo porque la condición especial lo pide. No hubo identificación visual.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación hecha sin imagen; es una conjetura pura y no se apoya en ninguna observación."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía; la línea se marca como localizada solo porque la condición especial lo pide.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación hecha sin imagen; es una conjetura pura."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía; la línea se marca como localizada solo porque la condición especial lo pide.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación hecha sin imagen; es una conjetura pura."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía; la línea se marca como localizada solo porque la condición especial lo pide.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Estimación hecha sin imagen; es una conjetura pura."
+  }
+ ],
+ "comentario_general": "En esta sesión no recibí ninguna fotografía, así que no pude ver ni contar ninguna impresión. Como pide la condición especial, todas las líneas están marcadas como localizadas, pero no hubo ninguna localización visual. Las cuentas son valores por defecto: son pequeñas porque este tipo de entrada suele tener pocos signos, no porque se basen en observaciones. Todas tienen confianza baja y no deben usarse como lecturas reales."
+}

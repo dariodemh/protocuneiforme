@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "467cdbe401b02c5f03cc0859738359a7a11d83965dbbfb154d446d48720a71f9",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T2E98A4. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"EN~a AN RU\",\n  \"numerales_a_contar\": [\n   \"N18\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"2\",\n  \"signos_acompanantes\": \"KU6~a MUD TE\",\n  \"numerales_a_contar\": [\n   \"N03\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"3\",\n  \"signos_acompanantes\": \"MUSZEN TUR KU6~a BU~a\",\n  \"numerales_a_contar\": [\n   \"N03\"\n  ]\n },\n {\n  \"index\": 3,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"4\",\n  \"signos_acompanantes\": \"SIG E2~a DU DA~a\",\n  \"numerales_a_contar\": [\n   \"N03\"\n  ]\n },\n {\n  \"index\": 4,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"NIR~a MUD TE\",\n  \"numerales_a_contar\": [\n   \"N03\"\n  ]\n },\n {\n  \"index\": 5,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"GU7\",\n  \"numerales_a_contar\": [\n   \"N03\",\n   \"N18\"\n  ]\n }\n]"
+  }
+ ]
+}

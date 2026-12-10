@@ -1,0 +1,320 @@
+{
+ "code": "TF80BEE",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TF80BEE.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.08327309999999999,
+  "num_turns": 2
+ },
+ "comentario_general": "No había ninguna fotografía en esta sesión, así que ninguna de estas cuentas se ha leído en la tablilla. Todas son conjeturas sin base visual y llevan confianza 'baja'. Marco localizada = true en todas las líneas solo porque la condición especial lo exige: ninguna casilla se ha localizado de verdad. Para estimar me basé solo en el esqueleto. Casi todas las casillas del anverso tienen un único signo o una secuencia corta de signos, y la única unidad que se cuenta es N01. Eso hace pensar en una lista de personas o unidades con una sola cuña cada una, así que propuse 1 N01 en cada casilla. En el reverso hay dos tipos de numeral (N01 y N14) y el texto parece un resumen. Ahí propuse 2 N14 y 0 N01, que corresponde al número de casillas del anverso. Esa cifra sale de la estructura del esqueleto, no de haber visto nada: puede ser falsa y hay que verificarla con la foto. Hace falta la fotografía para dar lecturas reales.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía: no se localizó. Se usa la posición del esqueleto (anv. col. 1, línea 1, AM~b).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (ZATU703).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (TAK4~a RU).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Casilla sin signos acompañantes en el esqueleto (podría estar dañada).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen. Que no haya signos acompañantes puede indicar daño en la tablilla."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (PAP~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (KU~b2 SZE~a@t).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (IB~a ADAB).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (SUKKAL).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Casilla sin signos acompañantes en el esqueleto.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen. Que no haya signos acompañantes puede indicar daño en la tablilla."
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (PA~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 10,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (GISZ).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 11,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (HI SANGA~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 12,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (PAP~a MAR~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 13,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (ESZDA TAK4~a A).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 14,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (KI@n NAMESZDA).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 15,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (ERIN).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 16,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (PAP~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 17,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (EN~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 18,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (AB~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 19,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Solo esqueleto (SI4~f).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 20,
+   "localizada": true,
+   "como_se_identifico": "Sin fotografía. Por el esqueleto, el reverso parece ser una casilla de resumen (KISZ SANGA~a SZU |DU8~cxAMAR|).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen. La cifra corresponde al número de casillas del anverso, no a una lectura visual. Podría ser falsa."
+  }
+ ]
+}

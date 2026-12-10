@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "af58f35f53c74bbe7245531bb096956f0294953dbd54b07e10d38cedb6e7b70b",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T0627B3. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"reverso\",\n  \"columna\": \"3\",\n  \"linea\": \"2.a\",\n  \"signos_acompanantes\": \"SI KU~b1 AN SAG\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"reverso\",\n  \"columna\": \"3\",\n  \"linea\": \"2.b1\",\n  \"signos_acompanantes\": \"SI4~f\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"reverso\",\n  \"columna\": \"3\",\n  \"linea\": \"2.b3\",\n  \"signos_acompanantes\": \"TUR SI\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n }\n]"
+  }
+ ]
+}

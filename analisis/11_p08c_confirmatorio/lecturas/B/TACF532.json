@@ -1,0 +1,73 @@
+{
+ "code": "TACF532",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "TACF532.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0379366,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla izquierda del reverso, con un círculo aislado a la izquierda y los signos LAGAB/KASZ/SZE a su lado.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una sola impresión circular. Parece algo grande, por lo que podría ser N45, pero la clasifico como N14."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda del reverso, con el signo triangular (GU7) y las impresiones a su izquierda.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos círculos grandes superpuestos y una impresión más pequeña y oblicua a su derecha. La identificación del signo y el reparto entre N14 y N01 son inciertos."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Subcasilla bajo la anterior, con el signo rayado (BA) en la parte inferior.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Solo se ve un punto pequeño junto al signo. Podría ser una marca accidental."
+  }
+ ],
+ "comentario_general": "Lectura difícil y de baja resolución en el lado izquierdo del reverso. Las dos casillas inferiores de la columna 1 son las más inciertas. Las cuentas son tentativas."
+}

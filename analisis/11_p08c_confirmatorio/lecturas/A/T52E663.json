@@ -1,0 +1,77 @@
+{
+ "code": "T52E663",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T52E663.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.12024470000000001,
+  "num_turns": 2
+ },
+ "comentario_general": "En el anverso hay cuatro casillas con numerales en el borde izquierdo y, abajo, una zona sin numerales. En el reverso hay un solo grupo de impresiones junto a los signos del pez y el asterisco. Todas las impresiones numéricas son cuñas pequeñas y oblicuas (N01). No veo otros tipos de numeral. La cuenta con más dudas es la de la primera casilla del anverso, porque la cuña de arriba está algo separada de las otras tres.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Es la casilla superior del anverso, que está subdividida. Contiene el pez (KU6) y los signos compuestos que se corresponden con BAHAR2, HAL y DIN. Los numerales están en el borde izquierdo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay una cuña en la parte superior y tres apiladas debajo. Es posible que la superior pertenezca a otra subcasilla."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Es la segunda casilla del anverso. Tiene un signo en forma de '<' a la derecha de los numerales y una subcasilla con signos a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos cuñas apiladas."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Es la cuarta casilla del anverso, justo encima de la zona inferior sin numerales. Tiene un signo con escalera (EN~a), un signo en forma de '>' (RU) y un signo largo en forma de flecha (BU~a).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Es el único grupo de numerales del reverso, junto al pez (KU6), el asterisco (DIN) y el resto de signos.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 8,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay dos columnas de cuatro cuñas cada una."
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "code": "TB2CC9E",
+ "lector": "B",
+ "modelo": "claude-sonnet-5-5",
+ "intento": 1,
+ "transcripcion": "TB2CC9E.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-sonnet-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.083462,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda con círculo grande, cuñas y signo rayado",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 5,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuñas parcialmente erosionadas."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla central izquierda con círculo grande y signo en rombo",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N48",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda de la columna 1",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 8,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuñas muy apretadas."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla de la derecha con signo rayado debajo",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 0,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 6,
+     "confianza": "media"
+    },
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Posible hoyo en el borde derecho."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Reverso, única casilla con impresiones",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N34",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N48",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Superficie deteriorada."
+  }
+ ],
+ "comentario_general": "Lectura aproximada; varias cuentas de cuñas son inciertas."
+}

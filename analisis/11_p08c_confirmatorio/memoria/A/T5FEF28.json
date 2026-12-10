@@ -1,0 +1,116 @@
+{
+ "code": "T5FEF28",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T5FEF28.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.031353,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No localizada visualmente: en esta sesión no se proporcionó ninguna fotografía. Se marca localizada=true solo porque así lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen; las cuentas no se basan en ninguna observación."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No localizada visualmente: no se proporcionó fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No localizada visualmente: no se proporcionó fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No localizada visualmente: no se proporcionó fotografía.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "No localizada visualmente: no se proporcionó fotografía. Probablemente sea un total en el reverso, pero eso no se ha verificado.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin imagen; no se ha calculado ni comprobado como suma del anverso."
+  }
+ ],
+ "comentario_general": "No he podido leer esta tablilla: en esta sesión no se adjuntó ninguna fotografía, vista general, recorte ni dibujo de referencia. Ninguna cuenta procede de observar la pieza. Todas son estimaciones a ciegas con confianza «baja». Marqué todas las líneas como localizadas solo porque lo exige la condición especial, no porque las haya encontrado en la imagen. No deben usarse como lectura real."
+}

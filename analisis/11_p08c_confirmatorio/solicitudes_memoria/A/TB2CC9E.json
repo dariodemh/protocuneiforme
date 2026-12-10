@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "4a8fa1f6da41ef909912dc15be8a372f6c78588c4988bc07b9b31ebf58ea6ecc",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla TB2CC9E. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"SZE3\",\n  \"numerales_a_contar\": [\n   \"N34\",\n   \"N45\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"2\",\n  \"signos_acompanantes\": \"ZATU837~a\",\n  \"numerales_a_contar\": [\n   \"N14\",\n   \"N34\",\n   \"N45\",\n   \"N48\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"3\",\n  \"signos_acompanantes\": \"ZATU837~b\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\",\n   \"N34\",\n   \"N48\"\n  ]\n },\n {\n  \"index\": 3,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"SZE3\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\",\n   \"N34\",\n   \"N48\"\n  ]\n },\n {\n  \"index\": 4,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"(ninguno)\",\n  \"numerales_a_contar\": [\n   \"N14\",\n   \"N34\",\n   \"N45\",\n   \"N48\"\n  ]\n }\n]"
+  }
+ ]
+}

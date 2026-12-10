@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "b72b18a6f024bf3f206dea56eacbeb90328dd54127f07f448a2ce1023db5158e",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla TACF532. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"3.a\",\n  \"signos_acompanantes\": \"LAGAB~b KASZ~a SZE~a\",\n  \"numerales_a_contar\": [\n   \"N14\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"3.b1\",\n  \"signos_acompanantes\": \"GU7\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"3.b2\",\n  \"signos_acompanantes\": \"BA\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n }\n]"
+  }
+ ]
+}

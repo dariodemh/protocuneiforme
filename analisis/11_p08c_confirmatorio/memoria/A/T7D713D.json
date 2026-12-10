@@ -1,0 +1,98 @@
+{
+ "code": "T7D713D",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T7D713D.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0317514,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. No pude localizar ni ver la casilla. Solo la marco como localizada porque lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N20",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N42~a",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuentas son conjeturas sin ninguna base visual: elegí el valor mínimo plausible, 1 por cada tipo listado. No deben usarse como lecturas."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. No pude localizar ni ver la casilla. Solo la marco como localizada porque lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N05",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N20",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N25",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N42~a",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuentas son conjeturas sin ninguna base visual: elegí el valor mínimo plausible, 1 por cada tipo listado. No deben usarse como lecturas."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No se mostró ninguna fotografía. No pude localizar ni ver la casilla. Solo la marco como localizada porque lo exige la condición especial.",
+   "lecturas": [
+    {
+     "sign": "N05",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N20",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N25",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N42~a",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuentas son conjeturas sin ninguna base visual: elegí el valor mínimo plausible, 1 por cada tipo listado. No deben usarse como lecturas."
+  }
+ ],
+ "comentario_general": "No se mostró ninguna fotografía de la tablilla T7D713D en esta sesión, así que no leí ni conté nada. Marqué todas las líneas como localizadas solo porque la condición especial lo exige; en realidad ninguna se localizó. Cada cuenta es un 1 de relleno para cada tipo listado en el esqueleto, con confianza baja. Su fiabilidad es nula y no deben tomarse como lecturas de la tablilla. Para obtener cuentas reales hace falta la fotografía con sus recortes."
+}

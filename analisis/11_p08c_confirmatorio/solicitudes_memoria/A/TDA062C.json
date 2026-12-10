@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "88d058e7006c54383269bec29eb446417e137f4f4d35f6685c4c0df4fe5b725f",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla TDA062C. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"NUNUZ~a1 |SZE~a.NAM2|\",\n  \"numerales_a_contar\": [\n   \"N34\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"2\",\n  \"signos_acompanantes\": \"GA~a GAL~a\",\n  \"numerales_a_contar\": [\n   \"N34\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"3\",\n  \"signos_acompanantes\": \"NAM2 PA~a RAD~a\",\n  \"numerales_a_contar\": [\n   \"N34\"\n  ]\n },\n {\n  \"index\": 3,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"DI RAD~a\",\n  \"numerales_a_contar\": [\n   \"N34\"\n  ]\n },\n {\n  \"index\": 4,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"2\",\n  \"signos_acompanantes\": \"GIR3~c\",\n  \"numerales_a_contar\": [\n   \"N34\"\n  ]\n },\n {\n  \"index\": 5,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"3\",\n  \"signos_acompanantes\": \"NUNUZ~a1 |EN2.E2~b|\",\n  \"numerales_a_contar\": [\n   \"N14\"\n  ]\n },\n {\n  \"index\": 6,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1\",\n  \"signos_acompanantes\": \"ESZDA\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 7,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"2\",\n  \"signos_acompanantes\": \"NUNUZ~a1 NE~a\",\n  \"numerales_a_contar\": [\n   \"N14\",\n   \"N34\",\n   \"N48\"\n  ]\n }\n]"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "code": "TC0A27D",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "TC0A27D.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.07406510000000001,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna ancha de la izquierda, casilla superior; a la derecha están NAM2 (signo circular con forma de ave) y KAB (rectángulo junto a la línea vertical).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos impresiones oblicuas, una encima de otra, en el extremo izquierdo. Son anchas, pero parecen hechas con el estilete pequeño."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, segunda casilla; a la derecha está el signo GESZTU~a (un rectángulo con un gancho).",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos impresiones oblicuas largas en el lado izquierdo de la casilla."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, tercera casilla; contiene NUN~a, SZU y EN~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay una impresión en el borde izquierdo, pero está dañada y no es segura."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, cuarta casilla; contiene EN~a y AMAR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una impresión oblicua en el lado izquierdo."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, casilla inferior junto al borde de abajo; contiene el signo compuesto |NUN~a+EN~a|.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La casilla está muy desgastada. Hay una posible impresión pequeña delante del signo."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna estrecha a la derecha de la línea vertical, casilla superior; contiene AN y |SZU2.EN~a|.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una impresión oblicua arriba a la derecha."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Reverso: una sola casilla; contiene SI (arriba a la derecha), KAB y NAM2 (abajo a la derecha). Los numerales están en el centro izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las impresiones forman dos columnas de tres. La columna de la derecha está algo más borrosa."
+  }
+ ],
+ "comentario_general": "He localizado las 7 líneas y he leído solo cuñas pequeñas (N01): 2, 2, 1, 1, 1 y 1 en el anverso, y 6 en el reverso. Ninguna cuenta tiene confianza alta. Las de las líneas 3 y 5 de la columna 1 son conjeturas (confianza baja), porque esas zonas están dañadas. En el anverso, la columna 1 es la ancha de la izquierda y la columna 2 es la estrecha de la derecha. No he visto otros tipos de numeral."
+}

@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "7e1a0f90a9d972ba6e33433bee138a64d6bca618a736f27da198abc814c639c4",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla TA87BA1. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"4.a\",\n  \"signos_acompanantes\": \"|SAGxMA| KUR~a SZA |MUSZENx2(N57)| E2~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"4.b1\",\n  \"signos_acompanantes\": \"UDU~a\",\n  \"numerales_a_contar\": [\n   \"N14\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"4.b2\",\n  \"signos_acompanantes\": \"KISZ KUR~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n }\n]"
+  }
+ ]
+}

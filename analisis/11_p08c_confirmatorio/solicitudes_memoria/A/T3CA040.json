@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "480d28170a4dfa8cf4f99e7be20a29a2304283fb3679ff845060c8e59765de08",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T3CA040. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"2.a\",\n  \"signos_acompanantes\": \"ZATU753 AK~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"2.b\",\n  \"signos_acompanantes\": \"ME~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"2\",\n  \"linea\": \"2.c\",\n  \"signos_acompanantes\": \"ZATU759 SAG\",\n  \"numerales_a_contar\": [\n   \"N14\"\n  ]\n }\n]"
+  }
+ ]
+}

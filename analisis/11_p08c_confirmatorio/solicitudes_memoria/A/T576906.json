@@ -1,0 +1,10 @@
+{
+ "sha256_mensaje": "4445ae993138c9f1aa706cc6a368290e16668a1cf452f8c19a44355088bd7c03",
+ "sha256_prompt_sistema": "4c770dca03bc77a4e236138a8639d8a4b37c92411e3ba198d131eafd000f3fc5",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T576906. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1.a\",\n  \"signos_acompanantes\": \"SZE~a E2~b |LAL2~axNIM~b2|\",\n  \"numerales_a_contar\": [\n   \"N01\",\n   \"N14\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"reverso\",\n  \"columna\": \"1\",\n  \"linea\": \"1.a\",\n  \"signos_acompanantes\": \"SZE~a DUB~a E2~b |LAL2~axNIM~b2|\",\n  \"numerales_a_contar\": [\n   \"N14\"\n  ]\n }\n]"
+  }
+ ]
+}

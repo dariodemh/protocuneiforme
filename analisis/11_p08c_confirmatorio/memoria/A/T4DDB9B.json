@@ -1,0 +1,63 @@
+{
+ "code": "T4DDB9B",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T4DDB9B.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.025544099999999997,
+  "num_turns": 2
+ },
+ "comentario_general": "No recibí ninguna fotografía en esta sesión: ni vista general, ni recortes, ni dibujos de referencia. Por eso todas las cuentas son conjeturas sin base visual y llevan confianza 'baja'. Siguiendo la instrucción, marqué localizada = true, pero ninguna casilla se localizó de verdad en una imagen. No usé ediciones publicadas ni hice que las cifras sumaran nada. Estas cifras no deben usarse como lecturas de la tablilla.",
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se identificó en ninguna imagen, porque no se proporcionó fotografía. Marcada como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin evidencia visual. La cuenta de N01 es una suposición mínima (al menos una impresión)."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se identificó en ninguna imagen, porque no se proporcionó fotografía. Marcada como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin evidencia visual. La cuenta de N14 es una suposición mínima."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No se identificó en ninguna imagen, porque no se proporcionó fotografía. Marcada como localizada solo por la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin evidencia visual. La cuenta de N01 es una suposición mínima."
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "code": "T6B7672",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T6B7672.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0824573,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Columna 1 del anverso: es la columna derecha, a la derecha de la incisión vertical. Primera casilla de arriba, con un signo de vasija (DUG~c) y un signo de trazos horizontales (ZABALAM~a), hacia x 380–540, y 60–180.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las posibles cuñas son un grupo de huellas horizontales apiladas a la izquierda de la casilla (x ~380–430, y ~70–100). A esta resolución no las distingo de los trazos de los signos."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Columna 1 del anverso, casilla con dos signos en forma de rejilla (hacia y 220–270, x 360–520). Se atribuye a SU~a, KU6~a y NUN~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las posibles cuñas son unas huellas horizontales a la izquierda (x ~370–400). Es una conjetura."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Columna 2 del anverso: la central, a la izquierda de la incisión vertical. Primera casilla de arriba, con un signo romboidal (MIR~a) y otro signo hacia x 220–310, y 30–110.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No identifico con claridad las impresiones numéricas. El 1 es una conjetura."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Columna 2 del anverso, casilla con un signo en forma de rejilla (|GI&GI|) hacia x 200–270, y 250–300.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La identificación de la casilla y la cuenta son inseguras."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Reverso: un bloque numérico grande en la mitad izquierda, sobre el signo triangular de vasija (DUG~c), el signo en forma de rejilla (|GA~a.ZATU753|) y el último signo, BAR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 8,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Son dos columnas de 4 cuñas pequeñas, bien impresas (x ~160–230, y ~1010–1150 de la imagen original)."
+  }
+ ],
+ "comentario_general": "Lectura de la tablilla T6B7672: solo la cuenta del reverso es segura. Allí el bloque numérico es muy claro: 8 N01, en dos columnas de 4 (índice 4). En el anverso, la imagen no tiene resolución suficiente para separar las cuñas pequeñas (N01) de los trazos de los signos que las acompañan. Por eso las cuentas de los índices 0 a 3 son conjeturas de confianza baja (3, 2, 1 y 2). Para leer las columnas del anverso, la derecha se tomó como columna 1 y la central como columna 2."
+}

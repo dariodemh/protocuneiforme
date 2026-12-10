@@ -1,0 +1,91 @@
+{
+ "code": "T6B7672",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T6B7672.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.032535900000000006,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "No se identificó. No se proporcionó ninguna fotografía; se marca localizada=true solo porque lo exige la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin evidencia visual: en casillas de este tipo, con un solo tipo de numeral, suelen aparecer cuentas pequeñas de N01."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "No se identificó. No se proporcionó ninguna fotografía; se marca localizada=true solo porque lo exige la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin evidencia visual."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "No se identificó. No se proporcionó ninguna fotografía; se marca localizada=true solo porque lo exige la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin evidencia visual."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "No se identificó. No se proporcionó ninguna fotografía; se marca localizada=true solo porque lo exige la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin evidencia visual."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "No se identificó. No se proporcionó ninguna fotografía; se marca localizada=true solo porque lo exige la condición especial de la sesión.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conjetura sin evidencia visual. Puede que esta línea del reverso sea un total; la cuenta no se obtuvo sumando las demás líneas."
+  }
+ ],
+ "comentario_general": "No he leído la tablilla: en esta sesión no me llegó ninguna fotografía, ni la vista general ni los recortes. Ninguna de estas cuentas se ha leído de la imagen. Todas son conjeturas basadas solo en el esqueleto (cuentas pequeñas de N01), así que tienen confianza baja. Hay que descartarlas o comprobarlas con la foto. Marqué todas las líneas como localizadas solo porque la condición especial de la sesión lo exige; no las encontré en ninguna imagen."
+}

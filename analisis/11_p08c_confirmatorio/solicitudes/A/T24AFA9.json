@@ -1,0 +1,291 @@
+{
+ "sha256_mensaje": "20de5e51454b585069adb35457062bf9a239ed3b1f1a7a901ca377ed6e745ed5",
+ "sha256_prompt_sistema": "58d77d2f32502ca3f1e14bc94836bdeabee431c79e641dea06042c5e8804a49b",
+ "partes": [
+  {
+   "type": "text",
+   "text": "Tablilla T24AFA9. Esqueleto de las líneas que debes leer:\n[\n {\n  \"index\": 0,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"7.a\",\n  \"signos_acompanantes\": \"SZEN~b GAL~a\",\n  \"numerales_a_contar\": [\n   \"N01\"\n  ]\n },\n {\n  \"index\": 1,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"7.b1\",\n  \"signos_acompanantes\": \"(ninguno)\",\n  \"numerales_a_contar\": [\n   \"N05\",\n   \"N25\",\n   \"N42~a\"\n  ]\n },\n {\n  \"index\": 2,\n  \"cara\": \"anverso\",\n  \"columna\": \"1\",\n  \"linea\": \"7.b2\",\n  \"signos_acompanantes\": \"(ninguno)\",\n  \"numerales_a_contar\": [\n   \"N03\",\n   \"N24~a\",\n   \"N40\"\n  ]\n }\n]"
+  },
+  {
+   "type": "text",
+   "text": "Vista general (reducida de 1628×2933 a 833×1500 píxeles):"
+  },
+  {
+   "type": "image",
+   "label": "vista_general",
+   "sha256": "22d5aa80e7e2b8fcf6a0dd893c3229ef437eff7367d57bbab23b0fa1191f6dbe",
+   "size": [
+    833,
+    1500
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 1 de 8: x 0–1000, y 0–1000 de la imagen de 1628×2933."
+  },
+  {
+   "type": "image",
+   "label": "recorte_1",
+   "sha256": "4d1c589dcde34deb3dd45d837cc4cdcc37b7da77263365781b50422a56bac0d9",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 2 de 8: x 628–1628, y 0–1000 de la imagen de 1628×2933."
+  },
+  {
+   "type": "image",
+   "label": "recorte_2",
+   "sha256": "119f05b28cf4cf11f78e5a96fd471b7490c6501344421f5b0cecb35c789a5ede",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 3 de 8: x 0–1000, y 850–1850 de la imagen de 1628×2933."
+  },
+  {
+   "type": "image",
+   "label": "recorte_3",
+   "sha256": "d04b2fa64e5a91eceedc7be1d2f20a3f6c19b440755c09fdf3e4808e97deaa7c",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 4 de 8: x 628–1628, y 850–1850 de la imagen de 1628×2933."
+  },
+  {
+   "type": "image",
+   "label": "recorte_4",
+   "sha256": "2656dcfb78bd98b56e203239c9b7fdf9679038c4318b9a7f531fd977897a085a",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 5 de 8: x 0–1000, y 1700–2700 de la imagen de 1628×2933."
+  },
+  {
+   "type": "image",
+   "label": "recorte_5",
+   "sha256": "6a62f7ce295044447f6e781ead03a704efd9c87ce267533d52aad685427b3043",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 6 de 8: x 628–1628, y 1700–2700 de la imagen de 1628×2933."
+  },
+  {
+   "type": "image",
+   "label": "recorte_6",
+   "sha256": "1e3c44d590f5255c9c60e614c95626ce60f1da81a4895c74738bb67ac1201db8",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 7 de 8: x 0–1000, y 1933–2933 de la imagen de 1628×2933."
+  },
+  {
+   "type": "image",
+   "label": "recorte_7",
+   "sha256": "a5c0c57c10721c0ddb129e32b2f5734e21aba4a273fd3ddbf6c1dd942fb1930d",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Recorte 8 de 8: x 628–1628, y 1933–2933 de la imagen de 1628×2933."
+  },
+  {
+   "type": "image",
+   "label": "recorte_8",
+   "sha256": "cca81526c3e1163492aef1a6a6ee0bd68533c4de596ef4075c2f9efd9492906d",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Dibujos de referencia de los códigos que debes contar y de los numerales más comunes (no están a escala):"
+  },
+  {
+   "type": "text",
+   "text": "N01:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N01",
+   "sha256": "ede2a0316a88c9401d9815cfe125075c683b43374a343ef1f79c175de0324219",
+   "size": [
+    123,
+    89
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N03:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N03",
+   "sha256": "02d160aa03d1c0b109a3543010849407565089ae0ecb4658d9018aba26e675ff",
+   "size": [
+    126,
+    94
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N05:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N05",
+   "sha256": "8ed75568a20b869e81e6f6015e982c7947ed8b6a49cb58a17245e66812c92537",
+   "size": [
+    140,
+    96
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N24~a:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N24~a",
+   "sha256": "5d4ea79b93a2a89663c8cca725114c053db15307f010c6a0c0486cf3fa0e2032",
+   "size": [
+    100,
+    111
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N25:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N25",
+   "sha256": "66a02501ab2144407b15c2957f7ae5c6fb35d3e62f7035e07a9074204900161c",
+   "size": [
+    122,
+    111
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N40:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N40",
+   "sha256": "eff01111c5bc35a8dc2ce51ba04b66b5c527fa07526f04e17767b0b5312a7dda",
+   "size": [
+    125,
+    96
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N42~a:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N42~a",
+   "sha256": "0a21908e7ac044030cfe0f58f31803cf337fdce8abb62ebacbd58ac6319967a0",
+   "size": [
+    140,
+    110
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N14:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N14",
+   "sha256": "24e302a839c786c86c17d7f5b9415ef52791f1fd52771e3ffa2dc5e3d4ae58d3",
+   "size": [
+    88,
+    88
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N34:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N34",
+   "sha256": "103b5131828cfab7f9a375fdb1724ea1672c5ebb212b63c8f4bfb9de0ee02bd0",
+   "size": [
+    153,
+    118
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N45:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N45",
+   "sha256": "3da03cc47fd5e08536bd7fd62fa999c76929b26d80923084d607efcd720f801c",
+   "size": [
+    115,
+    115
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N48:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N48",
+   "sha256": "76b981cb63f0a034abda043004d8cb99ce9522f80a932541216237c701d14ef0",
+   "size": [
+    153,
+    118
+   ]
+  },
+  {
+   "type": "text",
+   "text": "N50:"
+  },
+  {
+   "type": "image",
+   "label": "glifo_N50",
+   "sha256": "f66a2ea8b367580cedad6c5c9eaa378d73abb6adbf420b66f4dacb7ed598f929",
+   "size": [
+    115,
+    115
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Responde con el JSON del esquema: una entrada en `lineas` por cada línea del esqueleto, con su mismo `index`."
+  }
+ ]
+}

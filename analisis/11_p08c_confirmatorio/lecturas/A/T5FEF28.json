@@ -1,0 +1,116 @@
+{
+ "code": "T5FEF28",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T5FEF28.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.12065820000000001,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla superior de la columna izquierda de la foto: tiene la espiga SZE~a arriba y signos en forma de caja (SANGA) y triángulo. La columna izquierda de la foto corresponde a la col. 1 porque sus casillas 2 y 4 coinciden con PAP~a SAL y con E~a KI SANGA~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas se unen en una figura con forma de 'F'; podría haber una tercera."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, segunda casilla de la columna izquierda de la foto: tiene un círculo, cuñas y el triángulo SAL con un trazo vertical.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla inferior de la columna izquierda de la foto: tiene un círculo, cuñas, un signo en forma de caja (SANGA) y un signo oval.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla superior de la columna derecha de la foto: tiene un círculo, cuñas en forma de 'F', una espiga y un triángulo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas se unen en una figura con forma de 'F'."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Reverso, casilla grande de la columna izquierda de la foto, con la espiga SZE~a debajo de los numerales.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los 5 círculos están dispuestos 2+2+1."
+  }
+ ],
+ "comentario_general": "Leí las cinco líneas, pero solo el reverso es claro; en el anverso las cuentas de cuñas son dudosas. La foto muestra la tablilla girada, así que en el anverso la col. 1 aparece a la izquierda. Las dos fotos del anverso son la misma cara con distinta iluminación. En el anverso las cuñas pequeñas (N01) están poco profundas y se juntan entre sí, por eso esas cuentas tienen confianza media. Los círculos pequeños (N14) y todo el reverso se ven con claridad."
+}

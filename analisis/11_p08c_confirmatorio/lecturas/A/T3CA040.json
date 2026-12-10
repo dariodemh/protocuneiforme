@@ -1,0 +1,63 @@
+{
+ "code": "T3CA040",
+ "lector": "A",
+ "modelo": "claude-opus-5-5",
+ "intento": 1,
+ "transcripcion": "T3CA040.intento1.jsonl",
+ "meta": {
+  "init_tools": [
+   "StructuredOutput"
+  ],
+  "init_mcp_servers": [],
+  "model": "claude-opus-5-5",
+  "is_error": false,
+  "subtype": "success",
+  "cost_usd": 0.0592398,
+  "num_turns": 2
+ },
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Lo situé de forma tentativa en el anverso, en la segunda columna desde la derecha (x≈530–635, parte superior, y≈50–200). Supuse que las columnas se leen de derecha a izquierda y que la casilla 2 está subdividida en a/b/c. La casilla de 2.a sería la parte alta de esa columna. No pude confirmar ZATU753 ni AK~a a esta resolución.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "No pude confirmar ni la casilla ni los signos acompañantes. Me parece ver una impresión alargada junto a los signos; la cuenta es una conjetura."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Lo situé de forma tentativa en la misma columna (x≈530–635), en la subcasilla intermedia (y≈130–210). Cerca de x≈560, y≈150 hay una impresión oscura que podría ser un numeral o un daño de la superficie. No pude identificar el signo ME~a con seguridad.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La casilla es ambigua. La impresión oscura de x≈560, y≈150 parece más bien circular y podría ser un agujero, así que la cuenta de N01 es poco fiable."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Lo situé de forma tentativa en la misma columna, en la subcasilla inferior (x≈580–625, y≈210–300). Allí hay una fila vertical de pequeñas impresiones circulares junto a signos que podrían ser SAG y ZATU759.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Veo entre 3 y 4 círculos pequeños apilados en vertical. La resolución no permite separarlos bien ni asignar con certeza la casilla."
+  }
+ ],
+ "comentario_general": "La imagen solo tiene la resolución de la vista general y no hay recortes ampliados, así que no se pueden leer con seguridad los signos acompañantes. Las tres casillas se identificaron solo por su posición probable: segunda columna desde la derecha en el anverso, con la casilla 2 subdividida. Todas las cuentas son de confianza baja: 2.a, 1 N01; 2.b, 1 N01; 2.c, 3 N14. Hace falta una imagen a mayor resolución para confirmarlas."
+}
