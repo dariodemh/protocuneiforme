@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231b1714'/><text x='16' y='23' text-anchor='middle' font-size='18' fill='%23d99b43'>𒁹</text></svg>" />
-  <title>Proto-Cuneiform Accounting Audit v2.2 · Uruk V–III</title>
+  <title>Auditoría contable del proto-cuneiforme v2.3 · Uruk V–III</title>
   <style>
     :root {
       --bg: #12100e;
@@ -133,10 +133,11 @@
         <span class="badge">URUK V–III · ~3500–3000 BCE · CDLI OPEN CORPUS</span>
         <span class="badge ok" id="badge-proto">PROTOCOLO v2.0.0 · SHA-256: cargando…</span>
         <span class="badge info" id="badge-proto-v22">v2.2.0 · SHA-256: cargando…</span>
+        <span class="badge ok" id="badge-proto-v23">v2.3.0 · SHA-256: cargando…</span>
       </div>
       <h1>Auditoría Contable Computacional del Proto-Cuneiforme</h1>
       <p class="subtitle">
-        Protocolos congelados v2.0–v2.2 (P01/P01b, P02/P02b, P04/P04b, P07b, P08/P08b) con metrología verificada empíricamente, modelos nulos calibrados y reporte honesto de resultados negativos.
+        Protocolos congelados v2.0–v2.3, metrología verificada en el corpus y en la literatura, modelos nulos, una réplica independiente en sala limpia y lectura ciega de la arcilla. Los resultados negativos y las autocorrecciones se informan con la misma prominencia que los hallazgos. <a href="articulo.html" style="color:var(--accent);">Leer el artículo completo &rarr;</a>
       </p>
     </div>
   </header>
@@ -171,14 +172,16 @@
     </section>
 
     <div class="honesty-banner" id="honesty-banner">
-      <strong>Nota de Honestidad Científica (Protocolos v2.0–v2.2):</strong>
+      <strong>Nota de honestidad científica (v2.0–v2.3):</strong>
+      <strong>P01</strong> estaba implementado a medias (estructura L2, D18): lo detectó una réplica independiente; corregido en <strong>P01c</strong>, sigue bien apoyado.
       <strong>P02</strong> es <strong>NEGATIVO</strong> (<code>0</code> pares sobreviven BH FDR; <code>P02b</code> quedó <code>no_evaluable</code> porque el par Kushim cambia 2/4 etiquetas).
       <strong>P03</strong> fue <strong>RETIRADO</strong> en v2.1 por artefacto editorial del ATF (<code>numeral , signo</code>).
-      <strong>P006250</strong> bajó a <em>sin resolver</em> tras doble lectura ciega, mientras <strong>P387744</strong> (<code>CUSAS 31, 111</code>) surge como errata candidata pre-registrada confirmada por dos lectores ciegos independientes (<code>1 N45</code> en <code>obv 2</code> → <code>227 = 227</code>).
+      <strong>P006250</strong> bajó a <em>sin resolver</em> tras doble lectura ciega, y <strong>P387744</strong> (<code>CUSAS 31, 111</code>) es una errata <em>candidata</em> (dos lectores ciegos, ambos modelos Claude, leen <code>1 N45</code> en <code>obv 2</code> → <code>227 = 227</code>); el experimento confirmatorio v2.3 se informa en su pestaña. <span id="banner-p08c"></span>
     </div>
 
     <div class="tabs">
       <button class="tab-btn active" data-tab="reader">Lector de Tablillas (P01)</button>
+      <button class="tab-btn" data-tab="v23">v2.3 · Integridad y lectura ciega</button>
       <button class="tab-btn" data-tab="v22">Auditoría v2.1 / v2.2 &amp; Dossier</button>
       <button class="tab-btn" data-tab="copies">Copias y Duplicados (P04 / P04b)</button>
       <button class="tab-btn" data-tab="chains">Cadenas P02 (Negativo)</button>
@@ -213,6 +216,12 @@
         </table>
       </div>
       <div id="tablet-inspector" class="tablet-detail" style="display:none;"></div>
+    </section>
+
+    <section class="panel card" id="panel-v23">
+      <h3 style="margin-top:0;color:var(--accent);">Protocolo v2.3: jueces externos, P01c y lectura ciega confirmatoria (P08c)</h3>
+      <p style="color:var(--muted);margin-top:0;">Todo lo de esta pestaña se genera de archivos versionados con <code>python -m src.build_reader_v23</code>, y se puede comprobar con <code>python -m src.verify</code>.</p>
+      <div id="v23-root"><p style="color:var(--muted);">Cargando v2.3…</p></div>
     </section>
 
     <section class="panel card" id="panel-v22">
@@ -379,8 +388,12 @@
         document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
         btn.classList.add("active");
         document.getElementById(`panel-${btn.dataset.tab}`).classList.add("active");
+        history.replaceState(null, "", `#${btn.dataset.tab}`);
       });
     });
+    // Enlace directo a una pestaña: index.html#v23
+    const initialTab = document.querySelector(`.tab-btn[data-tab="${location.hash.slice(1)}"]`);
+    if (initialTab) initialTab.click();
 
     document.getElementById("conv-input").addEventListener("input", updateConverter);
     updateConverter();
@@ -468,14 +481,14 @@
           }
           if (v.p04b_copies) {
             const p = v.p04b_copies;
-            rows.push(`<tr><td class="mono"><strong>P04b</strong> · Copias J_sign≥0.35 + BH empírico (v2.2)</td><td class="mono pill-ok">${p.evidence_level || "bien_apoyado"}</td><td><code>${p.significant_pairs_count}</code> pares limpios (<code>q_emp = 0.0002</code>, <code>N = 5000</code>, 0 falsos positivos de listas 1(N01)).</td></tr>`);
+            rows.push(`<tr><td class="mono"><strong>P04b</strong> · Copias J_sign≥0.35 (v2.2)</td><td class="mono pill-ok">${p.evidence_level || "bien_apoyado"}</td><td><code>${p.significant_pairs_count}</code> pares; significación por la guarda hipergeométrica de universo (log₁₀ q de −4,6 a −1,8). La BH "empírica" (q = 0,0002) se aplicó a 19 pares preseleccionados y no debe citarse (D14); el umbral J_sign fue post hoc (D13).</td></tr>`);
           }
           if (v.p02b_items) {
             rows.push(`<tr><td class="mono"><strong>P02b</strong> · Consolidación por partidas (v2.1)</td><td class="mono pill-warn">${v.p02b_items.estado}</td><td>Par Kushim no comparte 2/4 etiquetas (eco numérico, no re-copia exacta); solo <code>${v.p02b_items.n_pairs}</code> pares en todo el corpus.</td></tr>`);
           }
           if (v.p08b_prereg) {
             const p = v.p08b_prereg;
-            rows.push(`<tr><td class="mono"><strong>P08b</strong> · Pre-registro confirmatorio ciego (v2.2)</td><td class="mono">listo para 2 lectores</td><td><code>${p.n_discrepancy}</code> ecuaciones reales (0 triviales) + <code>${p.n_control}</code> controles exactos anonimizados (<code>B01..B40</code>), orientación corregida, <code>κ ≥ ${p.kappa_min}</code>.</td></tr>`);
+            rows.push(`<tr><td class="mono"><strong>P08b</strong> · Pre-registro "ciego" (v2.2)</td><td class="mono pill-warn">sustituido, nunca ejecutado</td><td>Su manifiesto daba el P-number y la URL de cada tablilla (D15), incluía una tablilla sin foto y 11 ya inspeccionadas (D16). Lo sustituye P08c (v2.3).</td></tr>`);
           }
           v22Body.innerHTML = rows.join("");
         }
@@ -498,7 +511,7 @@
         const p04 = summary.p04_copies || {};
         const p04bCount = summary.v2_1_v2_2?.p04b_copies?.significant_pairs_count;
         document.getElementById("kpi-p04").textContent = p04bCount != null ? `${p04bCount} pares (P04b)` : `${p04.significant_pairs_fdr ?? 0} pares`;
-        document.getElementById("kpi-p04-sub").textContent = `J_sign≥0.35 + BH empírico (v2.0: ${p04.significant_pairs_fdr ?? 0}, 2/8 validados)`;
+        document.getElementById("kpi-p04-sub").textContent = `guarda de universo (v2.0: ${p04.significant_pairs_fdr ?? 0} pares; 2 ya publicados)`;
       } catch (e) { /* placeholder */ }
 
       try {
@@ -542,7 +555,67 @@
         }
       } catch (e) { /* aún no generado */ }
     }
-    loadData();
+    const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+    const fmt = (v, dig = 3) => v == null ? "—" : (typeof v === "number" ? (Number.isInteger(v) ? v.toLocaleString("es") : v.toLocaleString("es", {maximumFractionDigits: dig})) : esc(v));
+
+    async function loadV23() {
+      let d;
+      try { d = await (await fetch("data/v2_3.json")).json(); } catch (e) { return; }
+      if (d.sello_v2_3) document.getElementById("badge-proto-v23").textContent = `v2.3.0 · SHA-256: ${d.sello_v2_3.slice(0, 16)}…`;
+      const parts = [];
+      const ic = d.integridad?.conteos || {};
+      parts.push(`<h4>Integridad (<code>src/verify.py</code>)</h4>
+        <p><span class="pill-ok">${fmt(ic.OK)} comprobaciones OK</span> · ${fmt(ic.ADVERTENCIA)} advertencias declaradas · <span class="${ic.FALLO ? "pill-warn" : "pill-ok"}">${fmt(ic.FALLO)} fallos</span>. ${esc(d.integridad?.reproduccion)}</p>
+        <ul>${(d.integridad?.advertencias || []).map(w => `<li class="mono" style="font-size:.8rem">${esc(w)}</li>`).join("")}</ul>`);
+      if (d.p01c) {
+        const o = d.p01c.v2_0, n = d.p01c.p01c;
+        parts.push(`<h4>P01c: la estructura L2 completa</h4>
+          <table><thead><tr><th></th><th>v2.0</th><th>P01c (v2.3)</th></tr></thead><tbody>
+          ${[["Tablillas exactas", "exact_matches"], ["Exactas en Nivel A", "exact_matches_tier_A"], ["Discrepancias", "discrepancies"], ["Ecuaciones no triviales", "total_nontrivial_equations"], ["Nulo: media / máx.", null], ["p", "p_value"]].map(([lab, k]) =>
+            `<tr><td>${lab}</td><td class="mono">${k ? fmt(o[k]) : fmt(o.null_mean_equations, 1) + " / " + fmt(o.null_max_equations)}</td><td class="mono">${k ? fmt(n[k]) : fmt(n.null_mean_equations, 1) + " / " + fmt(n.null_max_equations)}</td></tr>`).join("")}
+          </tbody></table>
+          <p style="color:var(--muted)">${d.p01c.cambian_a_exacta.length} tablillas que v2.0 daba como discrepancia son cuentas correctas con subtotales y gran total en el reverso (p. ej. <a href="https://cdli.earth/artifacts/5379" target="_blank" rel="noopener">P005379</a>: 72 = 48 + 24).</p>`);
+      }
+      if (d.replicacion) {
+        parts.push(`<h4>Réplica en sala limpia de P01</h4><table><thead><tr><th>Comparación</th><th>Nivel de daño</th><th>Coinciden</th><th>Desacuerdos</th></tr></thead><tbody>
+          ${Object.entries(d.replicacion).map(([k, v]) => { const t = v.tabla || {}; const agree = (t["exacta|exacta"] || 0) + (t["discrepancia|discrepancia"] || 0);
+            const dis = Object.entries(t).filter(([kk]) => { const [a, b] = kk.split("|"); return a !== b; }).map(([kk, n]) => `${esc(kk)}: ${n}`).join(" · ");
+            return `<tr><td class="mono">${esc(k.replace("_vs_replica", " frente a la réplica").replace("v2_0", "P01 v2.0").replace("p01c", "P01c"))}</td><td class="mono">${esc(v.acuerdo_nivel_de_dano)}</td><td class="mono">${agree}</td><td class="mono" style="font-size:.8rem">${dis}</td></tr>`; }).join("")}
+          </tbody></table>`);
+      }
+      parts.push(`<h4>Cotejo con la literatura</h4><table><thead><tr><th>Afirmación</th><th>Veredicto</th><th>Fuente</th></tr></thead><tbody>
+        ${(d.literatura || []).map(l => `<tr><td>${esc(l.afirmacion)}</td><td class="mono ${l.veredicto.startsWith("CONFIRMADO") ? "pill-ok" : (l.veredicto.startsWith("NO") ? "pill-warn" : "")}">${esc(l.veredicto)}</td><td>${esc(l.fuente)}</td></tr>`).join("")}
+        </tbody></table>`);
+      const p8 = d.p08c || {};
+      if (p8.estado !== "evaluado") {
+        parts.push(`<h4>P08c: lectura ciega confirmatoria</h4><p>Pendiente de evaluación. Selección: ${Object.entries(p8.seleccion || {}).map(([k, v]) => `${esc(k)} ${v}`).join(" · ")}.</p>`);
+      } else {
+        const g = p8.compuerta || {}, e3 = p8.E3_prueba_primaria || {};
+        const verdict = e3.veredicto;
+        document.getElementById("banner-p08c").innerHTML = `<strong>P08c:</strong> compuerta de validez ${g.pasa ? "superada" : "NO superada"}; prueba primaria <strong>${esc(verdict)}</strong>.`;
+        const e1 = p8.E1_exactitud_en_controles || {};
+        parts.push(`<h4>P08c: lectura ciega confirmatoria (lectores aislados, sin herramientas)</h4>
+          <p>Prueba primaria: <strong class="${verdict === "apoyado" ? "pill-ok" : "pill-warn"}">${esc(verdict)}</strong>. Discrepancias frescas positivas ${esc(e3.frescas_positivas)} frente a pseudo-discrepancias ${esc(e3.pseudo_positivas)} (Fisher unilateral p = ${fmt(e3.p_fisher_unilateral)}).</p>
+          <table><thead><tr><th>Criterio de la compuerta</th><th>Resultado</th></tr></thead><tbody>
+          ${Object.entries(g.criterios || {}).map(([k, v]) => `<tr><td class="mono">${esc(k)}</td><td class="mono ${v ? "pill-ok" : "pill-warn"}">${v ? "cumple" : "no cumple"}</td></tr>`).join("")}
+          </tbody></table>
+          <table style="margin-top:1.25rem"><thead><tr><th>Lector</th><th>Exactitud en controles (IC 95 %)</th><th>Tokens evaluables</th><th>Extras falsos</th><th>Tokens mal ubicados</th></tr></thead><tbody>
+          ${["A", "B"].map(r => { const x = e1[r] || {}; return `<tr><td class="mono">${r === "A" ? "A · Opus 5.5" : "B · Sonnet 5.5"}</td><td class="mono">${fmt(x.exactitud)} (${fmt(x.ic95?.[0])}–${fmt(x.ic95?.[1])})</td><td class="mono">${fmt(x.evaluables)} / ${fmt(x.tokens_control)}</td><td class="mono">${fmt(x.extras_falsos)}</td><td class="mono">${fmt(x.tokens_mal_ubicados)}</td></tr>`; }).join("")}
+          </tbody></table>
+          <p>κ entre lectores: <code>${fmt(p8.E2_kappa?.kappa)}</code> (IC ${fmt(p8.E2_kappa?.ic95_bootstrap_tablillas?.[0])}–${fmt(p8.E2_kappa?.ic95_bootstrap_tablillas?.[1])}) · controles con desviación concordante: ${fmt(p8.dc_en_controles?.tablillas_con_dc)}/${fmt(p8.dc_en_controles?.de)} · sham con cierre forzado: ${fmt(p8.E_sham?.cierre_forzado)}/${fmt(p8.E_sham?.tablillas)}${p8.E_memoria_sin_foto ? ` · control de memoria (sin foto): ${p8.E_memoria_sin_foto.tokens ? "exactitud " + fmt(p8.E_memoria_sin_foto.exactitud_sin_foto_en_controles) : "ninguna cuenta con confianza"}` : ""}.</p>
+          <table><thead><tr><th>Discrepancia</th><th>Brazo</th><th>Clase</th><th>Desviaciones concordantes</th></tr></thead><tbody>
+          ${(p8.discrepancias || []).map(r => `<tr><td class="mono"><a href="https://cdli.earth/artifacts/${String(r.p_number).replace(/^P0*/, "")}" target="_blank" rel="noopener">${esc(r.p_number)}</a></td><td class="mono">${esc(r.arm)}</td><td class="mono ${r.clase === "errata_candidata" ? "pill-ok" : ""}">${esc(r.clase)}</td><td class="mono" style="font-size:.8rem">${(r.dc || []).map(x => `${esc(x.donde || "línea " + x.line)} ${esc(x.sign)}: ATF ${x.atf} → ${x.lectores}`).join("; ") || "—"}</td></tr>`).join("")}
+          </tbody></table>`);
+      }
+      parts.push(`<h4>Desviaciones documentadas en v2.3</h4><ul>${(d.desviaciones || []).map(x => `<li><strong>${esc(x.id)}</strong> (${esc(x.protocolo)}): ${esc(x.hecho)}</li>`).join("")}</ul>`);
+      document.getElementById("v23-root").innerHTML = parts.join("");
+      if (d.p01c) {
+        const n = d.p01c.p01c;
+        document.getElementById("kpi-p01").textContent = `${n.total_nontrivial_equations} ec.`;
+        document.getElementById("kpi-p01-sub").textContent = `P01c · nulo ${fmt(n.null_mean_equations, 1)} (máx. ${n.null_max_equations}) · p=${fmt(n.p_value)}`;
+      }
+    }
+    loadData().then(loadV23);
   </script>
 </body>
 </html>

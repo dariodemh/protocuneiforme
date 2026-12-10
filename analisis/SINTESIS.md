@@ -141,3 +141,17 @@ Esta ronda no busca hallazgos nuevos. Pone a prueba los que ya hay con jueces qu
 
 - **P01c** corrige D18 (estructura L2g sobre las mismas entradas efectivas que v2.0) y D19 (trivialidad sensible a la notación) sin tocar el código sellado.
 - **P08c** sustituye a P08b. Una revisión adversarial del borrador encontró 7 bloqueantes (`analisis/11_p08c_confirmatorio/revision_adversarial.md`), entre ellos que **un subagente lanzado desde el repositorio recibe AGENTS.md y la memoria del proyecto**, de modo que no habría sido ciego. Rediseño: lectores `claude -p` aislados (sin herramientas, sin configuración, sin MCP, en carpeta vacía), una invocación por tablilla, imágenes en el mensaje; prueba primaria intra-tablilla y específica de locus; brazo sham contra lectores que fuerzan sumas; verdad sellada fuera del repositorio con hash previo.
+
+### 7e. Resultados de v2.3
+
+- **P01c** (`analisis/12_p01c/`): 127 exactas (77 en Nivel A), **274 ecuaciones no triviales** frente a un nulo con media 146 y máximo 225 (p = 0,005): bien apoyado. 19 "discrepancias" de v2.0 eran L2g. Réplica frente a P01c: 6 desacuerdos de 201, todos explicados (D20 incluido).
+- **P08c** (`analisis/11_p08c_confirmatorio/informe.md`): **compuerta no superada** → prueba primaria `no_interpretable`. κ = 0,81, pero exactitud frente al ATF de 0,82 (Opus) y 0,79 (Sonnet) frente a 0,90; cobertura de Sonnet 0,35; 3/20 controles con desviación concordante. Sin cierres forzados en los 12 sham; sin señal de memoria. Exploratorio: P387744 por tercera vez `1(N45)`; P004248 parece un descuadre real en la arcilla.
+- **D21:** un límite de uso cortó 18 lecturas sin salida del modelo; se completaron con una enmienda fijada antes de revelar la verdad, y la sensibilidad sin ellas da lo mismo.
+- **Productos:** `paper/manuscrito.md` → `docs/articulo.html`; lector web con pestaña v2.3; dossier de colación con tres casos (P006250, P387744, P006429/Kish).
+
+### Pendiente
+
+- Lector humano experto con el mismo protocolo P08c (esqueletos, verdad sellada, controles y sham ya construidos).
+- Colación del dossier por el CDLI (requiere decisión del responsable del proyecto).
+- Modelar las convenciones de Monaco 2005 (BA KI, valores de referencia) antes de cualquier estadística de errores de escriba.
+- Corregir en v2.4 la regla de colapso de subcasos (D20) y la espera entre reintentos del ejecutor (D21).

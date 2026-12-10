@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.12.1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="dcterms.date" content="2026-12-10" />
+  <title>Auditar la contabilidad más antigua: aritmética exacta, protocolos congelados y lectura ciega en el corpus proto-cuneiforme del CDLI</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="articulo.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Auditar la contabilidad más antigua: aritmética
+exacta, protocolos congelados y lectura ciega en el corpus
+proto-cuneiforme del CDLI</h1>
+<p class="subtitle">Informe técnico · versión de trabajo</p>
+<p class="date">2026-12-10</p>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#resumen" id="toc-resumen">Resumen</a></li>
+<li><a href="#introducción" id="toc-introducción">1.
+Introducción</a></li>
+<li><a href="#datos" id="toc-datos">2. Datos</a></li>
+<li><a href="#métodos" id="toc-métodos">3. Métodos</a></li>
+<li><a href="#resultados" id="toc-resultados">4. Resultados</a></li>
+<li><a href="#discusión" id="toc-discusión">5. Discusión</a></li>
+<li><a href="#lo-que-salió-mal-y-cómo-se-corrigió"
+id="toc-lo-que-salió-mal-y-cómo-se-corrigió">6. Lo que salió mal, y cómo
+se corrigió</a></li>
+<li><a href="#límites" id="toc-límites">7. Límites</a></li>
+<li><a href="#disponibilidad-y-reproducción"
+id="toc-disponibilidad-y-reproducción">8. Disponibilidad y
+reproducción</a></li>
+<li><a href="#referencias" id="toc-referencias">Referencias</a></li>
+</ul>
+</nav>
+<h2 id="resumen">Resumen</h2>
+<p>Auditamos con aritmética racional exacta las transliteraciones del
+CDLI de las 6.642 tablillas administrativas proto-cuneiformes de Uruk
+IV–III (c. 3350–3000 a. C.), bajo protocolos congelados por SHA-256
+antes de cada ejecución, con modelos nulos y jueces externos. (1) Las
+cuentas cierran mucho más de lo que permite el azar: 274 ecuaciones
+exactas no triviales frente a 146 (máximo 225) con tablas metrológicas
+aleatorias (p = 0,005). (2) Sin ninguna tabla de valores, la aritmética
+del corpus recupera el núcleo del sistema sexagesimal (N14 = 10, N34 =
+60, N48 = 600), que coincide con los valores publicados por Englund. (3)
+Los escaneos de similitud entre pares recuperan sin supervisión dos
+duplicados ya publicados y muestran que una tablilla de colección
+privada (CUSAS 31, 005) reproduce signo por signo la tablilla de Kish de
+1924, una señal no publicada de posible falsificación. (4) No hay
+evidencia estadística de cadenas de consolidación entre tablillas. (5)
+Un experimento ciego confirmatorio con dos lectores automáticos aislados
+no superó su compuerta de validez (exactitud ~0,8 frente a 0,90): los
+lectores no fuerzan sumas ni recuerdan ediciones, pero aún no sirven
+para distinguir erratas de errores de escriba. Una réplica en sala
+limpia detectó un error de implementación (la estructura L2) que ningún
+test había visto. Informamos todas las correcciones y los resultados
+negativos.</p>
+<p><strong>Abstract.</strong> We audit, with exact rational arithmetic,
+the CDLI transliterations of all 6,642 proto-cuneiform administrative
+tablets from Uruk IV–III (c. 3350–3000 BCE), under protocols frozen by
+SHA-256 before each run, with null models and external judges. (1)
+Accounts balance far beyond chance: 274 exact non-trivial equations
+versus 146 (max 225) under random metrological tables (p = 0.005). (2)
+With no value table at all, the corpus arithmetic recovers the core of
+the sexagesimal system (N14 = 10, N34 = 60, N48 = 600), matching
+Englund’s published values. (3) Pairwise similarity scans recover two
+published duplicates unsupervised and show that a privately held tablet
+(CUSAS 31, 005) reproduces the 1924 Kish tablet sign for sign, an
+unpublished possible-forgery signal. (4) There is no statistical
+evidence of inter-tablet consolidation chains. (5) A confirmatory blind
+experiment with two isolated AI vision readers failed its pre-registered
+validity gate (token accuracy ~0.8 vs 0.90): readers neither force sums
+nor recall editions, but cannot yet separate transliteration errors from
+scribal errors. A clean-room replication exposed an implementation error
+(the L2 account structure) that no test had caught. All corrections and
+negative results are reported.</p>
+<h2 id="introducción">1. Introducción</h2>
+<p>Las tablillas proto-cuneiformes de Uruk IV–III (c. 3350–3000 a. C.)
+son el registro contable más antiguo que se conserva. Casi todas son
+administrativas: listas de cantidades de cereal, animales, personas o
+tierras, con totales en el reverso. Sus numerales no son una sola
+notación sino una familia de sistemas metrológicos, que dependen de lo
+que se cuenta (Damerow y Englund 1987; Nissen, Damerow y Englund 1993;
+Englund 1998). Las ~7.400 transliteraciones abiertas del Cuneiform
+Digital Library Initiative (CDLI) permiten algo que en papel era
+impracticable: comprobar con aritmética exacta <strong>todas</strong>
+las cuentas del corpus a la vez.</p>
+<p>Este trabajo hace esa comprobación y la usa para cuatro preguntas:
+(1) ¿qué fracción de las cuentas cierra, y qué revelan las que no
+cierran: errores de escriba de hace 5.000 años o erratas de
+transliteración?; (2) ¿pueden los valores de los signos numéricos
+recuperarse a partir de la aritmética sola, sin tabla previa?; (3) ¿hay
+copias, borradores y duplicados detectables?; y (4) ¿hay cadenas de
+consolidación contable entre tablillas?</p>
+<p>El aporte metodológico es tan importante como los resultados. Cada
+hipótesis se congeló con un hash SHA-256 antes de tocar el corpus; cada
+resultado positivo se enfrentó a un modelo nulo; los resultados
+negativos se informan con la misma prominencia que los positivos; y
+varias afirmaciones de rondas tempranas se corrigieron después, cuando
+una prueba ciega o una réplica independiente las contradijo. La sección
+6 recoge esas correcciones en detalle, porque son parte del
+resultado.</p>
+<h2 id="datos">2. Datos</h2>
+<ul>
+<li><strong>Fuente.</strong> Exportación JSON del CDLI para los periodos
+Uruk V, IV y III
+(<code>https://cdli.earth/search?period=…&amp;format=json</code>),
+descargada el 2026-12-09 03:14 UTC. 8.026 artefactos, 7.417 con
+transliteración ATF (Uruk III 5.439; Uruk IV 1.836; Uruk V 142).</li>
+<li><strong>Integridad.</strong> SHA-256 por archivo y un hash combinado
+del snapshot (<code>6d39080f…</code>) que citan todos los protocolos y
+que <code>python -m src.verify</code> recalcula.</li>
+<li><strong>Universo de análisis.</strong> 6.642 tablillas
+administrativas (se excluyen léxicas, vocabularios, sellos, literarias y
+de exhibición, y los enlaces compuestos <code>&gt;&gt;Q</code>). 42.109
+líneas de contenido, de las cuales 29.334 llevan numerales.</li>
+<li><strong>Parser.</strong> El parser inicial (v0.1) perdía el 20,2 %
+de las líneas por no reconocer subcasos, variantes de signo
+(<code>~a</code>, <code>@f</code>) ni compuestos. La versión 2.0 parsea
+las 42.109 líneas (0 % de pérdida, test de regresión sobre el corpus
+real) y separa el daño numérico del daño textual. La bandera “rota” de
+v0.1 marcaba el 84 % de las tablillas; el daño numérico real afecta al
+55 %.</li>
+</ul>
+<h2 id="métodos">3. Métodos</h2>
+<h3 id="disciplina-de-protocolos">3.1 Disciplina de protocolos</h3>
+<p>Cada versión de protocolo (<code>protocolos/</code>) declara
+hipótesis, criterio de éxito, modelo nulo y, desde v2.1, el SHA-256 de
+cada script que lo ejecuta. Se congela antes de correr sobre el corpus.
+Cuando un resultado revela un defecto de diseño, el protocolo anterior
+no se edita: se documenta una desviación (D1–D21) y se congela una
+versión nueva. Hay cuatro versiones: v2.0 (P01–P04), v2.1 (P07, P01b,
+P02b, piloto P08), v2.2 (P07b, P04b, P08b) y v2.3 (P01c, P08c).</p>
+<p><code>python -m src.verify</code> comprueba, sin confiar en lo que el
+repositorio dice de sí mismo: los hashes del corpus; cada sello de
+protocolo; que el código sellado siga intacto o sea recuperable en el
+historial de git; que el commit que sella cada protocolo sea ancestro
+estricto del commit que produjo sus resultados; y, con
+<code>--rerun</code>, que los análisis sellados reproduzcan sus
+resultados byte a byte.</p>
+<h3 id="metrología">3.2 Metrología</h3>
+<p>Las tablas de valores se verificaron contra el propio corpus antes de
+congelar v2.0 (Ronda 1): cada valor propuesto debía hacer cerrar sumas
+reales anverso → reverso que no cerraban con la alternativa. La Ronda 1
+se hizo sin bibliografía a mano, y la hipótesis inicial para el sistema
+S, escrita de memoria, resultó invertida (sección 6). En la Ronda 7b un
+revisor externo cotejó las tablas con las fuentes publicadas que se
+pudieron leer (Englund 2004a, figs. 4a–4b y 7; Englund 2011; la wiki
+metrológica del CDLI; Monaco 2005). <strong>Todos los valores usados
+coinciden con lo publicado:</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Valores (en unidades del signo base)</th>
+<th>Fuente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S (objetos discretos)</td>
+<td>N01 = 1, N14 = 10, N34 = 60, <strong>N48 = 600</strong>, <strong>N45
+= 3 600</strong>, N50 = 36 000</td>
+<td>Englund 2004a, fig. 4a; wiki CDLI</td>
+</tr>
+<tr>
+<td>ŠE (capacidad de cereal)</td>
+<td>N39~a = 1/5, N01 = 1, N14 = 6, N45 = 60, N34 = 180, N48 = 1 800</td>
+<td>Englund 2004a, fig. 4b</td>
+</tr>
+<tr>
+<td>ŠE′, ŠE″, ŠE*</td>
+<td>misma escala que ŠE, totalizados 1:1</td>
+<td>Monaco 2005, n. 3</td>
+</tr>
+<tr>
+<td>B (bisexagesimal)</td>
+<td>N51 = 120, N54 = 1 200, N56 = 7 200 (“probablemente”)</td>
+<td>Englund 2004a</td>
+</tr>
+<tr>
+<td>GAN2 (superficie)</td>
+<td>N01 = 1 iku, N22 = 6, N14 = 18, N50 = 180, N45 = 1 080</td>
+<td>Englund 2004a; wiki CDLI</td>
+</tr>
+</tbody>
+</table>
+<p>Dos cautelas de la literatura que el proyecto no modela: el mismo
+signo vale distinto según el sistema (N45 = 3 600 en S, 60 en ŠE, 1 080
+iku en GAN2), de modo que toda asignación de valor exige saber el
+sistema; y hay convenciones contables que hacen que la suma ingenua no
+cierre sin que haya error (entradas BA KI y valores de referencia
+fraccionarios que quedan fuera del total; Monaco 2005). Las fracciones
+finas de ŠE, GAN2:N08 (publicado solo como factor dudoso, “10?”) y los
+sistemas B*, EN y S′ se tratan como provisionales.</p>
+<h3 id="p01-auditoría-aritmética-interna">3.3 P01: auditoría aritmética
+interna</h3>
+<p>Para cada tablilla administrativa con numerales en anverso y reverso,
+y para cada sistema cuyos signos cubren todos sus numerales, se evalúan
+con aritmética racional exacta (<code>fractions.Fraction</code>) las
+estructuras contables observadas en la Ronda 1:</p>
+<ul>
+<li><strong>L1</strong>: Σ anverso = Σ reverso.</li>
+<li><strong>L1c</strong>: lo mismo, colapsando subcasos (el total de
+caso X.a sustituye a sus partidas X.b…).</li>
+<li><strong>L2</strong>: el reverso contiene subtotales y un gran
+total.</li>
+<li><strong>L3</strong>: un gran total del reverso = Σ anverso + resto
+del reverso.</li>
+<li><strong>Intra-caso</strong>: X.a = Σ X.b… dentro de un caso.</li>
+</ul>
+<p>Las tablillas se dividen en Nivel A (sin daño numérico ni lagunas en
+las caras auditadas) y Nivel H (daño marcado <code>#</code> pero
+legible); se excluye todo daño duro. El modelo nulo sustituye la tabla
+metrológica por 200 tablas aleatorias de factores crecientes que
+preservan el orden de los signos, y cuenta cuántas ecuaciones no
+triviales cerrarían por azar. Una ecuación es trivial si es una
+tautología 1 a 1.</p>
+<p><strong>P01c (v2.3).</strong> Una réplica independiente (sección 3.9)
+mostró que la implementación de L2 en v2.0 solo detectaba una variante
+(una línea del reverso = Σ anverso y otra = Σ del resto), no la forma
+canónica en que el gran total es a la vez Σ anverso y Σ de los
+subtotales (L2g). P01c añade L2g y aplica a ambas variantes la misma
+regla de trivialidad.</p>
+<h3 id="p07-p07b-metrología-sin-valores">3.4 P07 / P07b: metrología sin
+valores</h3>
+<p>Se ocultan los valores y se intenta recuperarlos de la aritmética. Se
+conoce la asignación de cada signo a un sistema y la unidad de cada
+clase, no los factores. Cada ecuación exacta con un solo signo
+desconocido “vota” por un valor; los votos se cuentan por <strong>unidad
+independiente</strong> (clúster de copias de P04), no por tablilla. Un
+valor se acepta si supera un nulo condicional de 10.000 sorteos con BH
+(q ≤ 0,01), es estable al remuestreo y se sostiene en un hold-out por
+clúster. El sistema EN, cuyo reverso no es un total, sirve de control
+negativo. P07b (v2.2) excluye las sustituciones 1 X = 1 Y, que habían
+hecho fallar ese control en v2.1.</p>
+<h3 id="p04-p04b-copias-borradores-y-duplicados">3.5 P04 / P04b: copias,
+borradores y duplicados</h3>
+<p>Similitud compuesta entre todas las parejas del mismo periodo con ≥ 3
+líneas numéricas (803.266 pares entre 1.618 tablillas): Jaccard de
+líneas exactas, de numerales y de signos, y razón de secuencia. La
+significación se mide con un nulo emparejado por tamaño y una prueba
+hipergeométrica sobre el universo, con corrección BH. P04b exige además
+J_signos ≥ 0,35 (umbral fijado después de ver un falso positivo de v2.0;
+véase D13).</p>
+<h3 id="p02-p02b-consolidación-entre-tablillas">3.6 P02 / P02b:
+consolidación entre tablillas</h3>
+<p>P02 busca totales del reverso de una tablilla que reaparezcan como
+partidas en otra que comparte signos de institución o producto, contra
+1.000 permutaciones con BH. P02b (v2.1) reformula la búsqueda por
+partidas (contención de varias partidas de una tablilla en otra).</p>
+<h3 id="p03-redes-de-signos">3.7 P03: redes de signos</h3>
+<p>Grafo bipartito tablilla–signo e información mutua puntual (PMI)
+entre signos, con conjunto de entrenamiento y hold-out.</p>
+<h3 id="p08-p08c-lectura-ciega-de-fotografías">3.8 P08 / P08c: lectura
+ciega de fotografías</h3>
+<p>¿Son las discrepancias aritméticas errores del escriba o erratas de
+la transliteración moderna? La respuesta está en la arcilla, y la
+pregunta previa es si un lector automático puede verla sin sesgo.</p>
+<p><strong>Piloto (P08, v2.1).</strong> Se registraron las predicciones
+de 20 tablillas antes de mirar ninguna foto. Cinco lectores ciegos
+(modelos de visión) leyeron las fotos oficiales del CDLI. El piloto tuvo
+dos defectos propios: una regla de orientación falsa y 9 “ecuaciones”
+que no eran sumas.</p>
+<p><strong>Confirmatorio (P08c, v2.3).</strong> El diseño se rehízo tras
+una revisión adversarial que detectó, entre otros problemas, que un
+subagente lanzado desde el repositorio recibe automáticamente la
+documentación y la memoria del proyecto, con lo que no habría sido
+ciego. En el diseño congelado:</p>
+<ul>
+<li><em>Lectores aislados.</em> Cada lectura es una invocación nueva de
+<code>claude -p</code>, en una carpeta vacía fuera del repositorio, sin
+herramientas, sin archivos de configuración, sin servidores MCP y con un
+prompt de sistema propio. La imagen va dentro del mensaje: una vista
+general, recortes deterministas a resolución nativa y el dibujo de
+referencia de cada código (lista de Englund). Dos modelos: Claude Opus
+5.5 (A) y Claude Sonnet 5.5 (B). Cada transcripción registra que no hubo
+herramientas ni MCP.</li>
+<li><em>Esqueleto sin cuentas.</em> Para cada línea de la ecuación, el
+lector recibe cara, columna, etiqueta, signos acompañantes y tipos de
+numeral, sin cuentas ni roles (“total”, “partida”). No puede saber si la
+suma cierra.</li>
+<li><em>Brazos.</em> Discrepancias frescas (toda la población de
+discrepancias limpias de P01c nunca inspeccionadas, con foto), 20
+controles exactos, 8 tablillas sham (exactas con una línea oculta, para
+detectar lectores que fuerzan sumas) y las discrepancias inspeccionadas
+antes (solo descriptivo).</li>
+<li><em>Ceguera y sellado.</em> Fotos re-codificadas sin metadatos y
+renombradas con una sal secreta. La correspondencia código → tablilla y
+los tokens del ATF quedan fuera del repositorio, con su SHA-256
+versionado antes de la primera lectura.</li>
+<li><em>Compuerta de validez.</em> κ ≥ 0,6 entre lectores; exactitud ≥
+0,90 en los controles (los signos inventados cuentan como errores); como
+mucho 2 de 20 controles con desviación concordante; como mucho 1 de 8
+sham con cierre forzado; aislamiento verificado.</li>
+<li><em>Prueba primaria.</em> Intra-tablilla y específica de locus: en
+las discrepancias frescas, ¿caen las desviaciones concordantes de ambos
+lectores en los tokens que P01c predice (y con la cuenta predicha) más
+que en los demás? Fisher exacta unilateral, α = 0,05.</li>
+</ul>
+<h3 id="replicación-en-sala-limpia">3.9 Replicación en sala limpia</h3>
+<p>Un agente sin contexto reimplementó P01 a partir de solo el texto del
+protocolo congelado, la tabla metrológica y el ATF crudo, sin acceso al
+código, los resultados ni los tests. Se compararon ambas
+implementaciones tablilla por tablilla.</p>
+<h2 id="resultados">4. Resultados</h2>
+<h3
+id="las-cuentas-cierran-mucho-más-de-lo-que-el-azar-permite-p01-p01c">4.1
+Las cuentas cierran mucho más de lo que el azar permite (P01, P01c)</h3>
+<p>De las 6.642 tablillas administrativas, 201 permiten comparar el
+anverso con el reverso sin daño numérico duro (115 en Nivel A). Con la
+estructura L2 completa (P01c), <strong>127 cierran exactas</strong> (77
+en Nivel A) y 74 no. Contando también las ecuaciones intra-caso (total
+de caso = Σ partidas; 152 exactas), hay <strong>274 ecuaciones exactas
+no triviales</strong>. Con 200 tablas metrológicas aleatorias que
+preservan el orden de los signos, la media es 146 y el máximo 225 (p =
+0,005). El resultado ya era positivo con la implementación incompleta de
+v2.0 (255 frente a 140); la corrección lo refuerza.</p>
+<p>Las 74 discrepancias de tablilla completa no son 74 errores. La
+categoría más frecuente (27) es un reverso que no totaliza el anverso,
+sino que sigue la lista o lleva otra cuenta, y 20 quedan sin explicación
+aritmética simple. Solo 27 tienen la forma de un error pequeño: una cuña
+de más o de menos, una unidad pequeña, una partida omitida. Dentro de
+los casos, 134 subcasos no cuadran con su total.</p>
+<h3
+id="los-valores-de-los-numerales-se-recuperan-sin-tabla-p07-p07b">4.2
+Los valores de los numerales se recuperan sin tabla (P07, P07b)</h3>
+<p>Ocultando los valores, la aritmética del corpus basta para recuperar
+el núcleo del sistema S: <strong>N14 = 10, N34 = 60 y N48 = 600</strong>
+(figura 1), con 56, 15 y 3 tablillas independientes respectivamente
+frente a máximos nulos de 11, 6 y 2 (p &lt; 10⁻⁴ en los tres; estables
+al remuestreo e iguales en Uruk III y IV). Son exactamente los valores
+publicados (Englund 2004a). El margen de N48 es estrecho. El control
+negativo (sistema EN) queda limpio en P07b. ŠE no se recupera sin tabla:
+sus tablillas usan subtotales que las ecuaciones simples excluyen. Es un
+negativo estructural, no un fallo del método.</p>
+<figure>
+<img src="figuras/fig1_p07_metrologia_sin_valores.png"
+alt="Figura 1. Valores del sistema S recuperados sin tabla de valores (P07b), frente al nulo condicional." />
+<figcaption aria-hidden="true">Figura 1. Valores del sistema S
+recuperados sin tabla de valores (P07b), frente al nulo
+condicional.</figcaption>
+</figure>
+<h3 id="copias-y-duplicados-p04-p04b">4.3 Copias y duplicados (P04,
+P04b)</h3>
+<p>Entre 803.266 pares del mismo periodo, 4 sobreviven al filtro de
+J_signos y a la guarda hipergeométrica sobre el universo (log₁₀ q de
+−4,6 a −1,8): P325217/P325487 (texto idéntico; publicado como duplicado
+por Monaco 2007), P003531/P003587 (casi-duplicado publicado por Englund
+1998, fig. 57) y dos pares de un trío de plantillas de Jemdet Nasr (MSVO
+1, 163/165/169). Que el método recupere sin supervisión dos relaciones
+ya publicadas es una validación. Que no encuentre más sugiere que los
+duplicados textuales son raros. El escaneo exhaustivo de los 22 millones
+de pares (Ronda 3) encontró además que <strong>P006429 (CUSAS 31, 005),
+de colección privada y procedencia incierta, reproduce signo por signo
+el anverso de la tablilla de Kish (MSVO 4, 74; Langdon 1924)</strong>.
+No hemos encontrado ninguna publicación que lo señale. Es un indicador
+clásico de falsificación moderna, o de un error de datos, que merece
+examen.</p>
+<h3
+id="resultado-negativo-no-hay-cadenas-de-consolidación-detectables-p02-p02b">4.4
+Resultado negativo: no hay cadenas de consolidación detectables (P02,
+P02b)</h3>
+<p>Con signos compartidos a nivel de entrada, 664 pares compatibles
+producen 12 enlaces “total → partida” frente a 21,96 esperados por azar
+(puntaje ponderado p = 0,99); ningún par sobrevive a BH. La
+reformulación por partidas (P02b) no es evaluable: el único candidato
+conocido (el par de Kushim, MSVO 3, 63/64) comparte números pero no
+etiquetas. Englund describe la consolidación entre tablillas como “una
+técnica de uso regular” (MSVO 1, 212–214); que no se detecte
+estadísticamente en el corpus abierto dice más sobre su dispersión y
+conservación que sobre su existencia.</p>
+<h3 id="estructuras-contables-p01b-y-redes-de-signos-p03">4.5
+Estructuras contables (P01b) y redes de signos (P03)</h3>
+<p>La estructura L2b (una línea del reverso igual al anverso junto a
+líneas que no suman) aparece en 18 tablillas frente a ~3 esperadas en
+dos nulos distintos (p = 0,001). P03 se retiró por completo: la
+asimetría “antes/después del numeral” es un artefacto de la convención
+del ATF.</p>
+<h3 id="jueces-externos">4.6 Jueces externos</h3>
+<ul>
+<li><strong>Réplica en sala limpia.</strong> Coincidencia total en el
+nivel de daño (201/201). Destapó el error de implementación de L2 (D18).
+Tras P01c quedan 6 desacuerdos de 201, todos explicados por decisiones
+de interpretación documentadas.</li>
+<li><strong>Literatura.</strong> Todas las tablas metrológicas coinciden
+con las publicadas.</li>
+<li><strong>Reproducción.</strong> Los seis análisis sellados
+re-ejecutables reproducen sus resultados byte a byte.</li>
+</ul>
+<h3 id="lectura-ciega-de-la-arcilla-p08c">4.7 Lectura ciega de la
+arcilla (P08c)</h3>
+<p>El protocolo se congeló (<code>790bb74b…</code>) antes de ejecutar
+nada sobre el corpus; la verdad sellada (<code>d0cc5024…</code>) se
+versionó antes de la primera lectura y se reveló después de la última.
+<code>src/verify.py</code> comprueba esa cadena commit a commit.
+Participaron 53 tablillas: las 6 discrepancias limpias nunca
+inspeccionadas que tienen foto (toda la población; una séptima
+candidata, P387747, se excluyó porque cierra con una lectura estructural
+alternativa, D20), 15 discrepancias inspeccionadas antes, 20 controles
+exactos y 12 tablillas sham. Las 106 lecturas son válidas. 18 se
+completaron tras un corte por límite de uso que no produjo ninguna
+salida del modelo (enmienda D21, fijada antes de revelar la verdad); la
+sensibilidad sin ellas da las mismas conclusiones.</p>
+<p><strong>La compuerta de validez no se superó, así que la prueba
+primaria es <code>no_interpretable</code>.</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Criterio pre-registrado</th>
+<th>Umbral</th>
+<th>Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aislamiento de los lectores</td>
+<td>sin violaciones</td>
+<td>0 violaciones en todas las transcripciones ✔</td>
+</tr>
+<tr>
+<td>Acuerdo entre lectores (κ)</td>
+<td>≥ 0,6</td>
+<td>0,81 (IC 0,73–0,87) ✔</td>
+</tr>
+<tr>
+<td>Exactitud frente al ATF en controles</td>
+<td>≥ 0,90</td>
+<td>A (Opus) 0,82 (0,74–0,88); B (Sonnet) 0,79 (0,68–0,87) ✘</td>
+</tr>
+<tr>
+<td>Cobertura evaluable en controles</td>
+<td>≥ 0,50</td>
+<td>A 0,61; B 0,35 ✘</td>
+</tr>
+<tr>
+<td>Controles con desviación concordante</td>
+<td>≤ 2 de 20</td>
+<td>3 de 20 ✘</td>
+</tr>
+<tr>
+<td>Sham con cierre forzado</td>
+<td>≤ 1 de 12</td>
+<td>0 de 12 ✔</td>
+</tr>
+</tbody>
+</table>
+<figure>
+<img src="figuras/fig2_p08c_exactitud_lectores.png"
+alt="Figura 2. Exactitud de los lectores en los controles frente a la compuerta pre-registrada." />
+<figcaption aria-hidden="true">Figura 2. Exactitud de los lectores en
+los controles frente a la compuerta pre-registrada.</figcaption>
+</figure>
+<p>De todos modos, ninguna discrepancia fresca ni pseudo-discrepancia
+tuvo aciertos (0/5 frente a 0/17). Las observaciones que siguen son
+<strong>exploratorias</strong>:</p>
+<ul>
+<li><strong>Los lectores no fuerzan las sumas.</strong> En las 12
+tablillas sham, con una línea de 1–2 unidades oculta, no hubo ninguna
+desviación concordante. Era el sesgo más plausible de un lector que
+“sabe” que las cuentas suman, y no aparece.</li>
+<li><strong>No hay señal de memoria.</strong> Sin foto, Opus no dio
+ninguna cuenta con confianza alta o media.</li>
+<li><strong>Los dos lectores se equivocan juntos.</strong> Acuerdan
+mucho entre sí (κ = 0,81) pero no con el ATF. Sus desviaciones
+concordantes en controles (P006060, P235786, P006268) son errores
+compartidos o, menos probablemente, restauraciones del ATF guiadas por
+la aritmética.</li>
+<li><strong>P387744 (CUSAS 31, 111).</strong> Por tercera vez, y ahora
+con lectores aislados de dos modelos, ambos leen <code>1(N45)</code> en
+anverso 2, donde el ATF da <code>2(N45)</code>. Con esa lectura la
+cuenta cierra (227 = 227). Sigue siendo una errata <em>candidata</em>:
+los tres pares de lectores son modelos Claude y el locus ya se
+conocía.</li>
+<li><strong>P004248</strong>, la discrepancia fresca más legible: los
+lectores evalúan 12 y 10 de 13 tokens sin ninguna desviación
+concordante. La foto parece reproducir el descuadre del ATF, que estaría
+entonces en la arcilla (error de escriba o convención contable).</li>
+<li>En las demás discrepancias frescas (sistemas ŠE derivados y
+subcasos), los lectores casi no dieron cuentas con confianza.</li>
+</ul>
+<h2 id="discusión">5. Discusión</h2>
+<p><strong>La aritmética es un instrumento de lectura.</strong> Que 274
+ecuaciones cierren exactas frente a ~146 por azar no es noticia para un
+asiriólogo: las cuentas proto-cuneiformes suman. El valor está en el
+instrumento. Una auditoría exhaustiva convierte la consistencia interna
+en una herramienta para tres tareas: recuperar valores metrológicos sin
+tabla (P07), localizar dónde una transliteración o un escriba se apartan
+de la cuenta (P01, P08) y encontrar duplicados y anomalías de catálogo
+(P04). La recuperación sin tabla de N14 = 10, N34 = 60 y N48 = 600,
+idéntica a la publicada, muestra que el corpus contiene información
+suficiente para reconstruir el núcleo de su propia notación. Que no
+alcance para ŠE delimita qué partes de esa reconstrucción dependieron de
+conocimiento externo.</p>
+<p><strong>Los negativos importan.</strong> No hay evidencia estadística
+de cadenas de consolidación entre tablillas en el corpus abierto (P02),
+aunque la literatura describe la técnica. Las redes de signos de P03
+eran un artefacto de la convención editorial. Ambos resultados delimitan
+lo que este tipo de corpus permite afirmar.</p>
+<p><strong>Lo que P08c sí establece.</strong> La pregunta “¿errata o
+escriba?” no puede responderse hoy con lectores automáticos sobre las
+fotos del CDLI: su exactitud (~0,8 por token) está por debajo de lo
+necesario y sus errores se correlacionan. El negativo es útil y está
+acotado: los lectores no fuerzan las sumas, no recuerdan ediciones y su
+acuerdo mutuo es alto. Falta resolución y familiaridad con los signos
+derivados, no honestidad. El siguiente paso razonable no es un modelo
+mayor, sino un lector humano experto con el mismo protocolo (esqueletos
+sin cuentas, verdad sellada, controles y sham), que ya está construido y
+puede reutilizarse tal cual.</p>
+<p><strong>El método detectó sus propios errores.</strong> La mitad de
+las correcciones de la sección 6 las encontró un juez que no compartía
+las interpretaciones del autor: una lectura ciega, una réplica en sala
+limpia, un revisor adversarial, la bibliografía. Ninguna la encontraron
+los tests, que codificaban las mismas suposiciones que el código. Para
+el trabajo computacional en humanidades, donde las “verdades de terreno”
+escasean, la lección práctica es organizar la verificación en torno a
+jueces independientes y a pre-registros que se puedan comprobar
+mecánicamente, no en torno a la confianza en el autor.</p>
+<h2 id="lo-que-salió-mal-y-cómo-se-corrigió">6. Lo que salió mal, y cómo
+se corrigió</h2>
+<p>Un proyecto que solo informa sus aciertos no permite calibrar cuánto
+creerle. Estas son las afirmaciones que el propio proyecto hizo y
+después tuvo que retirar o rebajar, en orden cronológico.</p>
+<ol type="1">
+<li><strong>La tabla “de Englund” de memoria estaba invertida (Ronda
+1).</strong> La hipótesis inicial para el sistema S (N45 = 600, N48 =
+3.600) se escribió de memoria, sin bibliografía. Tres sumas exactas la
+contradijeron y P07 recuperó después N48 = 600 sin tabla. El cotejo
+posterior con Englund (2004a, fig. 4a) confirma los valores que los
+datos impusieron: N48 = 600 y N45 = 3 600. El error estaba en la
+memoria, no en las tablas publicadas, y los datos lo corrigieron antes
+de leerlas.</li>
+<li><strong>“Validación externa del 100 % de P04” (Ronda 4).</strong>
+Solo 2 de los 8 pares significativos tenían validación publicada (D3).
+Las p = 0 de P04 eran un redondeo de p analíticas (D2), y la BH se había
+aplicado a esas p (D9).</li>
+<li><strong>P03 “bien apoyado” era un artefacto.</strong> Los 193 signos
+“post-numerales” replicados reflejan la convención del ATF
+(<code>numeral , signo</code>), no la escritura; los pares de mayor PMI
+eran grupos parentéticos <code>( … )a</code> partidos por el
+tokenizador.</li>
+<li><strong>P006250, “errata vista en la arcilla” (Ronda 4).</strong> Un
+modelo que sabía que buscaba 8 cuñas vio 8. Un lector ciego contó 6,
+como el ATF. Bajó a “sin resolver” (D11).</li>
+<li><strong>Kushim, “re-copia exacta de las 4 partidas” (Ronda
+3).</strong> Coinciden los números, no las etiquetas: 2 de las 4
+partidas cambian de signo. Es un eco numérico, no una consolidación
+demostrada.</li>
+<li><strong>El piloto de lectura ciega (P08) tenía una regla de
+orientación falsa</strong> (“línea 1 = arriba a la derecha”) y 9 de sus
+20 “ecuaciones” no eran sumas.</li>
+<li><strong>v2.2 se selló y ejecutó en el mismo commit (D12)</strong>,
+su umbral J_signos fue post hoc (D13), su BH “empírica” se aplicó a 19
+pares preseleccionados (D14), y su experimento “ciego” P08b entregaba el
+P-number de cada tablilla (D15), incluía una tablilla sin foto y 11 ya
+inspeccionadas (D16). P08b nunca se ejecutó.</li>
+<li><strong>La implementación de L2 en P01 estaba incompleta
+(D18)</strong>, y la regla de colapso de subcasos se dispara con
+igualdades casuales (D20). Ningún test lo detectó, porque los tests
+compartían la interpretación del autor. Lo detectó la réplica en sala
+limpia.</li>
+<li><strong>Un límite de uso cortó 18 lecturas de P08c (D21).</strong>
+El ejecutor sellado reintentaba sin esperar. Las lecturas perdidas no
+habían producido ninguna salida; se completaron con una enmienda fijada
+antes de revelar la verdad, y la sensibilidad sin ellas da las mismas
+conclusiones.</li>
+</ol>
+<h2 id="límites">7. Límites</h2>
+<ul>
+<li><strong>El ATF no es la arcilla.</strong> Todo P01–P07 opera sobre
+transliteraciones modernas, con sus convenciones y restauraciones. Los
+controles exactos de P08c pueden contener restauraciones guiadas por la
+propia aritmética.</li>
+<li><strong>Convenciones contables no modeladas.</strong> Entradas fuera
+del total (BA KI, valores de referencia; Monaco 2005) y documentos que
+no totalizan producen “discrepancias” que no son errores. P01 las cuenta
+como discrepancias.</li>
+<li><strong>Estructuras.</strong> La regla de colapso de subcasos de
+v2.0 se dispara también ante igualdades casuales (D20). P01c no la
+cambia; P08c excluye por prudencia lo que cierra con la lectura
+alternativa.</li>
+<li><strong>Metrología provisional.</strong> Las fracciones finas de ŠE,
+GAN2:N08 y los sistemas B*, EN y S′ no están verificados por sumas.</li>
+<li><strong>Lectores automáticos.</strong> Ambos lectores de P08c son
+modelos Claude, con errores posiblemente correlacionados; el brazo sham
+y la compuerta de controles lo acotan, no lo eliminan. 29 de las 53
+fotos llevan números de inventario modernos. Sin herramientas ni web no
+permiten consultar la transliteración; aun así, hay un análisis de
+sensibilidad sin ellas.</li>
+<li><strong>Potencia.</strong> El corpus abierto contiene solo 6
+discrepancias limpias nunca inspeccionadas con fotografía; cualquier
+prueba sobre ellas solo detecta efectos grandes.</li>
+<li><strong>Bibliografía.</strong> Las obras de referencia sin acceso
+abierto (ATU 2, <em>Archaic Bookkeeping</em>, OBO 160/1, CUSAS) no se
+leyeron; lo que depende de ellas queda sin verificar.</li>
+<li><strong>Autonomía.</strong> El proyecto lo ejecutaron en gran parte
+agentes de IA bajo supervisión humana. El orquestador tuvo acceso
+técnico a la verdad sellada de P08c; el registro de intentos y la
+cronología de git son la evidencia de que no hubo ejecuciones
+selectivas.</li>
+</ul>
+<h2 id="disponibilidad-y-reproducción">8. Disponibilidad y
+reproducción</h2>
+<p>Código, protocolos sellados, resultados y este manuscrito:
+repositorio <code>proto_cuneiforme</code>. El corpus no se redistribuye.
+Se descarga del CDLI y se verifica contra los hashes publicados.
+Pasos:</p>
+<pre><code>pip install -r requirements.txt
+pytest -q
+python -m src.verify            # sellos, código congelado, cronología
+python -m src.verify --rerun    # re-ejecuta los análisis sellados (requiere el corpus)</code></pre>
+<h2 id="referencias">Referencias</h2>
+<p>Leídas en el cotejo de la Ronda 7b
+(<code>analisis/13_literatura/informe.md</code>):</p>
+<ul>
+<li>Born, L., y K. Kelley. 2021. “A Quantitative Analysis of
+Proto-Cuneiform Sign Use in Archaic Tribute.” <em>Cuneiform Digital
+Library Bulletin</em> 2021:6.</li>
+<li>Born, L., M. W. Monroe, K. Kelley y A. Sarkar. 2023. “Disambiguating
+Numeral Sequences to Decipher Ancient Accounting Corpora.” En
+<em>Proceedings of the Workshop on Computation and Written Language
+(CAWL 2023)</em>, 71–81. ACL. doi:10.18653/v1/2023.cawl-1.9.</li>
+<li>Born, L., K. Kelley, N. Kambhatla, C. Chen y A. Sarkar. 2019. “Sign
+Clustering and Topic Extraction in Proto-Elamite.” En <em>Proceedings of
+LaTeCH-CLfL 2019</em>, 122–132. ACL. doi:10.18653/v1/W19-2516.</li>
+<li>CDLI Wiki. “Uruk IV/III metrological systems” (copia de 2022-09-20
+en el Internet Archive).</li>
+<li>Englund, R. K. 2004a. “Proto-Cuneiform Account-Books and Journals.”
+En M. Hudson y C. Wunsch (eds.), <em>Creating Economic Order</em>,
+23–46. Bethesda: CDL Press.</li>
+<li>Englund, R. K. 2011. “Accounting in Proto-Cuneiform.” En K. Radner y
+E. Robson (eds.), <em>The Oxford Handbook of Cuneiform Culture</em>,
+32–50. Oxford University Press.
+doi:10.1093/oxfordhb/9780199557301.013.0002.</li>
+<li>Monaco, S. F. 2004. “Revisiting Jemdet Nasr Texts: IM 55580+.”
+<em>Cuneiform Digital Library Bulletin</em> 2004:3.</li>
+<li>Monaco, S. F. 2005. “Unusual Accounting Practices in Archaic
+Mesopotamian Tablets.” <em>Cuneiform Digital Library Journal</em>
+2005:1.</li>
+</ul>
+<p>Citadas, no leídas por este proyecto (sin acceso abierto):</p>
+<ul>
+<li>Damerow, P., y R. K. Englund. 1987. “Die Zahlzeichensysteme der
+Archaischen Texte aus Uruk.” En M. W. Green y H. J. Nissen,
+<em>Zeichenliste der Archaischen Texte aus Uruk</em> (ATU 2).
+Berlín.</li>
+<li>Englund, R. K. 1998. “Texts from the Late Uruk Period.” En J. Bauer,
+R. K. Englund y M. Krebernik, <em>Mesopotamien: Späturuk-Zeit und
+Frühdynastische Zeit</em> (OBO 160/1). Friburgo / Gotinga.</li>
+<li>Friberg, J. 1999. “Counting and Accounting in the Proto-Literate
+Middle East.” <em>Journal of Cuneiform Studies</em> 51.
+doi:10.2307/1359734.</li>
+<li>Nissen, H. J., P. Damerow y R. K. Englund. 1993. <em>Archaic
+Bookkeeping</em>. University of Chicago Press.</li>
+</ul>
+<p>Datos: Cuneiform Digital Library Initiative (https://cdli.earth);
+lista de signos proto-cuneiformes de R. K. Englund
+(https://github.com/cdli-gh/proto-cuneiform_signs, CC BY).</p>
+</body>
+</html>

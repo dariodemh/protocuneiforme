@@ -23,6 +23,7 @@ TEXT_2 = "#666666"
 GRID = "#e6e6e6"
 
 plt.rcParams.update({
+    "svg.hashsalt": "proto_cuneiforme",
     "font.family": "DejaVu Sans", "font.size": 10, "axes.edgecolor": GRID, "axes.labelcolor": TEXT_2,
     "xtick.color": TEXT_2, "ytick.color": TEXT_2, "axes.spines.top": False, "axes.spines.right": False,
     "svg.fonttype": "none",
@@ -31,8 +32,9 @@ plt.rcParams.update({
 
 def save(fig, name: str) -> None:
     OUT.mkdir(parents=True, exist_ok=True)
-    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight")
-    fig.savefig(OUT / f"{name}.png", dpi=200, bbox_inches="tight")
+    # Sin fecha ni versión incrustadas: regenerar las figuras no debe producir diferencias espurias.
+    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", metadata={"Date": None, "Creator": None})
+    fig.savefig(OUT / f"{name}.png", dpi=200, bbox_inches="tight", metadata={"Software": None})
     plt.close(fig)
 
 
@@ -59,6 +61,32 @@ def fig_p07() -> None:
     save(fig, "fig1_p07_metrologia_sin_valores")
 
 
+def fig_p08c() -> None:
+    """P08c: exactitud de cada lector en los controles (IC de Wilson 95 %) frente a la compuerta pre-registrada."""
+    d = json.loads((ROOT / "analisis" / "11_p08c_confirmatorio" / "evaluacion.json").read_text(encoding="utf-8"))
+    e1, cov = d["E1_exactitud_en_controles"], d["cobertura_por_brazo"]
+    labels = {"A": "Lector A · Opus 5.5", "B": "Lector B · Sonnet 5.5"}
+    fig, ax = plt.subplots(figsize=(6.4, 2.2))
+    for y, r in enumerate(("B", "A")):
+        x, (lo, hi) = e1[r]["exactitud"], e1[r]["ic95"]
+        ax.plot([lo, hi], [y, y], color=SERIES_1, lw=2, solid_capstyle="round", zorder=2)
+        ax.scatter([x], [y], s=64, color=SERIES_1, zorder=3, edgecolor="white", linewidth=1.5)
+        ax.annotate(f"{x:.2f}  ({e1[r]['aciertos']}/{e1[r]['evaluables'] + e1[r]['extras_falsos'] + e1[r]['tokens_mal_ubicados']} tokens; "
+                    f"cobertura {cov[r]['control']:.0%})", (hi, y), xytext=(8, 0), textcoords="offset points", va="center", color=TEXT, fontsize=8.5)
+    ax.axvline(0.90, color=TEXT_2, lw=1, ls=(0, (4, 3)), zorder=1)
+    ax.text(0.90, 1.45, "compuerta pre-registrada (0,90)", color=TEXT_2, fontsize=8, ha="center",
+            bbox={"facecolor": "white", "edgecolor": "none", "pad": 1.5}, zorder=4)
+    ax.set_yticks([0, 1], [labels["B"], labels["A"]], color=TEXT)
+    ax.set_xlim(0.6, 1.25)
+    ax.set_ylim(-0.6, 1.7)
+    ax.set_xticks([0.6, 0.7, 0.8, 0.9, 1.0])
+    ax.set_xlabel("exactitud frente al ATF en los 20 controles (IC de Wilson 95 %)")
+    ax.grid(axis="x", color=GRID, lw=0.8, zorder=0)
+    ax.set_title("Lectura ciega por modelos: por debajo de la compuerta (P08c)", loc="left", color=TEXT, fontsize=11)
+    save(fig, "fig2_p08c_exactitud_lectores")
+
+
 if __name__ == "__main__":
     fig_p07()
+    fig_p08c()
     print("figuras en", OUT)

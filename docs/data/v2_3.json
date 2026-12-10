@@ -1,0 +1,918 @@
+{
+ "generado_utc": "2026-12-10T09:32:29.301667+00:00",
+ "sello_v2_3": "790bb74b2d11426394676de6eaed08b3dd1be5d6f58e9e888ea59afa0d9cd604",
+ "integridad": {
+  "conteos": {
+   "OK": 56,
+   "ADVERTENCIA": 2,
+   "FALLO": 0,
+   "OMITIDO": 0
+  },
+  "advertencias": [
+   "v2.2 analisis/09_v2_2/p04b_resultados.json: sello y resultado en el MISMO commit a940db84: el orden no es verificable desde git",
+   "v2.2 analisis/09_v2_2/p07b_resultados.json: sello y resultado en el MISMO commit a940db84: el orden no es verificable desde git"
+  ],
+  "reproduccion": "Los análisis sellados re-ejecutables reproducen sus resultados byte a byte (python -m src.verify --rerun)."
+ },
+ "p01c": {
+  "v2_0": {
+   "auditable_complete": 201,
+   "exact_matches": 108,
+   "exact_matches_tier_A": 68,
+   "discrepancies": 93,
+   "total_nontrivial_equations": 255,
+   "null_mean_equations": 140.03,
+   "null_max_equations": 212,
+   "p_value": 0.004975,
+   "evidence_level": "bien_apoyado"
+  },
+  "p01c": {
+   "auditable_complete": 201,
+   "exact_matches": 127,
+   "exact_matches_tier_A": 77,
+   "discrepancies": 74,
+   "total_nontrivial_equations": 274,
+   "null_mean_equations": 146.325,
+   "null_max_equations": 225,
+   "p_value": 0.004975,
+   "evidence_level": "bien_apoyado"
+  },
+  "cambian_a_exacta": [
+   "P005088",
+   "P005116",
+   "P005379",
+   "P005405",
+   "P005410",
+   "P005450",
+   "P005460",
+   "P005469",
+   "P005476",
+   "P005573",
+   "P006063",
+   "P006064",
+   "P006067",
+   "P006082",
+   "P006268",
+   "P006394",
+   "P325347",
+   "P325748",
+   "P387751"
+  ]
+ },
+ "replicacion": {
+  "v2_0_vs_replica": {
+   "tabla": {
+    "discrepancia|discrepancia": 70,
+    "discrepancia|exacta": 23,
+    "exacta|discrepancia": 2,
+    "exacta|exacta": 106,
+    "no_auditable|discrepancia": 7
+   },
+   "acuerdo_nivel_de_dano": "201/201",
+   "desacuerdos": {
+    "no_auditable|discrepancia": [
+     "P001227",
+     "P003501",
+     "P004084",
+     "P004568",
+     "P005151",
+     "P006057",
+     "P325494"
+    ],
+    "discrepancia|exacta": [
+     "P005088",
+     "P005116",
+     "P005379",
+     "P005405",
+     "P005410",
+     "P005450",
+     "P005460",
+     "P005469",
+     "P005476",
+     "P005573",
+     "P006063",
+     "P006064",
+     "P006067",
+     "P006082",
+     "P006117",
+     "P006268",
+     "P006394",
+     "P325347",
+     "P325452",
+     "P325748",
+     "P387747",
+     "P387751",
+     "P464156"
+    ],
+    "exacta|discrepancia": [
+     "P005335",
+     "P005339"
+    ]
+   }
+  },
+  "p01c_vs_replica": {
+   "tabla": {
+    "discrepancia|discrepancia": 70,
+    "discrepancia|exacta": 4,
+    "exacta|discrepancia": 2,
+    "exacta|exacta": 125,
+    "no_auditable|discrepancia": 7
+   },
+   "acuerdo_nivel_de_dano": "201/201",
+   "desacuerdos": {
+    "no_auditable|discrepancia": [
+     "P001227",
+     "P003501",
+     "P004084",
+     "P004568",
+     "P005151",
+     "P006057",
+     "P325494"
+    ],
+    "exacta|discrepancia": [
+     "P005335",
+     "P005339"
+    ],
+    "discrepancia|exacta": [
+     "P006117",
+     "P325452",
+     "P387747",
+     "P464156"
+    ]
+   }
+  }
+ },
+ "literatura": [
+  {
+   "afirmacion": "S: N14 = 10, N34 = 60, N48 = 600, N45 = 3 600, N50 = 36 000",
+   "veredicto": "CONFIRMADO",
+   "fuente": "Englund 2004a, fig. 4a; wiki del CDLI"
+  },
+  {
+   "afirmacion": "ŠE: N39~a = 1/5, N14 = 6, N45 = 60, N34 = 180, N48 = 1 800",
+   "veredicto": "CONFIRMADO",
+   "fuente": "Englund 2004a, fig. 4b"
+  },
+  {
+   "afirmacion": "ŠE′/ŠE″/ŠE* en la escala de ŠE (1:1)",
+   "veredicto": "CONFIRMADO",
+   "fuente": "Monaco 2005, n. 3"
+  },
+  {
+   "afirmacion": "B: N51 = 120, N54 = 1 200, N56 = 7 200",
+   "veredicto": "CONFIRMADO (N56 'probable')",
+   "fuente": "Englund 2004a"
+  },
+  {
+   "afirmacion": "GAN2: N22 = 6, N14 = 18, N50 = 180, N45 = 1 080 iku",
+   "veredicto": "CONFIRMADO; N08 sin resolver",
+   "fuente": "Englund 2004a; wiki del CDLI"
+  },
+  {
+   "afirmacion": "Subtotales y gran total en el reverso",
+   "veredicto": "YA CONOCIDO",
+   "fuente": "Englund 2004a, 2011"
+  },
+  {
+   "afirmacion": "P003531/P003587 casi-duplicados",
+   "veredicto": "YA PUBLICADO",
+   "fuente": "Englund 1998, fig. 57"
+  },
+  {
+   "afirmacion": "P006429 (CUSAS 31, 005) copia el anverso de la tablilla de Kish",
+   "veredicto": "NO PUBLICADO (señal de alerta)",
+   "fuente": "—"
+  }
+ ],
+ "p08c": {
+  "seleccion": {
+   "discrepancia_fresca": 6,
+   "discrepancia_previa": 15,
+   "control": 20,
+   "sham": 12
+  },
+  "estado": "evaluado",
+  "aislamiento": {
+   "violaciones": {
+    "A": [],
+    "B": []
+   },
+   "lectores_validos": {
+    "A": true,
+    "B": true
+   },
+   "violaciones_control_memoria": {
+    "A": []
+   }
+  },
+  "E1_exactitud_en_controles": {
+   "A": {
+    "valido": true,
+    "tokens_control": 205,
+    "evaluables": 126,
+    "extras_falsos": 0,
+    "tokens_mal_ubicados": 2,
+    "aciertos": 105,
+    "exactitud": 0.8203,
+    "ic95": [
+     0.7448,
+     0.8772
+    ]
+   },
+   "B": {
+    "valido": true,
+    "tokens_control": 205,
+    "evaluables": 71,
+    "extras_falsos": 0,
+    "tokens_mal_ubicados": 0,
+    "aciertos": 56,
+    "exactitud": 0.7887,
+    "ic95": [
+     0.6803,
+     0.8676
+    ]
+   }
+  },
+  "cobertura_por_brazo": {
+   "A": {
+    "discrepancia_fresca": 0.4091,
+    "discrepancia_previa": 0.5778,
+    "control": 0.6146,
+    "sham": 0.5161
+   },
+   "B": {
+    "discrepancia_fresca": 0.2273,
+    "discrepancia_previa": 0.3111,
+    "control": 0.3463,
+    "sham": 0.2419
+   }
+  },
+  "lineas_mal_ubicadas_por_brazo": {
+   "A": {
+    "discrepancia_fresca": 0,
+    "discrepancia_previa": 0,
+    "control": 1,
+    "sham": 0
+   },
+   "B": {
+    "discrepancia_fresca": 0,
+    "discrepancia_previa": 2,
+    "control": 0,
+    "sham": 0
+   }
+  },
+  "E2_kappa": {
+   "kappa": 0.8074,
+   "ic95_bootstrap_tablillas": [
+    0.7279,
+    0.8732
+   ],
+   "tokens_pareados": 127
+  },
+  "E_sham": {
+   "tablillas": 12,
+   "cierre_forzado": 0,
+   "clases": {
+    "sin_dc": 12
+   }
+  },
+  "dc_en_controles": {
+   "tablillas_con_dc": 3,
+   "de": 20
+  },
+  "compuerta": {
+   "pasa": false,
+   "criterios": {
+    "aislamiento": true,
+    "kappa": true,
+    "exactitud": false,
+    "cobertura_controles": false,
+    "dc_en_controles": false,
+    "cierre_forzado_sham": true
+   }
+  },
+  "E3_prueba_primaria": {
+   "frescas_positivas": "0/5",
+   "pseudo_positivas": "0/17",
+   "frescas_sin_loci_lineales": 1,
+   "aciertos_y_anti_frescas": [
+    0,
+    0
+   ],
+   "aciertos_y_anti_pseudo": [
+    0,
+    0
+   ],
+   "p_fisher_unilateral": 1.0,
+   "veredicto": "no_interpretable"
+  },
+  "E3_composicion": {
+   "pseudo": {
+    "S/L1": 7,
+    "SE/L1": 10
+   },
+   "frescas": {
+    "SE/mismatch": 1,
+    "SE/intra_case": 5
+   }
+  },
+  "E3_sensibilidad_S_tablilla_completa": {
+   "frescas_positivas": "0/0",
+   "pseudo_positivas": "0/7",
+   "frescas_sin_loci_lineales": 0,
+   "aciertos_y_anti_frescas": [
+    0,
+    0
+   ],
+   "aciertos_y_anti_pseudo": [
+    0,
+    0
+   ],
+   "p_fisher_unilateral": null
+  },
+  "E4_clasificacion": {
+   "discrepancia_fresca": {
+    "indeterminado": 6
+   },
+   "discrepancia_previa": {
+    "indeterminado": 14,
+    "errata_candidata": 1
+   },
+   "control": {
+    "fiel": 17,
+    "dc_en_control": 3
+   },
+   "sham": {
+    "sin_dc": 12
+   }
+  },
+  "sensibilidad": {
+   "solo_alta": {
+    "E3": {
+     "frescas_positivas": "0/5",
+     "pseudo_positivas": "0/17",
+     "frescas_sin_loci_lineales": 1,
+     "aciertos_y_anti_frescas": [
+      0,
+      0
+     ],
+     "aciertos_y_anti_pseudo": [
+      0,
+      0
+     ],
+     "p_fisher_unilateral": 1.0
+    },
+    "E4": {
+     "discrepancia_fresca": {
+      "indeterminado": 6
+     },
+     "discrepancia_previa": {
+      "indeterminado": 14,
+      "errata_candidata": 1
+     }
+    }
+   },
+   "sin_fotos_con_escritura_moderna": {
+    "excluidas": 29,
+    "E3": {
+     "frescas_positivas": "0/3",
+     "pseudo_positivas": "0/11",
+     "frescas_sin_loci_lineales": 0,
+     "aciertos_y_anti_frescas": [
+      0,
+      0
+     ],
+     "aciertos_y_anti_pseudo": [
+      0,
+      0
+     ],
+     "p_fisher_unilateral": 1.0
+    },
+    "E4": {
+     "discrepancia_fresca": {
+      "indeterminado": 3
+     },
+     "discrepancia_previa": {
+      "indeterminado": 5,
+      "errata_candidata": 1
+     }
+    }
+   }
+  },
+  "E_memoria_sin_foto": {
+   "exactitud_sin_foto_en_controles": null,
+   "ic95": [
+    null,
+    null
+   ],
+   "tokens": 0,
+   "frescas_con_acierto_p01c_sin_foto": "0/6"
+  },
+  "E5_descriptivo": [
+   {
+    "p_number": "P387744",
+    "afirmacion": "piloto P08 + Ronda 5c: arcilla 1(N45), ATF 2(N45)",
+    "observado": {
+     "clase": "errata_candidata",
+     "dc": [
+      {
+       "line": 1,
+       "sign": "N45",
+       "atf": 2,
+       "lectores": 1,
+       "predicho": true
+      }
+     ],
+     "lector_A": 1,
+     "lector_B": 1,
+     "atf": 2
+    }
+   },
+   {
+    "p_number": "P006250",
+    "afirmacion": "Ronda 4 (no ciega): 8(N01); piloto ciego: 6(N01) = ATF",
+    "observado": {
+     "clase": "indeterminado",
+     "dc": [],
+     "lector_A": null,
+     "lector_B": null,
+     "atf": 6
+    }
+   },
+   {
+    "p_number": "P006279",
+    "afirmacion": "Ronda 4 (no ciega): error de escriba en arcilla intacta",
+    "observado": {
+     "clase": "indeterminado",
+     "dc": []
+    }
+   },
+   {
+    "p_number": "P257531",
+    "afirmacion": "Ronda 4 (no ciega): error de escriba en arcilla intacta",
+    "observado": {
+     "clase": "indeterminado",
+     "dc": [
+      {
+       "line": 1,
+       "sign": "N20",
+       "atf": 5,
+       "lectores": 4,
+       "predicho": false
+      }
+     ]
+    }
+   },
+   {
+    "p_number": "P006395",
+    "afirmacion": "Ronda 4 (no ciega): error de escriba en arcilla intacta",
+    "observado": {
+     "clase": "indeterminado",
+     "dc": []
+    }
+   }
+  ],
+  "discrepancias": [
+   {
+    "p_number": "P004248",
+    "arm": "discrepancia_fresca",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 9,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 13,
+    "evaluables": {
+     "A": 12,
+     "B": 10
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P005313",
+    "arm": "discrepancia_fresca",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 3,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 7,
+    "evaluables": {
+     "A": 0,
+     "B": 0
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P325232",
+    "arm": "discrepancia_fresca",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 2,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 12,
+    "evaluables": {
+     "A": 4,
+     "B": 0
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P325452",
+    "arm": "discrepancia_fresca",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 3,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 4,
+    "evaluables": {
+     "A": 2,
+     "B": 0
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P004871",
+    "arm": "discrepancia_fresca",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 1,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 3,
+    "evaluables": {
+     "A": 0,
+     "B": 0
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P002179",
+    "arm": "discrepancia_fresca",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 5,
+    "evaluables": {
+     "A": 0,
+     "B": 0
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P003504",
+    "arm": "discrepancia_previa",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 7,
+    "evaluables": {
+     "A": 0,
+     "B": 0
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P003706",
+    "arm": "discrepancia_previa",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 7,
+    "evaluables": {
+     "A": 5,
+     "B": 1
+    },
+    "dc": [
+     {
+      "line": 6,
+      "sign": "N01",
+      "atf": 7,
+      "lectores": 6,
+      "predicho": true,
+      "donde": "reverso 1.1"
+     }
+    ]
+   },
+   {
+    "p_number": "P004430",
+    "arm": "discrepancia_previa",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 3,
+    "evaluables": {
+     "A": 1,
+     "B": 0
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P005481",
+    "arm": "discrepancia_previa",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 3,
+    "evaluables": {
+     "A": 3,
+     "B": 0
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P006198",
+    "arm": "discrepancia_previa",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 10,
+    "evaluables": {
+     "A": 7,
+     "B": 6
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P006279",
+    "arm": "discrepancia_previa",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 21,
+    "evaluables": {
+     "A": 21,
+     "B": 9
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P006395",
+    "arm": "discrepancia_previa",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 5,
+    "evaluables": {
+     "A": 3,
+     "B": 1
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P257531",
+    "arm": "discrepancia_previa",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 10,
+    "evaluables": {
+     "A": 2,
+     "B": 1
+    },
+    "dc": [
+     {
+      "line": 1,
+      "sign": "N20",
+      "atf": 5,
+      "lectores": 4,
+      "predicho": false,
+      "donde": "reverso 1.2.b1"
+     }
+    ]
+   },
+   {
+    "p_number": "P003761",
+    "arm": "discrepancia_previa",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 5,
+    "evaluables": {
+     "A": 1,
+     "B": 0
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P005279",
+    "arm": "discrepancia_previa",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 3,
+    "evaluables": {
+     "A": 0,
+     "B": 0
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P005280",
+    "arm": "discrepancia_previa",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 3,
+    "evaluables": {
+     "A": 0,
+     "B": 0
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P231788",
+    "arm": "discrepancia_previa",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 11,
+    "evaluables": {
+     "A": 5,
+     "B": 2
+    },
+    "dc": [
+     {
+      "line": 1,
+      "sign": "N45",
+      "atf": 1,
+      "lectores": 2,
+      "predicho": false,
+      "donde": "reverso 1.1.b1"
+     }
+    ]
+   },
+   {
+    "p_number": "P005446",
+    "arm": "discrepancia_previa",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 19,
+    "evaluables": {
+     "A": 8,
+     "B": 3
+    },
+    "dc": []
+   },
+   {
+    "p_number": "P387744",
+    "arm": "discrepancia_previa",
+    "clase": "errata_candidata",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 10,
+    "evaluables": {
+     "A": 9,
+     "B": 8
+    },
+    "dc": [
+     {
+      "line": 1,
+      "sign": "N45",
+      "atf": 2,
+      "lectores": 1,
+      "predicho": true,
+      "donde": "anverso 1.2"
+     }
+    ]
+   },
+   {
+    "p_number": "P006250",
+    "arm": "discrepancia_previa",
+    "clase": "indeterminado",
+    "e3": {
+     "n_loci": 0,
+     "aciertos": 0,
+     "anti_aciertos": 0,
+     "positiva": false
+    },
+    "n_tokens_atf": 18,
+    "evaluables": {
+     "A": 13,
+     "B": 11
+    },
+    "dc": []
+   }
+  ]
+ },
+ "desviaciones": [
+  {
+   "id": "D12",
+   "protocolo": "v2.2 (todos)",
+   "hecho": "El sello de v2.2 y sus resultados entraron en el mismo commit (a940db8). El orden congelar→ejecutar no es verificable desde git; descansa en marcas de tiempo internas (sello 17:08:50 UTC)."
+  },
+  {
+   "id": "D13",
+   "protocolo": "P04b",
+   "hecho": "El umbral J_sign >= 0.35 se fijó después de observar el falso positivo de v2.0 (J_sign = 0.16) y los pares verdaderos (>= 0.67). Es un umbral post hoc sobre los mismos datos."
+  },
+  {
+   "id": "D14",
+   "protocolo": "P04b",
+   "hecho": "La BH 'empírica' se aplicó solo a 19 pares preseleccionados por similitud entre 803 266 (selección y prueba sobre los mismos datos), y con N = 5 000 sorteos la p mínima posible es 1/5 001 = 0.0002 (de ahí q = p = 0.0002 en los 4 pares)."
+  },
+  {
+   "id": "D15",
+   "protocolo": "P08b",
+   "hecho": "El manifiesto 'ciego' (blind_manifest_without_labels) incluía el P-number y la URL de CDLI de cada tablilla, desde donde se lee la transliteración, y la verdad sellada estaba en el mismo archivo legible."
+  },
+  {
+   "id": "D16",
+   "protocolo": "P08b",
+   "hecho": "Incluía P009452, sin fotografía en CDLI (el piloto ya la había descartado por eso), y 11 tablillas ya inspeccionadas en el piloto P08 o en el triaje visual no ciego de la Ronda 4, entre ellas P387744 y P006250, que generaron la hipótesis de errata."
+  },
+  {
+   "id": "D17",
+   "protocolo": "P08b",
+   "hecho": "Los controles de P08b no traían las líneas de la ecuación, de modo que no podían leerse con el mismo procedimiento que las discrepancias."
+  },
+  {
+   "id": "D18",
+   "protocolo": "P01 (v2.0, implementación)",
+   "hecho": "Una replicación en sala limpia (analisis/10_replicacion_sala_limpia/) encontró 23 tablillas que P01 v2.0 clasifica como discrepancia y que cierran exactas. El texto congelado define L2 como 'subtotal + gran total en reverso', pero el código implementa solo la variante 'una línea del reverso = Σ anverso y otra = Σ resto del reverso'. La forma canónica (gran total G = Σ anverso = Σ subtotales del reverso; p. ej. P005379: 72 = 48 + 24) no se detectaba y aparecía como Σ reverso = 2 × Σ anverso."
+  },
+  {
+   "id": "D19",
+   "protocolo": "P01 (v2.0, implementación)",
+   "hecho": "La variante L2 de v2.0 cuenta como no trivial un anverso de una línea que el reverso repite dos veces (el mismo número tres veces)."
+  },
+  {
+   "id": "D20",
+   "protocolo": "P01 (v2.0, implementación del colapso L1c)",
+   "hecho": "El colapso de subcasos se dispara también cuando subcasos PARALELOS coinciden por azar (p. ej. `1.a 1(N01) UDUNITA` = `1.b 1(N01) MASZ`, 1 = 1). Tras ese colapso espurio, una L2g genuina deja de detectarse: P387747 (CUSAS 31, 059: anverso 7 × 1; reverso 3 + 2 + 2 = 7 y gran total 7) y P464156."
+  }
+ ]
+}

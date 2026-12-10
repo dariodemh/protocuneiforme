@@ -6,7 +6,18 @@
 
 ## Resultados en una página
 
-{{TABLA_RESULTADOS}}
+| Pregunta | Protocolo | Resultado | Nivel |
+|---|---|---|---|
+| ¿Cierran las cuentas más de lo que permite el azar? | P01 → **P01c** (v2.3) | **274** ecuaciones exactas no triviales frente a 146 (máx. 225) con tablas metrológicas aleatorias; p = 0,005 | bien apoyado |
+| ¿Se recuperan los valores de los numerales sin tabla? | P07b | **N14 = 10, N34 = 60, N48 = 600** en el sistema S, idénticos a los publicados por Englund; ŠE no se recupera (negativo estructural) | bien apoyado (N48 con margen estrecho) |
+| ¿Hay copias y duplicados? | P04b | 4 pares; 2 ya estaban publicados (Monaco 2007; Englund 1998). Señal nueva: **CUSAS 31, 005 copia signo por signo la tablilla de Kish** (posible falsificación o error de datos, sin publicar) | apoyado |
+| ¿Hay cadenas de consolidación entre tablillas? | P02 / P02b | **No**: 12 enlaces frente a 22 esperados; 0 pares tras BH | negativo |
+| ¿Subtotales que igualan el anverso junto a líneas que no suman? | P01b | 18 tablillas frente a ~3 esperadas (p = 0,001) | bien apoyado |
+| ¿Redes de signos "antes/después del numeral"? | P03 | Artefacto de la convención del ATF | retirado |
+| ¿Pueden lectores automáticos ciegos separar erratas de errores de escriba? | **P08c** (v2.3) | **No todavía**: compuerta de validez no superada (exactitud 0,82 y 0,79 frente a 0,90). Pero no fuerzan sumas (0/12 sham) ni recuerdan ediciones; κ = 0,81 entre ellos | negativo informativo |
+| ¿Errata candidata? | P08 piloto + 5c + P08c | **P387744** (CUSAS 31, 111): tres pares de lectores ciegos leen 1(N45) donde el ATF da 2(N45); con ello la cuenta cierra | exploratorio (lectores Claude) |
+
+El manuscrito completo, con métodos, resultados y límites, está en [`docs/articulo.html`](docs/articulo.html) (fuente: `paper/manuscrito.md`).
 
 ## Cómo creerle a este repositorio (o no)
 
@@ -14,7 +25,7 @@ Todo lo que sigue se puede comprobar sin confiar en el texto:
 
 ```bash
 pip install -r requirements.txt
-pytest -q                          # 30+ tests: controles sintéticos positivos y negativos de cada protocolo
+pytest -q                          # 32 tests: controles sintéticos positivos y negativos de cada protocolo
 python -m src.verify               # sellos SHA-256, código congelado, orden congelar → ejecutar en git
 python -m src.verify --rerun       # re-ejecuta los análisis sellados y compara byte a byte (requiere el corpus)
 ```
@@ -34,7 +45,8 @@ python -m src.verify --rerun       # re-ejecuta los análisis sellados y compara
 | P006250: "8 cuñas vistas en la arcilla" | Lectura no ciega; un lector ciego contó 6 = ATF (D11) |
 | Kushim: "re-copia exacta de 4 partidas" | Coinciden los números, no las etiquetas: eco numérico |
 | v2.2: sello, umbral, BH y experimento "ciego" | Mismo commit (D12), umbral post hoc (D13), BH sobre 19 pares preseleccionados (D14), manifiesto con P-numbers (D15–D17) |
-| P01: estructura L2 | Implementada a medias desde v2.0; la réplica en sala limpia lo detectó (D18) |
+| P01: estructura L2 | Implementada a medias desde v2.0; la réplica en sala limpia lo detectó (D18). El colapso de subcasos se dispara con igualdades casuales (D20) |
+| P08c: 18 lecturas | Cortadas por un límite de uso sin salida del modelo; completadas con una enmienda previa a la revelación (D21); misma conclusión sin ellas |
 
 Detalle en `analisis/SINTESIS.md` y en la sección 6 del manuscrito (`paper/manuscrito.md`).
 
