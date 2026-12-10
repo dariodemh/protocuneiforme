@@ -1,0 +1,176 @@
+{
+  "version": "2.4.0",
+  "project": "proto_cuneiforme_audit",
+  "base_protocols": [
+    {
+      "file": "protocolos_congelados.json",
+      "version": "2.0.0",
+      "sha256": "7d5959a17be8dcfe2184a56778aa591c883078ad5162a0d4eee664037efa523a"
+    },
+    {
+      "file": "protocolos_v2_1.json",
+      "version": "2.1.0",
+      "sha256": "e91156ad605d043872b1ca74e20bfe799a1dc7571964568a061dc959c2a4b3d5"
+    },
+    {
+      "file": "protocolos_v2_2.json",
+      "version": "2.2.0",
+      "sha256": "4007092142e2b5d7a37b1b4170058021965f176ab5e4b5ea34809a0d0b70d3dd"
+    },
+    {
+      "file": "protocolos_v2_3.json",
+      "version": "2.3.0",
+      "sha256": "790bb74b2d11426394676de6eaed08b3dd1be5d6f58e9e888ea59afa0d9cd604"
+    }
+  ],
+  "corpus_snapshot_sha256": "6d39080fff8e72365f5173e52d33603186da763b31e4bcb426b8a32a10416873",
+  "random_seed": 20261208,
+  "regla": "v2.0 a v2.3 permanecen congelados e intactos. v2.4 corrige dos defectos que v2.3 documentó y no corrigió (D22: fracciones finas de ŠE; D20: colapso espurio de subcasos) y añade una prueba nueva (P09). Este archivo se congela en un commit propio, anterior a cualquier ejecución de P01d o P09 sobre el corpus; src/verify.py comprueba ese orden.",
+  "conocimiento_previo_declarado": [
+    "Resultados de P01c (v2.3) con las fracciones provisionales: 127 tablillas exactas (77 en Nivel A), 74 discrepancias, 152 intra-caso exactas, 274 ecuaciones no triviales frente a un nulo con media 146,3 y máximo 225 (p = 0,004975).",
+    "Según el verificador de hechos de la Ronda 7, las fracciones finas de ŠE aparecen en 8 ecuaciones exactas y 22 discrepancias de P01c.",
+    "D20 ya identificó dos tablillas que la lectura sin colapso debería recuperar: P387747 (L2g) y P464156.",
+    "La Ronda 1 (analisis/SINTESIS.md) afirmó que las fracciones finas 'siempre se cancelan' en el corpus, sin una prueba formal. Si fuera cierto, P09 sería no evaluable.",
+    "Para diseñar las clases de P09 se contaron (sin evaluar ninguna ecuación) las apariciones de los signos finos en outputs/parsed_tablets.json: N26 27 en 20 tablillas, N27 13/8, N28 69/36, N28~b 2/2, N28~c 38/21, N29~a 51/18, N29~b 7/3, N29~c 3/2, N30~a 41/23, N30~c 49/28, N16 6/5.",
+    "Ningún cálculo de P01d ni de P09 sobre el corpus se ha ejecutado antes de este congelamiento: solo autopruebas sintéticas (python -m src.p01d --selftest, python -m src.p09 --selftest, tests/test_v2_4.py)."
+  ],
+  "desviaciones_documentadas_de_v2_3": [
+    {
+      "id": "D21",
+      "protocolo": "P08c (ejecución)",
+      "hecho": "El ejecutor sellado de los lectores no espera entre reintentos. Un límite de uso de varias horas agotó los 3 intentos de 18 lecturas sin que el modelo produjera ninguna salida (54 transcripciones *.429.jsonl).",
+      "consecuencia": "Enmienda analisis/11_p08c_confirmatorio/enmienda_D21.md, versionada antes de revelar la verdad: se completaron solo esas 18 lecturas tras el reinicio de cuota; la sensibilidad sin ellas da las mismas conclusiones. v2.4 no hace lecturas, así que la corrección del ejecutor (espera exponencial entre reintentos) queda como requisito de cualquier lectura futura, no como código de esta versión."
+    },
+    {
+      "id": "D22",
+      "protocolo": "metrología ŠE (v2.0–v2.3)",
+      "hecho": "Las fracciones finas provisionales de ŠE no coinciden con Englund 2004a, fig. 7. El código usa N26 = N27 = N29 = 1/60, N28 = 1/30 y N30~a = N30~c = N16 = 1/120; lo publicado es N26 = 1/15, N28 = 1/20, N29a = 1/25, N30a = 1/30, N30c = 1/50 y, en ŠE*, N27 = 1/15. N24 = 1/10 coincide. N16 y N29~c no tienen valor publicado.",
+      "consecuencia": "P01d usa los valores publicados y retira N16 y N29~c de la tabla. P09 prueba si esos valores cierran el corpus mejor que otras asignaciones."
+    },
+    {
+      "id": "D23",
+      "protocolo": "src/verify.py (sellado en v2.3)",
+      "hecho": "Para registrar v2.4 hay que añadirla a la lista de versiones de src/verify.py, que está sellado en v2.3. De paso se corrige una etiqueta que imprimía 'vv2.3'.",
+      "consecuencia": "src/verify.py informa una ADVERTENCIA en v2.3: 'modificado después del sello; el código sellado es recuperable en f58438e'. El código sellado de v2.3 sigue existiendo en git y puede ejecutarse. La nueva versión se sella en v2.4."
+    },
+    {
+      "id": "D24",
+      "protocolo": "P01 (v2.0), P01c (v2.3): criterio de aceptación",
+      "hecho": "El texto congelado de v2.0 y v2.3 dice 'ecuaciones exactas no triviales en Nivel A por encima del percentil 99 del nulo', pero el código siempre calculó el estadístico y el nulo con los Niveles A y H juntos (src/arithmetic_audit.py, total_nontrivial_equations y _evaluate_null_specificity). Todas las p publicadas de P01 y P01c (0,004975) son de A+H. Lo detectó la revisión adversarial de v2.4.",
+      "consecuencia": "En P01d el criterio primario es el que el código siempre aplicó (A+H), por comparabilidad con todo lo publicado. Como secundario, P01d calcula el estadístico de Nivel A contra un nulo restringido a entradas de Nivel A (mismas tablas nulas). Los informes de v2.0–v2.3 se corrigen para decir A+H."
+    }
+  ],
+  "protocols": [
+    {
+      "id": "P01d",
+      "name": "Auditoria_Aritmetica_con_Fracciones_de_Englund_y_Lectura_sin_Colapso_v2_4",
+      "script": "src/p01d.py",
+      "tipo": "corrección de implementación y de metrología (no es una hipótesis nueva)",
+      "cambio": [
+        "D22: tabla ŠE con N26 = N27 = 1/15, N28 = N28~b = N28~c = 1/20, N29~a = N29~b = 1/25, N30~a = 1/30, N30~c = 1/50. N16 y N29~c se retiran: las líneas que los contienen dejan de ser evaluables en ŠE. El resto de la tabla, y las de S, B, GAN2 y S', no cambian. Los signos finos siguen marcados como provisionales (uses_provisional).",
+        "Valores sin respaldo explícito, declarados: N28~b = 1/20 es una analogía con N28 (Englund solo da N28 en Š y 'N28′' en ŠE*); que N28~c sea la 'N28′' de ŠE* es una inferencia; N29~b lleva '?' en Englund. P09 incluye un secundario sin N28~b ni N29~b.",
+        "Nota de etiquetas: los nombres de subsistema de src/metrology.py (SE_SUBSYSTEMS) no coinciden con los de Englund (el 'ŠE″' del repo es el ŠE* de Englund, donde vive N27). Solo afecta a etiquetas: todos se totalizan 1:1 en unidades N01.",
+        "D22 en el nulo: el generador de v2.0 sin cambios (mismo consumo del flujo aleatorio principal, así que las tablas nulas de S, B, GAN2 y S' son las de v2.3), salvo las fracciones finas de ŠE: valores 2/(m·d(N24)) con cinco m distintos, crecientes, sorteados en {3, ..., 12} con un generador propio (semilla 20261209, reiniciado en cada ejecución), en el orden publicado N30c < N30a < N29 < N28 < N26 = N27 < N24. Lo publicado es m = 3, 4, 5, 6, 10 con d(N24) = 10. Esa forma conserva la conmensurabilidad de la cadena de v2.0 (unos denominadores enteros cualesquiera harían el nulo artificialmente fácil de superar).",
+        "D20: si P01c no encuentra ninguna estructura y el colapso de v2.0 eliminó la hoja de algún grupo de UNA sola hoja numérica (pares X.a/X.b que pueden ser partidas paralelas), se repiten L1c, L2, L3 y L2g con un colapso restringido a los grupos de dos o más hojas (la regla que ya usa el intra-caso). Los grupos de dos o más hojas siguen colapsados en las dos lecturas, de modo que ninguna lectura suma una cabecera con sus partidas, salvo en los pares de una sola hoja, que D20 trata como partidas paralelas (supuesto declarado: si alguno fuera un total con una sola partida, la lectura alternativa lo contaría dos veces; el nulo aplica el mismo supuesto). Sufijo de estructura: _sin_colapso_1hoja. Mismas reglas de trivialidad (D19). El nulo aplica la misma regla. No es la regla de la réplica en sala limpia (que prueba el anverso crudo o colapsado con el reverso colapsado); es más conservadora.",
+        "Límite heredado que no cambia: la L1 de v2.0 se prueba sobre las entradas crudas, antes de cualquier colapso, de modo que en una cara con subcasos verdaderos suma cabecera y partidas. Se conserva por comparabilidad; el nulo la paga igual. Otro límite heredado del colapso de v2.0: un subtotal intermedio anidado (X.a, X.b con numerales y X.b1, X.b2...) sobreviviría al colapso y se sumaría con X.a; según el revisor, ese patrón aparece 0 veces en el snapshot del corpus.",
+        "Todo lo demás es P01c: parser, niveles de daño, estructuras L1, L1c, L2, L3, L2g, intra-caso, exclusiones, 200 tablas nulas, semilla 20261208."
+      ],
+      "prediccion_declarada": "D20 debería convertir al menos P387747 y P464156 en exactas (L2g_sin_colapso_1hoja). El efecto de D22 no se predice en dirección: puede convertir discrepancias en exactas y exactas en discrepancias. Se espera un cambio pequeño en el recuento total (del orden de 10 tablillas o menos), porque las fracciones finas aparecen en unas 30 ecuaciones.",
+      "pass_criterion": "Primario (D24): ecuaciones exactas no triviales de Niveles A y H (tablillas completas e intra-caso) por encima del percentil 99 del nulo, p <= 0,01, como lo calculó siempre el código. Con 200 tablas, la p mínima es 1/201 = 0,004975. Secundario: el mismo estadístico solo con Nivel A contra un nulo restringido a Nivel A (analisis/14_v2_4/p01d/nivel_A.json).",
+      "informe_obligatorio": [
+        "Comparación tablilla por tablilla y grupo por grupo con P01c (comparacion_v2_3.json): estado, estructura, sistema primario y trivialidad; incluidas las exactas que pasan a discrepancia y las auditables que dejan de serlo por N16/N29~c.",
+        "Descomposición descriptiva, sin nulo: el efecto de D22 solo y el de D20 solo.",
+        "Si alguna afirmación publicada en v2.3 (manuscrito, lector web, dossier) cambia, se corrige y se dice."
+      ],
+      "outputs": [
+        "analisis/14_v2_4/p01d/arithmetic_audit.json",
+        "analisis/14_v2_4/p01d/errata_cdli.csv",
+        "analisis/14_v2_4/p01d/comparacion_v2_3.json",
+        "analisis/14_v2_4/p01d/nivel_A.json"
+      ]
+    },
+    {
+      "id": "P09",
+      "name": "Prueba_Exacta_de_las_Fracciones_de_SE_Publicadas_v2_4",
+      "script": "src/p09.py",
+      "tipo": "confirmatorio",
+      "pregunta": "¿Cierran las cuentas del corpus mejor con la asignación publicada de fracciones finas de ŠE (Englund 2004a, fig. 7) que con las demás asignaciones de los mismos valores a los mismos signos?",
+      "clases": {
+        "N26": [
+          "N26"
+        ],
+        "N27": [
+          "N27"
+        ],
+        "N28": [
+          "N28",
+          "N28~b",
+          "N28~c"
+        ],
+        "N29": [
+          "N29~a",
+          "N29~b"
+        ],
+        "N30a": [
+          "N30~a"
+        ],
+        "N30c": [
+          "N30~c"
+        ]
+      },
+      "valores_publicados": {
+        "N26": "1/15",
+        "N27": "1/15",
+        "N28": "1/20",
+        "N29": "1/25",
+        "N30a": "1/30",
+        "N30c": "1/50"
+      },
+      "estadistico": "T(a) = número de ecuaciones exactas no triviales en ŠE con las reglas de P01d (tablillas completas, todas las estructuras, y grupos intra-caso X.a = Σ X.b con >= 2 hojas) entre las ecuaciones auditables que contienen al menos un signo fino, bajo la asignación a. Niveles de daño A y H, como el primario de P01.",
+      "nulo": "Exacto: las 6!/2 = 360 asignaciones distintas del multiconjunto {1/15, 1/15, 1/20, 1/25, 1/30, 1/50} a las seis clases (enumeración completa, sin azar). p = #{a : T(a) >= T(Englund)} / 360; los empates cuentan en contra de lo publicado.",
+      "compuerta_de_potencia": "Ecuación sensible: su cierre cambia en al menos una de las 360 asignaciones. T solo depende de los valores de las clases presentes en ecuaciones sensibles; p_min = #{asignaciones que coinciden con la publicada en esas clases}/360 es la p más pequeña alcanzable. P09 es evaluable solo si p_min <= 0,05, hay >= 5 ecuaciones sensibles y estas están en >= 3 tablillas distintas. Si no, el veredicto es 'no_evaluable_potencia' (nunca 'sin consistencia'), y se informan las ecuaciones sensibles y sus clases.",
+      "pass_criterion": "Con la compuerta superada: p <= 0,05 → 'consistencia_aritmetica_con_lo_publicado'; p > 0,05 → 'sin_consistencia_aritmetica'. Como Englund ajustó los valores en parte con estas tablillas, una p pequeña se lee como consistencia aritmética, no como confirmación independiente.",
+      "secundarios_descriptivos": [
+        "T con los valores provisionales de v2.0–v2.3 aplicados sobre P01d (sin N16 ni N29~c): comparación, no prueba.",
+        "T y p restringidos a Nivel A; solo tablillas completas; solo intra-caso (la misma igualdad puede contar como grupo y a través del L1c de su tablilla); y sin ecuaciones que contengan N28~b o N29~b.",
+        "La distribución completa de T y las asignaciones con el T máximo.",
+        "El cierre ecuación por ecuación de las sensibles, con lo publicado y con los valores de v2.3."
+      ],
+      "limites_declarados": [
+        "Englund dedujo estos valores en parte de estas mismas tablillas (p. ej. MSVO 4, 66). P09 es una reproducción aritmética de lo publicado, no una validación independiente.",
+        "La permutación solo compara asignaciones de los mismos seis valores: no puede decir si otro conjunto de valores (p. ej. 1/12) cerraría mejor.",
+        "Las convenciones de Monaco (2005), valores de referencia fraccionarios que no entran en el total, producen discrepancias con cualquier asignación: restan potencia, no sesgan entre asignaciones.",
+        "Las ecuaciones de una misma tablilla (completa e intra-caso) no son independientes; el nulo exacto no lo requiere, pero el número efectivo de ecuaciones informativas es menor que el recuento."
+      ],
+      "outputs": [
+        "analisis/14_v2_4/p09/resultados.json"
+      ],
+      "prediccion_declarada": "T(publicada) es el máximo de las 360 asignaciones."
+    }
+  ],
+  "orden_de_ejecucion": [
+    "1. Commit propio con este archivo, su sello (SHA256SUMS_v2_4.json) y el código sellado.",
+    "2. python -m src.p01d (escribe analisis/14_v2_4/p01d/).",
+    "3. python -m src.p09 (escribe analisis/14_v2_4/p09/).",
+    "4. Commit de resultados sin modificar, y después el informe (analisis/14_v2_4/informe.md) y las correcciones de manuscrito, lector web y README.",
+    "5. python -m src.verify --rerun debe reproducir byte a byte los resultados de P01d (incluidos comparacion_v2_3.json y nivel_A.json) y de P09."
+  ],
+  "revision_adversarial": "Una ronda (subagente revisor sin ejecutar nada sobre el corpus; solo pruebas sintéticas). 4 bloqueantes, todos incorporados: (1) la lectura sin colapso de D20 quitaba también colapsos verdaderos y sumaba cabecera y partidas → ahora solo deja sin colapsar los grupos de una hoja, con el contraejemplo del revisor como test; (2) la compuerta de potencia de P09 no garantizaba que p <= 0,05 fuera alcanzable → compuerta por p mínima alcanzable y >= 3 tablillas; (3) el criterio 'Nivel A' de v2.0/v2.3 no era el que calculaba el código → D24 y secundario de Nivel A con nulo propio; (4) el nulo con denominadores enteros cualesquiera era más fácil de superar → forma 2/(m·d2) y generador propio que deja intacto el flujo de v2.3. No bloqueantes incorporados: valores sin respaldo explícito declarados y secundario sin ellos (5); veredicto 'consistencia', predicción de máximo y secundarios por tipo de ecuación (6); restauración anidada del contexto (7); comparación por estado, estructura, sistema y trivialidad (8); tests de regresión (9); resultados de verificación y nombre del T de v2.3 (10). Veredicto del revisor: congelar con cambios. Segunda ronda (mismo revisor, solo pruebas sintéticas y un recuento de patrones de líneas en el ATF, sin auditar nada): los 10 hallazgos quedaron corregidos; comprobó que tier_a_null usa las mismas tablas nulas que el primario, que p_min es una cota inferior correcta y que la p publicada 0,004975 es de A+H. Dos notas de texto incorporadas (supuesto de los pares de una hoja; subtotal intermedio anidado, 0 apariciones). Veredicto: congelar.",
+  "code_sha256": {
+    "src/p01d.py": "8e3068e1a5d9363b5d9db741fa8757db966a27e9f40e671138c6bc35c77fee57",
+    "src/p09.py": "88a6e78d77f7b3b7b9fdcddb5c6c0e2273deec4dc286bd863d68d27d5eb1d7ff",
+    "src/p01c.py": "cdbd4aa97e61e8e75a1d20071a7884b1dff5684bba1661554053469aba402d5c",
+    "src/arithmetic_audit.py": "3bda411e645b786a29e2a60dbc4e1899d15a47068ba23b4da463a4b1611780f7",
+    "src/atf_parser.py": "3474cef8ae219848dbf10378c74c61ddbaeaa4b91be94cd7e4a36997ca29cbb2",
+    "src/metrology.py": "fb8a9ed423174df25e015b062c2d7b9e5ebc135f8212f1632325250da9dd218a",
+    "src/verify.py": "5e15964ff4f3a4885b93360eb488a85364f855f0cb4d5dda670b9d071809e7a2",
+    "src/protocol_lock.py": "ce7274692b48d385d1edb23e2b6dd07bb3880e00702ad9ceeaa27063228b7bf0",
+    "run_pipeline.py": "e0b4b6b43f106e9b794c1360eff7feef1804e182e2efc0717f7a47f6ec2b19dd",
+    "config.py": "93d53b959ff6ff6cf7f26af64ae978a941bcedbd7ce2547e3c513a168e136611",
+    "tests/test_v2_4.py": "82fc34a08d644cdf829c51d29a8f83dc57eb03fcfc347a782c9c0ed3305c4cae"
+  },
+  "inputs_sha256": {
+    "outputs/parsed_tablets.json": "92add35c43ccbab8837c209b7c0176371d0e68c8b77a8cc8fcf77dd9b15415a8",
+    "analisis/12_p01c/arithmetic_audit.json": "8e4ad499a2320033db61a3503496bd094c6852d51c13cdd5998c82f34abb66bf"
+  }
+}

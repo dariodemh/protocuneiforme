@@ -94,16 +94,34 @@ V2_3_CODE = [
     "analisis/11_p08c_confirmatorio/clave_signos",
 ]
 V2_3_INPUTS = ["outputs/parsed_tablets.json", "outputs/arithmetic_audit.json", "outputs/errata_cdli.csv"]
+V2_4_CODE = [
+    "src/p01d.py",
+    "src/p09.py",
+    "src/p01c.py",
+    "src/arithmetic_audit.py",
+    "src/atf_parser.py",
+    "src/metrology.py",
+    "src/verify.py",
+    "src/protocol_lock.py",
+    "run_pipeline.py",
+    "config.py",
+    "tests/test_v2_4.py",
+]
+V2_4_INPUTS = ["outputs/parsed_tablets.json", "analisis/12_p01c/arithmetic_audit.json"]
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Congela o verifica protocolos pre-registrados (SHA-256).")
-    parser.add_argument("action", choices=["freeze", "verify", "freeze-v2.3"], help="Acción a ejecutar.")
+    parser.add_argument("action", choices=["freeze", "verify", "freeze-v2.3", "freeze-v2.4"], help="Acción a ejecutar.")
     args = parser.parse_args()
 
     if args.action == "freeze-v2.3":
         rec = freeze_version(PROTO_DIR / "protocolos_v2_3.json", PROTO_DIR / "SHA256SUMS_v2_3.json", V2_3_CODE, V2_3_INPUTS)
         print(f"Protocolo v2.3 congelado: {rec['file']} -> {rec['sha256']}")
+        return
+    if args.action == "freeze-v2.4":
+        rec = freeze_version(PROTO_DIR / "protocolos_v2_4.json", PROTO_DIR / "SHA256SUMS_v2_4.json", V2_4_CODE, V2_4_INPUTS)
+        print(f"Protocolo v2.4 congelado: {rec['file']} -> {rec['sha256']}")
         return
     if args.action == "freeze":
         rec = freeze_protocols()

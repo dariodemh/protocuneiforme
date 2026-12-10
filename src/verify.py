@@ -81,14 +81,27 @@ VERSIONS: list[dict] = [
         ],
         "optional": True,
     },
+    {
+        "version": "2.4",
+        "protocol": "protocolos/protocolos_v2_4.json",
+        "seal": "protocolos/SHA256SUMS_v2_4.json",
+        "results": [
+            "analisis/14_v2_4/p01d/arithmetic_audit.json",
+            "analisis/14_v2_4/p01d/errata_cdli.csv",
+            "analisis/14_v2_4/p01d/comparacion_v2_3.json",
+            "analisis/14_v2_4/p01d/nivel_A.json",
+            "analisis/14_v2_4/p09/resultados.json",
+        ],
+        "optional": True,
+    },
 ]
 
 # Orden interno exigido dentro de una versión: (antes, después). Se comprueba con el primer commit que
 # añade cada ruta (archivo o carpeta).
 ORDERING: list[tuple[str, str, str]] = [
-    ("v2.3", "analisis/12_p01c/errata_cdli.csv", "analisis/11_p08c_confirmatorio/seleccion_publica.json"),
-    ("v2.3", "analisis/11_p08c_confirmatorio/verdad_sellada.sha256", "analisis/11_p08c_confirmatorio/lecturas"),
-    ("v2.3", "analisis/11_p08c_confirmatorio/lecturas", "analisis/11_p08c_confirmatorio/verdad_sellada.json"),
+    ("2.3", "analisis/12_p01c/errata_cdli.csv", "analisis/11_p08c_confirmatorio/seleccion_publica.json"),
+    ("2.3", "analisis/11_p08c_confirmatorio/verdad_sellada.sha256", "analisis/11_p08c_confirmatorio/lecturas"),
+    ("2.3", "analisis/11_p08c_confirmatorio/lecturas", "analisis/11_p08c_confirmatorio/verdad_sellada.json"),
 ]
 
 # Registros sellados antes de una lectura ciega: (archivo sellado, archivo con el hash, archivos posteriores).
@@ -397,6 +410,8 @@ RERUNNABLE: list[tuple[list[str], list[str]]] = [
     (["analisis/09_v2_2/p07b_metrologia_v2_2.py", "--run"], ["analisis/09_v2_2/p07b_resultados.json"]),
     (["analisis/09_v2_2/p04b_copias_v2_2.py", "--run"], ["analisis/09_v2_2/p04b_resultados.json"]),
     (["-m", "src.p01c"], ["analisis/12_p01c/arithmetic_audit.json", "analisis/12_p01c/errata_cdli.csv", "analisis/12_p01c/comparacion_v2_0.json"]),
+    (["-m", "src.p01d"], ["analisis/14_v2_4/p01d/arithmetic_audit.json", "analisis/14_v2_4/p01d/errata_cdli.csv", "analisis/14_v2_4/p01d/comparacion_v2_3.json", "analisis/14_v2_4/p01d/nivel_A.json"]),
+    (["-m", "src.p09"], ["analisis/14_v2_4/p09/resultados.json"]),
 ]
 
 
