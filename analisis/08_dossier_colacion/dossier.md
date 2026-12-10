@@ -149,7 +149,7 @@ Tres pares de lecturas ciegas por modelos de visión, todos de la familia Claude
 | Edición | MSVO 4, 74; Langdon 1924, *Excavations at Kish* I, 99–101, pl. 31 | CUSAS 31, 005 |
 | Procedencia (catálogo) | Kish (Tell Ingharra), excavada | Umma, **incierta**; colección privada ("Anonymous") |
 
-- El escaneo exhaustivo de similitud entre los 22 millones de pares de tablillas (Ronda 3) colocó este par en el puesto 2 (coseno de signos 0,974). El ATF de P006429 reproduce **signo por signo el anverso completo** de la tablilla de Kish, incluidos signos raros (`|ZATU651xEN~a|`, `ZATU697~a?`).
+- El escaneo exhaustivo de similitud entre los 22 millones de pares de tablillas (Ronda 3) colocó este par en el puesto 2 (coseno de signos 0,974). El ATF de P006429 reproduce **signo por signo el anverso completo** de la tablilla de Kish, incluidos signos raros (`|ZATU651xEN~a|`, `ZATU697~a?`). Única diferencia en el ATF: en la col. 2, l. 2, los dos signos de la casilla aparecen en orden inverso (`|ZATU651xEN~a|# EZEN~b#` frente a `EZEN~b |ZATU651xEN~a|`); el orden de los signos dentro de una casilla no está fijado en el proto-cuneiforme. P006429 marca además daños y restituciones (`[1(N01)]`, `#`) donde la de Kish está entera.
 - El examen visual (Ronda 4) indica dos objetos físicos distintos: la tablilla de Kish está pulida (el CDLI la registra como arcilla; otras fuentes la describen como caliza), y P006429 es de arcilla clara agrietada, con trazos más toscos y solo anverso.
 - Una tablilla sin procedencia, del mercado de antigüedades, que copia exactamente el texto de una pieza célebre publicada en 1924 es un indicador clásico de **réplica moderna**. Las alternativas son una copia antigua (escolar o de archivo) o un error de datos en el catálogo.
 
