@@ -62,11 +62,49 @@ def verify_protocols(
     return True, f"OK: SHA-256 verificado ({actual_digest[:16]}...)"
 
 
+def freeze_version(protocol_file: Path, hash_file: Path, code_files: list[str], input_files: list[str]) -> dict[str, Any]:
+    """Congela una versión con hashes de código (v2.1+): rellena `code_sha256` (archivos o directorios,
+    con el mismo hash que `src.verify`) e `inputs_sha256`, y después sella el archivo de protocolo."""
+    from src.verify import dir_sha256
+
+    root = protocol_file.resolve().parents[1]
+    proto = json.loads(protocol_file.read_text(encoding="utf-8"))
+    proto["code_sha256"] = {
+        rel: (dir_sha256(root / rel) if (root / rel).is_dir() else compute_sha256(root / rel)) for rel in code_files
+    }
+    proto["inputs_sha256"] = {rel: compute_sha256(root / rel) for rel in input_files}
+    protocol_file.write_text(json.dumps(proto, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return freeze_protocols(protocol_file, hash_file)
+
+
+V2_3_CODE = [
+    "src/p01c.py",
+    "src/arithmetic_audit.py",
+    "src/atf_parser.py",
+    "src/metrology.py",
+    "src/verify.py",
+    "run_pipeline.py",
+    "config.py",
+    "analisis/04_prediccion_ciega/registrar_predicciones.py",
+    "analisis/09_v2_2/p08b_preparar_v2_2.py",
+    "analisis/11_p08c_confirmatorio/p08c_preparar.py",
+    "analisis/11_p08c_confirmatorio/p08c_lectores.py",
+    "analisis/11_p08c_confirmatorio/p08c_evaluar.py",
+    "analisis/11_p08c_confirmatorio/instrucciones_lector.md",
+    "analisis/11_p08c_confirmatorio/clave_signos",
+]
+V2_3_INPUTS = ["outputs/parsed_tablets.json", "outputs/arithmetic_audit.json", "outputs/errata_cdli.csv"]
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Congela o verifica protocolos pre-registrados (SHA-256).")
-    parser.add_argument("action", choices=["freeze", "verify"], help="Acción a ejecutar.")
+    parser.add_argument("action", choices=["freeze", "verify", "freeze-v2.3"], help="Acción a ejecutar.")
     args = parser.parse_args()
 
+    if args.action == "freeze-v2.3":
+        rec = freeze_version(PROTO_DIR / "protocolos_v2_3.json", PROTO_DIR / "SHA256SUMS_v2_3.json", V2_3_CODE, V2_3_INPUTS)
+        print(f"Protocolo v2.3 congelado: {rec['file']} -> {rec['sha256']}")
+        return
     if args.action == "freeze":
         rec = freeze_protocols()
         print(f"Protocolo congelado: {rec['file']} -> {rec['sha256']}")

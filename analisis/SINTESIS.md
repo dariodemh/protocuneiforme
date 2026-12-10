@@ -113,3 +113,31 @@ Protocolo v2.2 congelado en `protocolos/SHA256SUMS_v2_2.json` (`40070921…`) si
 - **P04b (`J_sign ≥ 0.35` + BH sobre p empíricas `N = 5 000` + `log10_p_hypergeom` sin redondeo a `0.0`):** Resuelve desviaciones D2, D4 y D9. Sobreviven **4 pares limpios** (`q_bh_emp = 0.0002`, `p_emp = 0.0002`): `P325217 ↔ P325487` (`J_sign = 1.0`, duplicado exacto, Monaco 2007), `P003531 ↔ P003587` (`J_sign = 0.7347`, borrador/copia, Englund OBO 160/1), `P005232 ↔ P005236` y `P005230 ↔ P005232` (`J_sign = 0.6667`, Jemdet Nasr). Cero falsos positivos de listas `1(N01)`.
 - **P08b (pre-registro confirmatorio limpio):** Generado `analisis/09_v2_2/p08b_registro_ciego.json` con **20 ecuaciones reales con discrepancia** (0 no-ecuaciones triviales; total ≥ 5 y cobertura al azar < 0.85; 13 marcadas con ambigüedad multi-sistema D5) + **20 controles Tier A exactos** intercalados y anonimizados (`B01..B40`), con regla de orientación corregida para dos lectores ciegos independientes (`κ ≥ 0.6`).
 - **Dossier y lector web:** Corregida la sección *Límites* de `P387744` en `analisis/08_dossier_colacion/dossier.md` (refleja los dos lectores ciegos independientes) y actualizado `docs/index.html` + `src/build_reader.py` para incorporar los resultados honestos de v2.1 y v2.2.
+
+## Ronda 7: jueces externos, auditoría de integridad y protocolo v2.3
+
+Esta ronda no busca hallazgos nuevos. Pone a prueba los que ya hay con jueces que no comparten las interpretaciones del autor.
+
+### 7a. Auditoría de integridad (`src/verify.py`)
+
+- `python -m src.verify` recalcula los hashes del corpus y el hash combinado del snapshot (SHA-256 de los tres hex concatenados en orden alfabético, `6d39080f…`). Comprueba también cada sello (LF o CRLF), el código sellado y que el commit del sello sea ancestro estricto del de los resultados. Resultado: v2.0 y v2.1 limpias; **v2.2 se selló y ejecutó en el mismo commit** (`a940db8`, D12).
+- `--rerun`: los cinco análisis sellados de v2.1 y v2.2 **se reproducen byte a byte**. Es la mitigación de D12.
+- Defectos de v2.2 hallados en la auditoría: umbral J_signos post hoc (D13); BH "empírica" de P04b sobre 19 pares preseleccionados, con p mínima de 1/5 001 (D14; la cifra que debe citarse es la guarda hipergeométrica de universo, log10 q = −4,59 a −1,80); **el manifiesto "ciego" de P08b daba el P-number y la URL de cada tablilla** (D15); P08b incluía una tablilla sin foto y 11 ya inspeccionadas (D16), y sus controles no tenían líneas de ecuación (D17). P08b nunca se ejecutó.
+
+### 7b. Réplica en sala limpia de P01 (`analisis/10_replicacion_sala_limpia/`)
+
+- Un agente sin acceso a `src/`, `outputs/` ni los informes reimplementó P01 a partir del texto congelado de v2.0. **Nivel de daño: 201/201 de acuerdo.** Coinciden 106 exactas y 70 discrepancias.
+- **23 tablillas que v2.0 llama discrepancia cierran exactas en la réplica.** Casi todas con Σ reverso = 2 × Σ anverso: el reverso da subtotales y gran total (P005379: 72 = 48 + 24). El código de v2.0 implementaba solo una variante de L2 (D18). Ningún test lo había detectado, porque los tests compartían la interpretación del autor.
+- Límite: la tabla metrológica que la réplica podía leer contenía también resultados y P-numbers de control de la Ronda 1 (declarado por el replicador).
+
+### 7c. Cotejo bibliográfico (`analisis/13_literatura/informe.md`)
+
+- **Todas las tablas metrológicas usadas coinciden con lo publicado** (Englund 2004a, figs. 4a/4b; wiki del CDLI): S con N48 = 600 y N45 = 3 600; ŠE con N45 = 60, N34 = 180, N48 = 1 800; B; GAN2. Los valores que P07 recuperó **sin tabla** (N14 = 10, N34 = 60, N48 = 600) son los publicados.
+- Lo que no es nuevo: la estructura de subtotales y totales en el reverso (Englund 2004a, 2011) y el par P003531/P003587 (Englund 1998, fig. 57). Lo que parece nuevo: una auditoría aritmética sistemática de todo el corpus con modelo nulo (lo más cercano es el subset-sum de Born et al. 2023 sobre proto-elamita).
+- Riesgo que P01 no modela: convenciones que dejan entradas fuera del total (BA KI, valores de referencia; Monaco 2005).
+- Señal sin publicar: P006429 (CUSAS 31, 005, colección privada, procedencia incierta) reproduce signo por signo el anverso de la tablilla de Kish MSVO 4, 74 (Langdon 1924). Es un indicador de falsificación moderna o de error de datos que conviene comunicar al CDLI.
+
+### 7d. Protocolo v2.3
+
+- **P01c** corrige D18 (estructura L2g sobre las mismas entradas efectivas que v2.0) y D19 (trivialidad sensible a la notación) sin tocar el código sellado.
+- **P08c** sustituye a P08b. Una revisión adversarial del borrador encontró 7 bloqueantes (`analisis/11_p08c_confirmatorio/revision_adversarial.md`), entre ellos que **un subagente lanzado desde el repositorio recibe AGENTS.md y la memoria del proyecto**, de modo que no habría sido ciego. Rediseño: lectores `claude -p` aislados (sin herramientas, sin configuración, sin MCP, en carpeta vacía), una invocación por tablilla, imágenes en el mensaje; prueba primaria intra-tablilla y específica de locus; brazo sham contra lectores que fuerzan sumas; verdad sellada fuera del repositorio con hash previo.

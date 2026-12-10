@@ -12,9 +12,12 @@ El texto congelado de v2.0 define L2 como "subtotal + gran total en reverso". El
 
     existe una línea G del reverso con  G = Σ anverso  y  G = Σ (demás líneas del reverso)
 
-Se evalúa con y sin colapso de subcasos, igual que L2/L3 en v2.0, y solo si v2.0 no encontró estructura.
-Es trivial (cuenta como exacta pero no como ecuación informativa) si el anverso tiene una sola línea y el
-reverso un solo subtotal además de G: es el mismo número escrito tres veces.
+Se evalúa sobre las mismas entradas efectivas que L2/L3 en v2.0 (las colapsadas si hubo colapso de
+subcasos, si no las crudas; nunca ambas), y solo si v2.0 no encontró ninguna estructura. Como L2g solo
+puede convertir una discrepancia en exacta, el estado exacta/discrepancia es monótono respecto de v2.0.
+Es trivial (exacta pero no informativa) si el anverso tiene una sola línea, el reverso un solo subtotal
+además de G, y las tres notaciones son idénticas: el mismo número escrito tres veces (D19). La misma
+regla se aplica a la variante L2 de v2.0.
 
 No modifica `src/arithmetic_audit.py` (sellado en v2.1): sustituye la función solo dentro de un contexto,
 de modo que v2.0 y v2.1 siguen reproduciéndose byte a byte.
@@ -39,6 +42,26 @@ DEFAULT_OUT = ROOT / "analisis" / "12_p01c"
 _ORIGINAL = aa._check_tablet_structures
 
 
+def _effective(obv: list[CaseEntry], rev: list[CaseEntry], table: dict[str, Fraction]):
+    """Las mismas entradas que usan L2/L3 en v2.0: las colapsadas si hubo colapso, si no las crudas
+    (`arithmetic_audit.py`, líneas 147-150). Nunca ambas: probar las crudas tras un colapso contaría dos
+    veces cabecera y partidas."""
+    obv_col, did_obv = aa._collapse_subcase_entries(obv, table)
+    rev_col, did_rev = aa._collapse_subcase_entries(rev, table)
+    return (obv_col if did_obv else obv), (rev_col if did_rev else rev)
+
+
+def _is_restatement(obv_eff: list[CaseEntry], rev_eff: list[CaseEntry]) -> bool:
+    """Trivial (D19): una sola línea de anverso y un reverso de dos líneas con la MISMA notación
+    (el mismo número escrito tres veces). Con notaciones distintas (6(N01) / 1(N14)) sí informa."""
+    return (
+        len(obv_eff) == 1
+        and len(rev_eff) == 2
+        and aa._is_trivial_1to1(obv_eff, [rev_eff[0]])
+        and aa._is_trivial_1to1(obv_eff, [rev_eff[1]])
+    )
+
+
 def _l2g(obv: list[CaseEntry], rev: list[CaseEntry], table: dict[str, Fraction]):
     ov = [aa._eval_with_table(e.numerals, table) for e in obv]
     rv = [aa._eval_with_table(e.numerals, table) for e in rev]
@@ -48,30 +71,22 @@ def _l2g(obv: list[CaseEntry], rev: list[CaseEntry], table: dict[str, Fraction])
     total_rev = sum(rv, Fraction(0))
     for g in rv:
         if g == obv_sum and total_rev - g == g:
-            nontrivial = not (len(obv) == 1 and len(rv) == 2)
-            return obv_sum, g, nontrivial
+            return obv_sum, g, not _is_restatement(obv, rev)
     return None
 
 
 def check_structures_v23(obv_entries, rev_entries, table):
-    """v2.0 primero (mismo orden L1, L1c, L2, L3); si nada cierra, prueba L2g."""
+    """v2.0 primero (mismo orden L1, L1c, L2, L3); si nada cierra, prueba L2g sobre las entradas efectivas."""
     res = _ORIGINAL(obv_entries, rev_entries, table)
-    if res[0] == "L2" and len(obv_entries) == 1 and len(rev_entries) == 2:
-        # Misma regla de trivialidad para la variante v2.0 de L2: 1 línea de anverso y un reverso que
-        # la repite dos veces no es una suma (v2.0 la contaba como no trivial; desviación D19).
+    if res[0] == "L2" and _is_restatement(*_effective(obv_entries, rev_entries, table)):
+        # Misma regla de trivialidad para la variante v2.0 de L2 (D19).
         return (res[0], res[1], res[2], False, res[4])
     if res[0] is not None or not res[4]:
         return res
-    obv_col, did_obv = aa._collapse_subcase_entries(obv_entries, table)
-    rev_col, did_rev = aa._collapse_subcase_entries(rev_entries, table)
-    variants = [(obv_entries, rev_entries)]
-    if did_obv or did_rev:
-        variants.append((obv_col if did_obv else obv_entries, rev_col if did_rev else rev_entries))
-    for o, r in variants:
-        hit = _l2g(o, r, table)
-        if hit:
-            obv_sum, g, nontrivial = hit
-            return "L2g", obv_sum, g, nontrivial, {"obv_sum": obv_sum, "rev_sum": g, "diff": Fraction(0)}
+    hit = _l2g(*_effective(obv_entries, rev_entries, table), table)
+    if hit:
+        obv_sum, g, nontrivial = hit
+        return "L2g", obv_sum, g, nontrivial, {"obv_sum": obv_sum, "rev_sum": g, "diff": Fraction(0)}
     return res
 
 
@@ -97,10 +112,16 @@ def compare_with_v20(new: dict[str, Any], old: dict[str, Any]) -> dict[str, Any]
     o, n = status(old), status(new)
     flipped = sorted(p for p in o if o[p][0] == "disc" and n.get(p, ("?",))[0] == "exact")
     lost = sorted(p for p in o if o[p][0] == "exact" and n.get(p, ("?",))[0] != "exact")
+    ntv_old = {r["p_number"]: r.get("is_nontrivial", True) for r in old["exact_records"]}
+    ntv_new = {r["p_number"]: r.get("is_nontrivial", True) for r in new["exact_records"]}
+    to_trivial = sorted(p for p in ntv_old if ntv_old[p] and p in ntv_new and not ntv_new[p])
+    null_rate = {r["p_number"]: r.get("null_hit_rate") for r in new["exact_records"]}
     return {
         "disc_v20_a_exacta_v23": flipped,
         "exacta_v20_perdida_v23": lost,
+        "no_trivial_v20_a_trivial_v23": to_trivial,
         "estructura_de_las_que_cambian": {p: n[p][1] for p in flipped},
+        "tasa_de_acierto_nula_de_las_que_cambian": {p: null_rate.get(p) for p in flipped},
     }
 
 
@@ -115,9 +136,12 @@ def selftest() -> None:
     assert _ORIGINAL(obv, rev, table)[0] is None, "v2.0 no debería verlo (es el fallo documentado)"
     s = check_structures_v23(obv, rev, table)
     assert s[0] == "L2g" and s[1] == 72 and s[3] is True
-    # Un solo subtotal y un anverso de una línea: exacto pero trivial
+    # Un solo subtotal y un anverso de una línea, misma notación: exacto pero trivial
     s2 = check_structures_v23([E("obverse", "1", [("N01", 3)])], [E("reverse", "1", [("N01", 3)]), E("reverse", "2", [("N01", 3)])], table)
     assert s2[0] in ("L2", "L2g") and s2[3] is False
+    # Misma cantidad con otra notación (6 N01 = 1 N14): informa sobre la metrología, no es trivial
+    s3 = check_structures_v23([E("obverse", "1", [("N01", 6)])], [E("reverse", "1", [("N14", 1)]), E("reverse", "2", [("N14", 1)])], table)
+    assert s3[0] in ("L2", "L2g") and s3[3] is True
     assert _ORIGINAL([E("obverse", "1", [("N01", 3)])], [E("reverse", "1", [("N01", 3)]), E("reverse", "2", [("N01", 3)])], table)[3] is True
     # Control negativo: el gran total no coincide
     bad = rev[:2] + [E("reverse", "3", [("N45", 1), ("N14", 3)])]

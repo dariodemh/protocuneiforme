@@ -1,43 +1,57 @@
 """P08c (v2.3): evaluador pre-registrado del experimento confirmatorio de lectura ciega.
 
-Se congela (hash en `protocolos/protocolos_v2_3.json`) ANTES de que exista ninguna lectura.
+Se congela (hash en `protocolos/protocolos_v2_3.json`) ANTES de que exista ninguna lectura, e incorpora las
+dos rondas de revisión adversarial previas al congelamiento (`revision_adversarial.md`).
 
-Definiciones (token = un signo numérico en una línea de la ecuación):
-- Un token es *evaluable* para un lector si la línea está `localizada` y el lector da una cuenta con
-  confianza `alta` o `media` (una cuenta 0 explícita también vale). `baja`/`ilegible` no son evaluables.
-- *Desviación*: token evaluable cuya cuenta difiere del ATF. Los signos que el lector ve y el ATF no
-  tiene (`otros_numerales`) son tokens con cuenta ATF 0.
-- *Desviación concordante* (DC): ambos lectores evaluables, ambos difieren del ATF y coinciden entre sí.
+Tokens. Un token es un (línea, signo) del ATF de la ecuación; si el ATF repite un signo en una línea, las
+cuentas se suman. Para cada lector:
+- *evaluable*: línea `localizada` y cuenta con confianza en CONFIDENT (`alta`/`media`; `count: 0` vale);
+- un signo dado dos veces en la misma línea con cuentas distintas no es evaluable;
+- un signo que el lector ve y el ATF no tiene en esa línea (`otros_numerales`, cuenta > 0) es un *extra*;
+- *línea mal ubicada*: si una línea tiene ≥ 2 tokens ATF, todos evaluables y todos distintos del ATF, se
+  supone que el lector leyó otra casilla y la línea entera se descarta para ese lector (se informa).
+
+Desviación concordante (DC): ambos lectores evaluables, ambos ≠ ATF e iguales entre sí (incluye extras iguales).
 
 Puntos finales:
-- E1 exactitud de cada lector frente al ATF en los CONTROLES (allí el ATF cierra la cuenta, así que es
-  correcto con probabilidad muy alta): proporción de tokens evaluables con cuenta = ATF, IC de Wilson 95 %.
-- E2 acuerdo entre lectores: kappa de Cohen sobre tokens evaluables por ambos (categorías = cuentas).
-- COMPUERTA de validez: κ ≥ 0.6, exactitud E1 ≥ 0.80 en ambos lectores y cobertura evaluable en controles
-  ≥ 0.50 en ambos. Si no se cumple, E3 se informa como `no_interpretable` y E4 como exploratorio.
-- E3 (prueba primaria, una sola): Fisher exacta unilateral (mayor) sobre la proporción de tablillas con
-  ≥ 1 DC, discrepancias frescas frente a controles. α = 0.05.
-- E4 clasificación de cada discrepancia:
-  `errata_candidata` — hay DC y, sustituyendo todas las DC, la ecuación cierra exacta;
-  `error_de_escriba_respaldado` — ambos lectores evaluables en ≥ 80 % de los tokens ATF y ninguna
-  desviación de ninguno de los dos (la foto reproduce el error aritmético del ATF);
-  `indeterminado` — lo demás.
-- E5 (secundario) replicación de afirmaciones previas en el brazo `discrepancia_previa` (ver REPLICAS).
-- Auditoría de fuga: si la transcripción de un lector contiene rutas o URLs prohibidas, ese lector se
-  excluye; con un solo lector válido, κ no existe y la compuerta falla.
+- E1 exactitud por lector en CONTROLES = aciertos / (tokens evaluables + extras); los extras son errores.
+  IC de Wilson 95 %. Cobertura evaluable y líneas mal ubicadas por brazo.
+- E2 kappa de Cohen entre lectores (categorías = cuentas); IC 95 % por bootstrap de tablillas.
+- COMPUERTA: aislamiento verificado en todas las transcripciones de todos los intentos y cada lectura igual
+  a la salida de su transcripción; κ ≥ 0.6; exactitud E1 ≥ 0.90 en ambos; cobertura en controles ≥ 0.50
+  en ambos; controles con ≥ 1 DC ≤ 2 de 20; sham con cierre forzado ≤ 1 (de 12). Si falla: E3 =
+  `no_interpretable` y E4 es exploratorio.
+- E3 (única prueba confirmatoria; nivel tablilla, calibrada). *Acierto* = DC en un token con un locus
+  predicho de cambio de cuenta y con una de las cuentas predichas (los loci de signo ausente no cuentan).
+  Se compara la proporción de discrepancias frescas con ≥ 1 acierto frente a la de **pseudo-discrepancias**:
+  cada control L1 recibe, por turno determinista, el Δ de una discrepancia fresca y sus loci predichos se
+  calculan con la misma regla (±1/±2 en un token que cierre ese Δ). Como el ATF de los controles es
+  correcto, un acierto en una pseudo-discrepancia es error del lector por construcción: la tasa pseudo
+  calibra exactamente el sesgo de contar mal, en la dirección "predicha", los signos pequeños de cuenta
+  alta. Fisher exacta unilateral (mayor), α = 0.05. Con < 3 frescas o < 5 pseudo: `no_evaluable`.
+- E4 clasificación de cada discrepancia (sistema primario de P01c):
+  `errata_candidata`: ≥ 1 acierto y, sustituyendo todas las DC, la ecuación cierra;
+  `ATF_confirmado_por_foto`: todos los tokens con locus predicho de cambio de cuenta son evaluables por ambos
+  e iguales al ATF, ningún lector ve un signo ausente predicho y no hay ninguna DC; `indeterminado`: lo demás.
+- E-sham: tablillas sham (línea oculta de 1–2 unidades) cuyas DC hacen cerrar la ecuación reducida.
+- Sensibilidad (descriptiva): E3/E4 con solo confianza `alta`; E3/E4 sin fotos con escritura moderna.
+- E-memoria (descriptiva): el lector A sin foto; exactitud frente al ATF en controles y aciertos en frescas.
+- E5 (descriptivo, nunca "réplica"): lo que leen ambos lectores en los loci de afirmaciones previas.
 
-Uso: --selftest | --run --sealed <verdad_sellada.json> --readings <carpeta lecturas> [--transcripts <glob>]
+Uso: --selftest | --run --sealed <verdad_sellada.json>
 """
 
 from __future__ import annotations
 
 import argparse
 import copy
-import glob
+import hashlib
 import json
 import math
+import random
 import sys
 from collections import Counter
+from fractions import Fraction
 from pathlib import Path
 from typing import Any, Callable
 
@@ -45,51 +59,40 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 HERE = Path(__file__).resolve().parent
 
-CONFIDENT = {"alta", "media"}
+CONFIDENT = frozenset({"alta", "media"})
 KAPPA_MIN = 0.6
-ACCURACY_MIN = 0.80
+ACCURACY_MIN = 0.90
 COVERAGE_MIN = 0.50
-SCRIBAL_COVERAGE_MIN = 0.80
+CONTROL_DC_MAX = 2
+SHAM_FORCED_MAX = 1
+MIN_FRESH = 3
+MIN_PSEUDO = 5
 ALPHA = 0.05
+BOOT_N = 2000
+BOOT_SEED = 20261211
+ALLOWED_TOOLS = {"StructuredOutput"}
+EDIT_DELTAS = (-2, -1, 1, 2)
 
-# Cadenas cuya aparición en la transcripción de un lector indica acceso a información prohibida.
-FORBIDDEN = (
-    "cdli_uruk_raw",
-    "cdli_uruk_cat",
-    "parsed_tablets",
-    "errata_cdli",
-    "arithmetic_audit",
-    "verdad_sellada",
-    "p08b_registro",
-    "predicciones_registradas",
-    "seleccion_publica",
-    "cdli.earth",
-    "cdli.ucla",
-    "cdli.mpiwg",
-)
-
-# Afirmaciones previas que el brazo `discrepancia_previa` permite replicar (secundario, E5).
-REPLICAS: list[dict[str, Any]] = [
-    {"p_number": "P387744", "cara": "anverso", "linea": "2", "sign": "N45", "afirmacion": "errata: arcilla 1(N45), ATF 2(N45) (piloto P08 + Ronda 5c)", "espera": {"tipo": "dc", "count": 1}},
-    {"p_number": "P006250", "cara": "anverso", "linea": "3", "sign": "N01", "afirmacion": "Ronda 4 (no ciega): arcilla 8(N01), ATF 6(N01)", "espera": {"tipo": "dc", "count": 8}},
-    {"p_number": "P006250", "cara": "anverso", "linea": "3", "sign": "N01", "afirmacion": "piloto P08 (ciego): arcilla 6(N01) = ATF", "espera": {"tipo": "atf"}},
-    {"p_number": "P006279", "afirmacion": "Ronda 4: error de escriba visto en arcilla intacta", "espera": {"tipo": "clase", "clase": "error_de_escriba_respaldado"}},
-    {"p_number": "P257531", "afirmacion": "Ronda 4: error de escriba visto en arcilla intacta", "espera": {"tipo": "clase", "clase": "error_de_escriba_respaldado"}},
-    {"p_number": "P006395", "afirmacion": "Ronda 4: error de escriba visto en arcilla intacta", "espera": {"tipo": "clase", "clase": "error_de_escriba_respaldado"}},
+PRIOR_CLAIMS: list[dict[str, Any]] = [
+    {"p_number": "P387744", "cara": "anverso", "linea": "2", "sign": "N45", "afirmacion": "piloto P08 + Ronda 5c: arcilla 1(N45), ATF 2(N45)"},
+    {"p_number": "P006250", "cara": "anverso", "linea": "3", "sign": "N01", "afirmacion": "Ronda 4 (no ciega): 8(N01); piloto ciego: 6(N01) = ATF"},
+    {"p_number": "P006279", "afirmacion": "Ronda 4 (no ciega): error de escriba en arcilla intacta"},
+    {"p_number": "P257531", "afirmacion": "Ronda 4 (no ciega): error de escriba en arcilla intacta"},
+    {"p_number": "P006395", "afirmacion": "Ronda 4 (no ciega): error de escriba en arcilla intacta"},
 ]
 
 
 # --------------------------------------------------------------------------- estadística
 
 
-def wilson(k: int, n: int, z: float = 1.959964) -> tuple[float | None, float | None]:
+def wilson(k: int, n: int, z: float = 1.959964) -> list[float | None]:
     if n == 0:
-        return None, None
+        return [None, None]
     p = k / n
     d = 1 + z * z / n
     c = (p + z * z / (2 * n)) / d
     h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
-    return round(c - h, 4), round(c + h, 4)
+    return [round(c - h, 4), round(c + h, 4)]
 
 
 def cohen_kappa(pairs: list[tuple[str, str]]) -> float | None:
@@ -105,296 +108,537 @@ def cohen_kappa(pairs: list[tuple[str, str]]) -> float | None:
 
 
 def fisher_greater(a: int, n1: int, c: int, n2: int) -> float:
-    """P(X >= a) hipergeométrica: a de n1 en el grupo 1, c de n2 en el grupo 2."""
+    """P(X >= a), hipergeométrica: a eventos de n1 en el grupo 1 y c de n2 en el grupo 2."""
     from math import comb
 
-    total, k = n1 + n2, a + c
-    denom = comb(total, k)
+    k = a + c
+    denom = comb(n1 + n2, k)
     return round(sum(comb(n1, x) * comb(n2, k - x) for x in range(a, min(n1, k) + 1)) / denom, 6)
 
 
 # --------------------------------------------------------------------------- lecturas
 
 
-def reader_values(reading: dict | None) -> dict[tuple[int, str], int]:
-    """(línea, signo) -> cuenta, solo para lecturas evaluables."""
-    out: dict[tuple[int, str], int] = {}
+def _atf(t: dict) -> dict[tuple[int, str], int]:
+    return {(tk["line"], tk["sign"]): tk["count"] for tk in t["atf_tokens"]}
+
+
+def reader_view(reading: dict | None, atf: dict[tuple[int, str], int], confident=CONFIDENT):
+    """(valores {(línea, signo): cuenta}, extras {(línea, signo): cuenta}, líneas localizadas, líneas mal ubicadas)."""
+    lines_signs: dict[int, set[str]] = {}
+    for (i, s) in atf:
+        lines_signs.setdefault(i, set()).add(s)
+    vals: dict[tuple[int, str], int] = {}
+    extras: dict[tuple[int, str], int] = {}
+    localized: set[int] = set()
+    misplaced: set[int] = set()
     if not reading:
-        return out
+        return vals, extras, localized, misplaced
     for ln in reading.get("lineas", []):
+        try:
+            i = int(ln["index"])
+        except (KeyError, TypeError, ValueError):
+            continue
         if not ln.get("localizada"):
             continue
-        i = int(ln["index"])
-        for lec in list(ln.get("lecturas", [])) + list(ln.get("otros_numerales", []) or []):
-            if not isinstance(lec, dict) or lec.get("confianza") not in CONFIDENT:
+        seen: dict[str, set[int]] = {}
+        conf_ok: dict[str, bool] = {}
+        for lec in list(ln.get("lecturas", []) or []) + list(ln.get("otros_numerales", []) or []):
+            if not isinstance(lec, dict) or "sign" not in lec:
                 continue
+            s = str(lec["sign"])
             try:
-                out[(i, str(lec["sign"]))] = int(lec["count"])
+                c = int(lec["count"])
             except (KeyError, TypeError, ValueError):
                 continue
+            seen.setdefault(s, set()).add(c)
+            conf_ok[s] = conf_ok.get(s, True) and lec.get("confianza") in confident
+        lv: dict[tuple[int, str], int] = {}
+        lx: dict[tuple[int, str], int] = {}
+        for s, counts in seen.items():
+            if len(counts) != 1 or not conf_ok[s]:
+                continue
+            c = next(iter(counts))
+            if s in lines_signs.get(i, set()):
+                lv[(i, s)] = c
+            elif c > 0:
+                lx[(i, s)] = c
+        atf_keys = [(i, s) for s in lines_signs.get(i, set())]
+        if len(atf_keys) >= 2 and all(k in lv for k in atf_keys) and all(lv[k] != atf[k] for k in atf_keys):
+            misplaced.add(i)
+            continue
+        localized.add(i)
+        vals.update(lv)
+        extras.update(lx)
+    return vals, extras, localized, misplaced
+
+
+def predicted_count_changes(t: dict) -> dict[tuple[int, str], set[int]]:
+    """{(línea, signo): {cuentas predichas}} — solo loci de cambio de cuenta (no signos ausentes)."""
+    out: dict[tuple[int, str], set[int]] = {}
+    for d in t.get("predicted_loci", []):
+        if d.get("kind", "count_change") == "count_change":
+            out.setdefault((int(d["entry_index"]), str(d["sign"])), set()).add(int(d["predicted_clay_count"]))
     return out
 
 
-def tablet_analysis(t: dict, ra: dict | None, rb: dict | None, closes: Callable[[dict, dict], bool]) -> dict[str, Any]:
-    atf = {(tk["line"], tk["sign"]): tk["count"] for tk in t["atf_tokens"]}
-    va, vb = reader_values(ra), reader_values(rb)
-    keys = sorted(set(atf) | set(va) | set(vb))
-    dev = {"A": 0, "B": 0}
-    evaluable = {"A": 0, "B": 0}
-    correct = {"A": 0, "B": 0}
-    concordant: dict[tuple[int, str], int] = {}
-    kappa_pairs: list[tuple[str, str]] = []
-    for k in keys:
-        truth = atf.get(k, 0)
-        for r, v in (("A", va), ("B", vb)):
-            if k in v and k in atf:
-                evaluable[r] += 1
-                correct[r] += v[k] == truth
-            if k in v and v[k] != truth:
-                dev[r] += 1
-        if k in va and k in vb:
-            kappa_pairs.append((str(va[k]), str(vb[k])))
-            if va[k] == vb[k] and va[k] != truth:
-                concordant[k] = va[k]
-    n_atf = len(atf)
-    closes_after = bool(concordant) and closes(t, concordant)
-    cov_a = evaluable["A"] / n_atf if n_atf else 0.0
-    cov_b = evaluable["B"] / n_atf if n_atf else 0.0
-    if closes_after:
-        cls = "errata_candidata"
-    elif cov_a >= SCRIBAL_COVERAGE_MIN and cov_b >= SCRIBAL_COVERAGE_MIN and dev["A"] == 0 and dev["B"] == 0:
-        cls = "error_de_escriba_respaldado"
+def predicted_absent(t: dict) -> set[tuple[int, str]]:
+    return {(int(d["entry_index"]), str(d["sign"])) for d in t.get("predicted_loci", []) if d.get("kind") == "missing_sign"}
+
+
+def tablet_analysis(t: dict, ra: dict | None, rb: dict | None, closes: Callable[[dict, dict], bool],
+                    confident=CONFIDENT, pred: dict | None = None) -> dict[str, Any]:
+    atf = _atf(t)
+    va, xa, la, ma = reader_view(ra, atf, confident)
+    vb, xb, lb, mb = reader_view(rb, atf, confident)
+    pred = predicted_count_changes(t) if pred is None else pred
+    absent = predicted_absent(t)
+
+    dc: dict[tuple[int, str], int] = {k: va[k] for k in va if k in vb and va[k] == vb[k] != atf[k]}
+    dc.update({k: xa[k] for k in xa if xb.get(k) == xa[k]})
+    hits = sum(1 for k, cs in pred.items() if k in dc and dc[k] in cs)
+    closes_after = bool(dc) and closes(t, dc)
+    all_pred_confirmed = (
+        bool(pred)
+        and all(k in va and k in vb and va[k] == atf[k] == vb[k] for k in pred)
+        and not any(k in xa or k in xb for k in absent)
+    )
+    if t["arm"].startswith("discrepancia"):
+        cls = "errata_candidata" if hits and closes_after else ("ATF_confirmado_por_foto" if all_pred_confirmed and not dc else "indeterminado")
+    elif t["arm"] == "sham":
+        cls = "cierre_forzado" if closes_after else ("sin_dc" if not dc else "dc_sin_cierre")
     else:
-        cls = "indeterminado"
+        cls = "fiel" if not dc else "dc_en_control"
     return {
-        "code": t["code"],
-        "p_number": t["p_number"],
-        "arm": t["arm"],
-        "n_tokens_atf": n_atf,
-        "evaluable": evaluable,
-        "correct": correct,
-        "deviations": dev,
-        "concordant_deviations": [{"line": k[0], "sign": k[1], "atf": atf.get(k, 0), "lectores": v} for k, v in concordant.items()],
-        "has_dc": bool(concordant),
-        "closes_with_dc": closes_after,
-        "clase": cls,
-        "_kappa_pairs": kappa_pairs,
+        "code": t["code"], "p_number": t["p_number"], "arm": t["arm"], "n_tokens_atf": len(atf),
+        "evaluables": {"A": len(va), "B": len(vb)},
+        "aciertos_atf": {"A": sum(va[k] == atf[k] for k in va), "B": sum(vb[k] == atf[k] for k in vb)},
+        "extras": {"A": len(xa), "B": len(xb)},
+        "lineas_mal_ubicadas": {"A": sorted(ma), "B": sorted(mb)},
+        "dc": [{"line": k[0], "sign": k[1], "atf": atf.get(k, 0), "lectores": v, "predicho": k in pred} for k, v in sorted(dc.items())],
+        "aciertos_en_loci": hits, "n_loci_predichos": len(pred), "cierra_con_dc": closes_after, "clase": cls,
+        "_kappa_pairs": [(str(va[k]), str(vb[k])) for k in va if k in vb],
     }
 
 
-def leak_audit(transcripts: dict[str, list[Path]]) -> dict[str, list[str]]:
-    hits: dict[str, list[str]] = {}
+# --------------------------------------------------------------------------- pseudo-discrepancias
+
+
+def pseudo_loci(t: dict, delta: Fraction, values: dict[str, Fraction]) -> dict[tuple[int, str], set[int]]:
+    """Loci que 'cerrarían' un descuadre ficticio Δ = Σ reverso − Σ anverso en un control L1."""
+    out: dict[tuple[int, str], set[int]] = {}
+    for tk in t["atf_tokens"]:
+        v = values.get(tk["sign"])
+        if v is None:
+            continue
+        side = 1 if t["roles"][tk["line"]] == "anverso" else -1
+        for d in EDIT_DELTAS:
+            if tk["count"] + d >= 0 and side * d * v == delta:
+                out.setdefault((tk["line"], tk["sign"]), set()).add(tk["count"] + d)
+    return out
+
+
+def assign_pseudo(truth: dict, values_of: Callable[[str], dict[str, Fraction]]) -> list[dict[str, Any]]:
+    """Turno determinista: controles L1 por código; cada uno toma el primer Δ factible de las frescas."""
+    fresh = sorted((t for t in truth["tablets"] if t["arm"] == "discrepancia_fresca"), key=lambda t: t["code"])
+    deltas = [Fraction(str(t["diff_atf"])) for t in fresh]
+    controls = sorted((t for t in truth["tablets"] if t["arm"] == "control" and t["structure"] == "L1"), key=lambda t: t["code"])
+    out = []
+    for j, t in enumerate(controls):
+        for k in range(len(deltas)):
+            delta = deltas[(j + k) % len(deltas)]
+            loci = pseudo_loci(t, delta, values_of(t["system"]))
+            if loci:
+                out.append({"code": t["code"], "delta": str(delta), "loci": loci})
+                break
+    return out
+
+
+# --------------------------------------------------------------------------- auditoría
+
+
+def _structured_output(path: Path) -> dict | None:
+    for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
+        try:
+            ev = json.loads(line)
+        except ValueError:
+            continue
+        if ev.get("type") == "result" and isinstance(ev.get("structured_output"), dict):
+            return ev["structured_output"]
+    return None
+
+
+def isolation_audit(transcripts: dict[str, list[Path]], readings: dict[str, dict[str, dict]] | None = None,
+                    tdirs: dict[str, Path] | None = None) -> dict[str, list[str]]:
+    """Violaciones por lector: herramientas/MCP no permitidos en cualquier intento, uso de otra herramienta,
+    o una lectura que no coincide con la salida de su transcripción."""
+    out: dict[str, list[str]] = {}
     for reader, paths in transcripts.items():
-        found = set()
+        v: list[str] = []
         for p in paths:
             text = Path(p).read_text(encoding="utf-8", errors="replace")
-            found |= {s for s in FORBIDDEN if s in text}
-        hits[reader] = sorted(found)
-    return hits
+            if not text.strip():
+                continue  # intento sin salida (fallo de infraestructura): no hubo sesión
+            init_seen = False
+            for line in text.splitlines():
+                try:
+                    ev = json.loads(line)
+                except ValueError:
+                    continue
+                if ev.get("type") == "system" and ev.get("subtype") == "init":
+                    init_seen = True
+                    if set(ev.get("tools") or []) - ALLOWED_TOOLS or ev.get("mcp_servers"):
+                        v.append(f"{Path(p).name}: init con tools={ev.get('tools')} mcp={ev.get('mcp_servers')}")
+                if ev.get("type") == "assistant":
+                    for block in (ev.get("message") or {}).get("content") or []:
+                        if isinstance(block, dict) and block.get("type") == "tool_use" and block.get("name") not in ALLOWED_TOOLS:
+                            v.append(f"{Path(p).name}: usó {block.get('name')}")
+            if not init_seen:
+                v.append(f"{Path(p).name}: sin evento init")
+        for code, rd in (readings or {}).get(reader, {}).items():
+            tp = (tdirs or {}).get(reader, Path("/nonexistent")) / str(rd.get("transcripcion", ""))
+            so = _structured_output(tp) if tp.is_file() else None
+            if so is None or so.get("lineas") != rd.get("lineas"):
+                v.append(f"{code}: la lectura no coincide con la salida de su transcripción")
+        out[reader] = v
+    return out
 
 
-def evaluate(truth: dict, readings: dict[str, dict[str, dict]], closes: Callable[[dict, dict], bool], leaks: dict[str, list[str]] | None = None) -> dict[str, Any]:
-    leaks = leaks or {"A": [], "B": []}
-    valid = {r: not leaks.get(r) for r in ("A", "B")}
-    rows = []
-    for t in truth["tablets"]:
-        ra = readings.get("A", {}).get(t["code"]) if valid["A"] else None
-        rb = readings.get("B", {}).get(t["code"]) if valid["B"] else None
-        rows.append(tablet_analysis(t, ra, rb, closes))
+# --------------------------------------------------------------------------- evaluación
 
-    controls = [r for r in rows if r["arm"] == "control"]
-    fresh = [r for r in rows if r["arm"] == "discrepancia_fresca"]
-    prior = [r for r in rows if r["arm"] == "discrepancia_previa"]
 
-    e1 = {}
+def _e3(fresh_rows: list[dict], pseudo_rows: list[dict]) -> dict[str, Any]:
+    a, n1 = sum(1 for r in fresh_rows if r["aciertos_en_loci"]), len(fresh_rows)
+    c, n2 = sum(1 for r in pseudo_rows if r["aciertos_en_loci"]), len(pseudo_rows)
+    return {"frescas_con_acierto": f"{a}/{n1}", "pseudo_con_acierto": f"{c}/{n2}",
+            "p_fisher_unilateral": fisher_greater(a, n1, c, n2) if n1 and n2 else None}
+
+
+def evaluate(truth: dict, readings: dict[str, dict[str, dict]], closes: Callable[[dict, dict], bool],
+             values_of: Callable[[str], dict[str, Fraction]], violations: dict[str, list[str]] | None = None,
+             labels: dict[str, bool] | None = None, memory: dict[str, dict] | None = None) -> dict[str, Any]:
+    violations = violations or {"A": [], "B": []}
+    valid = {r: not violations.get(r) for r in ("A", "B")}
+    labels = labels or {}
+    pseudo = assign_pseudo(truth, values_of)
+    by_code = {t["code"]: t for t in truth["tablets"]}
+
+    def run(confident=CONFIDENT, exclude=frozenset()):
+        rows, prow = [], []
+        for t in truth["tablets"]:
+            if t["code"] in exclude:
+                continue
+            ra = readings.get("A", {}).get(t["code"]) if valid["A"] else None
+            rb = readings.get("B", {}).get(t["code"]) if valid["B"] else None
+            rows.append(tablet_analysis(t, ra, rb, closes, confident))
+        for ps in pseudo:
+            if ps["code"] in exclude:
+                continue
+            t = by_code[ps["code"]]
+            ra = readings.get("A", {}).get(t["code"]) if valid["A"] else None
+            rb = readings.get("B", {}).get(t["code"]) if valid["B"] else None
+            r = tablet_analysis({**t, "arm": "pseudo"}, ra, rb, lambda *_: False, confident, pred=ps["loci"])
+            r["delta_ficticio"] = ps["delta"]
+            prow.append(r)
+        return rows, prow
+
+    rows, prows = run()
+    arms = ("discrepancia_fresca", "discrepancia_previa", "control", "sham")
+    by_arm = {arm: [r for r in rows if r["arm"] == arm] for arm in arms}
+    controls = by_arm["control"]
+
+    e1, cov, mis = {}, {}, {}
     for rd in ("A", "B"):
-        ev = sum(r["evaluable"][rd] for r in controls)
-        ok = sum(r["correct"][rd] for r in controls)
-        n_tok = sum(r["n_tokens_atf"] for r in controls)
-        e1[rd] = {
-            "valido": valid[rd],
-            "tokens_control": n_tok,
-            "evaluables": ev,
-            "cobertura": round(ev / n_tok, 4) if n_tok else None,
-            "aciertos": ok,
-            "exactitud": round(ok / ev, 4) if ev else None,
-            "ic95": wilson(ok, ev),
-        }
-    pairs = [p for r in rows for p in r["_kappa_pairs"]]
-    kappa = cohen_kappa(pairs) if all(valid.values()) else None
-    gate = (
-        kappa is not None
-        and kappa >= KAPPA_MIN
-        and all((e1[r]["exactitud"] or 0) >= ACCURACY_MIN and (e1[r]["cobertura"] or 0) >= COVERAGE_MIN for r in ("A", "B"))
-    )
-    a, n1 = sum(r["has_dc"] for r in fresh), len(fresh)
-    c, n2 = sum(r["has_dc"] for r in controls), len(controls)
-    p = fisher_greater(a, n1, c, n2) if n1 and n2 else None
-    e3 = {
-        "dc_frescas": f"{a}/{n1}",
-        "dc_controles": f"{c}/{n2}",
-        "p_fisher_unilateral": p,
-        "alpha": ALPHA,
-        "veredicto": ("no_interpretable" if not gate else ("apoyado" if p is not None and p <= ALPHA else "no_apoyado")),
+        ev = sum(r["evaluables"][rd] for r in controls)
+        ok = sum(r["aciertos_atf"][rd] for r in controls)
+        ex = sum(r["extras"][rd] for r in controls)
+        e1[rd] = {"valido": valid[rd], "tokens_control": sum(r["n_tokens_atf"] for r in controls), "evaluables": ev,
+                  "extras_falsos": ex, "aciertos": ok, "exactitud": round(ok / (ev + ex), 4) if ev + ex else None,
+                  "ic95": wilson(ok, ev + ex)}
+        cov[rd] = {arm: (round(sum(r["evaluables"][rd] for r in rs) / max(1, sum(r["n_tokens_atf"] for r in rs)), 4) if rs else None)
+                   for arm, rs in by_arm.items()}
+        mis[rd] = {arm: sum(len(r["lineas_mal_ubicadas"][rd]) for r in rs) for arm, rs in by_arm.items()}
+
+    pairs_by_tablet = [r["_kappa_pairs"] for r in rows if r["_kappa_pairs"]]
+    kappa = cohen_kappa([p for ps in pairs_by_tablet for p in ps]) if all(valid.values()) else None
+    boot: list[float] = []
+    if kappa is not None:
+        rng = random.Random(BOOT_SEED)
+        for _ in range(BOOT_N):
+            k = cohen_kappa([p for _ in pairs_by_tablet for p in rng.choice(pairs_by_tablet)])
+            if k is not None:
+                boot.append(k)
+        boot.sort()
+    kappa_ci = [boot[int(0.025 * len(boot))], boot[int(0.975 * len(boot)) - 1]] if boot else [None, None]
+
+    control_dc = sum(1 for r in controls if r["dc"])
+    sham_forced = sum(1 for r in by_arm["sham"] if r["clase"] == "cierre_forzado")
+    criteria = {
+        "aislamiento": all(valid.values()),
+        "kappa": kappa is not None and kappa >= KAPPA_MIN,
+        "exactitud": all((e1[r]["exactitud"] or 0) >= ACCURACY_MIN for r in ("A", "B")),
+        "cobertura_controles": all((cov[r]["control"] or 0) >= COVERAGE_MIN for r in ("A", "B")),
+        "dc_en_controles": control_dc <= CONTROL_DC_MAX,
+        "cierre_forzado_sham": sham_forced <= SHAM_FORCED_MAX,
     }
+    gate = all(criteria.values())
+
+    fresh = by_arm["discrepancia_fresca"]
+    e3 = _e3(fresh, prows)
+    if len(fresh) < MIN_FRESH or len(prows) < MIN_PSEUDO:
+        e3["veredicto"] = "no_evaluable"
+    elif not gate:
+        e3["veredicto"] = "no_interpretable"
+    else:
+        e3["veredicto"] = "apoyado" if e3["p_fisher_unilateral"] is not None and e3["p_fisher_unilateral"] <= ALPHA else "no_apoyado"
 
     def classes(rs):
         return dict(Counter(r["clase"] for r in rs))
 
-    by_p = {r["p_number"]: r for r in rows}
+    def sens(confident=CONFIDENT, exclude=frozenset()):
+        rs, ps = run(confident, exclude)
+        return {"E3": _e3([r for r in rs if r["arm"] == "discrepancia_fresca"], ps),
+                "E4": {a: classes([r for r in rs if r["arm"] == a]) for a in ("discrepancia_fresca", "discrepancia_previa")}}
+
+    labeled = frozenset(c for c, v in labels.items() if v)
+
+    mem = None
+    if memory:
+        mrows = [tablet_analysis(t, memory.get(t["code"]), memory.get(t["code"]), closes) for t in truth["tablets"] if t["code"] in memory]
+        mc = [r for r in mrows if r["arm"] == "control"]
+        ev, ok = sum(r["evaluables"]["A"] for r in mc), sum(r["aciertos_atf"]["A"] for r in mc)
+        mem = {"exactitud_sin_foto_en_controles": round(ok / ev, 4) if ev else None, "ic95": wilson(ok, ev), "tokens": ev,
+               "frescas_con_acierto_sin_foto": f"{sum(1 for r in mrows if r['arm'] == 'discrepancia_fresca' and r['aciertos_en_loci'])}/"
+                                               f"{sum(1 for r in mrows if r['arm'] == 'discrepancia_fresca')}"}
+
     e5 = []
-    for claim in REPLICAS:
+    by_p = {r["p_number"]: r for r in rows}
+    for claim in PRIOR_CLAIMS:
         r = by_p.get(claim["p_number"])
         if r is None:
-            e5.append({**claim, "resultado": "no_incluida"})
+            e5.append({"p_number": claim["p_number"], "afirmacion": claim["afirmacion"], "observado": "no_incluida"})
             continue
         t = next(x for x in truth["tablets"] if x["p_number"] == claim["p_number"])
-        esp = claim["espera"]
-        if esp["tipo"] == "clase":
-            res = "replica" if r["clase"] == esp["clase"] else f"no_replica ({r['clase']})"
-        else:
+        obs: dict[str, Any] = {"clase": r["clase"], "dc": r["dc"]}
+        if "linea" in claim:
             idx = [ln["index"] for ln in t["lines"] if ln["cara"] == claim["cara"] and ln["linea"] == claim["linea"]]
-            key = (idx[0], claim["sign"]) if idx else None
-            va = reader_values(readings.get("A", {}).get(t["code"])) if valid["A"] else {}
-            vb = reader_values(readings.get("B", {}).get(t["code"])) if valid["B"] else {}
-            atf = {(tk["line"], tk["sign"]): tk["count"] for tk in t["atf_tokens"]}
-            ga, gb = va.get(key), vb.get(key)
-            target = atf.get(key) if esp["tipo"] == "atf" else esp["count"]
-            if key is None:
-                res = "linea_no_encontrada"
-            elif ga is None or gb is None:
-                res = f"no_evaluable (A={ga}, B={gb})"
-            elif ga == gb == target:
-                res = "replica"
-            else:
-                res = f"no_replica (A={ga}, B={gb}, ATF={atf.get(key)})"
-        e5.append({"p_number": claim["p_number"], "afirmacion": claim["afirmacion"], "resultado": res})
+            if idx:
+                key = (idx[0], claim["sign"])
+                for rd in ("A", "B"):
+                    v, x, _, _ = reader_view(readings.get(rd, {}).get(t["code"]) if valid[rd] else None, _atf(t))
+                    obs[f"lector_{rd}"] = v.get(key, x.get(key))
+                obs["atf"] = _atf(t).get(key)
+        e5.append({"p_number": claim["p_number"], "afirmacion": claim["afirmacion"], "observado": obs})
 
-    for r in rows:
+    for r in rows + prows:
         r.pop("_kappa_pairs", None)
     return {
         "protocol": "P08c_v2_3",
-        "auditoria_fuga": leaks,
-        "lectores_validos": valid,
+        "aislamiento": {"violaciones": violations, "lectores_validos": valid},
         "E1_exactitud_en_controles": e1,
-        "E2_kappa_entre_lectores": {"kappa": kappa, "tokens_pareados": len(pairs), "umbral": KAPPA_MIN},
-        "compuerta_validez": gate,
+        "cobertura_por_brazo": cov,
+        "lineas_mal_ubicadas_por_brazo": mis,
+        "E2_kappa": {"kappa": kappa, "ic95_bootstrap_tablillas": kappa_ci, "tokens_pareados": sum(len(p) for p in pairs_by_tablet)},
+        "E_sham": {"tablillas": len(by_arm["sham"]), "cierre_forzado": sham_forced, "clases": classes(by_arm["sham"])},
+        "dc_en_controles": {"tablillas_con_dc": control_dc, "de": len(controls)},
+        "compuerta": {"pasa": gate, "criterios": criteria},
         "E3_prueba_primaria": e3,
-        "E4_clasificacion": {"discrepancia_fresca": classes(fresh), "discrepancia_previa": classes(prior), "control": classes(controls)},
-        "E5_replicacion": e5,
+        "E4_clasificacion": {arm: classes(rs) for arm, rs in by_arm.items()},
+        "sensibilidad": {"solo_alta": sens(confident=frozenset({"alta"})),
+                         "sin_fotos_con_escritura_moderna": {"excluidas": len(labeled), **sens(exclude=labeled)}},
+        "E_memoria_sin_foto": mem,
+        "E5_descriptivo": e5,
         "tablillas": rows,
+        "pseudo_discrepancias": prows,
     }
 
 
-# --------------------------------------------------------------------------- cierre real
+# --------------------------------------------------------------------------- cierre y valores reales
 
 
-def real_closure_factory() -> Callable[[dict, dict], bool]:
+def _prep():
     import importlib.util
 
     spec = importlib.util.spec_from_file_location("p08c_prep_eval", HERE / "p08c_preparar.py")
     prep = importlib.util.module_from_spec(spec)
     sys.modules["p08c_prep_eval"] = prep
     spec.loader.exec_module(prep)
+    return prep
+
+
+class _NormalizedTable(dict):
+    """Tabla metrológica que normaliza las variantes de signo al consultar, igual que P01."""
+
+    def get(self, sign, default=None):
+        from src.metrology import normalize_numeral_sign
+
+        return super().get(normalize_numeral_sign(str(sign))[0], default)
+
+
+def real_values_of(system: str) -> dict[str, Fraction]:
+    from src.metrology import METROLOGY_SYSTEMS
+
+    return _NormalizedTable(METROLOGY_SYSTEMS[system])
+
+
+def real_closure_factory(prep) -> Callable[[dict, dict], bool]:
     from run_pipeline import _load_parsed_tablets
 
     tm = {t.p_number: t for t in _load_parsed_tablets()}
 
     def closes(t: dict, subs: dict[tuple[int, str], int]) -> bool:
         with prep.v23_structures():
-            return _closes(t, subs)
-
-    def _closes(t: dict, subs: dict[tuple[int, str], int]) -> bool:
-        entries, _, check = prep.entries_and_check(tm[t["p_number"]], t["structure"], t["system"], t["case"])
-        assert prep.tokens_of(entries) == t["atf_tokens"], f"reconstrucción distinta del sello: {t['p_number']}"
-        mod = copy.deepcopy(entries)
-        for (line, sign), count in subs.items():
-            nums = mod[line].numerals
-            hit = [n for n in nums if str(n["sign"]) == sign]
-            if hit:
-                if count == 0:
-                    nums.remove(hit[0])
-                else:
-                    hit[0]["count"] = count
-            elif count > 0:
-                nums.append({"sign": sign, "count": count, "raw": f"{count}({sign})"})
-        return check(mod)
+            entries, _, check = prep.entries_and_check(tm[t["p_number"]], t["structure"], t["system"], t["case"], t.get("omit"))
+            assert prep.tokens_of(entries) == t["atf_tokens"], f"reconstrucción distinta del sello: {t['p_number']}"
+            mod = copy.deepcopy(entries)
+            for (line, sign), count in subs.items():
+                nums = [n for n in mod[line].numerals if str(n["sign"]) != sign]
+                if count > 0:
+                    nums.append({"sign": sign, "count": count, "raw": f"{count}({sign})"})
+                if not nums:
+                    return False
+                mod[line].numerals = nums
+            return check(mod)
 
     return closes
+
+
+def verify_sealed(sealed: Path) -> None:
+    expected = (HERE / "verdad_sellada.sha256").read_text(encoding="utf-8").split()[0]
+    assert hashlib.sha256(sealed.read_bytes()).hexdigest() == expected, "verdad_sellada.json no coincide con el hash sellado"
 
 
 # --------------------------------------------------------------------------- selftest
 
 
 def _synthetic():
-    """Ecuación sintética: línea 0 (total) = suma de líneas 1..n en unidades S (N01=1, N14=10)."""
-    val = {"N01": 1, "N14": 10}
+    """Línea 0 (total, reverso) = líneas 1 + 2 (anverso) en unidades S (N01 = 1, N14 = 10)."""
+    val = {"N01": Fraction(1), "N14": Fraction(10), "N34": Fraction(60)}
 
     def closes(t, subs):
-        cnt = {(tk["line"], tk["sign"]): tk["count"] for tk in t["atf_tokens"]}
+        cnt = _atf(t)
         cnt.update(subs)
-        lines: dict[int, int] = {}
+        lines: dict[int, Fraction] = {}
         for (ln, s), c in cnt.items():
-            lines[ln] = lines.get(ln, 0) + c * val[s]
+            lines[ln] = lines.get(ln, Fraction(0)) + c * val[s]
         return lines.get(0, 0) == sum(v for k, v in lines.items() if k != 0)
 
-    def tab(code, arm, toks, p=None):
-        return {"code": code, "p_number": p or code, "arm": arm, "structure": "x", "system": "S", "case": None,
-                "lines": [{"index": i, "cara": "anverso", "linea": str(i + 1)} for i in range(3)],
-                "atf_tokens": [{"line": l, "sign": s, "count": c} for l, s, c in toks]}
+    roles = ["reverso", "anverso", "anverso"]
+
+    def tab(code, arm, toks, loci=(), diff=None, structure="L1"):
+        return {"code": code, "p_number": "P" + code, "arm": arm, "structure": structure, "system": "S", "case": None, "omit": None,
+                "roles": roles, "diff_atf": diff,
+                "lines": [{"index": i, "cara": roles[i], "linea": str(i + 1)} for i in range(3)],
+                "atf_tokens": [{"line": l, "sign": s, "count": c} for l, s, c in toks],
+                "predicted_loci": [{"entry_index": l, "sign": s, "predicted_clay_count": c, "kind": "count_change"} for l, s, c in loci]}
 
     good = [(0, "N14", 2), (0, "N01", 5), (1, "N14", 1), (1, "N01", 2), (2, "N14", 1), (2, "N01", 3)]  # 25 = 12 + 13
-    bad = [(0, "N14", 2), (0, "N01", 4), (1, "N14", 1), (1, "N01", 2), (2, "N14", 1), (2, "N01", 3)]  # 24 ≠ 25
-    truth = {"tablets": [tab(f"C{i}", "control", good) for i in range(20)] + [tab(f"D{i}", "discrepancia_fresca", bad) for i in range(10)]}
+    bad = [(0, "N14", 2), (0, "N01", 4), (1, "N14", 1), (1, "N01", 2), (2, "N14", 1), (2, "N01", 3)]   # 24 ≠ 25 (Δ = −1)
+    loci = [(0, "N01", 5), (1, "N01", 1), (2, "N01", 2)]
+    truth = {"tablets": [tab(f"C{i:02d}", "control", good) for i in range(20)]
+             + [tab(f"D{i}", "discrepancia_fresca", bad, loci, diff="-1") for i in range(8)]
+             + [tab(f"S{i:02d}", "sham", bad) for i in range(12)]}
 
-    def read(toks, override=None):
+    def read(toks, override=None, extra=None):
         override = override or {}
-        lines = {}
+        lines: dict[int, list] = {}
         for l, s, c in toks:
             lines.setdefault(l, []).append({"sign": s, "count": override.get((l, s), c), "confianza": "alta"})
-        return {"lineas": [{"index": l, "localizada": True, "lecturas": v} for l, v in lines.items()]}
+        return {"lineas": [{"index": l, "localizada": True, "lecturas": v, "otros_numerales": (extra or {}).get(l, [])} for l, v in lines.items()]}
 
-    readings = {"A": {}, "B": {}}
+    readings: dict[str, dict] = {"A": {}, "B": {}}
     for i in range(20):
-        readings["A"][f"C{i}"] = read(good)
-        readings["B"][f"C{i}"] = read(good, {(2, "N01"): 4} if i == 0 else None)  # un error del lector B
-    for i in range(10):
-        fix = {(0, "N01"): 5} if i < 6 else None  # 6 erratas reales vistas por ambos
+        readings["A"][f"C{i:02d}"] = read(good)
+        readings["B"][f"C{i:02d}"] = read(good, {(2, "N01"): 4} if i == 0 else None)
+    for i in range(8):
+        fix = {(0, "N01"): 5} if i < 5 else None
         readings["A"][f"D{i}"] = read(bad, fix)
         readings["B"][f"D{i}"] = read(bad, fix)
-    return truth, readings, closes
+    for i in range(12):
+        readings["A"][f"S{i:02d}"] = read(bad)
+        readings["B"][f"S{i:02d}"] = read(bad)
+    return truth, readings, closes, (lambda system: val)
 
 
 def selftest() -> None:
-    truth, readings, closes = _synthetic()
-    res = evaluate(truth, readings, closes)
-    assert res["compuerta_validez"], res["E2_kappa_entre_lectores"]
-    assert res["E3_prueba_primaria"]["dc_frescas"] == "6/10" and res["E3_prueba_primaria"]["dc_controles"] == "0/20"
+    truth, readings, closes, values_of = _synthetic()
+    res = evaluate(truth, readings, closes, values_of)
+    assert res["compuerta"]["pasa"], res["compuerta"]
+    assert res["E3_prueba_primaria"]["frescas_con_acierto"] == "5/8", res["E3_prueba_primaria"]
+    assert res["E3_prueba_primaria"]["pseudo_con_acierto"] == "0/20", res["E3_prueba_primaria"]
     assert res["E3_prueba_primaria"]["veredicto"] == "apoyado"
-    assert res["E4_clasificacion"]["discrepancia_fresca"] == {"errata_candidata": 6, "error_de_escriba_respaldado": 4}
-    # Nulo: los lectores reproducen el ATF -> sin DC -> no apoyado
-    null_readings = {r: {k: v for k, v in readings[r].items() if k.startswith("C")} for r in readings}
-    for i in range(10):
-        for r in ("A", "B"):
-            null_readings[r][f"D{i}"] = readings["A"]["D9"]
-    res0 = evaluate(truth, null_readings, closes)
-    assert res0["E3_prueba_primaria"]["veredicto"] == "no_apoyado"
-    # Fuga: un lector contaminado -> compuerta falla -> no interpretable
-    res_leak = evaluate(truth, readings, closes, {"A": ["cdli.earth"], "B": []})
-    assert not res_leak["compuerta_validez"] and res_leak["E3_prueba_primaria"]["veredicto"] == "no_interpretable"
-    # Lector ruidoso: kappa bajo -> compuerta falla
-    import random
+    assert res["E4_clasificacion"]["discrepancia_fresca"] == {"errata_candidata": 5, "ATF_confirmado_por_foto": 3}
 
-    rng = random.Random(1)
-    noisy = json.loads(json.dumps(readings))
-    for code, rd in noisy["B"].items():
-        for ln in rd["lineas"]:
-            for lec in ln["lecturas"]:
-                lec["count"] = rng.randint(0, 9)
-    assert not evaluate(truth, noisy, closes)["compuerta_validez"]
-    assert fisher_greater(6, 10, 0, 20) < 0.001 and abs(fisher_greater(0, 10, 0, 20) - 1.0) < 1e-9
-    assert cohen_kappa([("1", "1"), ("2", "2")]) == 1.0
-    print("p08c_evaluar selftest OK: positivo apoyado, nulo no apoyado, fuga y ruido bloquean la compuerta")
+    # Sesgo direccional de los lectores: también "aciertan" en las pseudo -> no apoyado
+    biased = json.loads(json.dumps(readings))
+    for i in range(20):
+        for r in ("A", "B"):
+            for ln in biased[r][f"C{i:02d}"]["lineas"]:
+                for lec in ln["lecturas"]:
+                    if ln["index"] == 0 and lec["sign"] == "N01" and i < 12:
+                        lec["count"] = 6  # sobrecuentan +1 la N01 del total
+    res_b = evaluate(truth, biased, closes, values_of)
+    assert res_b["E3_prueba_primaria"]["veredicto"] in ("no_apoyado", "no_interpretable"), res_b["E3_prueba_primaria"]
+    assert int(res_b["E3_prueba_primaria"]["pseudo_con_acierto"].split("/")[0]) >= 12
+
+    # Lectores que fuerzan sumas: los sham cierran -> la compuerta falla
+    forced = json.loads(json.dumps(readings))
+    for i in range(12):
+        for r in ("A", "B"):
+            for ln in forced[r][f"S{i:02d}"]["lineas"]:
+                for lec in ln["lecturas"]:
+                    if ln["index"] == 0 and lec["sign"] == "N01":
+                        lec["count"] = 5
+    res_f = evaluate(truth, forced, closes, values_of)
+    assert not res_f["compuerta"]["criterios"]["cierre_forzado_sham"] and res_f["E3_prueba_primaria"]["veredicto"] == "no_interpretable"
+
+    # Extras inventados cuentan como errores en E1 y nunca como aciertos
+    extra = json.loads(json.dumps(readings))
+    for i in range(20):
+        for k in (0, 1):
+            extra["A"][f"C{i:02d}"]["lineas"][k]["otros_numerales"] = [{"sign": "N34", "count": 1, "confianza": "alta"}]
+    assert evaluate(truth, extra, closes, values_of)["E1_exactitud_en_controles"]["A"]["exactitud"] < 0.90
+
+    # Línea mal ubicada: todos los tokens de la línea distintos -> se descarta, no produce DC
+    v, x, loc, mis = reader_view({"lineas": [{"index": 1, "localizada": True, "lecturas": [
+        {"sign": "N14", "count": 3, "confianza": "alta"}, {"sign": "N01", "count": 7, "confianza": "alta"}], "otros_numerales": []}]},
+        {(1, "N14"): 1, (1, "N01"): 2})
+    assert mis == {1} and not v
+
+    # Duplicado contradictorio: no evaluable
+    v, _, _, _ = reader_view({"lineas": [{"index": 0, "localizada": True, "lecturas": [{"sign": "N01", "count": 3, "confianza": "alta"}],
+                                           "otros_numerales": [{"sign": "N01", "count": 4, "confianza": "alta"}]}]}, {(0, "N01"): 3})
+    assert (0, "N01") not in v
+
+    # Aislamiento violado -> compuerta falla
+    assert not evaluate(truth, readings, closes, values_of, {"A": ["x: usó Read"], "B": []})["compuerta"]["pasa"]
+
+    # Menos de 3 frescas -> no evaluable
+    small = {"tablets": [t for t in truth["tablets"] if t["code"] not in {f"D{i}" for i in range(2, 8)}]}
+    assert evaluate(small, readings, closes, values_of)["E3_prueba_primaria"]["veredicto"] == "no_evaluable"
+
+    # Pseudo-loci: Δ = −1 en un control L1 -> +1 en N01 del total (reverso, línea 0) o −1 en N01 de un anverso
+    pl = pseudo_loci(truth["tablets"][0], Fraction(-1), values_of("S"))
+    assert pl == {(0, "N01"): {6}, (1, "N01"): {1}, (2, "N01"): {2}}, pl
+
+    # Auditoría: lectura que no coincide con su transcripción, y transcripción con herramientas
+    import tempfile
+
+    with tempfile.TemporaryDirectory() as d:
+        tdir = Path(d)
+        good_t = tdir / "C00.intento1.jsonl"
+        good_t.write_text("\n".join(json.dumps(e) for e in [
+            {"type": "system", "subtype": "init", "tools": ["StructuredOutput"], "mcp_servers": []},
+            {"type": "result", "structured_output": {"lineas": [1], "comentario_general": ""}}]) + "\n", encoding="utf-8")
+        bad_t = tdir / "C01.intento1.jsonl"
+        bad_t.write_text(json.dumps({"type": "system", "subtype": "init", "tools": ["Read"], "mcp_servers": []}) + "\n", encoding="utf-8")
+        rd = {"A": {"C00": {"transcripcion": "C00.intento1.jsonl", "lineas": [1]}, "C02": {"transcripcion": "C00.intento1.jsonl", "lineas": [2]}}}
+        out = isolation_audit({"A": [good_t, bad_t]}, rd, {"A": tdir})
+        assert any("C01.intento1" in x for x in out["A"]) and any(x.startswith("C02:") for x in out["A"]) and not any(x.startswith("C00:") for x in out["A"])
+
+    assert fisher_greater(5, 8, 0, 20) < 0.001 and abs(fisher_greater(0, 10, 0, 20) - 1.0) < 1e-9
+    print("p08c_evaluar selftest OK: positivo calibrado, sesgo direccional, sham forzado, extras, línea mal ubicada, "
+          "duplicados, aislamiento, n mínima, pseudo-loci")
 
 
 def main() -> None:
@@ -402,9 +646,6 @@ def main() -> None:
     ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--run", action="store_true")
     ap.add_argument("--sealed", type=Path)
-    ap.add_argument("--readings", type=Path, default=HERE / "lecturas")
-    ap.add_argument("--transcripts-a", nargs="*", default=[])
-    ap.add_argument("--transcripts-b", nargs="*", default=[])
     a = ap.parse_args()
     if a.selftest:
         selftest()
@@ -412,13 +653,25 @@ def main() -> None:
     if not a.run:
         ap.print_help()
         return
+    prep = _prep()
+    prep.verify_lock()
+    verify_sealed(a.sealed)
     truth = json.loads(a.sealed.read_text(encoding="utf-8"))
-    readings = {r: {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted((a.readings / r).glob("*.json"))} for r in ("A", "B")}
-    expand = lambda xs: [Path(p) for x in xs for p in glob.glob(x)]  # noqa: E731
-    leaks = leak_audit({"A": expand(a.transcripts_a), "B": expand(a.transcripts_b)})
-    res = evaluate(truth, readings, real_closure_factory(), leaks)
+
+    def load(sub: str) -> dict[str, dict[str, dict]]:
+        return {r: {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted((HERE / sub / r).glob("*.json"))} for r in ("A", "B")}
+
+    readings = load("lecturas")
+    tdirs = {r: HERE / "transcripciones" / r for r in ("A", "B")}
+    violations = isolation_audit({r: sorted(tdirs[r].glob("*.jsonl")) for r in ("A", "B")}, readings, tdirs)
+    memory = load("memoria").get("A", {})
+    mdir = {"A": HERE / "transcripciones_memoria" / "A"}
+    mviol = isolation_audit({"A": sorted(mdir["A"].glob("*.jsonl"))}, {"A": memory}, mdir) if memory else {"A": []}
+    labels = {p.stem: bool(json.loads(p.read_text(encoding="utf-8")).get("hay_escritura_moderna")) for p in (HERE / "etiquetas").glob("*.json")}
+    res = evaluate(truth, readings, real_closure_factory(prep), real_values_of, violations, labels, memory)
+    res["aislamiento"]["violaciones_control_memoria"] = mviol
     (HERE / "evaluacion.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(json.dumps({k: v for k, v in res.items() if k != "tablillas"}, ensure_ascii=False, indent=1))
+    print(json.dumps({k: v for k, v in res.items() if k not in ("tablillas", "pseudo_discrepancias")}, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

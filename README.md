@@ -1,43 +1,66 @@
-# Proto-Cuneiforme: Auditoría Computacional del Corpus de Uruk IV/III (~3350–3000 a. C.)
+# proto_cuneiforme
 
-Análisis computacional reproducible, con **protocolos congelados SHA-256**, **modelos nulos de permutación**, **aritmética exacta en fracciones** sobre los sistemas metrológicos de Englund y un **lector web interactivo sin servidor** desplegable en Hostinger o GitHub Pages.
+**Auditoría computacional de la contabilidad más antigua que se conserva**: las ~6.600 tablillas administrativas proto-cuneiformes de Uruk IV–III (c. 3350–3000 a. C.) transliteradas en el [CDLI](https://cdli.earth), comprobadas con aritmética racional exacta, protocolos congelados por SHA-256, modelos nulos, lectura ciega de fotografías y una réplica independiente en sala limpia.
 
-## Qué investiga este repositorio
-Sobre las ~5,000+ tablillas administrativas más antiguas de la historia humana (corpus abierto del [CDLI](https://github.com/cdli-gh/data) + glifos CC BY 4.0 de [`cdli-gh/proto-cuneiform_signs`](https://github.com/cdli-gh/proto-cuneiform_signs)):
+> Este repositorio informa sus resultados negativos y sus propias correcciones con la misma prominencia que sus hallazgos. Ver [Lo que salió mal](#lo-que-salió-mal-y-cómo-se-corrigió).
 
-1. **P01 — Auditoría aritmética interna (`src/arithmetic_audit.py`):** compara sumas del anverso contra los totales del reverso en los 4 sistemas metrológicos principales (**Sexagesimal S, Bisexagesimal B, Capacidad ŠE y Área GAN2**) usando aritmética exacta (`fractions.Fraction`). Separa sumas exactas, errores de escriba de hace 5,200 años y posibles erratas de transliteración del CDLI (`outputs/errata_cdli.csv`).
-2. **P02 — Cadenas de consolidación contable entre tablillas (`src/consolidation.py`):** busca si los totales del reverso de una tablilla reaparecen como entradas en otra tablilla que comparte signos de institución/producto, sometido a un **modelo nulo de permutación tablilla por tablilla** (1,000+ simulaciones aceleradas con NumPy/Numba).
-3. **P03 — Redes de signos e instituciones (`src/sign_networks.py`):** grafo bipartito tablilla–signo y PMI para distinguir estadísticamente funcionarios/instituciones, bienes y operaciones sin asumir lecturas fonéticas.
-4. **Red-teaming y trazabilidad (`src/protocol_lock.py` + `src/claude_redteam.py`):** cada protocolo se congela con hash SHA-256 antes de correr el corpus completo, y Claude Opus 5.5 audita los hallazgos intentando refutarlos.
-5. **Lector web sin servidor (`docs/index.html` + `deploy_hostinger.py`):** explora tablillas por P-number, anverso/reverso, conversión metrológica en vivo, cadenas de consolidación y tabla de resultados, listo para subir a Hostinger en un comando.
+## Resultados en una página
 
-## Instalación rápida
+{{TABLA_RESULTADOS}}
+
+## Cómo creerle a este repositorio (o no)
+
+Todo lo que sigue se puede comprobar sin confiar en el texto:
 
 ```bash
-python -m venv .venv
-# Windows PowerShell: .venv\Scripts\Activate.ps1
-# Linux / WSL2:       source .venv/bin/activate
-
-pip install --upgrade pip
 pip install -r requirements.txt
-pytest -v
+pytest -q                          # 30+ tests: controles sintéticos positivos y negativos de cada protocolo
+python -m src.verify               # sellos SHA-256, código congelado, orden congelar → ejecutar en git
+python -m src.verify --rerun       # re-ejecuta los análisis sellados y compara byte a byte (requiere el corpus)
 ```
 
-## Cómo obtener el corpus abierto del CDLI y correr el pipeline
+1. **Pre-registro.** Cada hipótesis se congela en `protocolos/` antes de tocar el corpus. Desde v2.1 el sello incluye el SHA-256 de cada script. `src/verify.py` comprueba que el commit del sello sea anterior al de los resultados. La única excepción, v2.2 (sellada y ejecutada en el mismo commit), está declarada (D12), y sus resultados se reproducen byte a byte.
+2. **Modelos nulos.** Ningún positivo se informa sin compararlo con un nulo: tablas metrológicas aleatorias que preservan el orden de los signos, permutaciones, nulos emparejados por tamaño y BH.
+3. **Jueces externos.** Una **réplica en sala limpia** reimplementó P01 a partir del texto del protocolo y encontró un error de implementación que ningún test había visto (`analisis/10_replicacion_sala_limpia/`). Un **cotejo bibliográfico** confirmó las tablas metrológicas con Englund 2004a (`analisis/13_literatura/`). **Revisiones adversariales** precedieron a los congelamientos de v2.1 y v2.3 (`analisis/11_p08c_confirmatorio/revision_adversarial.md`).
+4. **Lectura ciega.** Las afirmaciones sobre la arcilla se someten a lectores aislados (sin herramientas, sin contexto, sin la transliteración) con la verdad sellada por hash antes de leer.
 
-```bash
-# 1. Congelar protocolos antes de tocar el corpus completo
-python -m src.protocol_lock freeze
+## Lo que salió mal, y cómo se corrigió
 
-# 2. Descargar / preparar el corpus Proto-Cuneiforme (clona cdli-gh/data o usa archivos locales en data/raw/)
-python run_pipeline.py --step all
+| Afirmación original | Qué pasó |
+|---|---|
+| Tabla del sistema S "de Englund" escrita de memoria (N45 = 600) | Los datos la contradijeron; la literatura confirma N48 = 600, N45 = 3 600 |
+| "Validación externa del 100 %" de P04 | Era 2 de 8 pares (D3) |
+| P03 "bien apoyado" | Artefacto de la convención del ATF (`numeral , signo`) |
+| P006250: "8 cuñas vistas en la arcilla" | Lectura no ciega; un lector ciego contó 6 = ATF (D11) |
+| Kushim: "re-copia exacta de 4 partidas" | Coinciden los números, no las etiquetas: eco numérico |
+| v2.2: sello, umbral, BH y experimento "ciego" | Mismo commit (D12), umbral post hoc (D13), BH sobre 19 pares preseleccionados (D14), manifiesto con P-numbers (D15–D17) |
+| P01: estructura L2 | Implementada a medias desde v2.0; la réplica en sala limpia lo detectó (D18) |
 
-# 3. Auditoría escéptica vía Claude Code CLI (Haiku 5.5 -> Opus 5.5)
-python -m src.claude_redteam
+Detalle en `analisis/SINTESIS.md` y en la sección 6 del manuscrito (`paper/manuscrito.md`).
 
-# 4. Publicar lector interactivo en Hostinger (sube SOLO docs/)
-python deploy_hostinger.py
-```
+## Estructura
 
-## Orquestación en Google Antigravity
-Abre `AGENTS.md` para ver la matriz exacta de modelos (**Gemini 4 Hydrogen / Neon**, **Claude Opus / Sonnet / Haiku 5.5**) y el prompt maestro listo para pegar en Antigravity.
+| Ruta | Contenido |
+|---|---|
+| `protocolos/` | Protocolos v2.0–v2.3 y sus sellos SHA-256 (`HASHES_NOTA.md`: CRLF frente a LF) |
+| `src/` | Parser ATF, metrología, P01 (`arithmetic_audit.py`), P01c (`p01c.py`), P02–P04, verificador (`verify.py`) |
+| `analisis/` | Una carpeta por ronda, con su script, resultados e informe; `SINTESIS.md` es la bitácora |
+| `paper/` | Manuscrito (`manuscrito.md`) y figuras |
+| `docs/` | Lector web sin servidor (`index.html`), desplegable tal cual |
+| `tests/` | Controles sintéticos y de regresión |
+
+## Datos
+
+El corpus no se redistribuye. `python run_pipeline.py --step fetch` lo descarga del CDLI en `data/raw/`. `python -m src.verify` comprueba que sea el mismo snapshot (SHA-256 combinado `6d39080f…`, descargado el 2026-12-09). Los dibujos de signos de `analisis/11_p08c_confirmatorio/clave_signos/` son de la lista de signos de R. K. Englund ([cdli-gh/proto-cuneiform_signs](https://github.com/cdli-gh/proto-cuneiform_signs), CC BY).
+
+## Lector web
+
+`docs/index.html` funciona sin servidor: `python -m http.server 8080 -d docs`. Incluye la tabla de resultados, el lector de tablillas, las copias y duplicados, el negativo de P02 y un conversor metrológico. `python deploy_hostinger.py` sube solo `docs/`.
+
+## Orquestación
+
+`AGENTS.md` describe el reparto de tareas entre modelos que se usó para operar el proyecto.
+
+## Licencia
+
+Código bajo licencia MIT (`LICENSE`). Datos del CDLI y dibujos de signos bajo sus licencias respectivas.

@@ -25,6 +25,7 @@ def _load(rel: str, name: str):
 
 prep = _load("analisis/11_p08c_confirmatorio/p08c_preparar.py", "p08c_prep_t")
 ev = _load("analisis/11_p08c_confirmatorio/p08c_evaluar.py", "p08c_eval_t")
+lx = _load("analisis/11_p08c_confirmatorio/p08c_lectores.py", "p08c_lect_t")
 
 
 def _e(surface, line, nums):
@@ -48,18 +49,30 @@ def test_p01c_l2g_needs_both_equalities():
 def test_p08c_selftests():
     prep.selftest()
     ev.selftest()
+    lx.selftest()
 
 
-def test_p08c_skeleton_never_carries_counts():
+def test_p08c_skeleton_never_carries_counts_or_roles():
     e = _e("obverse", "1.a", [("N14", 7), ("N01", 3)])
     e.signs = ["SZE~a"]
-    blob = json.dumps(prep.skeleton([e], ["anverso"]))
-    assert "7" not in blob and '"count"' not in blob
+    blob = json.dumps(prep.skeleton([e]))
+    assert "7" not in blob and '"count"' not in blob and "total" not in blob
 
 
-def test_p08c_forbidden_strings_absent_from_reader_instructions():
-    text = (ROOT / "analisis" / "11_p08c_confirmatorio" / "instrucciones_lector.md").read_text(encoding="utf-8")
-    assert not [s for s in ev.FORBIDDEN if s in text], "las instrucciones dispararían la auditoría de fuga"
+def test_p08c_reader_command_is_isolated():
+    cmd = lx.claude_cmd("claude-sonnet-5-5", "x", lx.SCHEMA)
+    for flag in ("--setting-sources", "--tools", "--strict-mcp-config", "--no-session-persistence", "--json-schema"):
+        assert flag in cmd
+    assert cmd[cmd.index("--tools") + 1] == "" and cmd[cmd.index("--setting-sources") + 1] == ""
+    assert "cdli" not in lx.instructions().lower()
+
+
+def test_p08c_glyph_key_covers_metrology():
+    from src.metrology import METROLOGY_SYSTEMS
+
+    signs = set().union(*(METROLOGY_SYSTEMS[k] for k in ("S", "SE", "B", "GAN2", "S'")))
+    have = {p.stem for p in (ROOT / "analisis" / "11_p08c_confirmatorio" / "clave_signos").glob("*.jpg")}
+    assert signs - have <= {"N29~c"}  # N29~c no existe en la lista de signos de Englund
 
 
 def test_verify_eol_and_runs():

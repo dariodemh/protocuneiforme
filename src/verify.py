@@ -10,9 +10,12 @@ Comprueba, sin confiar en nada de lo que el repositorio afirma de sí mismo:
    el historial de git el commit donde sí coincide. "Recuperable" significa que el código exacto que se
    congeló existe en git y se puede volver a ejecutar.
 4. **Cronología en git**: el commit que sella cada protocolo debe ser ancestro estricto del commit que
-   produjo sus resultados. Si ambos están en el mismo commit, el orden no es verificable desde git
+   produjo sus resultados, y dentro de v2.3: P01c → selección de P08c → hash de la verdad → lecturas →
+   revelación de la verdad. Si ambos están en el mismo commit, el orden no es verificable desde git
    (se informa como ADVERTENCIA, no como fallo: la afirmación descansa en marcas de tiempo internas).
 5. **Registros ciegos**: hashes de predicciones selladas antes de leer fotos.
+
+6. **Reproducción** (`--rerun`): re-ejecuta los análisis sellados y compara byte a byte con HEAD.
 
 Salida: tabla legible y, con `--json RUTA`, un informe máquina. Código de salida 1 si hay algún FALLO.
 """
@@ -70,10 +73,22 @@ VERSIONS: list[dict] = [
         "protocol": "protocolos/protocolos_v2_3.json",
         "seal": "protocolos/SHA256SUMS_v2_3.json",
         "results": [
+            "analisis/12_p01c/arithmetic_audit.json",
+            "analisis/12_p01c/errata_cdli.csv",
+            "analisis/11_p08c_confirmatorio/seleccion_publica.json",
+            "analisis/11_p08c_confirmatorio/verdad_sellada.sha256",
             "analisis/11_p08c_confirmatorio/evaluacion.json",
         ],
         "optional": True,
     },
+]
+
+# Orden interno exigido dentro de una versión: (antes, después). Se comprueba con el primer commit que
+# añade cada ruta (archivo o carpeta).
+ORDERING: list[tuple[str, str, str]] = [
+    ("v2.3", "analisis/12_p01c/errata_cdli.csv", "analisis/11_p08c_confirmatorio/seleccion_publica.json"),
+    ("v2.3", "analisis/11_p08c_confirmatorio/verdad_sellada.sha256", "analisis/11_p08c_confirmatorio/lecturas"),
+    ("v2.3", "analisis/11_p08c_confirmatorio/lecturas", "analisis/11_p08c_confirmatorio/verdad_sellada.json"),
 ]
 
 # Registros sellados antes de una lectura ciega: (archivo sellado, archivo con el hash, archivos posteriores).
@@ -89,11 +104,13 @@ BLIND_REGISTRIES: list[dict] = [
         "registry": "analisis/11_p08c_confirmatorio/verdad_sellada.json",
         "hash_file": "analisis/11_p08c_confirmatorio/verdad_sellada.sha256",
         "after": ["analisis/11_p08c_confirmatorio/lecturas"],
+        "registro_revelado_despues": True,
         "optional": True,
     },
 ]
 
 OK, WARN, FAIL, SKIP = "OK", "ADVERTENCIA", "FALLO", "OMITIDO"
+CRLF, LF = b"\r\n", b"\n"
 
 
 @dataclass
@@ -117,6 +134,13 @@ def eol_variants(b: bytes) -> dict[str, str]:
     lf = b.replace(b"\r\n", b"\n")
     crlf = lf.replace(b"\n", b"\r\n")
     return {"LF": sha256_bytes(lf), "CRLF": sha256_bytes(crlf)}
+
+
+def dir_sha256(d: Path) -> str:
+    """Hash de un directorio sellado: SHA-256 de las líneas '<sha256>  <nombre>' ordenadas por nombre.
+    Cada archivo se normaliza a LF antes de hashear (igual en Windows con autocrlf y en Linux)."""
+    lines = [f"{sha256_bytes(p.read_bytes().replace(CRLF, LF))}  {p.name}" for p in sorted(d.iterdir()) if p.is_file()]
+    return sha256_bytes("\n".join(lines).encode())
 
 
 def match_eol(b: bytes, expected: str) -> str | None:
@@ -269,6 +293,10 @@ def check_sealed_code() -> list[Check]:
         code = json.loads(proto.read_text(encoding="utf-8")).get("code_sha256") or {}
         for rel, expected in code.items():
             p = ROOT / rel
+            if p.is_dir():
+                ok = dir_sha256(p) == expected
+                out.append(Check("codigo", f"v{v['version']} {rel}/", OK if ok else FAIL, "directorio = sellado" if ok else "directorio distinto del sellado"))
+                continue
             eol = match_eol(p.read_bytes(), expected) if p.exists() else None
             if eol:
                 out.append(Check("codigo", f"v{v['version']} {rel}", OK, f"actual = sellado ({eol})"))
@@ -321,6 +349,15 @@ def check_chronology() -> list[Check]:
                 out.append(
                     Check("cronologia", f"v{v['version']} {rel}", FAIL, f"resultado {short(res)} NO es posterior al sello {short(freeze)}")
                 )
+    for version, before, after in ORDERING:
+        if not ((ROOT / before).exists() and (ROOT / after).exists()):
+            continue
+        a, b = first_commit_adding(before), first_commit_adding(after)
+        if not a or not b:
+            continue
+        ok = is_strict_ancestor(a, b)
+        out.append(Check("cronologia", f"v{version} {Path(before).name} → {Path(after).name}", OK if ok else FAIL,
+                         f"{short(a)} → {short(b)}" if ok else f"{short(b)} no es posterior a {short(a)}"))
     return out
 
 
@@ -353,12 +390,13 @@ def check_blind_registries() -> list[Check]:
 
 
 # Análisis sellados que se pueden re-ejecutar sobre el corpus: (script, archivos de resultado).
-RERUNNABLE: list[tuple[str, list[str]]] = [
-    ("analisis/05_metrologia_ciega/metrologia_ciega.py", ["analisis/05_metrologia_ciega/resultados.json"]),
-    ("analisis/06_consolidacion_items/p02b_consolidacion_items.py", ["analisis/06_consolidacion_items/resultados.json"]),
-    ("analisis/07_p01b_l2b/l2b.py", ["analisis/07_p01b_l2b/resultados.json"]),
-    ("analisis/09_v2_2/p07b_metrologia_v2_2.py", ["analisis/09_v2_2/p07b_resultados.json"]),
-    ("analisis/09_v2_2/p04b_copias_v2_2.py", ["analisis/09_v2_2/p04b_resultados.json"]),
+RERUNNABLE: list[tuple[list[str], list[str]]] = [
+    (["analisis/05_metrologia_ciega/metrologia_ciega.py", "--run"], ["analisis/05_metrologia_ciega/resultados.json"]),
+    (["analisis/06_consolidacion_items/p02b_consolidacion_items.py", "--run"], ["analisis/06_consolidacion_items/resultados.json"]),
+    (["analisis/07_p01b_l2b/l2b.py", "--run"], ["analisis/07_p01b_l2b/resultados.json"]),
+    (["analisis/09_v2_2/p07b_metrologia_v2_2.py", "--run"], ["analisis/09_v2_2/p07b_resultados.json"]),
+    (["analisis/09_v2_2/p04b_copias_v2_2.py", "--run"], ["analisis/09_v2_2/p04b_resultados.json"]),
+    (["-m", "src.p01c"], ["analisis/12_p01c/arithmetic_audit.json", "analisis/12_p01c/errata_cdli.csv", "analisis/12_p01c/comparacion_v2_0.json"]),
 ]
 
 
@@ -369,9 +407,12 @@ def check_rerun() -> list[Check]:
     if not (RAW / "MANIFEST.json").exists():
         return [Check("reproduccion", "re-ejecución", SKIP, "requiere data/raw/ (corpus CDLI)")]
     env = {**__import__("os").environ, "PYTHONIOENCODING": "utf-8"}
-    for script, results in RERUNNABLE:
+    for argv, results in RERUNNABLE:
+        script = " ".join(argv)
+        if not all((ROOT / r).exists() for r in results):
+            continue
         try:
-            proc = subprocess.run([sys.executable, script, "--run"], cwd=ROOT, capture_output=True, timeout=1800, env=env)
+            proc = subprocess.run([sys.executable, *argv], cwd=ROOT, capture_output=True, timeout=1800, env=env)
         except subprocess.TimeoutExpired:
             out.append(Check("reproduccion", script, FAIL, "tiempo agotado"))
             continue
