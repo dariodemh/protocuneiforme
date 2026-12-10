@@ -83,7 +83,7 @@ Que alguien con acceso a la foto de alta resolución o al RTI del CDLI cuente la
 
 ## 6. Cómo se encontró
 
-Auditoría aritmética automática de las 6 642 tablillas administrativas del CDLI (Uruk V–III), con protocolos pre-registrados (v2.0, SHA-256 `7d5959a1…`; corregida en v2.3 como P01c, `790bb74b…`): 274 ecuaciones exactas no triviales frente a una media de 146 (máximo 225) bajo tablas de factores aleatorias (p ≤ 0,005). Los valores de los signos principales coinciden con Englund 2004a (las fracciones finas provisionales de ŠE, no; no intervienen en estos casos). Esta tablilla es uno de los casi-cuadres de esa auditoría. Repositorio: `analisis/01_metrologia/informe.md` y `analisis/02_auditoria_p01_p04/triaje_visual.md`.
+Auditoría aritmética automática de las 6 642 tablillas administrativas del CDLI (Uruk V–III), con protocolos pre-registrados (v2.0, SHA-256 `7d5959a1…`; corregida en v2.3 como P01c, `790bb74b…`, y en v2.4 como P01d, `0286cf33…`): 274 ecuaciones exactas no triviales frente a una media de 147 (máximo 226) bajo tablas de factores aleatorias (p ≤ 0,005). Los valores de los signos coinciden con Englund 2004a (desde v2.4 también las fracciones finas de ŠE, que no intervienen en estos casos). Esta tablilla es uno de los casi-cuadres de esa auditoría. Repositorio: `analisis/01_metrologia/informe.md` y `analisis/02_auditoria_p01_p04/triaje_visual.md`.
 
 ---
 
@@ -101,6 +101,10 @@ obverse
 reverse
 1. 1(N34) 7(N14) 5(N01) , SZE~a SAL E~a
 ```
+
+![P387744: esquema dibujado a partir del ATF](../../paper/figuras/fig4_P387744_errata.svg)
+
+*Esquema de la transliteración con los signos de la lista de Englund (CC BY), no facsímil. Foto: <https://cdli.earth/artifacts/387744>.*
 
 ## Aritmética (capacidad ŠE: N01 = 1, N14 = 6, N45 = 60, N34 = 180)
 
@@ -148,6 +152,10 @@ Tres pares de lecturas ciegas por modelos de visión, todos de la familia Claude
 | CDLI | [P005476](https://cdli.earth/artifacts/5476) | [P006429](https://cdli.earth/artifacts/6429) |
 | Edición | MSVO 4, 74; Langdon 1924, *Excavations at Kish* I, 99–101, pl. 31 | CUSAS 31, 005 |
 | Procedencia (catálogo) | Kish (Tell Ingharra), excavada | Umma, **incierta**; colección privada ("Anonymous") |
+
+![Anversos de P005476 y P006429 dibujados a partir de su ATF](../../paper/figuras/fig5_P006429_Kish.svg)
+
+*Esquema de las transliteraciones con los signos de la lista de Englund (CC BY), no facsímil.*
 
 - El escaneo exhaustivo de similitud entre los 22 millones de pares de tablillas (Ronda 3) colocó este par en el puesto 2 (coseno de signos 0,974). El ATF de P006429 reproduce **signo por signo el anverso completo** de la tablilla de Kish, incluidos signos raros (`|ZATU651xEN~a|`, `ZATU697~a?`). Única diferencia en el ATF: en la col. 2, l. 2, los dos signos de la casilla aparecen en orden inverso (`|ZATU651xEN~a|# EZEN~b#` frente a `EZEN~b |ZATU651xEN~a|`); el orden de los signos dentro de una casilla no está fijado en el proto-cuneiforme. P006429 marca además daños y restituciones (`[1(N01)]`, `#`) donde la de Kish está entera.
 - El examen visual (Ronda 4) indica dos objetos físicos distintos: la tablilla de Kish está pulida (el CDLI la registra como arcilla; otras fuentes la describen como caliza), y P006429 es de arcilla clara agrietada, con trazos más toscos y solo anverso.

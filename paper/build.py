@@ -22,6 +22,8 @@ def main() -> None:
     (DOCS / "figuras").mkdir(parents=True, exist_ok=True)
     for f in (PAPER / "figuras").glob("*.png"):
         shutil.copy2(f, DOCS / "figuras" / f.name)
+    for f in (PAPER / "figuras").glob("fig[3-9]_*.svg"):  # esquemas de tablillas (paper/tablillas.py)
+        shutil.copy2(f, DOCS / "figuras" / f.name)
     shutil.copy2(PAPER / "estilo.css", DOCS / "articulo.css")
     subprocess.run(
         ["pandoc", str(PAPER / "manuscrito.md"), "--standalone", "--toc", "--toc-depth=2", "--css", "articulo.css",
