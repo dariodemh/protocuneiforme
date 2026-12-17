@@ -18,7 +18,7 @@
 | ¿Pueden lectores automáticos ciegos separar erratas de errores de escriba? | **P08c** (v2.3) | **No todavía**: compuerta de validez no superada (exactitud 0,82 y 0,79 frente a 0,90). No fuerzan sumas (0/12 sham) y sin foto se abstienen; κ = 0,81 entre ellos | negativo informativo |
 | ¿Errata candidata? | P08 piloto + 5c + P08c | **P387744** (CUSAS 31, 111): tres pares de lectores ciegos leen 1(N45) donde el ATF da 2(N45); con ello la cuenta cierra ([esquema](paper/figuras/fig4_P387744_errata.svg)) | exploratorio (lectores Claude) |
 
-El manuscrito completo, con métodos, resultados y límites, está en [`docs/articulo.html`](docs/articulo.html) (fuente: `paper/manuscrito.md`).
+El ensayo interactivo largo (*Lo que suman las tablillas*) está en [`docs/ensayo.html`](docs/ensayo.html), y el informe técnico completo (con métodos, resultados y límites) en [`docs/articulo.html`](docs/articulo.html) (fuente: `paper/manuscrito.md`).
 
 ## Cómo creerle a este repositorio (o no)
 

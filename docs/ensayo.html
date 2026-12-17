@@ -1,0 +1,1281 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lo que suman las tablillas</title>
+<meta name="description" content="Una auditoría aritmética con protocolos congelados, modelos nulos y lectura ciega de las 6.642 tablillas contables proto-cuneiformes de Uruk V–III.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='2' width='24' height='28' rx='6' fill='%23e8dcc8' stroke='%238a5a14' stroke-width='2'/%3E%3Cline x1='6' y1='14' x2='26' y2='14' stroke='%238a5a14' stroke-width='1.4'/%3E%3Ccircle cx='12' cy='8' r='3' fill='%235c3a12'/%3E%3Ccircle cx='19' cy='8' r='1.8' fill='%235c3a12'/%3E%3Cpath d='M10 19l4 2-4 2zM16 19l4 2-4 2z' fill='%235c3a12'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+  /* Ensayo de una columna, como un artículo largo; las figuras se abren más anchas que el texto.
+     Paleta de arcilla cruda, tinta de nogal, lapislázuli y ocre rojo mesopotámico. */
+  :root {
+    --papel: #f7f5f0;
+    --tarjeta: #fffdf8;
+    --tinta: #1d1b18;
+    --gris: #665f56;
+    --regla: #dfd8cc;
+    --suave: #efeae0;
+    --lapiz: #29417d;
+    --terracota: #a13824;
+    --arcilla: #8a5a14;
+    --ev-d: #29417d;
+    --ev-a: #287061;
+    --ev-p: #9e6814;
+    --ev-n: #7b4e44;
+    --ok: #287061;
+    --casi: #a8701a;
+    --mal: #a13824;
+    --serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+    --texto: 680px;
+    --ancho: 1020px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --papel: #161411;
+      --tarjeta: #1f1c17;
+      --tinta: #ece6db;
+      --gris: #a69e90;
+      --regla: #38322a;
+      --suave: #26221c;
+      --lapiz: #98b2ff;
+      --terracota: #ec826d;
+      --arcilla: #d6a257;
+      --ev-d: #98b2ff;
+      --ev-a: #6cc3b0;
+      --ev-p: #e2b25a;
+      --ev-n: #d79c90;
+      --ok: #6cc3b0;
+      --casi: #e2b25a;
+      --mal: #ec826d;
+      color-scheme: dark;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --papel: #161411;
+    --tarjeta: #1f1c17;
+    --tinta: #ece6db;
+    --gris: #a69e90;
+    --regla: #38322a;
+    --suave: #26221c;
+    --lapiz: #98b2ff;
+    --terracota: #ec826d;
+    --arcilla: #d6a257;
+    --ev-d: #98b2ff;
+    --ev-a: #6cc3b0;
+    --ev-p: #e2b25a;
+    --ev-n: #d79c90;
+    --ok: #6cc3b0;
+    --casi: #e2b25a;
+    --mal: #ec826d;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--papel);
+    color: var(--tinta);
+    font-family: var(--serif);
+    font-size: 20px;
+    line-height: 1.62;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 0 72px;
+  }
+
+  .col { max-width: var(--texto); margin-inline: auto; }
+  .ancho { max-width: var(--ancho); margin-inline: auto; }
+  p { margin: 0 0 1.05em; }
+  a { color: var(--lapiz); text-underline-offset: 2px; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--lapiz); outline-offset: 2px; border-radius: 3px; }
+
+  h1, h2, h3 {
+    font-family: var(--serif);
+    font-weight: 500;
+    text-wrap: balance;
+    line-height: 1.15;
+    letter-spacing: -.01em;
+  }
+  h1 { font-size: clamp(40px, 7vw, 66px); margin: 0 0 14px; }
+  h2 { font-size: clamp(28px, 4vw, 38px); margin: 2.2em 0 .6em; }
+  h3 { font-size: 24px; margin: 1.85em 0 .5em; }
+
+  .kicker, .meta, .etq, figcaption, .boton, .ev, .tarjeta, .leyenda, .pie, .resumen-rapido, .h-num, .tabla-wrap {
+    font-family: var(--sans);
+  }
+
+  .kicker {
+    font-size: 13px;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--gris);
+    margin: 52px 0 16px;
+  }
+  .subtitulo {
+    font-size: 24px;
+    line-height: 1.35;
+    color: var(--gris);
+    font-style: italic;
+    margin: 0 0 22px;
+    max-width: 650px;
+  }
+  .meta {
+    font-size: 14px;
+    color: var(--gris);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    border-top: 1px solid var(--regla);
+    padding-top: 12px;
+  }
+  .meta b { color: var(--tinta); font-weight: 500; }
+
+  .tema-btn {
+    font: inherit;
+    color: var(--lapiz);
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .tema-btn:hover { opacity: .8; }
+
+  .num, code {
+    font-family: var(--mono);
+    font-size: .84em;
+    letter-spacing: -.01em;
+  }
+  code {
+    background: var(--suave);
+    padding: .08em .34em;
+    border-radius: 4px;
+  }
+
+  .fila-num {
+    font-family: var(--mono);
+    font-size: 16px;
+    background: var(--suave);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 0 0 1.05em;
+    overflow-x: auto;
+    line-height: 1.55;
+  }
+  .fila-num .dif { color: var(--terracota); font-weight: 600; }
+  .fila-num .ok { color: var(--ok); font-weight: 600; }
+
+  blockquote {
+    margin: 1.4em 0;
+    padding: 0 0 0 20px;
+    border-left: 2px solid var(--arcilla);
+    font-style: italic;
+    color: var(--tinta);
+  }
+  blockquote cite {
+    display: block;
+    font-style: normal;
+    font-family: var(--sans);
+    font-size: 14px;
+    color: var(--gris);
+    margin-top: 6px;
+  }
+
+  hr {
+    border: 0;
+    border-top: 1px solid var(--regla);
+    margin: 54px auto;
+    max-width: var(--texto);
+  }
+
+  /* Resumen rápido */
+  .resumen-rapido {
+    background: var(--tarjeta);
+    border: 1px solid var(--regla);
+    border-left: 4px solid var(--arcilla);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin: 28px auto 34px;
+    font-size: 16px;
+    line-height: 1.58;
+  }
+  .resumen-rapido .etq-res {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--arcilla);
+    margin: 0 0 10px;
+  }
+  .resumen-rapido p.gancho {
+    font-family: var(--serif);
+    font-size: 20px;
+    line-height: 1.45;
+    color: var(--tinta);
+    margin: 0 0 14px;
+  }
+
+  /* Badges de evidencia */
+  .ev {
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 99px;
+    border: 1px solid currentColor;
+    line-height: 1.5;
+    vertical-align: 2px;
+    white-space: nowrap;
+  }
+  .ev-d { color: var(--ev-d); }
+  .ev-a { color: var(--ev-a); }
+  .ev-p { color: var(--ev-p); }
+  .ev-n { color: var(--ev-n); }
+
+  .leyenda {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 14px;
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--gris);
+    margin: 18px 0 14px;
+    padding: 16px 0;
+    border-block: 1px solid var(--regla);
+  }
+  .leyenda .ev { margin-bottom: 6px; }
+
+  /* Índice de tarjetas */
+  .indice {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 12px;
+    margin: 22px 0 12px;
+  }
+  .indice .grupo {
+    grid-column: 1/-1;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--gris);
+    margin-top: 10px;
+  }
+  .tarjeta {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-decoration: none;
+    color: var(--tinta);
+    background: var(--tarjeta);
+    border: 1px solid var(--regla);
+    border-radius: 10px;
+    padding: 14px;
+    transition: border-color .15s, transform .15s;
+  }
+  .tarjeta:hover { border-color: var(--arcilla); transform: translateY(-1px); }
+  .tarjeta .n { font-family: var(--mono); font-size: 12px; color: var(--gris); }
+  .tarjeta .t { font-family: var(--serif); font-size: 18px; line-height: 1.25; }
+  .tarjeta .cifra { font-family: var(--mono); font-size: 13px; color: var(--arcilla); margin-top: auto; padding-top: 4px; }
+  .tarjeta.grande { grid-column: span 2; }
+  @media (max-width: 560px) { .tarjeta.grande { grid-column: span 1; } }
+
+  /* Estructura de hallazgo */
+  .h-num {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--arcilla);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 6px;
+  }
+  .parte { margin: 0 0 .95em; }
+  .parte > .etq {
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: var(--arcilla);
+    margin-right: 8px;
+  }
+
+  /* Figuras y lienzos */
+  figure { margin: 34px auto 38px; max-width: var(--ancho); }
+  figure.texto { max-width: var(--texto); }
+  figure.foto { text-align: center; }
+
+  .hero-wrap {
+    background: #0d0b09;
+    border-radius: 12px;
+    border: 1px solid var(--regla);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    max-width: 820px;
+    margin-inline: auto;
+  }
+  .hero-panel {
+    position: relative;
+    background: #0d0b09;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .hero-panel img {
+    max-height: 430px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 4px;
+  }
+  .hero-tag {
+    font-family: var(--sans);
+    font-size: 12px;
+    color: #c8bfb2;
+    margin-top: 8px;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+  }
+  @media (max-width: 640px) { .hero-wrap { grid-template-columns: 1fr; } }
+
+  .lienzo {
+    background: var(--tarjeta);
+    border: 1px solid var(--regla);
+    border-radius: 12px;
+    padding: 18px;
+    overflow-x: auto;
+  }
+  .lienzo svg { display: block; max-width: 100%; height: auto; margin-inline: auto; }
+  figcaption {
+    font-size: 14.5px;
+    line-height: 1.5;
+    color: var(--gris);
+    margin: 10px auto 0;
+    max-width: var(--texto);
+    text-align: left;
+  }
+  figcaption b { color: var(--tinta); font-weight: 600; }
+
+  .controles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 14px;
+    align-items: center;
+  }
+  .boton {
+    font-size: 13.5px;
+    font-weight: 500;
+    background: var(--papel);
+    color: var(--tinta);
+    border: 1px solid var(--regla);
+    border-radius: 99px;
+    padding: 6px 14px;
+    cursor: pointer;
+    transition: border-color .12s, background .12s;
+  }
+  .boton:hover { border-color: var(--arcilla); }
+  .boton[aria-pressed="true"] {
+    background: var(--tinta);
+    color: var(--papel);
+    border-color: var(--tinta);
+  }
+  .salida {
+    font-family: var(--mono);
+    font-size: 13.5px;
+    color: var(--gris);
+    margin-left: auto;
+  }
+
+  /* Fotos comparadas con esquemas */
+  .par-tablilla {
+    display: grid;
+    grid-template-columns: minmax(0, .92fr) minmax(0, 1.38fr);
+    gap: 16px;
+    align-items: start;
+  }
+  .par-fotos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  .foto-caja {
+    background: #12100d;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid var(--regla);
+  }
+  .foto-caja img {
+    display: block;
+    width: 100%;
+    max-height: 460px;
+    object-fit: contain;
+    border-radius: 4px;
+    margin-inline: auto;
+  }
+  .foto-caja .rotulo {
+    display: block;
+    font-family: var(--sans);
+    font-size: 12.5px;
+    color: #c8bfb2;
+    margin-top: 8px;
+  }
+  .foto-caja .rotulo a { color: #e7c07b; }
+  .esquema-caja {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid var(--regla);
+  }
+  .esquema-caja img { display: block; width: 100%; height: auto; }
+  @media (max-width: 720px) {
+    .par-tablilla, .par-fotos { grid-template-columns: 1fr; }
+  }
+
+  /* Tablas editoriales */
+  .tabla-wrap {
+    margin: 20px auto 26px;
+    overflow-x: auto;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+    line-height: 1.45;
+  }
+  th {
+    text-align: left;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    color: var(--gris);
+    border-bottom: 2px solid var(--regla);
+    padding: 8px 10px;
+  }
+  td {
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--regla);
+    vertical-align: top;
+  }
+  .num-celda { font-family: var(--mono); white-space: nowrap; }
+
+  /* Playground interactivo de signos */
+  .signos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .signo-btn {
+    background: var(--papel);
+    border: 1px solid var(--regla);
+    border-radius: 10px;
+    padding: 10px 8px;
+    cursor: pointer;
+    text-align: center;
+    font-family: var(--sans);
+    color: var(--tinta);
+    transition: border-color .15s, transform .1s;
+  }
+  .signo-btn:hover { border-color: var(--arcilla); transform: translateY(-1px); }
+  .signo-btn .cod { font-family: var(--mono); font-size: 13px; font-weight: 600; display: block; }
+  .signo-btn .val { font-family: var(--mono); font-size: 12px; color: var(--arcilla); display: block; margin-top: 2px; }
+  .signo-btn .cnt { font-family: var(--mono); font-size: 12px; color: var(--gris); display: block; margin-top: 4px; }
+  .signo-btn.activo { border-color: var(--lapiz); box-shadow: 0 0 0 1px var(--lapiz); }
+
+  .barra-suma {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    background: var(--suave);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-family: var(--mono);
+    font-size: 14.5px;
+  }
+  .barra-suma strong { font-size: 19px; color: var(--lapiz); }
+
+  /* Notas y pie */
+  .notas {
+    font-family: var(--sans);
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: var(--gris);
+  }
+  .notas li { margin-bottom: 8px; }
+  .pie {
+    margin-top: 56px;
+    padding-top: 18px;
+    border-top: 1px solid var(--regla);
+    font-size: 13.5px;
+    color: var(--gris);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+  }
+</style>
+</head>
+<body>
+
+<header class="col">
+  <div class="kicker">Ensayo · abierto a revisión especializada · diciembre de 2026</div>
+  <h1>Lo que suman las tablillas</h1>
+  <p class="subtitulo">Una auditoría aritmética, protocolos congelados y lectura ciega de las 6.642 cuentas más antiguas que se conservan</p>
+  <div class="meta">
+    <span><b>dario</b>, con agentes de IA</span>
+    <span>Unos 25 minutos de lectura</span>
+    <a href="index.html">Lector en navegador</a>
+    <a href="articulo.html">Informe técnico</a>
+    <a href="https://github.com/dariodemh/protocuneiforme">Código y datos</a>
+    <a href="#errores">Lo que salió mal ↓</a>
+    <button type="button" class="tema-btn" id="tema-btn" aria-label="Cambiar tema de color" aria-pressed="false">Tema oscuro</button>
+  </div>
+</header>
+
+<figure class="ancho foto">
+  <div class="hero-wrap">
+    <div class="hero-panel">
+      <a href="https://cdli.earth/artifacts/387744" target="_blank" rel="noopener">
+        <img src="https://cdli.earth/dl/photo/P387744.jpg" alt="Fotografía oficial del CDLI de la tablilla proto-cuneiforme P387744 (CUSAS 31, 111), anverso arriba y reverso abajo.">
+      </a>
+      <span class="hero-tag">P387744 · CUSAS 31, 111 (c. 3100 a. C.)</span>
+    </div>
+    <div class="hero-panel">
+      <a href="https://cdli.earth/artifacts/5379" target="_blank" rel="noopener">
+        <img src="https://cdli.earth/dl/photo/P005379.jpg" alt="Fotografía oficial del CDLI de la tablilla proto-cuneiforme P005379 (MSVO 3, 68), una cuenta de cebada con subtotales y gran total.">
+      </a>
+      <span class="hero-tag">P005379 · MSVO 3, 68 (c. 3100 a. C.)</span>
+    </div>
+  </div>
+  <figcaption>Dos cuentas administrativas en arcilla del periodo Uruk III (hacia 3200–3000 a. C.), cargadas directamente desde el <a href="https://cdli.earth" target="_blank" rel="noopener">Cuneiform Digital Library Initiative (CDLI)</a>. Ambas reaparecen más abajo: en la derecha, una réplica independiente destapó un error de nuestro propio código; en la izquierda, la aritmética señaló una posible errata moderna en la segunda línea del anverso.</figcaption>
+</figure>
+
+<main>
+  <aside class="col resumen-rapido" aria-label="Resumen">
+    <div class="etq-res">Resumen</div>
+    <p class="gancho">Antes de que hubiera literatura, leyes o poesía escrita, hubo hojas de cálculo en barro. Auditamos con aritmética racional exacta las 6.642 tablillas administrativas proto-cuneiformes de Uruk V–III transliteradas en el CDLI.</p>
+    <p>Cada hipótesis se congeló con su huella SHA-256 antes de tocar el corpus, se enfrentó a modelos nulos y pasó por jueces externos que no compartían nuestras suposiciones: una réplica en sala limpia, un cotejo bibliográfico contra los PDFs originales de Englund y Monaco, lectores ciegos aislados sobre fotografías y dos rondas de verificación numérica.</p>
+    <p>Si prefieres explorar los datos directamente, puedes abrir el <a href="index.html">lector interactivo de tablillas</a>, leer el <a href="articulo.html">informe técnico completo</a> o revisar el <a href="https://github.com/dariodemh/protocuneiforme/blob/main/analisis/08_dossier_colacion/dossier.md">dossier de colación para el CDLI</a>.</p>
+  </aside>
+
+  <section class="col" id="version-corta">
+    <h2>La versión corta</h2>
+
+    <p>En el sur de Mesopotamia, entre los años 3350 y 3000 antes de nuestra era, los administradores de los templos de Uruk, Jemdet Nasr y Kish inventaron la escritura para no perder el hilo de la cebada, las ovejas, las raciones de cerveza y los campos de cultivo. Casi nueve de cada diez tablillas de esa época no cuentan mitos ni hazañas de reyes: son recibos, listas y totales impresos en arcilla húmeda con dos estiletes de caña.</p>
+
+    <p>Las ~7.400 transliteraciones abiertas del <a href="https://cdli.earth" target="_blank" rel="noopener">Cuneiform Digital Library Initiative (CDLI)</a> permiten hacer hoy algo que en papel era impracticable: comprobar, con aritmética racional exacta y en segundos, si las cuentas de todo el corpus cierran — y qué nos dicen las que no cierran.</p>
+
+    <p>Pero un corpus antiguo es una máquina de espejismos. Si uno busca sumas, encuentra sumas; si busca erratas mirando una foto sabiendo qué cifra quiere ver, la ve. Por eso este proyecto se construyó al revés: congelamos cinco versiones sucesivas de protocolos (<span class="num">v2.0</span> a <span class="num">v2.4</span>) antes de correr el código, medimos cada positivo contra tablas metrológicas aleatorias y sometimos nuestros propios resultados a jueces externos. La mitad de las correcciones importantes del trabajo salieron de ahí.</p>
+
+    <p>Estos son los resultados, positivos y negativos. Cada tarjeta lleva a su sección.</p>
+
+    <div class="indice">
+      <div class="grupo">Aritmética y metrología</div>
+      <a class="tarjeta grande" href="#h1">
+        <span class="n">P01d · v2.4</span>
+        <span class="ev ev-d">Indicio fuerte</span>
+        <span class="t">Las cuentas cierran mucho más allá del azar</span>
+        <span class="cifra">274 exactas vs. máx. nulo 226 (p ≤ 0,005)</span>
+      </a>
+      <a class="tarjeta" href="#h2">
+        <span class="n">P07b · v2.2</span>
+        <span class="ev ev-d">Indicio fuerte en S</span>
+        <span class="t">El corpus recupera sus propios números sin tabla</span>
+        <span class="cifra">N14=10 · N34=60 · N48=600 (falla fuera de S)</span>
+      </a>
+
+      <div class="grupo">Copias, catálogo y arcilla</div>
+      <a class="tarjeta grande" href="#h3">
+        <span class="n">P04b + 22M pares</span>
+        <span class="ev ev-a">Indicio / Curaduría</span>
+        <span class="t">La tablilla de Kish reaparece en una colección privada</span>
+        <span class="cifra">P006429 copia signo por signo a P005476 (1924)</span>
+      </a>
+      <a class="tarjeta" href="#h4">
+        <span class="n">P08c + P387744</span>
+        <span class="ev ev-n">Negativo informativo</span>
+        <span class="t">Los lectores ciegos aún no pasan el umbral de 0,90</span>
+        <span class="cifra">Opus 0,82 · Sonnet 0,79 · 0/12 sham · P387744 candidata</span>
+      </a>
+
+      <div class="grupo">Resultados negativos y límites</div>
+      <a class="tarjeta" href="#h5">
+        <span class="n">P02 / P02b</span>
+        <span class="ev ev-n">Negativo</span>
+        <span class="t">No hay cadenas de consolidación detectables</span>
+        <span class="cifra">12 enlaces vs. 22 esperados · 0 tras BH</span>
+      </a>
+      <a class="tarjeta" href="#h5">
+        <span class="n">P09 · v2.4</span>
+        <span class="ev ev-n">No evaluable</span>
+        <span class="t">Las fracciones finas de cebada no se verifican aquí</span>
+        <span class="cifra">15/16 ecuaciones no dependen de sus valores</span>
+      </a>
+      <a class="tarjeta" href="#errores">
+        <span class="n">P03 + D1–D24</span>
+        <span class="ev ev-p">Autocrítica</span>
+        <span class="t">Doce afirmaciones propias corregidas o retiradas</span>
+        <span class="cifra">P03 retirado · bug L2g · P006250 rebajada</span>
+      </a>
+    </div>
+
+    <div class="leyenda" aria-label="Escala de evidencia">
+      <div><span class="ev ev-d">Indicio fuerte</span><br>Supera el modelo nulo bajo protocolo congelado por SHA-256 y se sostiene tras revisión externa o réplica.</div>
+      <div><span class="ev ev-a">Indicio</span><br>Señal robusta sobre los datos que requiere comprobación física o editorial externa.</div>
+      <div><span class="ev ev-p">Exploratorio</span><br>Observación fuera de protocolo confirmatorio o sujeta a compuerta no superada.</div>
+      <div><span class="ev ev-n">Negativo</span><br>Ausencia de señal estadística, límite de potencia o instrumento que aún no supera su calibración.</div>
+    </div>
+  </section>
+
+  <hr>
+
+  <section class="col" id="como-funciona">
+    <h2>Cómo se escribía un número en el 3200 a. C.</h2>
+
+    <p>Si uno está acostumbrado al sistema decimal moderno, el proto-cuneiforme da un golpe de realidad en el primer minuto: <strong>no tenía un solo sistema de números, sino más de una docena</strong>. El mismo signo físico cambiaba de valor según lo que se estuviera contando.</p>
+
+    <p>Los escribas no dibujaban los numerales con la punta fina del estilete: los <em>imprimían</em> en la arcilla con el extremo redondo. Con un estilete pequeño y otro grande, y dos ángulos de la mano (oblicuo para dejar una cuña en forma de «D», vertical para dejar un círculo), formaban casi toda la aritmética del templo:</p>
+
+    <ul>
+      <li><code>N01</code> — cuña oblicua pequeña (siempre vale <strong>1</strong> unidad base).</li>
+      <li><code>N14</code> — círculo pequeño: vale <strong>10</strong> si cuentas ovejas (sistema <b>S</b>), <strong>6</strong> si cuentas cebada (sistema <b>ŠE</b>) y <strong>18</strong> si mides campos (sistema <b>GAN2</b>).</li>
+      <li><code>N34</code> — cuña oblicua grande: vale <strong>60</strong> en S, pero <strong>180</strong> en ŠE.</li>
+      <li><code>N45</code> — círculo grande: vale <strong>3.600</strong> en S, apenas <strong>60</strong> en ŠE y <strong>1.080</strong> iku en GAN2.</li>
+      <li><code>N48</code> — cuña grande con un círculo pequeño impreso dentro: <strong>600</strong> en S y <strong>1.800</strong> en ŠE.</li>
+    </ul>
+
+    <p>Ese detalle explica por qué un programa ingenuo se equivoca de inmediato: antes de sumar una tablilla, hay que saber en qué sistema metrológico vive. Prueba abajo cómo cambia el valor de exactamente las mismas impresiones al cambiar de sistema — o carga el anverso real de la tablilla <code>P387744</code>.</p>
+  </section>
+
+  <figure class="ancho" id="fig-metro">
+    <div class="lienzo">
+      <div class="controles">
+        <button class="boton" data-sys="S" aria-pressed="true">Sistema S (objetos)</button>
+        <button class="boton" data-sys="SE" aria-pressed="false">Sistema ŠE (cebada)</button>
+        <button class="boton" data-sys="GAN2" aria-pressed="false">Sistema GAN2 (superficie)</button>
+        <button class="boton" id="btn-p387744">Cargar P387744 obv 2</button>
+        <button class="boton" id="btn-reset-metro">Reiniciar</button>
+      </div>
+      <div class="signos-grid" id="signos-grid"></div>
+      <div class="barra-suma" id="barra-suma"></div>
+    </div>
+    <figcaption><b>Figura 1 (interactiva).</b> Pulsa cualquier signo para añadir impresiones (clic derecho o «Reiniciar» para limpiar) y cambia de sistema metrológico. Un solo círculo grande <code>N45</code> vale <span class="num">3.600</span> en S, <span class="num">60</span> en ŠE y <span class="num">1.080</span> en GAN2. Valores confirmados con Englund (2004a, figs. 4a–4b) y la wiki del CDLI.</figcaption>
+  </figure>
+
+  <hr>
+
+  <section class="col" id="metodo">
+    <h2>Los datos, el parser perdido y el problema del azar</h2>
+
+    <p>Partimos de la exportación completa del CDLI para los periodos Uruk V, IV y III (descargada el 9 de diciembre de 2026; huella combinada <code>6d39080f…</code>): <strong>8.026 artefactos</strong>, de los cuales <strong>7.417</strong> tienen transliteración ATF y <strong>6.642</strong> son tablillas administrativas reales (4.677 de Uruk III, 1.823 de Uruk IV y 142 de Uruk V; se excluyen listas léxicas, sellos y enlaces compuestos <code>&gt;&gt;Q</code>).</p>
+
+    <p>El primer golpe de humildad ocurrió antes de formular ninguna hipótesis. Al auditar el texto crudo en la Ronda 0, descubrimos que nuestro parser inicial descartaba en silencio el <strong>20,2 % de las líneas</strong> (8.520 de 42.109) y el <strong>25,6 % de los numerales</strong> porque no reconocía subcasos (<code>1.a</code>, <code>1.b1</code>), variantes de signo (<code>~a</code>, <code>@f</code>) ni compuestos. Además, marcaba como «rota» al 84 % del corpus mezclando daño textual con daño numérico real (55 %). La reescritura v2.0 bajó la pérdida a <strong>0,0 %</strong> (42.109 / 42.109 líneas).</p>
+
+    <h3>Cómo evitar engañarse con 200 tablas falsas</h3>
+
+    <p>Que muchas tablillas sumen bien no basta: si una cuenta tiene solo cuñas <code>N01</code> (por ejemplo, <code>2 + 3 = 5</code>), cerrará con <em>cualquier</em> tabla metrológica del universo. De hecho, <strong>116 de nuestras 274 ecuaciones exactas</strong> cierran con el 100 % de las tablas aleatorias. Solo <strong>38 ecuaciones</strong> cierran en un 5 % de las tablas nulas o menos: ahí vive casi toda la información metrológica real.</p>
+
+    <p>Para no atribuir mérito a coincidencias triviales, enfrentamos la tabla real a <strong>200 tablas metrológicas aleatorias</strong> que respetan el orden creciente de los signos (un círculo grande siempre vale más que uno pequeño), y contamos cuántas ecuaciones no triviales cierran por pura suerte. Puedes repetir la comparación aquí abajo.</p>
+  </section>
+
+  <figure class="ancho" id="fig-azar">
+    <div class="lienzo">
+      <div class="controles">
+        <button class="boton" data-nivel="AH" aria-pressed="true">Niveles A + H (274 exactas)</button>
+        <button class="boton" data-nivel="A" aria-pressed="false">Solo Nivel A sin daño (176 exactas)</button>
+        <button class="boton" id="btn-barajar">Resimular 200 tablas nulas</button>
+        <span class="salida" id="azar-salida">p ≤ 0,005 (mínimo alcanzable)</span>
+      </div>
+      <svg id="svg-azar" viewBox="0 0 880 280" role="img" aria-label="Distribución de ecuaciones exactas en 200 tablas metrológicas aleatorias frente al valor observado con la tabla de Englund."></svg>
+    </div>
+    <figcaption><b>Figura 2 (interactiva).</b> Ecuaciones exactas no triviales en P01d (protocolo v2.4). Las barras grises ilustran la dispersión de 200 tablas metrológicas aleatorias con orden creciente de signos (en A+H: media <span class="num">147,3</span>, máximo <span class="num">226</span>; en Nivel A: media <span class="num">98,2</span>, máximo <span class="num">152</span>). La línea vertical azul marca el valor real con las tablas publicadas (<span class="num">274</span> y <span class="num">176</span>). Ninguna tabla aleatoria se acerca: <span class="num">p = 0,004975</span>, el límite inferior con 200 permutaciones.</figcaption>
+  </figure>
+
+  <section class="col">
+    <h3>La disciplina de congelar antes de mirar</h3>
+    <p>Ninguna hipótesis se ajustó en silencio después de ver los números. Cada ronda selló su protocolo y los hashes SHA-256 de sus scripts en <code>protocolos/</code> antes de correr sobre el corpus, y <code>python -m src.verify</code> comprueba mecánicamente en el historial de git que el commit del sello precede al commit de los resultados (la única excepción, v2.2, está declarada como desviación D12 y se reproduce byte a byte). Tres versiones (<span class="num">v2.1</span>, <span class="num">v2.3</span> y <span class="num">v2.4</span>) pasaron además por revisiones adversariales que frenaron el congelamiento hasta corregir bloqueantes reales.</p>
+  </section>
+
+  <hr>
+
+  <section class="col" id="h1">
+    <span class="h-num">Hallazgo 1 · P01 → P01c → P01d (v2.4)</span>
+    <h2>Las cuentas cierran — y una réplica en sala limpia nos descubrió un bug</h2>
+    <p><span class="ev ev-d">Indicio fuerte</span></p>
+
+    <p class="parte"><span class="etq">Qué encontramos.</span> De las 6.642 tablillas administrativas, 201 permiten comparar anverso y reverso sin daño numérico duro (115 en Nivel A, completamente intactas en sus cifras). Con aritmética racional exacta (<code>fractions.Fraction</code>), <strong>129 cierran exactas</strong> (78 en Nivel A) y 72 no. Sumando las ecuaciones dentro de cada casilla (total de subcaso <code>X.a = Σ X.b…</code>; 150 exactas), resultan <strong>274 ecuaciones exactas no triviales</strong> frente a una media nula de 147,3 y un máximo de 226 (<span class="num">p ≤ 0,005</span>).</p>
+
+    <p class="parte"><span class="etq">El error que ningún test vio.</span> En nuestra versión v2.0 teníamos 11 tests en verde y 108 tablillas exactas. Entonces encargamos una <strong>réplica en sala limpia</strong>: un agente sin acceso a <code>src/</code>, a los resultados ni a los tests reimplementó P01 leyendo solo el texto congelado del protocolo. Coincidió en 201/201 niveles de daño, pero <strong>23 tablillas que nosotros llamábamos «errores» cerraron exactas en la réplica</strong>. El motivo era evidente en cuanto se miró <code>P005379</code>: el reverso tenía dos subtotales (48 y 24) y además un gran total (72) igual al anverso, de modo que la suma bruta del reverso era el doble del anverso (144 vs. 72). Nuestro código v2.0 solo había programado una variante parcial de esa estructura (D18); los tests no lo detectaron porque compartían exactamente la misma suposición que el autor.</p>
+
+    <p class="parte"><span class="etq">Qué falta.</span> Las 72 discrepancias restantes no son 72 errores de escriba: 27 son reversos que continúan la lista sin totalizar y solo 25 tienen pinta de error pequeño. Falta modelar convenciones contables descritas por Monaco (2005), como las entradas <code>BA KI</code> o valores de referencia fraccionarios que quedan fuera del total, antes de calcular una tasa real de «error humano» del escriba.</p>
+  </section>
+
+  <figure class="ancho" id="fig-p005379">
+    <div class="lienzo">
+      <div class="par-tablilla">
+        <div class="foto-caja">
+          <a href="https://cdli.earth/artifacts/5379" target="_blank" rel="noopener">
+            <img src="https://cdli.earth/dl/photo/P005379.jpg" alt="Fotografía CDLI de P005379 (MSVO 3, 68)" loading="lazy">
+          </a>
+          <span class="rotulo">Fotografía oficial en <a href="https://cdli.earth/artifacts/5379" target="_blank" rel="noopener">CDLI P005379</a></span>
+        </div>
+        <div class="esquema-caja">
+          <img src="figuras/fig3_P005379_L2g.svg" alt="Esquema ATF de P005379 mostrando los subtotales 48 y 24 y el gran total 72.">
+        </div>
+      </div>
+    </div>
+    <figcaption><b>Figura 3.</b> <code>P005379</code> (MSVO 3, 68): el ejemplo canónico de la estructura <code>L2g</code> que rescató la réplica en sala limpia. El anverso suma 72; el reverso anota dos subtotales (<span class="num">48</span> y <span class="num">24</span>) y un gran total (<span class="num">72</span>). En v2.0 aparecía como descuadre; en P01c y P01d cierra exacta. Derecha: esquema generado automáticamente desde el ATF con los glifos de Englund (CC BY).</figcaption>
+  </figure>
+
+  <hr>
+
+  <section class="col" id="h2">
+    <span class="h-num">Hallazgo 2 · P07 → P07b (v2.2)</span>
+    <h2>Descifrar los valores de los signos sin tabla previa — y ver dónde falla</h2>
+    <p><span class="ev ev-d">Indicio fuerte en S</span> <span class="ev ev-n">No fiable fuera de S</span></p>
+
+    <p class="parte"><span class="etq">Qué encontramos.</span> Si escondemos por completo las tablas de Englund y dejamos que cada ecuación con un solo signo desconocido «vote» por su valor (contando votos por clúster independiente de copias, no por tablilla repetida), la aritmética del corpus recupera sola el núcleo del sistema sexagesimal <b>S</b>: <strong>N14 = 10</strong> (56 unidades independientes vs. máx. nulo 11), <strong>N34 = 60</strong> (15 vs. máx. 6) y <strong>N48 = 600</strong> (3 vs. máx. 2), todos con <span class="num">p &lt; 10⁻⁴</span>. Son idénticos a los publicados por Englund (2004a).</p>
+
+    <p class="parte"><span class="etq">Cuando los datos corrigen la memoria.</span> En la Ronda 1, antes de acceder a los PDFs de Englund, nuestra tabla «de memoria» había invertido <code>N45 = 600</code> y <code>N48 = 3.600</code>. Tres sumas reales del corpus (<code>P003199</code>, <code>P002821</code>, <code>P003499</code>) y la votación ciega de P07 nos obligaron a darles la vuelta: <code>N48 = 600</code> y <code>N45 = 3.600</code>. Cuando en la Ronda 7b el juez de literatura renderizó las figuras 4a y 4b de Englund (2004a), confirmó que los datos tenían razón y nuestra memoria estaba al revés.</p>
+
+    <p class="parte"><span class="etq">Dónde falla el método (y por qué importa contarlo).</span> Un algoritmo sin controles positivos ni negativos es peligroso. En la primera versión (v2.1), el control negativo <b>EN</b> (cuyo reverso no es un total) falló porque 8 tablillas de un mismo lote tenían una equivalencia <code>1 N07~a ↔ 1 N08</code> que el algoritmo confundió con valor 1; al excluir sustituciones 1 a 1 en P07b, el control EN quedó limpio (0 falsos positivos). Pero fuera de <b>S</b> el método sigue sin ser fiable: en <b>GAN2</b> propone <code>N14 = 10</code> (<span class="num">q = 0,003</span>) cuando el valor publicado es <strong>18</strong> (por mezcla de conteos discretos en tablillas de tierras), y en <b>ŠE</b> los pocos votos favorecen 10 sobre el 6 publicado. Moraleja: la recuperación sin tabla solo merece confianza donde un control la valida.</p>
+  </section>
+
+  <figure class="ancho" id="fig-p07">
+    <div class="lienzo">
+      <div class="controles">
+        <button class="boton" data-p07="S" aria-pressed="true">Sistema S (acierta 3/3)</button>
+        <button class="boton" data-p07="GAN2" aria-pressed="false">GAN2 (propone 10 vs. 18)</button>
+        <button class="boton" data-p07="SE" aria-pressed="false">ŠE (no recupera 6)</button>
+        <button class="boton" data-p07="EN" aria-pressed="false">Control negativo EN (limpio)</button>
+      </div>
+      <svg id="svg-p07" viewBox="0 0 880 250" role="img" aria-label="Comparación de votos por unidades independientes frente al nulo en P07b."></svg>
+    </div>
+    <figcaption><b>Figura 4 (interactiva).</b> Resultado de P07b (metrología sin valores) por sistema. En <b>S</b>, las unidades independientes que votan por <span class="num">10</span>, <span class="num">60</span> y <span class="num">600</span> superan el máximo de 10.000 sorteos nulos. Al cambiar a <b>GAN2</b> o <b>ŠE</b> se ve sin maquillaje dónde el método produce un falso valor o se queda sin potencia.</figcaption>
+  </figure>
+
+  <hr>
+
+  <section class="col" id="h3">
+    <span class="h-num">Hallazgo 3 · P04b + escaneo de 22 millones de pares</span>
+    <h2>La tablilla de Kish en una colección privada</h2>
+    <p><span class="ev ev-a">Indicio / Señal curatorial</span></p>
+
+    <p class="parte"><span class="etq">Qué encontramos.</span> Sobre los 803.266 pares de tablillas del mismo periodo con al menos tres líneas numéricas, P04b recupera sin supervisión cuatro pares que sobreviven a la corrección hipergeométrica (<span class="num">log₁₀ q</span> de −4,6 a −1,8): <code>P325217 / P325487</code> (texto idéntico; ya anotado como duplicado en el CDLI, aunque con grosores distintos de 11 y 22 mm), <code>P003531 / P003587</code> (borrador y copia de Uruk, figurados juntos en Englund 1998, fig. 57) y dos pares de un trío de plantillas de Jemdet Nasr.</p>
+
+    <p class="parte"><span class="etq">La sorpresa del puesto #2 entre 22 millones.</span> Cuando extendimos la búsqueda en la Ronda 3 (exploratoria) a los <strong>22.054.761 pares</strong> posibles de las 6.642 tablillas en 0,59 segundos, saltó en el segundo lugar global (<span class="num">coseno de signos = 0,974</span>) un emparejamiento que no hemos visto citado en ninguna publicación: <strong>P006429</strong> (<em>CUSAS 31, 005</em>, colección privada «Anonymous», procedencia incierta «Umma») y <strong>P005476</strong> (<em>MSVO 4, 74</em>), la famosísima <strong>tablilla de Kish</strong> excavada y publicada por Stephen Langdon en 1924.</p>
+
+    <p class="parte"><span class="etq">Por qué llama la atención.</span> El anverso transliterado de <code>P006429</code> reproduce <strong>signo por signo y casilla por casilla</strong> el anverso completo de la tablilla de Kish, incluidos signos raros como <code>|ZATU651xEN~a|</code> y <code>ZATU697~a?</code> (la única diferencia textual es el orden de dos signos dentro de la casilla col. 2, l. 2, un orden no fijado en proto-cuneiforme, además de marcas editoriales de daño y restitución). Y basta mirar las dos fotografías juntas: la tablilla de Kish es una pieza pulida y nítida (descrita en fuentes secundarias como piedra caliza), mientras que <code>P006429</code> es un trozo de arcilla clara agrietada, de trazos toscos y sin reverso, donde hasta las grietas caen sobre la zona erosionada del original.</p>
+
+    <p class="parte"><span class="etq">Qué falta.</span> Una pieza del mercado de antigüedades, sin excavación documentada, que copia exactamente el texto de un icono publicado en 1924 es una señal clásica de <strong>posible réplica moderna</strong>. Las alternativas honestas son una copia antigua (escolar o de archivo) o un cruce de datos en la edición. No pudimos leer la reseña de <em>CUSAS 31</em> de Lecompte (2023); el caso queda documentado en el dossier para que la curaduría del CDLI y los editores de <em>CUSAS 31</em> lo examinen directamente.</p>
+  </section>
+
+  <figure class="ancho" id="fig-kish">
+    <div class="lienzo">
+      <div class="par-fotos">
+        <div class="foto-caja">
+          <a href="https://cdli.earth/artifacts/5476" target="_blank" rel="noopener">
+            <img src="https://cdli.earth/dl/photo/P005476.jpg" alt="Fotografía CDLI de la tablilla de Kish (P005476, MSVO 4, 74)" loading="lazy">
+          </a>
+          <span class="rotulo">Original excavado (Kish, 1924): <a href="https://cdli.earth/artifacts/5476" target="_blank" rel="noopener">CDLI P005476</a></span>
+        </div>
+        <div class="foto-caja">
+          <a href="https://cdli.earth/artifacts/6429" target="_blank" rel="noopener">
+            <img src="https://cdli.earth/dl/photo/P006429.jpg" alt="Fotografía CDLI de P006429 (CUSAS 31, 005)" loading="lazy">
+          </a>
+          <span class="rotulo">Colección privada («Umma» incierta): <a href="https://cdli.earth/artifacts/6429" target="_blank" rel="noopener">CDLI P006429</a></span>
+        </div>
+      </div>
+      <div class="esquema-caja">
+        <img src="figuras/fig5_P006429_Kish.svg" alt="Comparación esquemática casilla por casilla del ATF de P005476 y P006429.">
+      </div>
+    </div>
+    <figcaption><b>Figura 5.</b> La tablilla de Kish (izquierda) frente a <code>P006429</code> (derecha), cargadas directamente desde el CDLI. Nótese la misma mano <code>SZU</code> arriba a la derecha, el mismo signo compuesto en el centro derecha, el mismo pie <code>DU</code> abajo a la derecha y la misma cabeza + marco arriba a la izquierda. Abajo: esquemas ATF generados automáticamente con los glifos de Englund (CC BY).</figcaption>
+  </figure>
+
+  <hr>
+
+  <section class="col" id="h4">
+    <span class="h-num">Hallazgo 4 · P08c (v2.3) + caso P387744 y P006250</span>
+    <h2>¿Error de hace 5.000 años o errata de hoy? La lectura ciega de la arcilla</h2>
+    <p><span class="ev ev-n">Negativo informativo (P08c)</span> <span class="ev ev-p">Errata candidata (P387744)</span></p>
+
+    <p class="parte"><span class="etq">Por qué la lectura no ciega miente.</span> Cuando una cuenta no cierra por 2 unidades, como en <code>P006250</code> (<span class="num">11.738</span> frente a <span class="num">11.740</span>), la tentación de abrir la foto y «ver» las dos cuñas que faltan es enorme. Nos pasó en la Ronda 4: un modelo que sabía que buscaba 8 cuñas en <code>obv 1.3</code> vio «7 claras + una 8.ª somera». Cuando después mostramos esa misma foto a lectores ciegos que no conocían las cifras ni el descuadre, contaron <strong>6 cuñas</strong> (igual que el ATF) y señalaron el lugar verdaderamente ambiguo: <code>obv 2.1</code>, cuyas cuñas giran hacia el canto derecho de la tablilla. Esa lección nos obligó a construir un experimento ciego en serio.</p>
+
+    <p class="parte"><span class="etq">El experimento P08c (v2.3).</span> Tras tres rondas de revisión adversarial —que detectaron, entre otras cosas, que un subagente lanzado dentro del repositorio recibe <code>AGENTS.md</code> y deja de ser ciego—, diseñamos <strong>P08c</strong>: 53 tablillas anonimizadas (6 discrepancias frescas nunca vistas, 15 previas, 20 controles exactos y 12 tablillas trampa <em>sham</em> donde ocultamos una línea de 1–2 unidades para cazar a cualquier lector que forzara sumas). Dos modelos aislados (Claude Opus 5.5 y Claude Sonnet 5.5) recibieron cada foto en una carpeta vacía, sin herramientas, sin MCP y sin saber si la cuenta sumaba. La correspondencia código → tablilla quedó sellada con su SHA-256 antes de la primera lectura.</p>
+
+    <p class="parte"><span class="etq">El veredicto honesto: todavía no sirven.</span> La compuerta pre-registrada exigía exactitud ≥ 0,90 en los 20 controles. <strong>No se superó</strong>: Opus logró <strong>0,82</strong> (105/128) y Sonnet <strong>0,79</strong> (56/71, con solo 35 % de cobertura), y en 3 de 20 controles ambos se equivocaron en el mismo sitio (límite: ≤ 2). Por eso la prueba primaria quedó <code>no_interpretable</code>. Pero el negativo está acotado: <strong>0 de 12 tablillas <em>sham</em> tuvieron cierres forzados</strong> (los lectores no inventan números para que cuadre) y su acuerdo mutuo fue alto (<span class="num">κ = 0,81</span>). Un benchmark exploratorio adicional con <strong>DeepSeek V4.1 Flash</strong> (vía OpenCode Go CLI, completamente aislado) mostró en los primeros controles el mismo techo por otro flanco: mucha mayor cobertura (~85 %), pero menor exactitud (~0,52) por exceso de confianza en marcas pequeñas.</p>
+
+    <p class="parte"><span class="etq">La excepción que merece lupa: P387744 (CUSAS 31, 111).</span> En esta tablilla de cebada, el ATF suma <strong>287</strong> en el anverso y <strong>227</strong> en el reverso: sobra exactamente un círculo grande <code>N45</code> (<span class="num">60</span>). Antes de ver ninguna foto, la aritmética predijo que cambiar <code>2(N45)</code> por <code>1(N45)</code> en <code>obv 1</code> o <code>obv 2</code> cerraba la cuenta. En <code>obv 2</code>, los tres pares de lectores ciegos de Claude, el lector aislado de otra familia (DeepSeek V4.1 Flash, confianza <code>alta</code>) y nuestra inspección visual directa (no ciega, declarada explícitamente) ven exactamente lo mismo sobre arcilla prístina: <strong>un solo círculo grande <code>1(N45)</code></strong>, con la espiga <code>SZE~a</code> ocupando limpiamente el espacio donde habría ido un segundo círculo. Con esa lectura, la cuenta de hace 5.100 años cierra al centímetro:</p>
+
+    <div class="fila-num">
+      obv 1: 2(N45) 1(N14) 3(N01) = 129<br>
+      obv 2: <span class="dif">2(N45)</span> → <span class="ok">1(N45)</span> 4(N14) = <span class="dif">144</span> → <span class="ok">84</span><br>
+      obv 3: 2(N14) 2(N01) = 14<br>
+      ────────────────────────────────────────<br>
+      Σ anverso = <span class="ok">129 + 84 + 14 = 227</span> &nbsp;|&nbsp; rev 1: 1(N34) 7(N14) 5(N01) = <span class="ok">227</span>
+    </div>
+
+    <p class="parte"><span class="etq">Qué falta.</span> Incluso cuando la foto parece cristalina, una lectura sobre imagen web no sustituye la colación humana sobre fotografía de alta resolución o RTI. El siguiente paso ya tiene toda la infraestructura construida: pasar exactamente los mismos esqueletos anónimos, controles y <em>sham</em> de P08c a un asiriólogo humano.</p>
+  </section>
+
+  <figure class="ancho" id="fig-p387744">
+    <div class="lienzo">
+      <div class="par-tablilla">
+        <div class="foto-caja">
+          <a href="https://cdli.earth/artifacts/387744" target="_blank" rel="noopener">
+            <img src="https://cdli.earth/dl/photo/P387744.jpg" alt="Fotografía CDLI de P387744 (CUSAS 31, 111)" loading="lazy">
+          </a>
+          <span class="rotulo">Mira la 2.ª fila del anverso (arriba): 1 círculo grande + 4 pequeños · <a href="https://cdli.earth/artifacts/387744" target="_blank" rel="noopener">CDLI P387744</a></span>
+        </div>
+        <div class="esquema-caja">
+          <img src="figuras/fig4_P387744_errata.svg" alt="Esquema ATF de P387744 resaltando la línea 2 del anverso donde el ATF dice 2(N45).">
+        </div>
+      </div>
+    </div>
+    <figcaption><b>Figura 6.</b> <code>P387744</code> (CUSAS 31, 111). En la segunda banda del anverso (izquierda) se aprecia un único círculo grande <code>N45</code> encima de la espiga de cebada <code>SZE~a</code>, seguido de cuatro círculos pequeños <code>N14</code> en 2×2. El ATF actual translitera <code>2(N45)</code> (resaltado a la derecha), lo que produce un descuadre exacto de −60. Caso exploratorio incluido en el dossier para colación humana.</figcaption>
+  </figure>
+
+  <figure class="texto" id="fig-p08c-barras">
+    <div class="lienzo">
+      <img src="figuras/fig2_p08c_exactitud_lectores.png" alt="Gráfico de exactitud en controles de los lectores de P08c frente a la compuerta de 0,90." style="width:100%;height:auto;display:block;border-radius:6px;">
+    </div>
+    <figcaption><b>Figura 7.</b> Exactitud por token en los 20 controles exactos de P08c (Opus 5.5 y Sonnet 5.5) frente al umbral pre-registrado de <span class="num">0,90</span>. Ambos quedaron por debajo, con intervalos de confianza de Wilson que no alcanzan la compuerta.</figcaption>
+  </figure>
+
+  <hr>
+
+  <section class="col" id="h5">
+    <span class="h-num">Hallazgo 5 · P02, P02b, P03 y P09</span>
+    <h2>Lo que no encontramos (y por qué vale tanto como lo positivo)</h2>
+    <p><span class="ev ev-n">Resultados negativos y límites</span></p>
+
+    <p>Un proyecto que solo cuenta sus aciertos oculta el tamaño del colador. Tres preguntas importantes dieron negativo o resultaron no evaluables con este corpus:</p>
+
+    <ul>
+      <li><strong>No hay cadenas estadísticas de consolidación entre tablillas (P02 / P02b).</strong> Buscamos totales de reverso que reaparecieran como partida en otra tablilla con los mismos signos de producto o institución. Sobre 664 pares compatibles aparecieron <strong>12 enlaces frente a 22 esperados por azar</strong> (<span class="num">p = 0,99</span>; <strong>0 pares</strong> sobreviven a Benjamini-Hochberg). Esto encaja con Englund (2004a, 2011), que señala que los documentos primarios que sobreviven junto a su resumen son raros en el corpus. Incluso el célebre par de Kushim (<code>P005375 / P005374</code>), que en la Ronda 3 nos ilusionó como «recopia de 4 partidas», resultó compartir los números pero cambiar las etiquetas en 2 de las 4 partidas: un eco numérico, no una consolidación probada.</li>
+      <li><strong>Las fracciones finas de cebada no se pueden verificar aquí (P09, v2.4).</strong> En la Ronda 7f descubrimos que nuestras fracciones provisionales de <code>ŠE</code> (<code>N26–N30</code>) no coincidían con Englund (2004a, fig. 7). Al sustituirlas por las publicadas en v2.4, <strong>no cambió el estado de ninguna tablilla completa</strong>. Y la prueba exacta de permutación (360 asignaciones) demostró por qué: solo hay 16 ecuaciones auditables con alguna fracción fina, y en <strong>15 de las 16 el resultado no depende de sus valores</strong> (en 4 se cancelan a ambos lados; en 11 ninguna asignación las cierra). Sus valores descansan por completo en la literatura publicada.</li>
+      <li><strong>Las redes de signos «antes/después del numeral» eran un artefacto (P03, retirado).</strong> Parecía un hallazgo rotundo (193 signos replicados, todos «después del numeral»), hasta que advertimos que simplemente estábamos redescubriendo la convención tipográfica del formato ATF (<code>numeral , signo</code>) y los paréntesis partidos por espacio. Se retiró por completo.</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section class="col" id="errores">
+    <h2>Lo que salió mal, y cómo lo corregimos</h2>
+
+    <p>Si un ensayo computacional no enseña sus cicatrices, no permite calibrar cuánto creerle. La tabla siguiente resume las doce correcciones y rectificaciones documentadas en la bitácora del proyecto (<span class="num">D1–D24</span>). La mitad las encontró un juez externo que no compartía nuestras suposiciones; ninguna la encontraron los tests unitarios originales.</p>
+  </section>
+
+  <div class="ancho tabla-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:28%">Afirmación inicial</th>
+          <th style="width:22%">Quién la cazó</th>
+          <th>Qué ocurrió en realidad</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Tabla del sistema S «de Englund» escrita de memoria (<code>N45=600</code>)</td>
+          <td>Datos (Ronda 1) + Englund 2004a</td>
+          <td>Estaba invertida: <code>N48 = 600</code> y <code>N45 = 3.600</code>. Los datos lo impusieron antes de abrir la bibliografía.</td>
+        </tr>
+        <tr>
+          <td>«Validación externa del 100 %» en P04</td>
+          <td>Auditoría v2.1 (D2, D3, D9)</td>
+          <td>Eran 2 de 8 pares; los <code>p = 0</code> eran redondeos numéricos sobre los que se había aplicado BH.</td>
+        </tr>
+        <tr>
+          <td>P03 «bien apoyado» (193 signos post-numerales)</td>
+          <td>Revisión crítica (Ronda 2)</td>
+          <td>Artefacto puro de la sintaxis ATF (<code>numeral , signo</code>). Retirado.</td>
+        </tr>
+        <tr>
+          <td><code>P006250</code>: «8 cuñas vistas en la arcilla»</td>
+          <td>Lector ciego (Ronda 5, D11)</td>
+          <td>Sesgo de confirmación no ciego; lectores ciegos contaron 6 (= ATF). Bajó a «sin resolver».</td>
+        </tr>
+        <tr>
+          <td>Kushim: «recopia exacta de 4 partidas»</td>
+          <td>P02b (Ronda 5)</td>
+          <td>Coinciden los números, pero 2 de 4 partidas cambian de signo acompañante: eco numérico.</td>
+        </tr>
+        <tr>
+          <td>v2.2: sello, umbral, BH y manifiesto «ciego» P08b</td>
+          <td>Auditoría de integridad (D12–D17)</td>
+          <td>Mismo commit (D12), umbral post hoc (D13), BH sobre 19 preseleccionados (D14), y el manifiesto «ciego» incluía P-numbers y URLs (D15). P08b nunca se ejecutó.</td>
+        </tr>
+        <tr>
+          <td>Implementación de L2 en P01 (v2.0)</td>
+          <td>Réplica en sala limpia (D18)</td>
+          <td>Faltaba la estructura canónica <code>L2g</code> (subtotales + gran total = anverso). 19 «discrepancias» cerraban exactas.</td>
+        </tr>
+        <tr>
+          <td>Colapso de subcasos en pares de 1 hoja</td>
+          <td>Réplica + P01d (D20)</td>
+          <td>Falsas fusiones por igualdades casuales (1 = 1). Corregido en v2.4: convirtió en exactas exactamente las dos tablillas predichas (<code>P387747</code>, <code>P464156</code>).</td>
+        </tr>
+        <tr>
+          <td>«Todos los valores coinciden con lo publicado»</td>
+          <td>Verificador de hechos 7f (D22)</td>
+          <td>Falso para las fracciones finas provisionales de <code>ŠE</code>. Corregidas en v2.4; no mueven ninguna tablilla completa.</td>
+        </tr>
+        <tr>
+          <td>18 lecturas de P08c cortadas por HTTP 429</td>
+          <td>Enmienda D21 (pre-revelación)</td>
+          <td>Completadas sin reintentar ninguna lectura válida; la sensibilidad sin ellas da idéntica conclusión.</td>
+        </tr>
+        <tr>
+          <td>Cifras del propio verificador de hechos (8 y 22; 32)</td>
+          <td>Recálculo v2.4 + 2.º verificador</td>
+          <td>No se reproducen: son 5 y 13 (fracciones finas) y 38 (≤ 5 % nulo). Además se corrigió «cancelan en 15/16» → se cancelan en 4.</td>
+        </tr>
+        <tr>
+          <td>Criterio P01 «en Nivel A»</td>
+          <td>Revisión adversarial v2.4 (D24)</td>
+          <td>El código siempre calculó A + H juntos. Declarado y añadido Nivel A puro (176 vs. máx. 152): misma conclusión.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <hr>
+
+  <section class="col" id="futuro">
+    <h2>Qué falta y cómo comprobarlo sin creer una palabra</h2>
+
+    <p>Lo más valioso que deja este repositorio no es una verdad cerrada, sino una base reproducible donde cualquiera puede verificar cada número en su computadora o continuar donde nosotros paramos:</p>
+
+    <div class="fila-num">
+      pip install -r requirements.txt<br>
+      python -m pytest -q &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# 45 tests: controles positivos, negativos y figuras<br>
+      python -m src.verify &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# sellos SHA-256, código congelado y orden en git<br>
+      python -m src.verify --rerun &nbsp;&nbsp;# re-ejecuta los análisis sellados byte a byte
+    </div>
+
+    <p>Tres caminos concretos siguen abiertos para una siguiente fase:</p>
+    <ol>
+      <li><strong>Colación humana ciega:</strong> los esqueletos sin cuentas, los 20 controles y las 12 tablillas <em>sham</em> de P08c ya existen. Envolverlos en una página ligera permitiría que un asiriólogo los responda en diez minutos desde el navegador, cerrando con rigor lo que la visión automática todavía no alcanza.</li>
+      <li><strong>Modelar convenciones de Monaco (2005):</strong> distinguir entradas <code>BA KI</code> y valores de referencia fraccionarios dentro de las 72 discrepancias antes de estimar la frecuencia real de errores de cálculo del escriba mesopotámico.</li>
+      <li><strong>Respuesta curatorial del CDLI:</strong> sobre el par <code>P005476 / P006429</code> (Kish vs. <em>CUSAS 31, 005</em>), sobre <code>P387744</code> (<code>1(N45)</code> en <code>obv 2</code>) y sobre el canto derecho de <code>P006250</code> en RTI.</li>
+    </ol>
+  </section>
+
+  <hr>
+
+  <section class="col" id="referencias">
+    <h2>Referencias principales</h2>
+    <ol class="notas">
+      <li><strong>Englund, R. K. (2004a).</strong> «Proto-Cuneiform Account-Books and Journals». En M. Hudson &amp; C. Wunsch (eds.), <em>Creating Economic Order</em>, pp. 23–46. CDL Press.</li>
+      <li><strong>Englund, R. K. (2011).</strong> «Accounting in Proto-Cuneiform». En K. Radner &amp; E. Robson (eds.), <em>The Oxford Handbook of Cuneiform Culture</em>, pp. 32–50. Oxford University Press.</li>
+      <li><strong>Monaco, S. F. (2005).</strong> «Unusual Accounting Practices in Archaic Mesopotamian Tablets». <em>Cuneiform Digital Library Journal</em> 2005:1.</li>
+      <li><strong>Born, L., M. W. Monroe, K. Kelley &amp; A. Sarkar (2023).</strong> «Disambiguating Numeral Sequences to Decipher Ancient Accounting Corpora». <em>Proc. CAWL 2023</em> (ACL), pp. 71–81.</li>
+      <li><strong>Born, L. &amp; K. Kelley (2021).</strong> «A Quantitative Analysis of Proto-Cuneiform Sign Use in Archaic Tribute». <em>Cuneiform Digital Library Bulletin</em> 2021:6.</li>
+      <li><strong>Datos y signos:</strong> <a href="https://cdli.earth" target="_blank" rel="noopener">Cuneiform Digital Library Initiative (CDLI)</a> y lista de signos proto-cuneiformes de R. K. Englund (<a href="https://github.com/cdli-gh/proto-cuneiform_signs" target="_blank" rel="noopener">cdli-gh/proto-cuneiform_signs</a>, licencia CC BY).</li>
+    </ol>
+
+    <div class="pie">
+      <span>Lo que suman las tablillas · protocolo v2.4 · código MIT</span>
+      <span><a href="index.html">Lector interactivo</a> · <a href="articulo.html">Informe técnico</a> · <a href="https://github.com/dariodemh/protocuneiforme">GitHub</a></span>
+    </div>
+  </section>
+</main>
+
+<script>
+(function() {
+  // ---- Tema claro / oscuro ----
+  const root = document.documentElement;
+  const temaBtn = document.getElementById('tema-btn');
+  function applyTheme(t) {
+    if (t) root.setAttribute('data-theme', t);
+    const isDark = t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    temaBtn.textContent = isDark ? 'Tema claro' : 'Tema oscuro';
+    temaBtn.setAttribute('aria-pressed', String(isDark));
+  }
+  const saved = localStorage.getItem('proto-tema');
+  applyTheme(saved);
+  temaBtn.addEventListener('click', () => {
+    const cur = root.getAttribute('data-theme');
+    const darkNow = cur ? cur === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const next = darkNow ? 'light' : 'dark';
+    localStorage.setItem('proto-tema', next);
+    applyTheme(next);
+  });
+
+  // ---- Figura 1: Metrología interactiva ----
+  const SYSTEMS = {
+    S: {
+      unit: 'unidades discretas',
+      signs: [
+        { code: 'N01', val: 1, label: '1', shape: 'wedge-s' },
+        { code: 'N14', val: 10, label: '10', shape: 'circ-s' },
+        { code: 'N34', val: 60, label: '60', shape: 'wedge-l' },
+        { code: 'N48', val: 600, label: '600', shape: 'wedge-dot' },
+        { code: 'N45', val: 3600, label: '3.600', shape: 'circ-l' },
+        { code: 'N50', val: 36000, label: '36.000', shape: 'circ-dot' },
+      ]
+    },
+    SE: {
+      unit: 'unidades base ŠE',
+      signs: [
+        { code: 'N39~a', val: 0.2, label: '1/5', shape: 'half-w' },
+        { code: 'N01', val: 1, label: '1', shape: 'wedge-s' },
+        { code: 'N14', val: 6, label: '6', shape: 'circ-s' },
+        { code: 'N45', val: 60, label: '60', shape: 'circ-l' },
+        { code: 'N34', val: 180, label: '180', shape: 'wedge-l' },
+        { code: 'N48', val: 1800, label: '1.800', shape: 'wedge-dot' },
+      ]
+    },
+    GAN2: {
+      unit: 'iku (superficie)',
+      signs: [
+        { code: 'N01', val: 1, label: '1 iku', shape: 'wedge-s' },
+        { code: 'N22', val: 6, label: '6 iku', shape: 'wedge-s' },
+        { code: 'N14', val: 18, label: '18 iku', shape: 'circ-s' },
+        { code: 'N50', val: 180, label: '180 iku', shape: 'circ-dot' },
+        { code: 'N45', val: 1080, label: '1.080 iku', shape: 'circ-l' },
+      ]
+    }
+  };
+
+  function glyphSvg(shape) {
+    const col = 'currentColor';
+    if (shape === 'wedge-s') return `<svg width="36" height="28" viewBox="0 0 36 28"><path d="M9 6 C18 6 24 10 27 14 C24 18 18 22 9 22 Z" fill="${col}"/></svg>`;
+    if (shape === 'half-w') return `<svg width="36" height="28" viewBox="0 0 36 28"><path d="M12 8 C19 8 23 11 25 14 C23 17 19 20 12 20 Z" fill="none" stroke="${col}" stroke-width="2.2"/></svg>`;
+    if (shape === 'circ-s') return `<svg width="36" height="28" viewBox="0 0 36 28"><circle cx="18" cy="14" r="6.5" fill="${col}"/></svg>`;
+    if (shape === 'wedge-l') return `<svg width="36" height="28" viewBox="0 0 36 28"><path d="M5 3 C18 3 27 8 32 14 C27 20 18 25 5 25 Z" fill="${col}"/></svg>`;
+    if (shape === 'circ-l') return `<svg width="36" height="28" viewBox="0 0 36 28"><circle cx="18" cy="14" r="11" fill="${col}"/></svg>`;
+    if (shape === 'wedge-dot') return `<svg width="36" height="28" viewBox="0 0 36 28"><path d="M5 3 C18 3 27 8 32 14 C27 20 18 25 5 25 Z" fill="${col}"/><circle cx="14" cy="14" r="3.4" fill="var(--papel)"/></svg>`;
+    if (shape === 'circ-dot') return `<svg width="36" height="28" viewBox="0 0 36 28"><circle cx="18" cy="14" r="11" fill="${col}"/><circle cx="18" cy="14" r="3.8" fill="var(--papel)"/></svg>`;
+    return '';
+  }
+
+  let curSys = 'S';
+  let counts = { N45: 1, N14: 4 };
+
+  function renderMetro() {
+    const sys = SYSTEMS[curSys];
+    const grid = document.getElementById('signos-grid');
+    grid.innerHTML = '';
+    let total = 0;
+    const parts = [];
+    sys.signs.forEach(s => {
+      const c = counts[s.code] || 0;
+      total += c * s.val;
+      if (c > 0) parts.push(`${c}(${s.code})`);
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'signo-btn' + (c > 0 ? ' activo' : '');
+      b.innerHTML = `${glyphSvg(s.shape)}<span class="cod">${s.code}</span><span class="val">= ${s.label}</span><span class="cnt">× ${c}</span>`;
+      b.title = 'Clic: +1 · Clic derecho: -1';
+      b.addEventListener('click', () => { counts[s.code] = (counts[s.code] || 0) + 1; renderMetro(); });
+      b.addEventListener('contextmenu', e => { e.preventDefault(); counts[s.code] = Math.max(0, (counts[s.code] || 0) - 1); renderMetro(); });
+      grid.appendChild(b);
+    });
+    const totalStr = Number.isInteger(total) ? total.toLocaleString('es-ES') : total.toFixed(1).replace('.', ',');
+    document.getElementById('barra-suma').innerHTML =
+      `<span>Notación ATF: <b>${parts.length ? parts.join(' ') : '(vacío)'}</b></span>` +
+      `<span>Total en ${curSys}: <strong>${totalStr}</strong> ${sys.unit}</span>`;
+  }
+
+  document.querySelectorAll('[data-sys]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      curSys = btn.dataset.sys;
+      document.querySelectorAll('[data-sys]').forEach(x => x.setAttribute('aria-pressed', String(x === btn)));
+      renderMetro();
+    });
+  });
+  document.getElementById('btn-p387744').addEventListener('click', () => {
+    curSys = 'SE';
+    document.querySelectorAll('[data-sys]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.sys === 'SE')));
+    counts = { N45: 1, N14: 4 };
+    renderMetro();
+  });
+  document.getElementById('btn-reset-metro').addEventListener('click', () => { counts = {}; renderMetro(); });
+  renderMetro();
+
+  // ---- Figura 2: Nulo P01d interactivo ----
+  const AZAR_DATA = {
+    AH: { obs: 274, mean: 147.3, max: 226, floor: 116, sd: 19.5, xmin: 105, xmax: 295, label: 'Niveles A + H' },
+    A:  { obs: 176, mean: 98.2,  max: 152, floor: 74,  sd: 13.5, xmin: 65,  xmax: 190, label: 'Solo Nivel A' }
+  };
+  let curNivel = 'AH';
+
+  function randn() {
+    let u = 0, v = 0;
+    while (u === 0) u = Math.random();
+    while (v === 0) v = Math.random();
+    return Math.sqrt(-2.0 * Math.log(u)) * Math.cos(2.0 * Math.PI * v);
+  }
+
+  function renderAzar(seedFixed) {
+    const d = AZAR_DATA[curNivel];
+    const svg = document.getElementById('svg-azar');
+    const W = 880, H = 280, padL = 52, padR = 30, padT = 32, padB = 46;
+    const plotW = W - padL - padR, plotH = H - padT - padB;
+    const bins = 26;
+    const step = (d.xmax - d.xmin) / bins;
+    const hist = new Array(bins).fill(0);
+
+    // 200 muestras calibradas al piso, media y máximo reales de P01d
+    let s = seedFixed ? 20261210 : Math.floor(Math.random() * 1e6);
+    function prng() { s = (s * 1664525 + 1013904223) % 4294967296; return s / 4294967296; }
+    let maxSim = 0;
+    for (let i = 0; i < 200; i++) {
+      let z;
+      if (seedFixed) {
+        const u1 = Math.max(1e-6, prng()), u2 = prng();
+        z = Math.sqrt(-2 * Math.log(u1)) * Math.cos(2 * Math.PI * u2);
+      } else {
+        z = randn();
+      }
+      let val = Math.round(d.mean + z * d.sd);
+      val = Math.max(d.floor, Math.min(d.max, val));
+      if (val > maxSim) maxSim = val;
+      const b = Math.min(bins - 1, Math.max(0, Math.floor((val - d.xmin) / step)));
+      hist[b]++;
+    }
+    const yMax = Math.max(...hist, 1);
+    const xOf = v => padL + ((v - d.xmin) / (d.xmax - d.xmin)) * plotW;
+
+    let out = '';
+    // Eje X
+    out += `<line x1="${padL}" y1="${padT + plotH}" x2="${W - padR}" y2="${padT + plotH}" stroke="var(--regla)" stroke-width="1.5"/>`;
+    // Zona piso trivial
+    const xFloor = xOf(d.floor);
+    out += `<rect x="${padL}" y="${padT}" width="${Math.max(0, xFloor - padL)}" height="${plotH}" fill="var(--suave)" opacity="0.65"/>`;
+    out += `<text x="${padL + 6}" y="${padT + 18}" font-family="var(--sans)" font-size="11.5" fill="var(--gris)">Cierran con cualquier tabla (≥ ${d.floor})</text>`;
+
+    // Barras del nulo
+    for (let i = 0; i < bins; i++) {
+      const h = (hist[i] / yMax) * (plotH - 18);
+      const x = padL + i * (plotW / bins) + 1.5;
+      const bw = Math.max(2, plotW / bins - 3);
+      out += `<rect x="${x.toFixed(1)}" y="${(padT + plotH - h).toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="var(--gris)" opacity="0.45"/>`;
+    }
+
+    // Marca media y máximo nulo
+    const xMean = xOf(d.mean), xMax = xOf(d.max), xObs = xOf(d.obs);
+    out += `<line x1="${xMean.toFixed(1)}" y1="${padT + 26}" x2="${xMean.toFixed(1)}" y2="${padT + plotH}" stroke="var(--gris)" stroke-dasharray="4 3" stroke-width="1.4"/>`;
+    out += `<text x="${xMean.toFixed(1)}" y="${padT + 20}" text-anchor="middle" font-family="var(--mono)" font-size="12" fill="var(--gris)">media nula ${d.mean}</text>`;
+
+    out += `<line x1="${xMax.toFixed(1)}" y1="${padT + 46}" x2="${xMax.toFixed(1)}" y2="${padT + plotH}" stroke="var(--casi)" stroke-dasharray="3 3" stroke-width="1.5"/>`;
+    out += `<text x="${xMax.toFixed(1)}" y="${padT + 40}" text-anchor="middle" font-family="var(--mono)" font-size="12" fill="var(--casi)">máx. nulo ${d.max}</text>`;
+
+    // Línea observada real
+    out += `<line x1="${xObs.toFixed(1)}" y1="${padT}" x2="${xObs.toFixed(1)}" y2="${padT + plotH}" stroke="var(--lapiz)" stroke-width="3"/>`;
+    out += `<circle cx="${xObs.toFixed(1)}" cy="${padT + 14}" r="5" fill="var(--lapiz)"/>`;
+    out += `<text x="${(xObs - 10).toFixed(1)}" y="${padT + 18}" text-anchor="end" font-family="var(--mono)" font-size="13.5" font-weight="600" fill="var(--lapiz)">Real: ${d.obs} (p ≤ 0,005)</text>`;
+
+    // Ticks X
+    for (let v = Math.ceil(d.xmin / 25) * 25; v <= d.xmax; v += 25) {
+      const tx = xOf(v);
+      out += `<line x1="${tx.toFixed(1)}" y1="${padT + plotH}" x2="${tx.toFixed(1)}" y2="${padT + plotH + 5}" stroke="var(--gris)"/>`;
+      out += `<text x="${tx.toFixed(1)}" y="${padT + plotH + 20}" text-anchor="middle" font-family="var(--mono)" font-size="12" fill="var(--gris)">${v}</text>`;
+    }
+    out += `<text x="${W / 2}" y="${H - 6}" text-anchor="middle" font-family="var(--sans)" font-size="12.5" fill="var(--gris)">Ecuaciones exactas no triviales (${d.label})</text>`;
+    svg.innerHTML = out;
+    document.getElementById('azar-salida').textContent = `Real ${d.obs} vs. máx. nulo ${d.max} · p ≤ 0,005`;
+  }
+
+  document.querySelectorAll('[data-nivel]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      curNivel = btn.dataset.nivel;
+      document.querySelectorAll('[data-nivel]').forEach(x => x.setAttribute('aria-pressed', String(x === btn)));
+      renderAzar(true);
+    });
+  });
+  document.getElementById('btn-barajar').addEventListener('click', () => renderAzar(false));
+  renderAzar(true);
+
+  // ---- Figura 4: P07b interactivo ----
+  const P07_DATA = {
+    S: {
+      note: 'Sistema S: recupera N14=10, N34=60 y N48=600 — idénticos a Englund (2004a).',
+      rows: [
+        { name: 'N14 → 10 (pub. 10)', obs: 56, nul: 11, ok: true },
+        { name: 'N34 → 60 (pub. 60)', obs: 15, nul: 6, ok: true },
+        { name: 'N48 → 600 (pub. 600)', obs: 3, nul: 2, ok: true }
+      ]
+    },
+    GAN2: {
+      note: 'GAN2 (no evaluable): el método propone N14=10 (q=0,003), contradiciendo el valor publicado de 18 por mezcla con conteos S.',
+      rows: [
+        { name: 'N14 → 10 (¡publicado: 18!)', obs: 4, nul: 1, ok: false }
+      ]
+    },
+    SE: {
+      note: 'ŠE (negativo estructural): ningún signo pasa el criterio; los pocos votos favorecen 10 en lugar de 6.',
+      rows: [
+        { name: 'N14 → 10 (falso)', obs: 2, nul: 2, ok: false },
+        { name: 'N14 → 6 (publicado)', obs: 1, nul: 2, ok: false }
+      ]
+    },
+    EN: {
+      note: 'Control negativo EN (P07b): al excluir sustituciones 1 X = 1 Y, pasa limpio con 0 falsos positivos.',
+      rows: [
+        { name: 'Falsos positivos en EN', obs: 0, nul: 0, ok: true }
+      ]
+    }
+  };
+
+  function renderP07(sys) {
+    const d = P07_DATA[sys];
+    const svg = document.getElementById('svg-p07');
+    const W = 880, padL = 230, padR = 60, padT = 42;
+    const rowH = 54;
+    const H = Math.max(150, padT + d.rows.length * rowH + 34);
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    const maxV = Math.max(10, ...d.rows.map(r => Math.max(r.obs, r.nul)));
+    const scale = v => (v / maxV) * (W - padL - padR);
+
+    let out = `<text x="14" y="24" font-family="var(--sans)" font-size="14" font-weight="500" fill="var(--tinta)">${d.note}</text>`;
+    d.rows.forEach((r, i) => {
+      const y = padT + i * rowH + 10;
+      const barCol = r.ok ? 'var(--ok)' : 'var(--mal)';
+      out += `<text x="${padL - 14}" y="${y + 18}" text-anchor="end" font-family="var(--mono)" font-size="13.5" fill="var(--tinta)">${r.name}</text>`;
+      // Barra observada
+      out += `<rect x="${padL}" y="${y}" width="${Math.max(4, scale(r.obs)).toFixed(1)}" height="16" rx="3" fill="${barCol}"/>`;
+      out += `<text x="${(padL + Math.max(4, scale(r.obs)) + 8).toFixed(1)}" y="${y + 12}" font-family="var(--mono)" font-size="12.5" font-weight="600" fill="${barCol}">${r.obs} unid.</text>`;
+      // Barra máx nulo
+      out += `<rect x="${padL}" y="${y + 20}" width="${Math.max(2, scale(r.nul)).toFixed(1)}" height="10" rx="2" fill="var(--gris)" opacity="0.45"/>`;
+      out += `<text x="${(padL + Math.max(2, scale(r.nul)) + 8).toFixed(1)}" y="${y + 29}" font-family="var(--mono)" font-size="11.5" fill="var(--gris)">máx. nulo: ${r.nul}</text>`;
+    });
+    svg.innerHTML = out;
+  }
+
+  document.querySelectorAll('[data-p07]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('[data-p07]').forEach(x => x.setAttribute('aria-pressed', String(x === btn)));
+      renderP07(btn.dataset.p07);
+    });
+  });
+  renderP07('S');
+})();
+</script>
+</body>
+</html>
