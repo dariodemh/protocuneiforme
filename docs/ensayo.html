@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lo que suman las tablillas</title>
 <meta name="description" content="Una auditoría aritmética con protocolos congelados, modelos nulos y lectura ciega de las 6.642 tablillas contables proto-cuneiformes de Uruk V–III.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lo que suman las tablillas">
+<meta property="og:description" content="Una auditoría aritmética con protocolos congelados, modelos nulos y lectura ciega de las 6.642 tablillas contables proto-cuneiformes de Uruk V–III.">
+<meta property="og:image" content="https://cdli.earth/dl/photo/P387744.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='2' width='24' height='28' rx='6' fill='%23e8dcc8' stroke='%238a5a14' stroke-width='2'/%3E%3Cline x1='6' y1='14' x2='26' y2='14' stroke='%238a5a14' stroke-width='1.4'/%3E%3Ccircle cx='12' cy='8' r='3' fill='%235c3a12'/%3E%3Ccircle cx='19' cy='8' r='1.8' fill='%235c3a12'/%3E%3Cpath d='M10 19l4 2-4 2zM16 19l4 2-4 2z' fill='%235c3a12'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -405,10 +410,11 @@
   }
 
   /* Fotos comparadas con esquemas */
+  figure.tablilla { max-width: 1180px; }
   .par-tablilla {
     display: grid;
-    grid-template-columns: minmax(0, .92fr) minmax(0, 1.38fr);
-    gap: 16px;
+    grid-template-columns: minmax(210px, 270px) minmax(0, 1fr);
+    gap: 18px;
     align-items: start;
   }
   .par-fotos {
@@ -427,7 +433,7 @@
   .foto-caja img {
     display: block;
     width: 100%;
-    max-height: 460px;
+    max-height: 520px;
     object-fit: contain;
     border-radius: 4px;
     margin-inline: auto;
@@ -443,12 +449,25 @@
   .esquema-caja {
     background: #ffffff;
     border-radius: 8px;
-    padding: 10px;
+    padding: 12px;
     border: 1px solid var(--regla);
   }
   .esquema-caja img { display: block; width: 100%; height: auto; }
+  .esquema-caja .rotulo-esquema {
+    display: block;
+    font-family: var(--sans);
+    font-size: 12px;
+    text-align: right;
+    margin-top: 6px;
+    color: #5b544c;
+  }
+  .esquema-caja .rotulo-esquema a { color: #29417d; }
+  @media (max-width: 860px) {
+    .par-tablilla { grid-template-columns: 1fr; }
+    .foto-caja img { max-height: 420px; }
+  }
   @media (max-width: 720px) {
-    .par-tablilla, .par-fotos { grid-template-columns: 1fr; }
+    .par-fotos { grid-template-columns: 1fr; }
   }
 
   /* Tablas editoriales */
@@ -732,7 +751,7 @@
     <p class="parte"><span class="etq">Qué falta.</span> Las 72 discrepancias restantes no son 72 errores de escriba: 27 son reversos que continúan la lista sin totalizar y solo 25 tienen pinta de error pequeño. Falta modelar convenciones contables descritas por Monaco (2005), como las entradas <code>BA KI</code> o valores de referencia fraccionarios que quedan fuera del total, antes de calcular una tasa real de «error humano» del escriba.</p>
   </section>
 
-  <figure class="ancho" id="fig-p005379">
+  <figure class="ancho tablilla" id="fig-p005379">
     <div class="lienzo">
       <div class="par-tablilla">
         <div class="foto-caja">
@@ -742,7 +761,10 @@
           <span class="rotulo">Fotografía oficial en <a href="https://cdli.earth/artifacts/5379" target="_blank" rel="noopener">CDLI P005379</a></span>
         </div>
         <div class="esquema-caja">
-          <img src="figuras/fig3_P005379_L2g.svg" alt="Esquema ATF de P005379 mostrando los subtotales 48 y 24 y el gran total 72.">
+          <a href="figuras/fig3_P005379_L2g.svg" target="_blank" rel="noopener">
+            <img src="figuras/fig3_P005379_L2g.svg" alt="Esquema ATF de P005379 mostrando los subtotales 48 y 24 y el gran total 72.">
+          </a>
+          <span class="rotulo-esquema"><a href="figuras/fig3_P005379_L2g.svg" target="_blank" rel="noopener">Abrir esquema a tamaño completo ↗</a></span>
         </div>
       </div>
     </div>
@@ -809,7 +831,10 @@
         </div>
       </div>
       <div class="esquema-caja">
-        <img src="figuras/fig5_P006429_Kish.svg" alt="Comparación esquemática casilla por casilla del ATF de P005476 y P006429.">
+        <a href="figuras/fig5_P006429_Kish.svg" target="_blank" rel="noopener">
+          <img src="figuras/fig5_P006429_Kish.svg" alt="Comparación esquemática casilla por casilla del ATF de P005476 y P006429.">
+        </a>
+        <span class="rotulo-esquema"><a href="figuras/fig5_P006429_Kish.svg" target="_blank" rel="noopener">Abrir esquema a tamaño completo ↗</a></span>
       </div>
     </div>
     <figcaption><b>Figura 5.</b> La tablilla de Kish (izquierda) frente a <code>P006429</code> (derecha), cargadas directamente desde el CDLI. Nótese la misma mano <code>SZU</code> arriba a la derecha, el mismo signo compuesto en el centro derecha, el mismo pie <code>DU</code> abajo a la derecha y la misma cabeza + marco arriba a la izquierda. Abajo: esquemas ATF generados automáticamente con los glifos de Englund (CC BY).</figcaption>
@@ -841,7 +866,7 @@
     <p class="parte"><span class="etq">Qué falta.</span> Incluso cuando la foto parece cristalina, una lectura sobre imagen web no sustituye la colación humana sobre fotografía de alta resolución o RTI. El siguiente paso ya tiene toda la infraestructura construida: pasar exactamente los mismos esqueletos anónimos, controles y <em>sham</em> de P08c a un asiriólogo humano.</p>
   </section>
 
-  <figure class="ancho" id="fig-p387744">
+  <figure class="ancho tablilla" id="fig-p387744">
     <div class="lienzo">
       <div class="par-tablilla">
         <div class="foto-caja">
@@ -851,7 +876,10 @@
           <span class="rotulo">Mira la 2.ª fila del anverso (arriba): 1 círculo grande + 4 pequeños · <a href="https://cdli.earth/artifacts/387744" target="_blank" rel="noopener">CDLI P387744</a></span>
         </div>
         <div class="esquema-caja">
-          <img src="figuras/fig4_P387744_errata.svg" alt="Esquema ATF de P387744 resaltando la línea 2 del anverso donde el ATF dice 2(N45).">
+          <a href="figuras/fig4_P387744_errata.svg" target="_blank" rel="noopener">
+            <img src="figuras/fig4_P387744_errata.svg" alt="Esquema ATF de P387744 resaltando la línea 2 del anverso donde el ATF dice 2(N45).">
+          </a>
+          <span class="rotulo-esquema"><a href="figuras/fig4_P387744_errata.svg" target="_blank" rel="noopener">Abrir esquema a tamaño completo ↗</a></span>
         </div>
       </div>
     </div>

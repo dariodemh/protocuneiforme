@@ -1,5 +1,5 @@
 :root { --text:#1d1b18; --muted:#6b6258; --accent:#8a5a14; --rule:#e4ddd2; --bg:#fbf8f3; }
-html { background: var(--bg); }
+html { background: var(--bg); overflow-x: clip; }
 body { max-width: 46rem; margin: 3rem auto 5rem; padding: 0 1.25rem; color: var(--text);
        font: 17px/1.65 Georgia, "Iowan Old Style", "Palatino Linotype", serif; }
 h1.title { font-size: 1.9rem; line-height: 1.25; margin-bottom: .25rem; }
@@ -14,12 +14,19 @@ table { border-collapse: collapse; width: 100%; font-size: .9rem; margin: 1rem 0
 th, td { border-bottom: 1px solid var(--rule); padding: .4rem .5rem; text-align: left; vertical-align: top; }
 th { color: var(--muted); font-weight: 600; }
 figure { margin: 1.5rem 0; } figure img { max-width: 100%; } figcaption { color: var(--muted); font-size: .9rem; margin-top: .45rem; }
-.tablet-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: .9rem; align-items: start; }
-.tablet-photos { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-bottom: .75rem; align-items: start; }
+figure.tablet-fig { width: min(calc(100vw - 3rem), 76rem); max-width: none; margin: 1.9rem 0 2.1rem 50%; transform: translateX(-50%); }
+figure.tablet-fig figcaption { max-width: 46rem; margin: .65rem auto 0; }
+.tablet-grid { display: grid; grid-template-columns: minmax(200px, 260px) minmax(0, 1fr); gap: 1.15rem; align-items: start; }
+.tablet-photos { display: grid; grid-template-columns: 1fr 1fr; gap: .85rem; max-width: 56rem; margin: 0 auto .9rem; align-items: start; }
 .tablet-photo-card { background: #f4efe6; border: 1px solid var(--rule); border-radius: 6px; padding: .45rem; text-align: center; }
-.tablet-photo-card img { display: block; width: 100%; max-height: 460px; object-fit: contain; border-radius: 4px; background: #141210; }
+.tablet-photo-card img { display: block; width: 100%; max-height: 520px; object-fit: contain; border-radius: 4px; background: #141210; }
 .tablet-photo-card span { display: block; font-size: .8rem; color: var(--muted); margin-top: .35rem; }
-@media (max-width: 640px) { .tablet-grid, .tablet-photos { grid-template-columns: 1fr; } }
+.tablet-schema-card { background: #fff; border: 1px solid var(--rule); border-radius: 6px; padding: .6rem; }
+.tablet-schema-card.centered { max-width: 56rem; margin-inline: auto; }
+.tablet-schema-card img { display: block; width: 100%; height: auto; }
+.tablet-schema-card span { display: block; font-size: .78rem; color: var(--muted); text-align: right; margin-top: .3rem; }
+@media (max-width: 860px) { .tablet-grid { grid-template-columns: 1fr; } .tablet-photo-card img { max-height: 420px; } }
+@media (max-width: 640px) { .tablet-photos { grid-template-columns: 1fr; } }
 nav#TOC { font-size: .9rem; border-left: 3px solid var(--rule); padding-left: 1rem; margin: 2rem 0; }
 nav#TOC ul { list-style: none; padding-left: .8rem; }
 .date, .author { color: var(--muted); }
