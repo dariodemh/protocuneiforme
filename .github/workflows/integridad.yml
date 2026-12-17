@@ -17,7 +17,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Tests (los que requieren el corpus CDLI se omiten solos)
-        run: pytest -q
+        run: python -m pytest -q
       - name: Sellos, código congelado y cronología congelar → resultados
         run: python -m src.verify --json verificacion.json
       - uses: actions/upload-artifact@v4
