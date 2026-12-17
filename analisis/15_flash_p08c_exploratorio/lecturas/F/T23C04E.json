@@ -1,0 +1,164 @@
+{
+ "code": "T23C04E",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 279.13,
+ "transcripcion": "T23C04E.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 7336,
+   "output": 439,
+   "reasoning": 41975,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "7d3d696c445aa359a79eeee54a7b61b05260e2a1b048665d19ed587cd0cdd873",
+   "size": [
+    685,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "1c96841464212141bbcb00e43bb38e03c4e5067b0488cbe0f5737f62e4120b68",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "144dc53f245d75cd05302921036199542483c39de0807fbcf32f342e4e284b7e",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "cfb556ff6649d0dc84c149f37a3bf17e9001171afd08464f00d38d2c47f43019",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "a09aae40f65047664ad441772967fce6053501c2701c265d352db9d6fcc5bf62",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "05_recorte_5.jpg",
+   "sha256": "042ffa891fd87f4f1293651f1e00462d4dbbb9eec3984f91dedddcb8da8ad259",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "06_recorte_6.jpg",
+   "sha256": "6578c24605b2f64d1c5f088280a2c89e5177d7441e0f80f0892b4be3eb521c9a",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Primera casilla del bloque superior izquierdo del anverso, encabezada por el signo KASZ~d; las impresiones circulares pequenas estan a su izquierda.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Zona algo erosionada; se distinguen dos huellas circulares pequenas."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla inmediatamente inferior a la anterior, con los signos AN AB~a KASZ~d y las cuñas pequenas agrupadas a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 7,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuñas parcialmente afectadas por la abrasion de la superficie."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Tercera casilla del mismo bloque, identificada por el signo E2~a a la derecha de su grupo de cuñas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Conteo con alguna duda por el relieve irregular de la arcilla."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Cuarta casilla del bloque superior, con el signo BU~a y las cuñas pequenas a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 7,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Algunas impresiones son poco profundas."
+  }
+ ],
+ "comentario_general": "Las cuatro casillas se localizan en el bloque superior izquierdo del anverso. La superficie esta erosionada y surcada por grietas, por lo que los conteos se han hecho con duda razonable."
+}

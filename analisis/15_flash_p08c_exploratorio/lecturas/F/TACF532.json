@@ -1,0 +1,136 @@
+{
+ "code": "TACF532",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 250.95,
+ "transcripcion": "TACF532.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 4987,
+   "output": 501,
+   "reasoning": 17979,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "2adf3c79c60fa5b136ffc54f67eb39b170fa00fdb0fb8bc94e2074e66343c8d7",
+   "size": [
+    536,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "1a3202380f83eeea2fcad18f0304a6be5754733438393f4127e54cec0f299b4f",
+   "size": [
+    858,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "42fb9643f0d30b9923a69306fa2fc8602b65b32b716d606ad4b4e9fa61f0f558",
+   "size": [
+    858,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "c7fd168b91320161dde6a4030b6e7bafdacfce34aa81572fd723a6478a68c81d",
+   "size": [
+    858,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda del reverso, con los signos LAGAB~b, KASZ~a y SZE~a (recinto cuadrangular, vasija y espiga de cebada); las impresiones numéricas están en la parte superior de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se distinguen tres impresiones circulares pequeñas: dos en la fila superior y una debajo de la izquierda."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior central del reverso, junto al signo GU7; el grupo de impresiones numéricas ocupa la parte superior de la casilla, sobre el signo complejo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "En el grupo hay cinco impresiones pequeñas: dos alargadas en forma de D (N01) y tres circulares (N14). La clasificación de las dos alargadas frente a las circulares es la principal fuente de duda por la iluminación oblicua."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Subcasilla inferior central del reverso, con el signo BA a la derecha; las impresiones están a la izquierda del signo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se ve una impresión circular pequeña y, a su derecha, una impresión alargada vertical de estilete pequeño."
+  }
+ ],
+ "comentario_general": "Las tres casillas se localizaron en la parte inferior del reverso. Las cuentas se hicieron comparando tamaño y forma de las impresiones con los dibujos de referencia; la única lectura con duda apreciable es el grupo de N01/N14 de la línea 3.b1."
+}

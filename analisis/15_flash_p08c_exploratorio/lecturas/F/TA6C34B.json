@@ -1,0 +1,189 @@
+{
+ "code": "TA6C34B",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 343.08,
+ "transcripcion": "TA6C34B.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 4209,
+   "output": 1223,
+   "reasoning": 34514,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "e26d34c3cf363d5dee7c771bb6e9a750f7e538fe2260180ce4d19714ba3fbdf8",
+   "size": [
+    546,
+    1110
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "a0533106c837681e397dac7d88acefb1a1c2acdced27338a77fc842e90806fde",
+   "size": [
+    546,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "04ce5656533abd269c9e9c2e8f60b68221116e1975a19270eb77ea36e65b7ab1",
+   "size": [
+    546,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Caso superior izquierdo del anverso, bajo el borde superior de la tablilla: dos círculos apilados a la izquierda y una retícula de cuñas pequeñas a su derecha, con los signos E2~b SZE~a KUR~a hacia la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 8,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los dos círculos son claros. Las cuñas pequeñas se ven en cuatro filas de dos, aunque el borde inferior de la retícula está algo erosionado y podría hacer dudosa una impresión adicional."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Franja inmediatamente inferior a la retícula de la línea anterior y por encima de la incisión horizontal central, a la izquierda de los signos ZATU628~a E2~b.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se distingue una impresión oblicua pequeña bajo la retícula; el relieve está erosionado y no puedo descartar que alguna huella contigua se haya perdido."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Primer caso bajo la incisión horizontal central del anverso; numeración a la izquierda y signos SZU E2~b NANNA~a hacia la parte central-derecha de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Hay una impresión circular pequeña y varias cuñas en la zona izquierda; parte de los trazos oscuros de la fila corresponden a signos incisos y a sombra, por lo que el recuento de cuñas es aproximado."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Segundo caso bajo la línea central, en la fila siguiente del anverso, a la izquierda del signo ZATU751~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Zona izquierda muy sombreada; se aprecia una cuña pequeña, pero el relieve podría ocultar otra impresión."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Tercer caso bajo la línea central, en la fila siguiente del anverso, a la izquierda de NAGAR~a AB~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se ve una marca oblicua pequeña en el margen izquierdo de la casilla; la superficie está dañada y el recuento es conjetural."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Caso inferior izquierdo del anverso, junto al signo KASKAL, que aparece como un pequeño bloque reticulado hacia el centro-izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "El margen izquierdo está muy oscuro y erosionado; solo distingo con seguridad una huella oblicua pequeña."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Parte superior izquierda del reverso, junto a los signos E2~b GI, sobre la superficie rugosa atravesada por la grieta diagonal.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se distingue un círculo pequeño y huellas oblongas en la zona izquierda, pero el fuerte desgaste del reverso impide una separación segura entre impresiones numerales y oquedades de la superficie."
+  }
+ ],
+ "comentario_general": "Lectura visual directa de la fotografía. El anverso presenta una retícula numeral grande en la parte superior izquierda y varios casos menores bajo la incisión horizontal; el reverso está mucho más erosionado. Varias cuentas de las casillas inferiores y del reverso son aproximadas y se han marcado con confianza baja."
+}

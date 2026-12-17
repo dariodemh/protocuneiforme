@@ -1,0 +1,393 @@
+{
+ "code": "T4211C8",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 472.16,
+ "transcripcion": "T4211C8.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 8529,
+   "output": 2106,
+   "reasoning": 33891,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "85be2dc8ca51c7cdc9f60e9d9a43706de216d7baccdb0fd64cf82f59b19f61b3",
+   "size": [
+    749,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "f2bdf1c18414e764e500391fdd262fbf68b271ec46c163f021e3f24ee1b89867",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "59bd3303ba0be2913aca62fa78ddb009e6a4777c8efcd96084fc9a9e507f6cfc",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "c82ccf7fc5ea09e4fd6881bb6b9018da5a98ce8f293d8f00af4b93681d4931c8",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "06b036f406b07eec11c81b34d2bd3803fe8d31e0a763756c6fde10fc62051583",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "05_recorte_5.jpg",
+   "sha256": "49d5be15502c0971ebb560da3add911be4180399c4ecb55fd2412ed3f6bd9e57",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "06_recorte_6.jpg",
+   "sha256": "77c426863d2457178f8127d42fee0fc94f72af6a7afe04fc5d0d397980a90448",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1 (izquierda), línea 1: casilla superior izquierda con los signos (UNUG~a TE)a; la impresión numérica está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1 (izquierda), línea 2: segunda casilla desde arriba, con los signos (EN~a SAG AN)a; el numeral queda a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1 (izquierda), línea 3: tercera casilla desde arriba, con los signos (EN~a HI RAD~a)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1 (izquierda), línea 4: cuarta casilla desde arriba, con los signos (SZA TAK4~a A)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1 (izquierda), línea 5: quinta casilla desde arriba, con los signos (SZA DAR~b E2~b)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1 (izquierda), línea 6: sexta casilla desde arriba, con los signos (U2~b A)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1 (izquierda), línea 7: séptima casilla desde arriba, con los signos (GA2~a2 SZU)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1 (izquierda), línea 8: casilla inferior izquierda, con los signos (GIR3~c)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2 (central), línea 1: casilla superior de la columna central, con los signos (EN~a KI)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2 (central), línea 2: segunda casilla desde arriba de la columna central, con los signos (MUN~a1 AL TE A)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 10,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2 (central), línea 3: tercera casilla desde arriba de la columna central, con los signos (EN~a SZE~a SAG)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 11,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2 (central), línea 4: cuarta casilla desde arriba de la columna central, con los signos (KID~b LAGAB~a)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 12,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2 (central), línea 5: quinta casilla desde arriba de la columna central, con los signos (EN~a PIRIG~b1)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 13,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2 (central), línea 6: sexta casilla desde arriba de la columna central, con los signos (LA2 SUG5)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 14,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2 (central), línea 7: séptima casilla desde arriba de la columna central, con los signos (BU~a PAP~a BU~a)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 15,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2 (central), línea 8: octava casilla desde arriba de la columna central, con los signos (SZU SZU)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 16,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2 (central), línea 9: novena casilla desde arriba de la columna central, con los signos (EN~a IB~a)a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 17,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2 (central), línea 10: casilla inferior de la columna central, con los signos (SI 5(N57))a; el numeral está a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 18,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 3 (derecha), línea 1: única casilla de la columna derecha, en la parte superior, con los signos (TUR3~a ZATU773~a SI); se ve una impresión pequeña junto al borde izquierdo de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La impresión es algo tenue en la vista general, pero se distingue una sola cuña pequeña."
+  },
+  {
+   "index": 19,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna 1, línea 1: casilla superior del reverso, por encima de la línea horizontal, con los signos BA, MUN~a1, SU~a y PAP~a; el círculo pequeño está a la izquierda y el grupo de cuñas pequeñas a su derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 9,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas N01 forman un bloque apretado de dos columnas, con nueve impresiones en total; el círculo pequeño N14 es único y claro."
+  }
+ ],
+ "comentario_general": "Se localizaron las casillas por sus signos acompañantes y su posición en las columnas izquierda, central y derecha del anverso. Cada línea del anverso presenta una sola impresión pequeña N01 a la izquierda de sus signos. En el reverso se cuentan nueve impresiones N01 agrupadas y un círculo pequeño N14."
+}

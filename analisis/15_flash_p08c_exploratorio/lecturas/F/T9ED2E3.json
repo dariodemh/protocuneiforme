@@ -1,0 +1,205 @@
+{
+ "code": "T9ED2E3",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 276.81,
+ "transcripcion": "T9ED2E3.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 5917,
+   "output": 1142,
+   "reasoning": 29788,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "0a3893bfdfc34fba1944d6c58eed65077d087b4b8fb0cf6a238f3b80b1f49960",
+   "size": [
+    687,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "dfc98b1d5d69c6cbdb8f8498fe77e6d1bea475bfa9b21a3c289532c1e432dc97",
+   "size": [
+    974,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "d0a79c0439d56c9be45638c85fcec57235a05c407eff819a74b56b583e65c3cd",
+   "size": [
+    974,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "44ba21fad8a69b5dd4d037c0c6f6310ae53f16404cab6632ae47d672cd3cdeaa",
+   "size": [
+    974,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N19.jpg",
+   "sha256": "b3adfee0117565713c92175072d9dd9949d3f82c53ba35abbc6e58ab39abc2fc"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla superior izquierda, junto al signo SAG; grupo de círculos pequeños.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Tres impresiones circulares pequeñas bien diferenciadas."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla superior derecha, junto al signo NAM~c; pareja vertical de impresiones.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos huellas circulares con trazo/rasgo inciso añadido, compatibles con la variante N19."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, segunda casilla por debajo de la línea incisa, junto a PAP~a NAM2 ERIM~a; dos círculos a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos impresiones circulares pequeñas."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla inferior izquierda/central, junto al signo PAP~a.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos círculos pequeños a la izquierda y uno central algo mayor; se cuentan las tres como N14, aunque el central es de tamaño algo dudoso."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla inferior derecha, sin signo acompañante; huellas circulares con trazo inciso.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se distinguen tres huellas de tipo N19; junto al borde derecho hay una zona erosionada donde podría haber otra huella poco visible."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Reverso, mitad derecha, casilla superior sobre el signo SZE~a; grupo de círculos pequeños.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se cuentan seis círculos pequeños en el grupo superior derecho; alguno está parcialmente afectado por la erosión."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Reverso, mitad derecha, casilla inferior bajo SZE~a, sin signo acompañante; huellas con trazo inciso.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro huellas de variante N19 dispuestas aproximadamente en dos filas."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Reverso, mitad izquierda, casilla superior sobre la larga lista de signos que comienza con SZE~a; grupo de cuatro círculos.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro impresiones circulares: la superior izquierda es la de mayor diámetro y se clasifica como N45; las otras tres como N14. La diferencia de tamaño entre algunas huellas es moderada."
+  }
+ ],
+ "comentario_general": "Se identificaron las casillas por sus signos y por las líneas incisas: el anverso contiene las casillas 1.a/1.b arriba, la línea 2 al centro y 3.a/3.b abajo; en el reverso, la mitad derecha corresponde a SZE~a con su línea inferior de variantes N19, y la mitad izquierda a la larga lista de signos. Las mayores dudas están en las huellas N19 y en la separación por tamaño entre N14 y N45."
+}

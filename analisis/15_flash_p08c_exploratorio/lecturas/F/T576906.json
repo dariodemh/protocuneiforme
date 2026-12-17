@@ -1,0 +1,141 @@
+{
+ "code": "T576906",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 302.41,
+ "transcripcion": "T576906.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 7305,
+   "output": 392,
+   "reasoning": 33119,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "e2ecff71509d457ac68b57889c529dbb67ac2f4ce48fb17ff18dc8996799f867",
+   "size": [
+    791,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "95c0624a4367a18fcfc6cea39b9e4e81708d01ad65135fa5f63988213dbd076a",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "77ee4f855a0b4233f90421de1ab5dd60596e4efab113560eedbd1841c6cb74f6",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "a191837ca007d6c085e60fe0c4dc7687e278be1ee495e89518333917c01eb49a",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "61de3d0adb97c2f362012a002462af587fa63535324fe1274957f676d6c5d50b",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "05_recorte_5.jpg",
+   "sha256": "74051d1a26459838e3eee8e3f8de6f49a8822397748c6aef7f6bdab306a6937c",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "06_recorte_6.jpg",
+   "sha256": "2ed57bd49dfb12aee34e60f2e1694ddf0e5815bf20511aa1e679cb2c58eea420",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del anverso, delimitada por las líneas incisas; contiene el signo SZE~a (cuerpo ovalado con barbas diagonales), seguido de E2~b y del compuesto |LAL2~axNIM~b2|.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las impresiones numéricas quedan junto al borde izquierdo de la casilla, en zona desgastada; se distinguen tres cuñas pequeñas y una impresión circular pequeña."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del reverso, con el signo reticulado DUB~a junto a SZE~a, E2~b y |LAL2~axNIM~b2|; conserva la misma disposición general que la casilla correspondiente del anverso.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las dos impresiones circulares pequeñas están próximas al extremo superior izquierdo de la casilla; el borde está algo erosionado."
+  }
+ ],
+ "comentario_general": "Se localizaron ambas casillas por sus signos acompañantes y su posición relativa. El reverso presenta la versión con DUB~a. La erosión del margen izquierdo y la iluminación dificultan la separación de algunas huellas, por lo que las cuentas se dan con confianza media."
+}

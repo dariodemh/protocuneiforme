@@ -1,0 +1,128 @@
+{
+ "code": "T6B4A9F",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 68.54,
+ "transcripcion": "T6B4A9F.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 4206,
+   "output": 374,
+   "reasoning": 10085,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "42f3a845ded65dabb993d91ab94594ef224dff27bdb416114c53cbd8bde58726",
+   "size": [
+    590,
+    1492
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "fe525510dcb5cc92bfc016f404ab30d51aa8c6d12ebab776ab861098ba4f2130",
+   "size": [
+    590,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "f8708bb8f5c10b382acdd6c029053fd2d9cf6e530244e62982ccf7f3e415fa61",
+   "size": [
+    590,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla superior sobre la línea incisa horizontal; numerales a la izquierda de los signos DUG~c DUG~c@t.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 10,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas están muy agrupadas y algunas algo erosionadas; la fina marca horizontal cercana al borde superior no se contó como impronta numeral."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla inferior bajo la línea incisa horizontal; numerales a la izquierda de los signos KASZ~a DA~a BAR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Reverso, mitad superior; numerales a la izquierda de los signos DUG~c BAR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  }
+ ],
+ "comentario_general": "Recuento visual de las improntas en los recortes. En el anverso superior se distinguen diez cuñas pequeñas y un círculo pequeño; en el anverso inferior, cinco cuñas pequeñas; en el reverso, dos cuñas pequeñas y dos círculos pequeños."
+}

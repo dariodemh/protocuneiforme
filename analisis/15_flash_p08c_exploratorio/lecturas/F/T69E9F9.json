@@ -1,0 +1,165 @@
+{
+ "code": "T69E9F9",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 432.06,
+ "transcripcion": "T69E9F9.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 4285,
+   "output": 548,
+   "reasoning": 36854,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "0bda22728c38d924e91548c5498868bf19e2fb940faf6090349335ba91528e67",
+   "size": [
+    505,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "e17d23fc41a6c3e580a669522f05e1724ee2e930217d6ec0ef39bae623257c34",
+   "size": [
+    561,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "84674cd19e162c9814de7f3a64eccac727a838e8f373cbe58a613b86c42578b2",
+   "size": [
+    561,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Banda superior del anverso, con impresiones numéricas aisladas encima de la casilla con KU3~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Banda inmediatamente inferior de la primera línea del anverso, junto al signo KU3~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Banda media del anverso, separada por incisiones horizontales y con numerales a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Banda siguiente del anverso, asociada al segundo KU3~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Banda inferior del anverso, junto al grupo de signos SI4~a NE~a GI SZE~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Reverso, en la casilla inferior junto a BA DUG~c |GI&GI|; algunas impresiones están parcialmente desgastadas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Superficie erosionada; el recuento de los numerales del reverso es aproximado."
+  }
+ ],
+ "comentario_general": "Las casillas del anverso se distribuyen en bandas horizontales; los numerales son impresiones de estilete redondo, en su mayoría cuñas pequeñas N01. El reverso está más desgastado y la lectura de sus numerales es menos segura."
+}

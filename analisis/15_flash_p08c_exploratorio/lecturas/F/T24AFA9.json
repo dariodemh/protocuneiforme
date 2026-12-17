@@ -1,0 +1,210 @@
+{
+ "code": "T24AFA9",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 2,
+ "duracion_s": 241.05,
+ "transcripcion": "T24AFA9.intento2.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 9957,
+   "output": 501,
+   "reasoning": 39789,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "156d89b452b0bba922dc9e1f088bc6c979ba59a8ff98aa648dcef0bbf7892668",
+   "size": [
+    833,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "3e2acf3027c60682de1fcfe3a201c9245ea833a199e1b08be85a5b4639c68ffc",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "38ae398ae07b0f79aad02e6955689020f453970b6cfd22f998307f81fd4084d4",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "24da7ef1413bcd2ec0b0c2d680a07b32a42c62e2891549b40f75657692eabd9c",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "c0767aee698d08fad02048735eb9b67f6c226d3aa64701779027be61d8f2027b",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "05_recorte_5.jpg",
+   "sha256": "b6b27bd64a068ab25181ee934a6805b3992d862e032b0c8f597b1b3b12e020a1",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "06_recorte_6.jpg",
+   "sha256": "a613adf66bdc6f0dbe9d71d6f1ff30ec9d92e50ad0d14e9426dd381ca66c902b",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "07_recorte_7.jpg",
+   "sha256": "25475a9ac83cfde2d35c65f75b7989c256fe8996abe059b2d5d42851be45f018",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "08_recorte_8.jpg",
+   "sha256": "74f9525ab5408a5d96a68f9adcbb39f8a58d64e7b6d0b271dca7c80cc788a70b",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N03.jpg",
+   "sha256": "345d06cd1b8dfa68d9b9703586287a6eb9932904feb0fb55e96257f7f85cee12"
+  },
+  {
+   "file": "glifo_N05.jpg",
+   "sha256": "e167824bed68a1617d12f59bfb463ac7e0fa8e31379be184b92b90c0d6601720"
+  },
+  {
+   "file": "glifo_N24~a.jpg",
+   "sha256": "2bf786f39a5903b4cb2d8209343585c9db4e9558a8a30435d200d763bd3aed62"
+  },
+  {
+   "file": "glifo_N25.jpg",
+   "sha256": "14f4db31eae4a10c4c2b0d27d71f8e7e723815f0f9dd823ef1f4005345f4c2c7"
+  },
+  {
+   "file": "glifo_N40.jpg",
+   "sha256": "b51e5e49f8cd612eaeea74ca0068109622e4a49ddd5a5f8f7b359204ca70458d"
+  },
+  {
+   "file": "glifo_N42~a.jpg",
+   "sha256": "70fac351374c20c946a8b33a2a2c4dc603cb332e9b27ca2cab67e2b248a00b96"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla del anverso, columna 1, con los signos pictográficos SZEN~b GAL~a y una marca numeral pequeña a su izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La impronta oblicua pequeña se distingue junto a los signos acompañantes; el contorno está algo desgastado."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Subcasilla 7.b1, inmediatamente inferior a la casilla de SZEN~b GAL~a, con numerales variantes agrupados.",
+   "lecturas": [
+    {
+     "sign": "N05",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N25",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N42~a",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se aprecian una cuña pequeña con puntos, una forma de reloj de arena con puntos y una media impronta con trazo inciso; los puntos y remates son poco profundos."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Subcasilla 7.b2, situada bajo 7.b1 en la misma columna, con el conjunto de variantes con trazo inciso y puntos.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N24~a",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N40",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La cuña pequeña con trazo oblicuo, la forma de reloj de arena con incisión y la media impronta con puntos se leen con alguna reserva por el desgaste."
+  }
+ ],
+ "comentario_general": "Las tres casillas se localizan en la parte inferior de la columna 1 del anverso, formando una entrada principal con dos subcasillas. Las improntas son pequeñas y algunas huellas añadidas son tenues, por lo que las cuentas se dan con confianza media."
+}

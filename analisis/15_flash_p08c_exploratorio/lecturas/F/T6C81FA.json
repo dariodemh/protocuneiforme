@@ -1,0 +1,281 @@
+{
+ "code": "T6C81FA",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 453.35,
+ "transcripcion": "T6C81FA.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 5930,
+   "output": 1288,
+   "reasoning": 40494,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "892e7dfbc924902ed80774cd4c01d47e0b2a3fd11600ef22ab278f7fd8d5d333",
+   "size": [
+    555,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "52ed372e6e8f159f96dc3bcf212660a5c15efa8a6d1e9b895576725d4754b462",
+   "size": [
+    708,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "c299a74151d1b190c23e65b9583d6165431fb053558655d410dec3e58694a17c",
+   "size": [
+    708,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "7bb49ac8a1621ac63f6926fb9c69e97aaeb12b58a8ac1c93f760f6f183b452d8",
+   "size": [
+    708,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N19.jpg",
+   "sha256": "b3adfee0117565713c92175072d9dd9949d3f82c53ba35abbc6e58ab39abc2fc"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N36.jpg",
+   "sha256": "bcc6b504ed986421780bb3978c038d4e676c053e06a3e6ec9d0c0b180e461688"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N46.jpg",
+   "sha256": "60be8d25432f064387b45f6ac50b3f77c615ea9d241c2542db0b8bbd0f8821f9"
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Registro superior izquierdo del anverso, columna 1; círculos numéricos agrupados junto a los signos SZE~a, E2~b y DA~a.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 8,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se distinguen una fila superior de círculos grandes y dos filas inferiores de círculos pequeños; algunas impresiones están desgastadas."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segundo registro de la columna 1 del anverso, bajo la línea anterior; círculos junto a SZE~a, PIRIG~b1 y E2~b.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 9,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Bloque de círculos denso; la separación entre los círculos pequeños inferior y el borde erosionado introduce cierta duda."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Tercer registro de la columna 1 del anverso; grupo circular acompañado por SZE~a, MA, KU6~a, UR5~a y |GISZ.TE|.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 8,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Círculos grandes en la parte superior y pequeños debajo; una impresión pequeña es poco nítida."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Registro inferior de la columna 1 del anverso; círculos junto a SZE~a, BA y PIRIG~b1.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 7,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La zona inferior está algo borrada, aunque se distinguen los dos tamaños de círculo."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Bloque superior derecho del anverso, columna 2; signos PAP~a, BU~a y NAM2 con impresiones circulares variantes.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las huellas variantes con trazos incisos se confunden en parte con los signos; cuenta aproximada."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Registro de la columna 2 del anverso con SZE~a, KASKAL y SUKUD; fila de círculos grandes.",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 5,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Fila de grandes impresiones circulares; el borde derecho está algo desgastado."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Subdivisión inferior del registro anterior de la columna 2, junto al signo |GISZ.TE|.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresiones variantes pequeñas y grande; rasgos incisos poco definidos."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Registro siguiente de la columna 2 del anverso, asociado a EN~a, SI, SAL y KU3~a.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Círculos pequeños parcialmente mezclados con los signos; cuenta dudosa."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Subdivisión inferior de la línea anterior de la columna 2, sin signos acompañantes; impresión circular variante grande.",
+   "lecturas": [
+    {
+     "sign": "N46",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Huella aislada, con rasgos poco marcados."
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "Parte superior de la columna 1 del reverso, junto a SZE~a, PA~a, NAM2 y RAD~a; impresiones variantes circulares y de cuña grande.",
+   "lecturas": [
+    {
+     "sign": "N19",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N36",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N46",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Zona erosionada; las impresiones variantes se identifican con dificultad y las cuentas son aproximadas."
+  }
+ ],
+ "comentario_general": "Lectura visual de las fotografías. En la columna izquierda del anverso predominan los círculos pequeños y grandes agrupados en filas; en la derecha y el reverso aparecen con más frecuencia huellas variantes con trazos incisos, cuya delimitación es menos nítida. Varias cuentas, especialmente las de tipos variantes, tienen confianza baja."
+}

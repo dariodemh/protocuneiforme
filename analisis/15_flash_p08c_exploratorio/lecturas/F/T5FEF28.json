@@ -1,0 +1,187 @@
+{
+ "code": "T5FEF28",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 321.14,
+ "transcripcion": "T5FEF28.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 6341,
+   "output": 687,
+   "reasoning": 35955,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "14350c1decde5f6a870a18654a9fb4bc8bf25a75d79aa66c91df13fd868922a5",
+   "size": [
+    911,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "b6518a45b64c611aec1a1a5cc11c51fe1f2fdaf7dd36b4ccb344c4aeedef1b1b",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "4c229f07b290aa9d46fd8dd19e4c2288ee48cf467699fd6c7975bff94fac6d14",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "61ff15af42ec52e753bd8f19173c2a8444f1aad79d595047cea9892d9a256f33",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "61fbf3eef195e3f78c78f264acc431c42a563804913637077733f68e24b05512",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del anverso (columna 1), con los signos SZE~a BU~a SANGA~a TUR; las impresiones numerales quedan arriba a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Zona algo desgastada; se distinguen una cuña pequeña y dos círculos pequeños."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla de la columna izquierda del anverso, inmediatamente bajo la anterior, con PAP~a SAL y el triángulo de SAL a la derecha; numerales a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Círculo pequeño claro y una cuña pequeña en el extremo izquierdo."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda del anverso, de gran altura, con E~a KI SANGA~a; los numerales están en la parte superior izquierda de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Círculo pequeño bien visible; la cuña pequeña está menos marcada."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior derecha del anverso (columna 2), con |SZE~a.NAM2| PAP~a SAL, espiga diagonal y triángulo SAL; numerales arriba.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Un círculo pequeño y una cuña pequeña vertical, ambos claros."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del reverso (columna 1), con SZE~a (espiga) en la parte inferior; el grupo numeral está arriba a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cinco círculos pequeños en dos columnas y cuatro cuñas pequeñas apiladas a su derecha."
+  }
+ ],
+ "comentario_general": "Todas las casillas solicitadas se localizaron en el anverso y el reverso. Los numerales observados corresponden a impresiones pequeñas N01 y N14; no se apreciaron otros tipos numéricos en estas casillas."
+}

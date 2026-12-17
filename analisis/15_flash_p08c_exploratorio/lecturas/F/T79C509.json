@@ -1,0 +1,132 @@
+{
+ "code": "T79C509",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 127.99,
+ "transcripcion": "T79C509.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 3991,
+   "output": 453,
+   "reasoning": 12799,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "ca2f986759e290792c0bfdd465238aaddcc66967eebc9fa205416ade59edee35",
+   "size": [
+    472,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "4506f05eb1cc06e39f5a62fbd8b0eac76cd4516b9e5436d7fc56f84dbfbc7aa6",
+   "size": [
+    472,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "8d91822a25a6a510993b56f101ec742bdf7d4a0405966f93e802988453a6d14e",
+   "size": [
+    472,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, primera casilla, delimitada por la línea incisa horizontal superior y el divisor vertical; el signo BA está a la derecha de las impresiones.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Tres cuñas pequeñas apiladas verticalmente."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, segunda casilla, entre las dos líneas incisas horizontales; el signo NIM~a aparece a la derecha de las impresiones.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Tres cuñas pequeñas apiladas; la separación entre las dos inferiores es algo tenue por el desgaste."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, tercera casilla, por debajo de la segunda línea incisa horizontal; el signo GI está a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una sola cuña pequeña."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Reverso, único grupo numérico central de la tablilla, sin signos no numéricos acompañantes.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 8,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Ocho cuñas pequeñas dispuestas en cuatro filas de dos impresiones."
+  }
+ ],
+ "comentario_general": "Las casillas del anverso se localizaron por sus signos BA, NIM~a y GI, respectivamente. El reverso contiene un único grupo de ocho impresiones oblícuas pequeñas."
+}

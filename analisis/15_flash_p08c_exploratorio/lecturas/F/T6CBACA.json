@@ -1,0 +1,162 @@
+{
+ "code": "T6CBACA",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 468.11,
+ "transcripcion": "T6CBACA.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 5691,
+   "output": 852,
+   "reasoning": 29805,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "71eca8e252602ad75e8ffcf88702e2a11f87677c6006b120c598adf082ab1fcc",
+   "size": [
+    457,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "3542648c39f2278d0f530307a9b84a6f646f536ab92f51e219ec0b13c75cee2b",
+   "size": [
+    891,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "6a04765a0b6956095c39e7f52ec24dbd2025012ff299db07c74e76f78f0ba49c",
+   "size": [
+    891,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "5559b8ebfc0b011d9d4b1379dd14401a83872e7de4e8ec86348b3d7593cfb6be",
+   "size": [
+    891,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "1b7c2a8fb89f05daad74657171053b95dc67b282b1e6e33a7da3fa63635cb698",
+   "size": [
+    891,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna física izquierda, segunda casilla desde arriba, delimitada por travesaños horizontales; contiene el grupo de signos SAL BU~a. La impronta numérica está en el extremo izquierdo de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una sola impresión oblicua pequeña, bien delimitada."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna física izquierda, casilla inmediatamente inferior a la anterior, con el gran signo radiado interpretado como PAP~a KISZ. La impronta está a la izquierda del signo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se distingue una impresión oblicua pequeña; parte de la zona izquierda queda en sombra junto a los trazos del signo."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna física izquierda, cuarta casilla, con el grupo LUGAL. La impronta numeral ocupa el extremo izquierdo de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresión oblicua aislada y clara."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna física izquierda, casilla inferior sin signos acompañantes, identificada por exclusión y por su posición bajo el último travesaño. La impronta está en el extremo izquierdo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresión oblicua única; la zona inferior presenta perspectiva y junto a ella hay trazos incisos que no forman una huella independiente claramente contable como N01."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna física izquierda, casilla superior: seis improntas oblicuas agrupadas en dos columnas de tres, situadas encima y a la izquierda del conjunto de signos MASZ GAN2 |SIxKU~b1|.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las seis impresiones son claras, alargadas y están dispuestas en una retícula de 2 por 3."
+  }
+ ],
+ "comentario_general": "Las casillas se localizaron por sus signos acompañantes y por su posición relativa respecto de los travesaños y de la línea vertical divisoria, sin presuponer un orden de lectura. En el anverso las casillas solicitadas presentan una impronta oblicua pequeña cada una; en el reverso hay un grupo de seis improntas oblicuas pequeñas."
+}

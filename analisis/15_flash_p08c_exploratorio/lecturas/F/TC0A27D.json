@@ -1,0 +1,174 @@
+{
+ "code": "TC0A27D",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 457.98,
+ "transcripcion": "TC0A27D.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 4271,
+   "output": 856,
+   "reasoning": 41808,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "318bd85c1cb9d36c267b14dc2cd4ea43db4d228e0b2943017876d6dbce9dbc01",
+   "size": [
+    468,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "5c6249f7f14e5dec3ce2e770830c67ed77e3bee7ba5141a15f2463c9f80d86dc",
+   "size": [
+    525,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "85fa3e27cb1dbec512ff9649d3f31c4390abdb5615fcc93944cbd629bae45aad",
+   "size": [
+    525,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, registro superior, sobre la primera línea incisa horizontal; junto al signo curvo y al rectangular altos a la derecha de la columna.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos improntas oblicuas pequeñas en el extremo izquierdo; una de ellas presenta la cola poco marcada por desgaste."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, segundo registro, entre la primera y la segunda línea incisa horizontal; el signo en forma de oreja queda a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Improntas contiguas y algo fundidas por la sombra; se distinguen dos cuerpos de cuña."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, tercer registro, a la izquierda del grupo complejo de signos de la zona central derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos improntas pequeñas, en parte erosionadas en el borde izquierdo del registro."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, cuarto registro, por encima de la última línea horizontal y a la izquierda de los signos triangulares.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Solo una impronta se distingue con seguridad; el resto de marcas oscuras parecen trazos del signo acompañante o sombras."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, registro inferior, a la izquierda del signo rectangular compuesto.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Zona muy próxima al borde inferior y parcialmente en sombra; se aprecia una impronta oblicua pequeña."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna estrecha de la derecha, parte superior, junto a los signos AN y compuesto de SZU2.EN.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La estrechez de la casilla y el borde de la tablilla dificultan la lectura; se observa una pequeña impronta oblicua."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Reverso, única línea del esqueleto; los signos SI, KAB y NAM2 ocupan la parte superior/derecha y las improntas numerales forman el bloque central izquierdo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 9,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Bloque de improntas pequeñas dispuestas en filas; algunas quedan parcialmente unidas por la sombra, por lo que el recuento tiene cierta incertidumbre."
+  }
+ ],
+ "comentario_general": "Todas las casillas se localizaron por sus signos acompañantes. Los numerales visibles son improntas oblicuas pequeñas (N01), con recuentos bajos en el anverso y un bloque mayor en el reverso; no se identificaron con seguridad otros tipos numéricos."
+}

@@ -1,0 +1,212 @@
+{
+ "code": "T1EEDB1",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 151.48,
+ "transcripcion": "T1EEDB1.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 4586,
+   "output": 1411,
+   "reasoning": 25037,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "e4dff92ab22da54f2527a92007cf68f53666b01bff7e9d16dea5e1c0381dc54c",
+   "size": [
+    541,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "851f3deea6ff802d5001fd6cfadae7048d628631e49ba606e55e9a786eba22c5",
+   "size": [
+    592,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "5d5ea49823e98e5bfc7ec30cd7d117515d42a67c99778ef34943d4a92dfe3090",
+   "size": [
+    592,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, primera casilla desde arriba; contiene los signos NA~a, U2~b, SZUBUR y SZE~a. El círculo pequeño y la cuña oblicua pequeña están en la zona superior izquierda de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La cuña pequeña queda próxima al círculo y a los signos; se distingue una sola impronta oblicua."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, segunda casilla; contiene SZE~a, EN~a y ZATU703. El círculo pequeño está a la izquierda, sobre la zona del signo SZE~a.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, tercera casilla; contiene SZE~a, SAL y AB~a. La impronta oblicua pequeña está en el margen izquierdo de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se aprecia una cuña oblicua pequeña; la sombra de la arcilla dificulta separar algún trazo contiguo."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, cuarta casilla; contiene SZE~a, EN~a, TI y NA2~a. Las improntas oblicuas pequeñas están apiladas en la parte izquierda de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se distinguen dos cuñas pequeñas; la zona inferior queda parcialmente en sombra."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, quinta y última casilla; contiene únicamente el signo SZE~a. Las tres cuñas pequeñas aparecen apiladas horizontalmente sobre el signo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha, casilla superior; contiene SZE~a, ESZDA, AN e IM~a. La cuña oblicua pequeña está en la parte superior de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La impronta numérica está junto a signos complejos y queda algo menos marcada que las cuñas de la columna izquierda."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha, casilla central; contiene SZE~a, MEN~a y NUNUZ~a1. El círculo pequeño está claramente impreso en la parte media de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha, casilla inferior; contiene el signo ISZ~b. La cuña oblicua pequeña está junto al signo, en la parte izquierda de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "El signo ISZ~b y la cuña comparten una zona de trazos oblicuos; se cuenta una sola impronta numérica."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Reverso, casilla central con los signos SZE~a, EN~a, PAP~a, PAP~a@t, E~a, GAN2 y GI. A la izquierda presenta un grupo de seis círculos pequeños y, a su derecha, una cuña oblicua pequeña.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 6,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los seis círculos pequeños están dispuestos en tres filas (3, 2 y 1). La cuña adyacente es de estilete pequeño, no grande."
+  }
+ ],
+ "comentario_general": "Las casillas se localizaron por sus signos acompañantes y por las líneas incisas. Los círculos pequeños (N14) son pocos en el anverso y forman un grupo de seis en el reverso; las cuñas pequeñas (N01) aparecen solas o apiladas, hasta tres en la última casilla de la columna izquierda del anverso."
+}

@@ -1,0 +1,173 @@
+{
+ "code": "T5E05EA",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 2,
+ "duracion_s": 231.71,
+ "transcripcion": "T5E05EA.intento2.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 5347,
+   "output": 767,
+   "reasoning": 15721,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "9e5fbaeb713250665e569bda5fa053007804bc9d8a68e0ef5f7f0c5bc0314cce",
+   "size": [
+    558,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "f0d2b4dfbef7b20ede424c71eef5e78139b0f421f1ef593ed1da67b3dc6eeaa8",
+   "size": [
+    948,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "f7df2955d3403e7bfeab5273f60bc216a6f75ebf1a186b6421775194bc2d7018",
+   "size": [
+    948,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "bb9d80e8998bfef445d0bbf8a035e9688ca25315a6d24882d26382a77ef632bb",
+   "size": [
+    948,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla superior izquierda, delimitada por el surco vertical central y la incisión horizontal inferior; el signo A queda a la derecha del grupo numeral.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se distinguen tres cuñas pequeñas agrupadas a la izquierda; algunas sombras y relieves parcialmente superpuestos hacen la separación algo dudosa."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla central izquierda, entre las dos incisiones horizontales de ese lado; el signo A aparece a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Tres impresiones oblicuas pequeñas dispuestas en columna a la izquierda de la casilla."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla inferior izquierda, bajo la segunda incisión horizontal; el signo SZA, de forma triangular rayada, está a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una única cuña pequeña aislada en la parte superior izquierda de la casilla."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla superior derecha, por encima de la incisión horizontal derecha; el signo SANGA~a ocupa la parte derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos cuñas pequeñas horizontales superpuestas a la izquierda del signo."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla inferior derecha, bajo la incisión horizontal derecha; el signo EZEN~a, circular y con apéndices, queda a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos cuñas pequeñas horizontales superpuestas junto al signo circular."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Reverso, única casilla bajo los signos KISZ KI, en la zona central superior de la cara reversa.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se observan tres cuñas oblicuas horizontales agrupadas en el centro y un círculo pequeño a la izquierda, que aparece como cavidad oscura de interior algo rugoso. Parte de la zona inferior está dañada, pero no afecta a las impresiones contadas."
+  }
+ ],
+ "comentario_general": "Tablilla leída por posición relativa de las casillas respecto a los surcos centrales y horizontales y por los signos acompañantes. Las cuentas de N01 del anverso proceden de los grupos de cuñas pequeñas situados a la izquierda de cada signo; en el reverso se cuentan tres cuñas y un círculo pequeño."
+}

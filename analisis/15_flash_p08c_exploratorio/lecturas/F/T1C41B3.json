@@ -1,0 +1,216 @@
+{
+ "code": "T1C41B3",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 3,
+ "duracion_s": 163.94,
+ "transcripcion": "T1C41B3.intento3.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 7683,
+   "output": 951,
+   "reasoning": 27054,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "5ca6947d2fe81622288bf583b4aa047e38e55d15301ec611c3b7f6b8a7de1d36",
+   "size": [
+    857,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "39997360947f746da9036fca6ac229377f3164ccd65a93fedb4d0d5c948ba6e4",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "11f657bcdeebdb0d7f5b1b38d2cae9690163be698b836a7708be333840e3f4b2",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "bab24dcaed94d547c8e5466beec1fb6bbddbbc7a214bb44db629a61b1bb90303",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "9a9e6c046b4e6bdca956172027a1a6d1aa3e39abf780ea7d4bece7e2111f7e42",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "05_recorte_5.jpg",
+   "sha256": "f4c7c3b0d719d6197bc097ebe98ce4409ad31866261398edc3e7f57da79f94db",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "06_recorte_6.jpg",
+   "sha256": "947892552e2d999a2791873e26bb4dfc0898218e63ddacb93730164a0ba5bb5e",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, línea 1: casilla superior izquierda, con el círculo numeral arriba a la izquierda y los signos ZATU678 y ERIM~a debajo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas pequeñas de la parte superior están algo borrosas por la iluminación; se distinguen tres impresiones."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, línea 2: casilla central izquierda, con un círculo numeral a la izquierda y los signos ZATU678 y ZATU765 a la derecha y debajo.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Solo se aprecia una impresión circular pequeña; no se ven cuñas numéricas en esta casilla."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, línea 3: casilla inferior izquierda, con las hileras de impresiones oblicuas y el signo ZATU718 hacia la parte inferior de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas están agrupadas en dos columnas de tres filas; algunas huellas se tocan ligeramente."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2, línea 1: casilla superior derecha, con el signo SAL en la parte inferior derecha y las improntas numéricas arriba a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Zona algo erosionada; las cuñas pequeñas son tenues y su separación no es completamente nítida."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2, línea 2: casilla central derecha, con el bloque de impresiones oblicuas y el signo PAP~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se cuentan seis cuñas pequeñas dispuestas en dos columnas y tres filas; algunas huellas se solapan visualmente."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2, línea 3: casilla inferior derecha, con una impresión circular grande a la izquierda y el signo URUDU~a a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Círculo pequeño bien definido; no hay otras impresiones numéricas apreciables."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Reverso: una sola casilla con cuatro círculos numerales alineados a la izquierda y un bloque de cuñas pequeñas a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 8,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuatro impresiones circulares son pequeñas, aunque la tercera es más superficial. Las cuñas parecen formar cuatro filas de dos; la última fila está algo fundida por la erosión."
+  }
+ ],
+ "comentario_general": "Se leyeron las seis casillas del anverso distribuidas en dos columnas y tres líneas, y la casilla única del reverso. Los círculos observados corresponden al estilete pequeño (N14); las cuñas, también pequeñas (N01). No se distinguieron impresiones de estilete grande ni numerales compuestos N48 o N50 en las casillas revisadas."
+}

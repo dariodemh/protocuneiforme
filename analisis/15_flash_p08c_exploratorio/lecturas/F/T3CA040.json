@@ -1,0 +1,110 @@
+{
+ "code": "T3CA040",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 287.73,
+ "transcripcion": "T3CA040.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 3907,
+   "output": 420,
+   "reasoning": 31386,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "382c8078abe972bc2bd5de1e91b966e558701767095f1c5b5254520f8d8ab5a3",
+   "size": [
+    903,
+    1000
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "c14e6b5b7ececc84e7ecd9fe0f8f87d6aab5cb294bce697fd115f3ec7e07e558",
+   "size": [
+    903,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2 (franja central-izquierda), sublínea superior de la línea 2; celda con los signos ZATU753 AK~a a la derecha del grupo numérico.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Superficie erosionada; el grupo de cuñas pequeñas parece contener cuatro impresiones, pero algunas huellas se solapan con la textura."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2, sublínea media de la línea 2; celda inmediatamente inferior, con ME~a como signo acompañante.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Recuento tentativo: se distinguen tres cuñas pequeñas, aunque el borde de una de ellas es poco nítido."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2, sublínea inferior de la línea 2; celda inferior con ZATU759 SAG.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se aprecian dos impresiones circulares pequeñas; la erosión y el relieve irregular impiden descartar alguna huella adicional."
+  }
+ ],
+ "comentario_general": "Tablilla muy erosionada y fotografiada con luz lateral. Las tres casillas se localizaron de forma tentativa en la columna 2 del anverso; los recuentos son estimaciones visuales de baja confianza y no se forzó ninguna suma."
+}

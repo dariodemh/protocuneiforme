@@ -1,0 +1,166 @@
+{
+ "code": "T4DDB9B",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 2,
+ "duracion_s": 357.57,
+ "transcripcion": "T4DDB9B.intento2.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 8551,
+   "output": 412,
+   "reasoning": 40485,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "df243ce143cb6110744bb9ea81f661dbb8c563f4c3f6ebb8a6cc77f77d56cb7e",
+   "size": [
+    679,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "48684fe8456b2920e6f39159dd34886f3265c278412c702e0fdec1e3ebfde5eb",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "6dc1f4dddae9f82a0978eebaa402212f4725aabe53660d827cd747256c3dcebd",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "4efedf5ff2570ac91c6009688cbd7cbd2754b8ae1c8d1007ce1071868dbd7ad0",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "cce1ee50d0cbe0a814c74c60d80a43fa7950808f21db41c31dafda01d92608f4",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "05_recorte_5.jpg",
+   "sha256": "aad7e90254b6b44c53f5412d5faa7691b36733b5b5ebeeb7a9e775819d74117b",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "06_recorte_6.jpg",
+   "sha256": "9af6828e29eea0275266205c058ebab9ce8d6185b02a6bef6a253d1e2f9f55d1",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "07_recorte_7.jpg",
+   "sha256": "1f5369acb6a504b616596fa36777830c14008799b054861a4d59a612f86d4c76",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "08_recorte_8.jpg",
+   "sha256": "7fad2058ccfee1db1d1a1f0d205dd29eca9bd4a0e8b0e95be08e5e29cf42d3d8",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Caso superior del bloque izquierdo del anverso, columna 1, con el signo KUR~a y el compuesto de dos aves; las impresiones numéricas quedan a su izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Zona parcialmente oscurecida y desgastada; se distinguen tres cuñas pequeñas, aunque el límite entre algunas impresiones no es completamente nítido."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Caso inmediatamente inferior al anterior en el mismo bloque, identificado por el signo UDU~a.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las impresiones circulares pequeñas están junto al signo de oreja/ganado, con algo de pérdida de relieve."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Subcaso inferior del mismo grupo, sin signos no numéricos acompañantes, bajo la línea de UDU~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Superficie bastante abrasada; se aprecian dos posibles cuñas pequeñas, pero la lectura es conjetural."
+  }
+ ],
+ "comentario_general": "Las tres casillas se localizaron en el bloque izquierdo del anverso, dentro de la columna 1, como un grupo de casos consecutivos. La abrasión y las sombras dificultan especialmente la lectura de las impresiones pequeñas; las cuentas deben tomarse con la confianza indicada."
+}

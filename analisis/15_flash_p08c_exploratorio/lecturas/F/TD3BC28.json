@@ -1,0 +1,267 @@
+{
+ "code": "TD3BC28",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 253.84,
+ "transcripcion": "TD3BC28.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 7945,
+   "output": 1435,
+   "reasoning": 43907,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "d2b04a2958722434d96ef1ff54ffd4ea62eb8b17470d222e7f3a5cf15cddae04",
+   "size": [
+    826,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "46d43e14811fbcb0eb4768484d8a344f57c4793dde2eda285b0d228b6edad608",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "b1f73427828876b2309136feac82049e30e44b682f1e82ffdae04e5d5dfc2580",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "ac29b95810d8041f58f2ed18f2bcd2ae2c72c603637b6a3a166adab5286a55b7",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "23cc490fd5c7219c00a87cd998542b42bdb2e5fcbda85fd878018606e626c9a0",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "05_recorte_5.jpg",
+   "sha256": "ed369a1b8c76b800e05d0c67fb7ad9cfae10201ceb67bcf71b49957ba412a502",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "06_recorte_6.jpg",
+   "sha256": "378eb6a20a6bf298a08679fe68b0727b518f80d960ec2f9b9582e7202abe682e",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla de la columna izquierda del anverso con el grupo de signos EN KAL BU MASZ, situada por encima de la casilla de E2~b.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se aprecia una sola impresión oblicua pequeña en la zona numeral de la casilla."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla de la columna izquierda del anverso inmediatamente inferior a la anterior, identificada por el signo E2~b.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La depresión circular visible corresponde a un elemento del signo, no a una impresión numeral adicional."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla de la columna izquierda del anverso situada bajo E2~b, con los signos BU NAM2 PAP~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresión oblicua pequeña única en la parte numeral."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla de la columna izquierda del anverso inferior a la de BU NAM2 PAP~a, con UDU~a y PIRIG~b1.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se distingue una sola cuña pequeña junto a los signos."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior de la columna izquierda del anverso, con KASZ~c EN~a, por debajo de la casilla de UDU~a PIRIG~b1.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresión oblicua pequeña única; la superficie está algo desgastada."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior de la columna derecha del anverso, con los dos signos SZU.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una sola impresión oblicua pequeña en la zona numeral."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla hacia abajo de la columna derecha del anverso, con TAK4~a SAG.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se cuenta una única cuña pequeña."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Tercera casilla de la columna derecha del anverso, bajo TAK4~a SAG, con SZU E2~a PA~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresión oblicua pequeña única."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Cuarta casilla de la columna derecha del anverso, con PA~a TUR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una sola impresión de cuña pequeña."
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "Quinta casilla de la columna derecha del anverso, con BU~a PA~a URU~a1, sobre la zona inferior erosionada.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se aprecia una única cuña pequeña."
+  },
+  {
+   "index": 10,
+   "localizada": true,
+   "como_se_identifico": "Casilla inscrita del reverso, en la parte superior de la cara, con los signos E2~b PA~a BA.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "A la izquierda de los signos se ve una impresión circular pequeña nítida y, junto a ella, una impresión oblicua pequeña."
+  }
+ ],
+ "comentario_general": "Las casillas se identificaron por sus signos acompañantes y por su posición respecto a las líneas incisas, sin presuponer un orden de lectura. En todas las líneas del anverso se observa una única impresión oblicua pequeña (N01). En el reverso aparecen una cuña pequeña (N01) y un círculo pequeño (N14). No se detectaron otros tipos numéricos en las casillas leídas."
+}

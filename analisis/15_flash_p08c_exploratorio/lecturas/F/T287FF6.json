@@ -1,0 +1,294 @@
+{
+ "code": "T287FF6",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 332.76,
+ "transcripcion": "T287FF6.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 5907,
+   "output": 1350,
+   "reasoning": 54669,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "c3cf416c603c2f96ff5538185c278213a21aee5a601ce5d2b773aa83b5000526",
+   "size": [
+    674,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "395cd4287b92e96bbf8dfe0e53f4ab9fd010eb3d877f80a79bfe3c0c3e50c1b7",
+   "size": [
+    906,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "886029a782d512647cf1593ad05ae4795fe6294e9a857d6fcc22228c23af24bc",
+   "size": [
+    906,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "999ef0699cbaceeefc3f2e4d6b4b6befad96dbd7af48daca049b681a392cdad7",
+   "size": [
+    906,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N39~a.jpg",
+   "sha256": "d8c28e634ece086432d3f51de4e78fe20fa1890f9e8768824ef7ee2115f223f6"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior izquierda del anverso: acuña grande vertical a la izquierda, pequeñas impresiones junto a ella y, debajo, los signos GAL~a y TE.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "El grupo pequeño junto a la acuña grande es poco nítido; distingo una cuña pequeña, un círculo pequeño y una media impresión."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Tercera casilla de la columna izquierda del anverso, con el signo complejo KINGAL a la derecha.",
+   "lecturas": [
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La acuña grande aparece como impresión alargada vertical a la izquierda de la casilla; su contorno está algo borroso."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla de la columna izquierda del anverso, identificada por los signos SAL y EN~c.",
+   "lecturas": [
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La impresión circular grande está parcialmente confundida con el relieve y las incisiones de la casilla; la cuenta es conjetural."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda del anverso, con los signos NAM2 y URU~a1 junto al grupo de numerales.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "El círculo grande de la izquierda es claro; las impresiones menores que lo rodean están algo embebidas en la superficie."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior derecha del anverso, con GAL~a y SUKKAL; el grupo numérico queda entre la media luna de la izquierda y los signos de la derecha.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La gran impresión circular aparece como media luna por iluminación y desgaste; el resto del grupo es pequeño y parcialmente ambiguo."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla de la columna derecha del anverso, con NIR~a y TE; contiene dos impresiones circulares grandes destacadas.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las dos impresiones principales parecen círculos grandes; el círculo pequeño adicional es difícil de separar del desgaste."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Tercera casilla de la columna derecha del anverso, con KUR~a y TE; presenta una retícula de círculos pequeños.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 7,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuento siete círculos pequeños dispuestos en dos filas, cuatro arriba y tres abajo."
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior derecha del anverso, con ZAG~a, GAL~a y BARA3; el grupo numeral está a la izquierda del signo en zigzag.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Distingo dos impresiones alargadas pequeñas, cuatro circulares pequeñas y una media impresión; algunas están afectadas por la erosión."
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Reverso, casilla superior izquierda/central: los tres signos SZE~a, KU~b1 y SZIM~a quedan a la izquierda del grupo de numerales.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N39~a",
+     "count": 1,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "El grupo está sobre superficie rugosa; identifico un círculo grande, cuatro pequeños, una acuña grande, una pequeña y una media impresión, con dudas en las dos últimas."
+  }
+ ],
+ "comentario_general": "Lectura realizada directamente sobre las impresiones de la arcilla, sin ajustar las cuentas a totales esperados. Las mayores dudas están en las impresiones pequeñas y en las medias impresiones N39~a, parcialmente borrosas o integradas en el relieve."
+}

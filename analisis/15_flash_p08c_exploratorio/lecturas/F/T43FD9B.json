@@ -1,0 +1,126 @@
+{
+ "code": "T43FD9B",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 190.64,
+ "transcripcion": "T43FD9B.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 4784,
+   "output": 489,
+   "reasoning": 31679,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "70b3e5539f3c7d766991d99968c43a3f22874039fb528c2ba741cd2aa45e9cb7",
+   "size": [
+    569,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "8d80c4d7b1f1db0a5e36d2d955f34ba13c2ef88fea2f40129c0b0a09d412b9b4",
+   "size": [
+    744,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "09954788242d107f709bbae75301735271a3f16a1c710ef28236da451a7c2920",
+   "size": [
+    744,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "98e195b60e39c8348c8e29a7194566bd4afb0f7efde216d0d4d6a8e0627327ae",
+   "size": [
+    744,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla del anverso asociada al grupo de signos U4 EN~a SAG, la primera de la serie 2.a–2.c; contiene una agrupación de círculos pequeños.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se cuentan cinco impresiones circulares pequeñas agrupadas; la identificación de la casilla concreta tiene alguna duda por la erosión de los signos."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla situada a continuación de 2.a, identificada por el signo NE~a junto a una impronta oblicua pequeña.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Parece apreciarse una sola cuña pequeña, aunque la casilla está poco individualizada por la erosión."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla siguiente de la misma serie, sin signos acompañantes visibles, con una impronta oblicua pequeña aislada.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La ausencia de signos y la erosión hacen difícil delimitar con seguridad la casilla; se lee una única impronta oblicua."
+  }
+ ],
+ "comentario_general": "Las tres casillas se interpretan como una serie vertical 2.a–2.c del anverso. La cuenta de N14 en 2.a es la más reconocible; las dos cuentas de N01 son tentativas debido a la dificultad para aislar las casillas."
+}

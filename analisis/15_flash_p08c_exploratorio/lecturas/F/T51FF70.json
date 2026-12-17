@@ -1,0 +1,154 @@
+{
+ "code": "T51FF70",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 394.31,
+ "transcripcion": "T51FF70.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 5591,
+   "output": 553,
+   "reasoning": 33180,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "82cad0aed89136b267343fc8efea12ec6cfbf9dee85e88f65c95f3c270d43707",
+   "size": [
+    665,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "cad62714cc93eed9632950fe3dfc35406e6e6d10684c3123decb19253b6c3e3b",
+   "size": [
+    975,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "48226667c0bb95e120982c50e46ba97984c26357fd8a856cddf87de96dd6d94b",
+   "size": [
+    975,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "af747b7fcfe48ff656954491e781a8639f2e16a40ca65df7efd7ebdd1ecfe3fa",
+   "size": [
+    975,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N24.jpg",
+   "sha256": "cd346d434b98bfecbe338a046a5eb1e2d185c4e28ddd593fccc2be24adc028eb"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Primera casilla del anverso, bajo el borde superior; junto al signo rectangular E2~a y a la izquierda de este.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se distingue una impresión oblicua pequeña a la izquierda de E2~a; la zona superior está algo desgastada."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Segunda casilla del anverso, bajo la primera línea incisa; contiene el grupo de impresiones a la izquierda de los signos NAR AB~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las cuñas pequeñas aparecen apiladas en la zona izquierda de la casilla; el desgaste impide descartar que una huella sea sombra."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior del anverso, por encima del borde inferior y a la izquierda de ZATU659 AB~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N24",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Junto a las dos cuñas pequeñas se observa una huella en reloj de arena; la superficie está erosionada."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior del reverso, en la zona izquierda oscurecida, junto al grupo denso de signos que incluye BA DUB~a GI UB AB~a APIN~a.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N24",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se ven dos círculos pequeños claros en la mancha oscura; la huella alargada/reloj de arena situada a su izquierda está parcialmente cubierta por suciedad."
+  }
+ ],
+ "comentario_general": "Lectura visual de las casillas identificadas por sus signos acompañantes; las zonas oscuras y erosionadas del reverso y del borde inferior del anverso reducen la certeza de algunas cuentas."
+}

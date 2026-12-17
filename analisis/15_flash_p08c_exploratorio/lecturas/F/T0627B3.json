@@ -1,0 +1,160 @@
+{
+ "code": "T0627B3",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 241.66,
+ "transcripcion": "T0627B3.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 7499,
+   "output": 416,
+   "reasoning": 26984,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "ee7dba94f7fa4cb849a2d88d0f24bcdc3f7cddc41c5270e5e709d968fb674289",
+   "size": [
+    940,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "f71461d3161c91404f1fed1ff7ba77773daa400f495deff85c01b7255dbfbdbc",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "f65bcf5f4f1823fb2349b10832ca958f0d92355030a5ef953d21063faac622f1",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "a1934ba90b8c2861aa8ebcc123e802a4e3a557ea8b4dd722da512f5a33b6568d",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "4e764d509c3a7c628441ce34c6c2af41fd9df7d94d21c528a59cc1efda8b855b",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "05_recorte_5.jpg",
+   "sha256": "fdac2273c1f6fe5d395807cb5d65f017e350e1850a6871be7fd2f5dc71073715",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "06_recorte_6.jpg",
+   "sha256": "09c576401f31b5c7964e7c78b676daf7a3a0f32ec5acb27fe8795278a20a2eaf",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna 3; casilla principal 2.a, identificada por el grupo de signos SI KU~b1 AN SAG situado por encima de las subdivisiones b.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresiones pequeñas; el recuento presenta alguna duda por la cercanía de los trazos incisos."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna 3; subcasilla 2.b1, reconocida por contener el signo único SI4~f.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Una impresión de cada tipo parece clara, aunque la subdivisión está algo desgastada."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna 3; subcasilla 2.b3, reconocida por el grupo TUR SI.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Las impresiones oblicuas pequeñas se confunden parcialmente con trazos incisos; recuento conjetural."
+  }
+ ],
+ "comentario_general": "Las tres casillas se localizan en las subdivisiones de la línea 2 de la columna 3 del reverso. Los recuentos se han hecho sobre los recortes de resolución nativa, con dudas moderadas en las impresiones pequeñas."
+}

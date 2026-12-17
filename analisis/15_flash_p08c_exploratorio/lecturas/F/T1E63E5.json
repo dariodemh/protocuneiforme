@@ -1,0 +1,388 @@
+{
+ "code": "T1E63E5",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 358.44,
+ "transcripcion": "T1E63E5.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 9611,
+   "output": 1440,
+   "reasoning": 64162,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "238a37a25e12db6c213e66bc7bd82b0f574b56c5fbf16ed2d4e70254be710668",
+   "size": [
+    882,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "9faf10cfee43f1debd48ba006557ceaca1e13305cb6617eaa735ba050b7d28e6",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "ceb34f491022cdeac092da8c1103fccde53b533b562f1fe10c5fb577cee19801",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "f41dc0929ee7e6eb3283a3258c0cf4aef056e938cb356343e8f24e2b24e10832",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "be505b594ec465cdd82532c95b7f031565bbef0e382e27c75d8daa2199287048",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "05_recorte_5.jpg",
+   "sha256": "883cdc0f63e55673629331a0ec1b32e6b522cf5b0350b040d2c66b19d1982214",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "06_recorte_6.jpg",
+   "sha256": "6f1b24064349e98fa7b2d3286f893357b0a6bc9e0ae254631754cb246a8e119c",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "07_recorte_7.jpg",
+   "sha256": "2673f7a6e4f16d8713bcd7672df30abe96ff7fe63521a7eb85650af3ed24bd0a",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "08_recorte_8.jpg",
+   "sha256": "55172c47036ce0cd2827a08ec0415d93c1ebcf4111655813b570cb9e2738dc2e",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, mitad izquierda (columna 1), fila superior, junto a los signos AL y MUN~a1.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Recuento de las impresiones apiladas en la banda numeral izquierda."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, segunda fila, junto a EN~a TUR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, tercera fila, junto a TUR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, cuarta fila, junto a TUR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Pila de impresiones poco contrastada."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, quinta fila inferior, junto a TUR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Anverso, mitad derecha (columna 2), fila superior, junto a AL.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La pila de cuñas pequeñas es poco nítida en esta zona."
+  },
+  {
+   "index": 6,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2, segunda fila, junto a EN~a TUR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 7,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2, tercera fila, junto a TUR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 8,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2, cuarta fila, junto a TUR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 9,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 2, quinta fila inferior, junto a TUR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 5,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Pila de cuñas pequeñas parcialmente confundida con el borde de la casilla."
+  },
+  {
+   "index": 10,
+   "localizada": true,
+   "como_se_identifico": "Reverso, mitad derecha (columna 1), fila superior, junto a AL.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro círculos pequeños apilados; las cuñas pequeñas quedan a su derecha."
+  },
+  {
+   "index": 11,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna 1, segunda fila, junto a EN~a TUR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 12,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna 1, tercera fila, junto a TUR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 13,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna 1, cuarta fila, junto a TUR.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 14,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna 1, quinta fila inferior, junto a TUR.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": ""
+  },
+  {
+   "index": 15,
+   "localizada": true,
+   "como_se_identifico": "Reverso, mitad izquierda (columna 2), línea única superior, junto a la larga secuencia de signos que comienza con MUN~a1.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "alta"
+    },
+    {
+     "sign": "N34",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Grupo numeral situado junto al borde derecho de la mitad izquierda: una cuña grande, dos círculos pequeños y tres cuñas pequeñas."
+  }
+ ],
+ "comentario_general": "Se localizaron las dieciséis casillas. En el anverso se distinguen las dos columnas de cinco filas y en el reverso la columna de cinco filas a la derecha y la línea larga a la izquierda. No se identificaron impresiones de tipos numéricos adicionales fuera de los solicitados; las principales dudas están en los recuentos de pilas de cuñas pequeñas poco contrastadas."
+}

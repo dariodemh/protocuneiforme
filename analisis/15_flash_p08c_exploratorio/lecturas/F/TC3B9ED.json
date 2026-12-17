@@ -1,0 +1,110 @@
+{
+ "code": "TC3B9ED",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 178.66,
+ "transcripcion": "TC3B9ED.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 3211,
+   "output": 439,
+   "reasoning": 11631,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "824f15c0ed5b5976bc5d174ba42cbc2718b8ff05ec99be6a369879aec75b5dc7",
+   "size": [
+    335,
+    923
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "3f7f34ff1064f1fdcb343cc65d9756d0ce216ec02fe8b3fe7e0dbad678b2c428",
+   "size": [
+    335,
+    923
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla superior situada por encima de la primera línea incisa, junto a los signos SZU IB~a; el registro está muy erosionado y las cuñas pequeñas quedan en el extremo izquierdo.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Superficie superior desgastada; la cuenta de dos cuñas pequeñas es la lectura más plausible del grupo izquierdo."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, casilla intermedia entre las dos líneas incisas, identificada por el signo KU6~a; a la izquierda se ve el grupo de cuñas pequeñas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro impresiones oblicuas pequeñas agrupadas en la zona izquierda de la casilla."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Reverso, casilla única de la cara inferior, asociada a la secuencia KISZ SI KASKAL SANGA~a |EN~a+NUN~a|; el grupo numérico está a la izquierda, formado por impresiones oblicuas pequeñas en dos columnas de tres.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 6,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Seis cuñas pequeñas claramente agrupadas."
+  }
+ ],
+ "comentario_general": "El anverso muestra dos casillas legibles separadas por líneas incisas, con el registro superior más erosionado que el intermedio. En el reverso se distingue un grupo claro de seis cuñas pequeñas. No se observan impresiones de otros tipos numéricos en estas casillas."
+}

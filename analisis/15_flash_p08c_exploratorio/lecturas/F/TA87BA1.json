@@ -1,0 +1,150 @@
+{
+ "code": "TA87BA1",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 323.81,
+ "transcripcion": "TA87BA1.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 7295,
+   "output": 489,
+   "reasoning": 22757,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "081fa4cd5934917deedcdd062c3ee03085f39ba80ecffb891d3c45459e635168",
+   "size": [
+    680,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "6612296706faa71abf0366a1a69687a8f3737801f720f868b2a22d0637ca3234",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "ed221e95f75b9b89cf7814e927a32aa19e3b2443f38cfda2c722cbf5b5dafcca",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "68046d399c637c85ccb8fae68499f0d9025be40e9a07014818e0b60649b23053",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "dd682e7f1e0b216fe5eea4ec65989180ed9b0c6b5973c74e2feb1418ccc97028",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "05_recorte_5.jpg",
+   "sha256": "daa5f8abb482b0fb616a5b35b8d042b079bf16bad28f0cc606d014b7a2a604a2",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "06_recorte_6.jpg",
+   "sha256": "5184a33affa01f500f54750911acfc09364062c306b3b4f3d280f02042ce0461",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda del anverso, primera sublínea de la línea 4; se reconoce por la secuencia de signos |SAGxMA| KUR~a SZA |MUSZENx2(N57)| E2~a, situada por encima de la casilla con UDU~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se distinguen cuatro impresiones oblicuas pequeñas en el margen superior izquierdo de la casilla; el desgaste de la arcilla deja alguna duda."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda del anverso, sublínea intermedia de la línea 4; contiene el signo UDU~a entre la casilla de la secuencia larga y la de KISZ KUR~a.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se aprecian dos impresiones circulares pequeñas junto al signo UDU~a; una de ellas es algo tenue."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior izquierda del anverso, sublínea inferior de la línea 4; se reconoce por los signos KISZ KUR~a, debajo de la casilla con UDU~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se distinguen tres impresiones oblicuas pequeñas en la parte superior izquierda de la casilla; la superficie está algo erosionada."
+  }
+ ],
+ "comentario_general": "Las tres casillas forman el grupo de sublíneas de la línea 4 en la columna izquierda del anverso. Las cuentas se han obtenido comparando las impresiones con los dibujos de N01 y N14; la legibilidad es moderada por el desgaste y la fractura de la tablilla."
+}

@@ -1,0 +1,146 @@
+{
+ "code": "T6B7672",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 368.35,
+ "transcripcion": "T6B7672.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 4321,
+   "output": 621,
+   "reasoning": 39949,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "02078acb2922e6959a10f810099b1d844bd50e6412bf5fbe8faeac510c53951b",
+   "size": [
+    573,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "9ccfcc876065f7defd19c28919edef07fc3044009e7abb6a195a73c4e23e181f",
+   "size": [
+    598,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "0f03c057a2c9ed58e30d01a114c6f72c421f563a493fb2c33942e8bc9331835d",
+   "size": [
+    598,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla del anverso identificada por los signos DUG~c y ZABALAM~a; las improntas numéricas están al inicio de la casilla, antes de los signos.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se distingue una sola cuña oblicua pequeña; la casilla se localiza por la combinación de signos, no por un orden supuesto de lectura."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla del anverso identificada por los signos SU~a, KU6~a y NUN~a, situada en la misma columna que la anterior.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresión oblicua pequeña única junto al comienzo de la casilla."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior de la otra columna del anverso, reconocida por MIR~a y el signo compuesto |GA~a.ZATU753|.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se observa una única impresión de cuña pequeña al inicio de la casilla."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla del anverso identificada por |GI&GI| y DUG~c, en la misma columna que la casilla de MIR~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuenta una sola impresión oblicua pequeña; los trazos paralelos de la casilla corresponden al signo acompañante, no a numerales."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla del reverso identificada por DUG~c, |GA~a.ZATU753| y BAR; el grupo numérico aparece al inicio, alineado verticalmente antes de los signos.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro improntas oblicuas pequeñas claras y alineadas en columna."
+  }
+ ],
+ "comentario_general": "En el anverso las cuatro casillas solicitadas muestran una única impresión N01 cada una; en el reverso se cuenta un grupo de cuatro impresiones N01. No se han identificado otros tipos numéricos en estas casillas."
+}

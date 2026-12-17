@@ -1,0 +1,205 @@
+{
+ "code": "T2E98A4",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 429.67,
+ "transcripcion": "T2E98A4.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 7921,
+   "output": 819,
+   "reasoning": 46781,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "aa1f364c75e0c85ec4ea704d3f5fe233f329df6eddf7b47706563fad630d9d9f",
+   "size": [
+    714,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "c604775b93ef2cb89a6be86d99970636cfd24acce8e4a9201c57762c9c69a7b9",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "0682baa16c466091baf4a15bf4ac6e94f2eb7905f196b860811cdcae8cb3e0cc",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "d985e35dcaccd3dbbc742750e34b0a6c774906782c9ae59b93481b9bad639acb",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "956b27ba5ef94048b092402f88f71472a52e041029171c762f6adb7790609e3d",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "05_recorte_5.jpg",
+   "sha256": "d36721aa4d9a5ee5207730eca99764954a1424292b50240fd55238b131673ffe",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "06_recorte_6.jpg",
+   "sha256": "53c06c7279934113ced4246f822f39cca3a06d3fecef4881fed777c8c374cf76",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N03.jpg",
+   "sha256": "345d06cd1b8dfa68d9b9703586287a6eb9932904feb0fb55e96257f7f85cee12"
+  },
+  {
+   "file": "glifo_N18.jpg",
+   "sha256": "6598177460ed6b7f7d0d0e56fb49ffc6c2a66fc11515529e138aa604c8d06e0c"
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, registro superior: casilla con el signo alto de tipo EN~a y los signos AN/RU a la derecha, delimitada abajo por la primera línea horizontal. La impresión numeral está a la izquierda del conjunto.",
+   "lecturas": [
+    {
+     "sign": "N18",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se distingue una impresión circular pequeña con trazo oblicuo; el borde está algo erosionado."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, segundo registro desde arriba: casilla entre la primera y la segunda líneas horizontales, con los signos KU6~a, MUD y TE hacia el centro y la derecha.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La zona izquierda está parcialmente erosionada; se aprecia una impresión de cuña pequeña con trazo oblicuo."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, tercer registro: casilla entre la segunda y la tercera líneas horizontales, con MUSZEN/TUR/KU6~a/BU~a a lo largo del registro.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Numeral a la izquierda del grupo de signos; impresión algo borrosa por la erosión."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna izquierda, registro inferior: casilla bajo la tercera línea horizontal, junto al borde inferior, con los signos SIG, E2~a, DU y DA~a.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Registro inferior desgastado; la impresión se distingue con dificultad."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha: casilla alargada a la derecha del divisor vertical, con los signos NIR~a, MUD y TE distribuidos en altura; el numeral está en la parte superior izquierda de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Zona superior derecha erosionada y con fractura; cuenta conjetural."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Reverso, casilla de GU7: grupo de impresiones a la izquierda del signo principal; se ven tres círculos pequeños alineados verticalmente y una cuña pequeña con trazo oblicuo junto a ellos.",
+   "lecturas": [
+    {
+     "sign": "N03",
+     "count": 1,
+     "confianza": "media"
+    },
+    {
+     "sign": "N18",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los tres círculos están próximos y parcialmente afectados por grietas; se cuentan como N18 por su tamaño y trazo asociado."
+  }
+ ],
+ "comentario_general": "Se identificaron las cuatro casillas apiladas de la columna izquierda del anverso, la casilla alargada de la columna derecha y la casilla GU7 del reverso. La superficie está erosionada en varios puntos, por lo que varias cuentas de N03 son de confianza media o baja."
+}

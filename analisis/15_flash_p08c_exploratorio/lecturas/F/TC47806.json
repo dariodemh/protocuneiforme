@@ -1,0 +1,176 @@
+{
+ "code": "TC47806",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 387.24,
+ "transcripcion": "TC47806.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 8543,
+   "output": 424,
+   "reasoning": 34437,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "62c7ae3a1031a6236c8be04a076e5c453d62336c15289b1b1e442f46df340761",
+   "size": [
+    698,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "c74552c5ab6bb1e56b9217b7c5d3c16037b378114bdffab93dbfae5e73d7ad33",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "91181bbb8ae6740a085ad5c25e0eaa78ec63016277f4643a8a81205ef4224ee6",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "4ced166929e37eadf4b98ff8c22eafd92bd40781ba332518bd05b57de6bdf2f0",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "620ab59b98971a6b1be2057cc9041e1e18195a3ff4f4185f03ba94fcbff4321d",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "05_recorte_5.jpg",
+   "sha256": "521a4b68528229308c60022eb629546b73426780b5e8ea009bb972c4d91cf82a",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "06_recorte_6.jpg",
+   "sha256": "10bbb5561e0e826a182b16b468d704859ae27970c7380b9af9e14c829ddd9478",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "07_recorte_7.jpg",
+   "sha256": "2da1911696f6116c4fc6cd51d27787c262324d8e029917bd5666af91484bf653",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "08_recorte_8.jpg",
+   "sha256": "0c43c09026d6fae8ea72d464a3c57edf775a3805b4846d5413e790eda87a6564",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna derecha de la tablilla, primera casilla bajo el borde superior redondeado; el signo SU~a aparece a la derecha del grupo de numerales.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Casilla afectada por grietas y luz oblicua; el recuento de las cuñas pequeñas presenta alguna duda."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, misma columna derecha, casilla inmediatamente inferior a la de SU~a; el signo UTUA~a queda a la derecha de los numerales.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Impresiones pequeñas parcialmente próximas a una grieta; recuento aproximado."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Anverso, misma columna derecha, casilla siguiente hacia abajo, con el signo MASZ a la derecha del grupo numérico.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Zona con desgaste; se distingue una impresión circular pequeña y dos huellas oblicuas pequeñas."
+  }
+ ],
+ "comentario_general": "Las tres casillas se localizan en la columna derecha del anverso, junto al borde superior redondeado y ordenadas verticalmente; los recuentos son aproximados debido al relieve, las grietas y la iluminación de la fotografía."
+}

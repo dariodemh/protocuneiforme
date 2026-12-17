@@ -1,0 +1,170 @@
+{
+ "code": "T724D24",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 182.06,
+ "transcripcion": "T724D24.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 4362,
+   "output": 990,
+   "reasoning": 31206,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "fd5ab88165230dc2202a57a3702619699d0fbf7da7411ee8602dcb140a5e682f",
+   "size": [
+    571,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "8e3f9932ec505d6a4a0a4a282ad0c2ef16d60145435b9f6257da3b36d2c014f4",
+   "size": [
+    627,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "631e53359ccd80d7e7aafdb5077814cf491281158c3a435bd7de8e9da7bb1467",
+   "size": [
+    627,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior de la columna izquierda del anverso, con los tres signos complejos TUN3~a, EN~b y MUSZ3~a@g y el grupo de numerales en su parte superior.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 6,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Grupo de ocho impresiones: dos alargadas compatibles con cuña pequeña y seis circulares; una de las circulares, en el extremo superior izquierdo, está parcialmente alterada y con brillo."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Casilla central de la columna izquierda del anverso, con el signo ZATU729 a la derecha y cuatro numerales dispuestos en dos filas.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro cuñas pequeñas claramente visibles en bloque 2x2 a la izquierda del signo."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior de la columna izquierda del anverso, con el signo ZATU764 a la derecha y dos numerales alineados verticalmente a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Dos impresiones alineadas verticalmente; la inferior es algo más redondeada por la iluminación, pero se interpreta como cuña pequeña según el conjunto."
+  },
+  {
+   "index": 3,
+   "localizada": true,
+   "como_se_identifico": "Casilla superior de la columna derecha del anverso, con los signos BA y AK~b a la derecha y los numerales a su izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Zona superior derecha algo oscura; se distinguen dos impresiones alargadas pequeñas junto al borde izquierdo de la casilla."
+  },
+  {
+   "index": 4,
+   "localizada": true,
+   "como_se_identifico": "Casilla inferior de la columna derecha del anverso, con los signos ZAR~c y UNUG~a en la parte derecha/inferior y los numerales agrupados arriba a la izquierda.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N14",
+     "count": 1,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro cuñas pequeñas en bloque 2x2 y, a su izquierda, una impresión circular pequeña bien definida."
+  },
+  {
+   "index": 5,
+   "localizada": true,
+   "como_se_identifico": "Reverso, casilla sin signos acompañantes; los numerales aparecen como una columna vertical de impresiones circulares en el lado izquierdo.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "alta"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Cuatro círculos pequeños claros y alineados verticalmente."
+  }
+ ],
+ "comentario_general": "Lectura realizada localizando las casillas por las líneas incisas y los signos acompañantes. Los recuentos de círculos del reverso y de la casilla inferior derecha son claros; en las casillas superiores hay más sombra y menor contraste, por lo que la discriminación entre cuña pequeña y círculo pequeño es menos segura."
+}

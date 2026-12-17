@@ -1,0 +1,162 @@
+{
+ "code": "TE2FD67",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 284.6,
+ "transcripcion": "TE2FD67.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 4463,
+   "output": 598,
+   "reasoning": 41739,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "e644cfc0460753747f85e8ff4fbd27e16894ec3734617a632f19924c560916cd",
+   "size": [
+    562,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "c388cdfbd02b13b65ecc8cece47caddcc0839795a3ed6b8855959a28ab239265",
+   "size": [
+    668,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "58923a37e795a19702ea32e4c7972f198d1c2a20e9bd39164d45988f61e2264a",
+   "size": [
+    668,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N39~a.jpg",
+   "sha256": "d8c28e634ece086432d3f51de4e78fe20fa1890f9e8768824ef7ee2115f223f6"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna derecha, casilla superior: las improntas numéricas están a la izquierda del grupo de signos GAN2/URU~a1x3/SZE~a, junto al borde superior de la tablilla.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 3,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "media"
+    },
+    {
+     "sign": "N34",
+     "count": 3,
+     "confianza": "media"
+    },
+    {
+     "sign": "N45",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "La grieta y el relieve dificultan separar algunas cuñas pequeñas de los trazos próximos a los signos; las cuentas de N01 y N45 son aproximadas."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna derecha, casilla inmediatamente inferior a 1.a, con el signo SAG hacia el lado derecho de la casilla.",
+   "lecturas": [
+    {
+     "sign": "N14",
+     "count": 5,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N34",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N39~a",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N45",
+     "count": 1,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Casilla parcialmente afectada por desgaste y sombra; las semicircunferencias y las cuñas grandes se distinguen con dificultad y las cifras son conjeturales."
+  },
+  {
+   "index": 2,
+   "localizada": true,
+   "como_se_identifico": "Reverso, columna derecha, subcasilla inferior de la misma zona, junto a los signos BA KI.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N14",
+     "count": 4,
+     "confianza": "baja"
+    },
+    {
+     "sign": "N39~a",
+     "count": 2,
+     "confianza": "baja"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Zona erosionada y con improntas poco profundas; no se aprecian con seguridad improntas grandes, por lo que la lectura de las pequeñas es dudosa."
+  }
+ ],
+ "comentario_general": "Se identifica el bloque solicitado en la parte superior de la columna derecha del reverso. Las improntas circulares pequeñas son relativamente claras; las cuñas y las semicircunferencias quedan afectadas por el relieve, la grieta y el desgaste, por lo que varias cuentas deben tomarse como aproximadas."
+}

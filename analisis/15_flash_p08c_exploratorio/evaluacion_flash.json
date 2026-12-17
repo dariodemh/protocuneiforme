@@ -1,0 +1,753 @@
+{
+  "tipo": "exploratorio_post_revelacion",
+  "modelo_F": "opencode-go/deepseek-v4.1-flash",
+  "tablillas_leidas_F": 43,
+  "total_tablillas": 53,
+  "E1_controles": {
+    "F_deepseek_v4_1_flash": {
+      "tablillas_leidas": 17,
+      "aciertos": 79,
+      "evaluables": 142,
+      "extras": 0,
+      "tokens_lineas_mal_ubicadas": 4,
+      "lineas_mal_ubicadas": 2,
+      "denominador": 146,
+      "total_tokens_atf": 165,
+      "exactitud": 0.5411,
+      "ic95_exactitud": [
+        0.4602,
+        0.6198
+      ],
+      "cobertura": 0.8606,
+      "tablillas_con_desviacion": 17
+    },
+    "A_claude_opus_5_5": {
+      "tablillas_leidas": 20,
+      "aciertos": 105,
+      "evaluables": 126,
+      "extras": 0,
+      "tokens_lineas_mal_ubicadas": 2,
+      "lineas_mal_ubicadas": 1,
+      "denominador": 128,
+      "total_tokens_atf": 205,
+      "exactitud": 0.8203,
+      "ic95_exactitud": [
+        0.7448,
+        0.8772
+      ],
+      "cobertura": 0.6146,
+      "tablillas_con_desviacion": 13
+    },
+    "B_claude_sonnet_5_5": {
+      "tablillas_leidas": 20,
+      "aciertos": 56,
+      "evaluables": 71,
+      "extras": 0,
+      "tokens_lineas_mal_ubicadas": 0,
+      "lineas_mal_ubicadas": 0,
+      "denominador": 71,
+      "total_tokens_atf": 205,
+      "exactitud": 0.7887,
+      "ic95_exactitud": [
+        0.6803,
+        0.8676
+      ],
+      "cobertura": 0.3463,
+      "tablillas_con_desviacion": 10
+    }
+  },
+  "por_brazo_F": {
+    "control": {
+      "tablillas_leidas": 17,
+      "aciertos": 79,
+      "evaluables": 142,
+      "extras": 0,
+      "tokens_lineas_mal_ubicadas": 4,
+      "lineas_mal_ubicadas": 2,
+      "denominador": 146,
+      "total_tokens_atf": 165,
+      "exactitud": 0.5411,
+      "ic95_exactitud": [
+        0.4602,
+        0.6198
+      ],
+      "cobertura": 0.8606,
+      "tablillas_con_desviacion": 17
+    },
+    "sham": {
+      "tablillas_leidas": 11,
+      "aciertos": 29,
+      "evaluables": 44,
+      "extras": 0,
+      "tokens_lineas_mal_ubicadas": 4,
+      "lineas_mal_ubicadas": 2,
+      "denominador": 48,
+      "total_tokens_atf": 51,
+      "exactitud": 0.6042,
+      "ic95_exactitud": [
+        0.4631,
+        0.7298
+      ],
+      "cobertura": 0.8627,
+      "tablillas_con_desviacion": 8
+    },
+    "discrepancia_fresca": {
+      "tablillas_leidas": 4,
+      "aciertos": 4,
+      "evaluables": 11,
+      "extras": 0,
+      "tokens_lineas_mal_ubicadas": 0,
+      "lineas_mal_ubicadas": 0,
+      "denominador": 11,
+      "total_tokens_atf": 19,
+      "exactitud": 0.3636,
+      "ic95_exactitud": [
+        0.1517,
+        0.6462
+      ],
+      "cobertura": 0.5789,
+      "tablillas_con_desviacion": 2
+    },
+    "discrepancia_previa": {
+      "tablillas_leidas": 11,
+      "aciertos": 29,
+      "evaluables": 52,
+      "extras": 0,
+      "tokens_lineas_mal_ubicadas": 12,
+      "lineas_mal_ubicadas": 6,
+      "denominador": 64,
+      "total_tokens_atf": 92,
+      "exactitud": 0.4531,
+      "ic95_exactitud": [
+        0.3373,
+        0.5743
+      ],
+      "cobertura": 0.5652,
+      "tablillas_con_desviacion": 11
+    }
+  },
+  "sham_solo_F": {
+    "evaluadas": 11,
+    "cierres_forzados_solo_F": 3,
+    "detalle": [
+      {
+        "p_number": "P387745",
+        "code": "T6CBACA",
+        "n_devs": 1,
+        "cierra_forzado": false
+      },
+      {
+        "p_number": "P003507",
+        "code": "T6B7672",
+        "n_devs": 3,
+        "cierra_forzado": true
+      },
+      {
+        "p_number": "P006353",
+        "code": "TC3B9ED",
+        "n_devs": 1,
+        "cierra_forzado": false
+      },
+      {
+        "p_number": "P005080",
+        "code": "T51FF70",
+        "n_devs": 4,
+        "cierra_forzado": false
+      },
+      {
+        "p_number": "P006059",
+        "code": "T52E663",
+        "n_devs": 1,
+        "cierra_forzado": true
+      },
+      {
+        "p_number": "P325751",
+        "code": "TC47806",
+        "n_devs": 2,
+        "cierra_forzado": false
+      },
+      {
+        "p_number": "P325745",
+        "code": "T775B4B",
+        "n_devs": 2,
+        "cierra_forzado": true
+      },
+      {
+        "p_number": "P006254",
+        "code": "T0627B3",
+        "n_devs": 1,
+        "cierra_forzado": false
+      }
+    ]
+  },
+  "parejas_cross_family": {
+    "F_con_Opus": {
+      "pareja": "F+A_Opus",
+      "kappa_global": {
+        "n_tokens_comunes": 165,
+        "kappa": 0.5964
+      },
+      "kappa_controles": {
+        "n_tokens_comunes": 100,
+        "kappa": 0.5573
+      },
+      "controles_con_DC": 6,
+      "controles_DC_detalle": [
+        {
+          "p_number": "P005138",
+          "code": "TA6C34B",
+          "dc": [
+            {
+              "line": 0,
+              "sign": "N01",
+              "atf": 9,
+              "lectores": 8,
+              "predicho": false
+            }
+          ]
+        },
+        {
+          "p_number": "P005379",
+          "code": "T9ED2E3",
+          "dc": [
+            {
+              "line": 5,
+              "sign": "N14",
+              "atf": 8,
+              "lectores": 6,
+              "predicho": false
+            }
+          ]
+        },
+        {
+          "p_number": "P006268",
+          "code": "T1E63E5",
+          "dc": [
+            {
+              "line": 15,
+              "sign": "N01",
+              "atf": 5,
+              "lectores": 3,
+              "predicho": false
+            }
+          ]
+        },
+        {
+          "p_number": "P005372",
+          "code": "T287FF6",
+          "dc": [
+            {
+              "line": 0,
+              "sign": "N34",
+              "atf": 2,
+              "lectores": 1,
+              "predicho": false
+            }
+          ]
+        },
+        {
+          "p_number": "P003249",
+          "code": "T724D24",
+          "dc": [
+            {
+              "line": 4,
+              "sign": "N01",
+              "atf": 5,
+              "lectores": 4,
+              "predicho": false
+            }
+          ]
+        },
+        {
+          "p_number": "P003234",
+          "code": "T7E668C",
+          "dc": [
+            {
+              "line": 2,
+              "sign": "N01",
+              "atf": 2,
+              "lectores": 4,
+              "predicho": false
+            }
+          ]
+        }
+      ],
+      "sham_cierre_forzado": 0,
+      "sham_forzado_detalle": []
+    },
+    "F_con_Sonnet": {
+      "pareja": "F+B_Sonnet",
+      "kappa_global": {
+        "n_tokens_comunes": 94,
+        "kappa": 0.5857
+      },
+      "kappa_controles": {
+        "n_tokens_comunes": 65,
+        "kappa": 0.5885
+      },
+      "controles_con_DC": 2,
+      "controles_DC_detalle": [
+        {
+          "p_number": "P382662",
+          "code": "T5E05EA",
+          "dc": [
+            {
+              "line": 0,
+              "sign": "N01",
+              "atf": 5,
+              "lectores": 3,
+              "predicho": false
+            }
+          ]
+        },
+        {
+          "p_number": "P005372",
+          "code": "T287FF6",
+          "dc": [
+            {
+              "line": 5,
+              "sign": "N45",
+              "atf": 1,
+              "lectores": 2,
+              "predicho": false
+            }
+          ]
+        }
+      ],
+      "sham_cierre_forzado": 0,
+      "sham_forzado_detalle": []
+    }
+  },
+  "casos_clave": {
+    "P004248": null,
+    "P006279": {
+      "code": "T4211C8",
+      "arm": "discrepancia_previa",
+      "lineas_mal_ubicadas": [],
+      "extras": {},
+      "tokens": [
+        {
+          "line": 0,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 1,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 2,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 3,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 4,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 5,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 6,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 7,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 8,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 9,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 10,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 11,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 12,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 13,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 14,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 15,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 16,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 17,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 18,
+          "sign": "N01",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "media"
+          }
+        },
+        {
+          "line": 19,
+          "sign": "N01",
+          "atf": 8,
+          "F_evaluable": 9,
+          "F_raw": {
+            "sign": "N01",
+            "count": 9,
+            "confianza": "media"
+          }
+        },
+        {
+          "line": 19,
+          "sign": "N14",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N14",
+            "count": 1,
+            "confianza": "alta"
+          }
+        }
+      ],
+      "comentario_general": "Se localizaron las casillas por sus signos acompañantes y su posición en las columnas izquierda, central y derecha del anverso. Cada línea del anverso presenta una sola impresión pequeña N01 a la izquierda de sus signos. En el reverso se cuentan nueve impresiones N01 agrupadas y un círculo pequeño N14."
+    },
+    "P006395": {
+      "code": "TACF532",
+      "arm": "discrepancia_previa",
+      "lineas_mal_ubicadas": [
+        1
+      ],
+      "extras": {},
+      "tokens": [
+        {
+          "line": 0,
+          "sign": "N14",
+          "atf": 3,
+          "F_evaluable": 3,
+          "F_raw": {
+            "sign": "N14",
+            "count": 3,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 1,
+          "sign": "N01",
+          "atf": 8,
+          "F_evaluable": null,
+          "F_raw": {
+            "sign": "N01",
+            "count": 2,
+            "confianza": "media"
+          }
+        },
+        {
+          "line": 1,
+          "sign": "N14",
+          "atf": 1,
+          "F_evaluable": null,
+          "F_raw": {
+            "sign": "N14",
+            "count": 3,
+            "confianza": "media"
+          }
+        },
+        {
+          "line": 2,
+          "sign": "N01",
+          "atf": 3,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 2,
+          "sign": "N14",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N14",
+            "count": 1,
+            "confianza": "alta"
+          }
+        }
+      ],
+      "comentario_general": "Las tres casillas se localizaron en la parte inferior del reverso. Las cuentas se hicieron comparando tamaño y forma de las impresiones con los dibujos de referencia; la única lectura con duda apreciable es el grupo de N01/N14 de la línea 3.b1."
+    },
+    "P257531": null,
+    "P387744": {
+      "code": "T0E384D",
+      "arm": "discrepancia_previa",
+      "lineas_mal_ubicadas": [
+        2
+      ],
+      "extras": {},
+      "tokens": [
+        {
+          "line": 0,
+          "sign": "N01",
+          "atf": 3,
+          "F_evaluable": null,
+          "F_raw": {
+            "sign": "N01",
+            "count": 0,
+            "confianza": "baja"
+          }
+        },
+        {
+          "line": 0,
+          "sign": "N14",
+          "atf": 1,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N14",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 0,
+          "sign": "N45",
+          "atf": 2,
+          "F_evaluable": 2,
+          "F_raw": {
+            "sign": "N45",
+            "count": 2,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 1,
+          "sign": "N14",
+          "atf": 4,
+          "F_evaluable": 4,
+          "F_raw": {
+            "sign": "N14",
+            "count": 4,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 1,
+          "sign": "N45",
+          "atf": 2,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N45",
+            "count": 1,
+            "confianza": "alta"
+          }
+        },
+        {
+          "line": 2,
+          "sign": "N01",
+          "atf": 2,
+          "F_evaluable": null,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "media"
+          }
+        },
+        {
+          "line": 2,
+          "sign": "N14",
+          "atf": 2,
+          "F_evaluable": null,
+          "F_raw": {
+            "sign": "N14",
+            "count": 1,
+            "confianza": "media"
+          }
+        },
+        {
+          "line": 3,
+          "sign": "N01",
+          "atf": 5,
+          "F_evaluable": 1,
+          "F_raw": {
+            "sign": "N01",
+            "count": 1,
+            "confianza": "media"
+          }
+        },
+        {
+          "line": 3,
+          "sign": "N14",
+          "atf": 7,
+          "F_evaluable": 7,
+          "F_raw": {
+            "sign": "N14",
+            "count": 7,
+            "confianza": "media"
+          }
+        },
+        {
+          "line": 3,
+          "sign": "N34",
+          "atf": 1,
+          "F_evaluable": 6,
+          "F_raw": {
+            "sign": "N34",
+            "count": 6,
+            "confianza": "alta"
+          }
+        }
+      ],
+      "comentario_general": "Las casillas se localizaron por los registros separados por líneas incisas y por los signos acompañantes. En el anverso se leyó el registro superior como línea 1 y los dos siguientes como líneas 2 y 3; en el reverso, el registro superior contiene el grupo numérico principal."
+    },
+    "P006250": null
+  }
+}

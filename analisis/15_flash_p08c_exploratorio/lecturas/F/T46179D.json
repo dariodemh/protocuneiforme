@@ -1,0 +1,136 @@
+{
+ "code": "T46179D",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 2,
+ "duracion_s": 308.54,
+ "transcripcion": "T46179D.intento2.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 7207,
+   "output": 358,
+   "reasoning": 34226,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "a80275631a89c1a434d221ece8a0662e3895f9d2c6dce3a646f6f9ad6ec2a567",
+   "size": [
+    712,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "6ec3ded62862690b053910316d5b08db72028b286a165008ddd36c5482de8505",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "efd00758fe2c6812e0e38e37f9eec463ddd641d179b70e28764e2ecdb4308f5a",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "3be9bb48972558858d29781128a751012c5fd06e6ca55a0ccf6730a091f207c2",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "88b8ceceb9c1ddb2dd96487e2e78609bb2aa1a00b16b92f556f567d14e3da435",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "05_recorte_5.jpg",
+   "sha256": "946fd3dbf12d0ce2f7f68d46417c0a99d37eca409f62c94c4aab10108ca4869b",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "06_recorte_6.jpg",
+   "sha256": "a52acd681fc837ae47576d1aa55e5ab6cd285ce8620b443ce9015ccc1683ad27",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, bloque inferior derecho: casilla alta con el conjunto de signos complejos (impresión de barras verticales tipo peine, líneas horizontales y trazo ondulado) que corresponde a GAR |NI~a.RU| ME~a.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 2,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Los dos pequeños improntas oblicuas se aprecian junto al borde izquierdo/superior de la casilla; la zona está algo sombreada y erosionada."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, subcasilla inferior inmediata a la anterior: signo romboidal con chevrones internos, identificable como SZITA~a1.",
+   "lecturas": [
+    {
+     "sign": "N01",
+     "count": 1,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se observa una pequeña impronta oblicua a la izquierda del signo; el relieve irregular de la rotura dificulta la lectura."
+  }
+ ],
+ "comentario_general": "Ambas casillas se localizaron en el bloque inferior derecho del anverso, donde se conservan el conjunto GAR |NI~a.RU| ME~a y, en la sublínea inferior, SZITA~a1. Las cuentas de N01 son pequeñas y se leen con cierta duda por el sombreado y la erosión de la arcilla."
+}

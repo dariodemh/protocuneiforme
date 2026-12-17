@@ -1,0 +1,2 @@
+{"type":"step_start","timestamp":1797486515671,"sessionID":"ses_d7d747f1fffe7BvP7scpc6yaIT","part":{"id":"prt_2828b95d6001Eo3TPTSrCF61xt","sessionID":"ses_d7d747f1fffe7BvP7scpc6yaIT","messageID":"msg_2828b8d0400127bH9NEM73YqSb","type":"step-start"}}
+{"type":"error","timestamp":1797486588347,"sessionID":"ses_d7d747f1fffe7BvP7scpc6yaIT","error":{"type":"unknown","message":"Transport: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"}}

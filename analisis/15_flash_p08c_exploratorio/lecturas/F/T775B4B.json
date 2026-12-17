@@ -1,0 +1,140 @@
+{
+ "code": "T775B4B",
+ "lector": "F",
+ "modelo": "opencode-go/deepseek-v4.1-flash",
+ "intento": 1,
+ "duracion_s": 398.97,
+ "transcripcion": "T775B4B.intento1.jsonl",
+ "meta": {
+  "tool_uses": 0,
+  "errors": [],
+  "tokens": {
+   "input": 7463,
+   "output": 303,
+   "reasoning": 28049,
+   "cache": {
+    "read": 256,
+    "write": 0
+   }
+  },
+  "cost": 0,
+  "reason": "stop"
+ },
+ "manifest_imagenes": [
+  {
+   "file": "00_vista_general.jpg",
+   "sha256": "bdfbd829b105a2f4ad27414feae932aa6efeed71ae50ce67709ba2a265c90a52",
+   "size": [
+    756,
+    1500
+   ]
+  },
+  {
+   "file": "01_recorte_1.jpg",
+   "sha256": "f31f44c93a801084083e34a2d7df17ee603fc574fc9058c98fc0ad8737659ffb",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "02_recorte_2.jpg",
+   "sha256": "774e1c84cfab3c2de8d72b09914d229371da86cf1d884d909e0c926061f8c1f9",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "03_recorte_3.jpg",
+   "sha256": "8aff21584f7d28eaacda04c0e25ee4e78ec55d30159722610189dd83e300352e",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "04_recorte_4.jpg",
+   "sha256": "d0df6555d8f80c9d9c96160e52685006c2562b1d54056ca17ba138581f8a5783",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "05_recorte_5.jpg",
+   "sha256": "6d7a20a6119580fe32c5baf936227e5f7d005e1c28298fa36013c0ee8212cd9a",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "06_recorte_6.jpg",
+   "sha256": "16ada38074b95c8b80f3960f30d78467d2e564eb2219c32e7828b963416add20",
+   "size": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "file": "glifo_N39~a.jpg",
+   "sha256": "d8c28e634ece086432d3f51de4e78fe20fa1890f9e8768824ef7ee2115f223f6"
+  },
+  {
+   "file": "glifo_N01.jpg",
+   "sha256": "ca5e7669ab730fb5ae104e56f53caedf8073d7e91fd716c45213ec9b1d8eabf1"
+  },
+  {
+   "file": "glifo_N14.jpg",
+   "sha256": "c0ef703d952bf7233051cddb18ef44c1a395418ab81f4e7158537a4cdaff9df4"
+  },
+  {
+   "file": "glifo_N34.jpg",
+   "sha256": "c1e383dd3324dc1c8ba01c0cdfd38e97ce90dc8c9822b437aaf33c6ae54fbc2e"
+  },
+  {
+   "file": "glifo_N45.jpg",
+   "sha256": "ff14d509115bc0af892e795c8690888c07b61a00156b5e89b2263c1c7bb6d43e"
+  },
+  {
+   "file": "glifo_N48.jpg",
+   "sha256": "1161d94348f6b14a463b5d557bcd71ae66ca1237593b76e88f6f7084b3ceea66"
+  },
+  {
+   "file": "glifo_N50.jpg",
+   "sha256": "c10eb96422f1d2e43acb28393180fbc3d9607c33589f1d221094c6059c36cd4d"
+  }
+ ],
+ "lineas": [
+  {
+   "index": 0,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, casilla 2.a, identificada por el signo SUHUR; los N39~a se ven como una columna vertical de tres medias impresiones semicirculares junto a él.",
+   "lecturas": [
+    {
+     "sign": "N39~a",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se cuentan tres medias impresiones apiladas; ligera duda por la erosión de la arcilla."
+  },
+  {
+   "index": 1,
+   "localizada": true,
+   "como_se_identifico": "Anverso, columna 1, casilla 2.b2, identificada por KU~b1 SUHUR@t; presenta igualmente tres medias impresiones semicirculares N39~a apiladas verticalmente.",
+   "lecturas": [
+    {
+     "sign": "N39~a",
+     "count": 3,
+     "confianza": "media"
+    }
+   ],
+   "otros_numerales": [],
+   "nota": "Se cuentan tres medias impresiones; no se aprecian otros numerales en la casilla."
+  }
+ ],
+ "comentario_general": "Ambas casillas del anverso muestran tres impresiones semicirculares N39~a cada una, dispuestas en columna vertical; no se identificaron otros numerales en ellas."
+}
