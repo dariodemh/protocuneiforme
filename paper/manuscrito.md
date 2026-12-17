@@ -107,7 +107,18 @@ Un agente sin contexto reimplementó P01 a partir de solo el texto del protocolo
 
 De las 6.642 tablillas administrativas, 201 permiten comparar el anverso con el reverso sin daño numérico duro (115 en Nivel A). Con la estructura L2 completa, las fracciones publicadas y la corrección del colapso (P01d), **129 cierran exactas** (78 en Nivel A) y 72 no. Contando también las ecuaciones intra-caso (total de caso = Σ partidas; 150 exactas), hay **274 ecuaciones exactas no triviales**. Con 200 tablas metrológicas aleatorias que preservan el orden de los signos, la media es 147 y el máximo 226 (p ≤ 0,005, el mínimo alcanzable con 200 tablas). Solo en Nivel A: 176 frente a una media de 98 y un máximo de 152 (p ≤ 0,005). La cifra hay que leerla con su composición: 116 de las 274 ecuaciones cierran con *todas* las tablas aleatorias (por ejemplo, sumas de solo N01), y solo 38 cierran en un 5 % de las tablas o menos; la evidencia metrológica la aportan sobre todo estas últimas. El resultado ya era positivo con la implementación incompleta de v2.0 (255 frente a 140) y con P01c (274 frente a 146, máximo 225). De P01c a P01d cambian solo cuatro ecuaciones: dos tablillas que ocultaba un colapso espurio pasan a exactas (P387747 y P464156, ambas con gran total en el reverso), y dos grupos intra-caso dejan de ser auditables porque contienen signos sin valor publicado (N16, N29~c). La figura 1 muestra la estructura que la implementación de v2.0 no veía.
 
-![Figura 1. P005379 (MSVO 3, 68): el reverso da dos subtotales (48 y 24) y un gran total (72) que es a la vez la suma del anverso y la de los subtotales (L2g). v2.0 lo contaba como discrepancia (Σ reverso = 2 × Σ anverso). Esquema dibujado a partir del ATF con los signos de Englund (CC BY); no es un facsímil. Foto en el CDLI: <https://cdli.earth/artifacts/5379>.](figuras/fig3_P005379_L2g.svg)
+```{=html}
+<figure class="tablet-fig">
+<div class="tablet-grid">
+<div class="tablet-photo-card">
+<a href="https://cdli.earth/artifacts/5379" target="_blank" rel="noopener"><img src="https://cdli.earth/dl/photo/P005379.jpg" alt="Fotografía CDLI de P005379 (MSVO 3, 68)" loading="lazy" /></a>
+<span>Fotografía oficial en <a href="https://cdli.earth/artifacts/5379" target="_blank" rel="noopener">CDLI P005379</a></span>
+</div>
+<div><img src="figuras/fig3_P005379_L2g.svg" alt="Esquema ATF de P005379 (MSVO 3, 68)" /></div>
+</div>
+<figcaption><strong>Figura 1.</strong> P005379 (MSVO 3, 68): el reverso da dos subtotales (48 y 24) y un gran total (72) que es a la vez la suma del anverso y la de los subtotales (L2g). v2.0 lo contaba como discrepancia (Σ reverso = 2 × Σ anverso). Izquierda: fotografía cargada directamente desde el <a href="https://cdli.earth/artifacts/5379" target="_blank" rel="noopener">CDLI</a> (no redistribuida). Derecha: esquema dibujado a partir del ATF con los signos de Englund (CC BY); no es un facsímil.</figcaption>
+</figure>
+```
 
 Las 72 discrepancias de tablilla completa no son 72 errores. La categoría más frecuente (27) es un reverso que no totaliza el anverso, sino que sigue la lista o lleva otra cuenta, y 20 quedan sin explicación aritmética simple. Solo 25 tienen la forma de un error pequeño: una cuña de más o de menos, una unidad pequeña, una partida omitida. Dentro de los casos, 134 subcasos no cuadran con su total.
 
@@ -121,7 +132,22 @@ Ocultando los valores, la aritmética del corpus basta para recuperar el núcleo
 
 Entre 803.266 pares del mismo periodo, 4 sobreviven al filtro de J_signos y a la guarda hipergeométrica sobre el universo (log₁₀ q de −4,6 a −1,8): P325217/P325487 (texto idéntico; registrado como duplicado en los comentarios de publicación del CDLI para CUSAS 1, que no consultamos; los grosores registrados difieren, 11 frente a 22 mm), P003531/P003587 (figuradas juntas en Englund 1998, fig. 57, según los metadatos del CDLI) y dos pares de un trío de plantillas de Jemdet Nasr (MSVO 1, 163/165/169). Que el método recupere sin supervisión dos relaciones ya registradas es una validación. Que no encuentre más sugiere que los duplicados textuales son raros. El escaneo exhaustivo de los 22 millones de pares (Ronda 3, exploratorio: sin protocolo ni nulo propio) encontró además que **P006429 (CUSAS 31, 005), de colección privada y procedencia incierta, reproduce signo por signo el anverso de la tablilla de Kish (MSVO 4, 74; Langdon 1924)**. (mismos signos y numerales en cada casilla; el ATF solo cambia el orden de dos signos dentro de una casilla, col. 2, l. 2, y en el proto-cuneiforme ese orden no está fijado) No hemos encontrado ninguna publicación que lo señale (no pudimos leer la reseña de CUSAS 31 de Lecompte 2023). Una tablilla sin procedencia que copia el texto de una pieza célebre es un indicador clásico de réplica moderna; las alternativas son una copia antigua o un error de datos. Merece examen experto.
 
-![Figura 3. Anverso de la tablilla de Kish (P005476, arriba) y de P006429 (CUSAS 31, 005, abajo), dibujados a partir de su ATF: mismos signos y numerales en cada casilla. La única diferencia en el ATF es el orden de dos signos en la col. 2, l. 2; P006429 marca además daños (trama) y una restitución (tenue). Fotos en el CDLI: <https://cdli.earth/artifacts/5476> y <https://cdli.earth/artifacts/6429>.](figuras/fig5_P006429_Kish.svg)
+```{=html}
+<figure class="tablet-fig">
+<div class="tablet-photos">
+<div class="tablet-photo-card">
+<a href="https://cdli.earth/artifacts/5476" target="_blank" rel="noopener"><img src="https://cdli.earth/dl/photo/P005476.jpg" alt="Fotografía CDLI de la tablilla de Kish (P005476, MSVO 4, 74)" loading="lazy" /></a>
+<span>Tablilla de Kish: <a href="https://cdli.earth/artifacts/5476" target="_blank" rel="noopener">CDLI P005476</a> (MSVO 4, 74)</span>
+</div>
+<div class="tablet-photo-card">
+<a href="https://cdli.earth/artifacts/6429" target="_blank" rel="noopener"><img src="https://cdli.earth/dl/photo/P006429.jpg" alt="Fotografía CDLI de P006429 (CUSAS 31, 005)" loading="lazy" /></a>
+<span>Colección privada: <a href="https://cdli.earth/artifacts/6429" target="_blank" rel="noopener">CDLI P006429</a> (CUSAS 31, 005)</span>
+</div>
+</div>
+<img src="figuras/fig5_P006429_Kish.svg" alt="Esquema ATF comparado de P005476 y P006429" />
+<figcaption><strong>Figura 3.</strong> Anverso de la tablilla de Kish (P005476) y de P006429 (CUSAS 31, 005). Arriba: fotografías cargadas directamente desde el CDLI (no redistribuidas), que muestran dos soportes físicos distintos (superficie pulida frente a arcilla clara agrietada). Abajo: esquemas dibujados a partir del ATF con los signos de Englund (CC BY): mismos signos y numerales en cada casilla; la única diferencia en el ATF es el orden de dos signos en la col. 2, l. 2, y P006429 marca además daños (trama) y una restitución (tenue).</figcaption>
+</figure>
+```
 
 ### 4.4 Resultado negativo: no hay cadenas de consolidación detectables (P02, P02b)
 
@@ -163,7 +189,18 @@ De todos modos, ninguna discrepancia fresca ni pseudo-discrepancia tuvo aciertos
 - **P004248**, la discrepancia fresca más legible: los lectores evalúan 12 y 10 de 13 tokens sin ninguna desviación concordante. La foto parece reproducir el descuadre del ATF, que estaría entonces en la arcilla (error de escriba o convención contable).
 - En las demás discrepancias frescas (sistemas ŠE derivados y subcasos), los lectores casi no dieron cuentas con confianza.
 
-![Figura 5. P387744 (CUSAS 31, 111): con el ATF, el anverso suma 287 y el reverso 227; la diferencia es exactamente un N45 (60). Tres pares de lectores ciegos leen 1(N45) en la línea 2, y con esa lectura la cuenta cierra. Exploratorio; requiere colación. Foto en el CDLI: <https://cdli.earth/artifacts/387744>.](figuras/fig4_P387744_errata.svg)
+```{=html}
+<figure class="tablet-fig">
+<div class="tablet-grid">
+<div class="tablet-photo-card">
+<a href="https://cdli.earth/artifacts/387744" target="_blank" rel="noopener"><img src="https://cdli.earth/dl/photo/P387744.jpg" alt="Fotografía CDLI de P387744 (CUSAS 31, 111)" loading="lazy" /></a>
+<span>Fotografía oficial en <a href="https://cdli.earth/artifacts/387744" target="_blank" rel="noopener">CDLI P387744</a></span>
+</div>
+<div><img src="figuras/fig4_P387744_errata.svg" alt="Esquema ATF de P387744 (CUSAS 31, 111)" /></div>
+</div>
+<figcaption><strong>Figura 5.</strong> P387744 (CUSAS 31, 111): con el ATF, el anverso suma 287 y el reverso 227; la diferencia es exactamente un N45 (60). Tres pares de lectores ciegos leen 1(N45) en la línea 2, y con esa lectura la cuenta cierra. Exploratorio; requiere colación. Izquierda: fotografía cargada directamente desde el <a href="https://cdli.earth/artifacts/387744" target="_blank" rel="noopener">CDLI</a> (no redistribuida). Derecha: esquema dibujado a partir del ATF con los signos de Englund (CC BY).</figcaption>
+</figure>
+```
 
 ### 4.8 Las fracciones finas de ŠE no son verificables con este corpus (P09)
 
