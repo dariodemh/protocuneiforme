@@ -22,7 +22,7 @@ Lee `AGENTS.md` y `README.md`. Respeta estrictamente la disciplina de protocolos
 FASE 0 — VERIFICACIÓN Y CONGELAMIENTO (Hydrogen + Claude Opus 5.5):
 1. Instala `requirements.txt` y corre `pytest -v`. No avances si falla algún test.
 2. Invoca a **Claude Opus 5.5** vía CLI para auditar `protocolos/protocolos_congelados.json`, `src/metrology.py` y el modelo nulo de `src/consolidation.py` (asegurando que no haya fugas estadísticas ni colisiones triviales con números pequeños como 1, 2, 10).
-3. v2.0–v2.5 ya están congelados: no vuelvas a ejecutar `freeze`. Una versión nueva lleva su propio archivo de protocolo, su `freeze-vX.Y` en `src/protocol_lock.py` y su registro en `src/verify.py`.
+3. v2.0–v2.6 ya están congelados: no vuelvas a ejecutar `freeze`. Una versión nueva lleva su propio archivo de protocolo, su `freeze-vX.Y` en `src/protocol_lock.py` y su registro en `src/verify.py`.
 4. Sube el sello a GitHub (`git push`) ANTES de ejecutar nada sobre el corpus. Así la fecha del servidor prueba el orden (D27).
 
 FASE 1 — INGESTA DEL CORPUS CDLI (Hydrogen):
@@ -51,6 +51,8 @@ Las fases de la sección 2 describen cómo se operó el proyecto y ya se ejecuta
 - `python -m src.verify --rerun` comprueba sellos y reproduce los análisis (varios minutos; requiere el corpus).
 - Un lector ciego nunca se lanza desde este repositorio: recibiría este archivo y dejaría de ser ciego (P08c).
 - Las cifras de la web salen de archivos versionados: `python run_pipeline.py --step web`, `python -m src.build_reader_v23` y `python paper/build.py`. No se escriben a mano.
+- Las lecturas humanas de P08d se guardan en `analisis/18_v2_6/p08d/lecturas/` con permiso de quien las hizo y se evalúan con `python -m src.p08d --evaluar`.
+- Textos públicos: frases cortas y directas, sin rayas largas ni frases de efecto, y sin negritas en medio del párrafo.
 - Una figura que diga mostrar un nulo muestra los valores del nulo, nunca una simulación de aspecto parecido (D25).
 
 ## 4. Sub-Prompt para Claude Opus 5.5 (Auditoría Pre-Congelamiento de Fase 0)

@@ -2,70 +2,69 @@
 
 [English summary](README.en.md)
 
-**Auditoría computacional de la contabilidad más antigua que se conserva**: las 6.642 tablillas administrativas proto-cuneiformes de Uruk V–III (casi todas de Uruk IV–III, c. 3350–3000 a. C.) transliteradas en el [CDLI](https://cdli.earth), comprobadas con aritmética racional exacta, protocolos congelados por SHA-256, modelos nulos, lectura ciega de fotografías y una réplica independiente en sala limpia.
+Comprobamos las sumas de las 6.642 tablillas administrativas proto-cuneiformes (Uruk V–III, c. 3350–3000 a. C.) que tiene transliteradas el [CDLI](https://cdli.earth). El trabajo lo hicieron en gran parte agentes de IA y todavía no lo ha revisado ningún asiriólogo.
 
-> Este repositorio informa sus resultados negativos y sus propias correcciones con la misma prominencia que sus hallazgos. Ver [Lo que salió mal](#lo-que-salió-mal-y-cómo-se-corrigió).
+Para leer: el [ensayo](https://dariodemh.github.io/protocuneiforme/ensayo.html), el [informe técnico](https://dariodemh.github.io/protocuneiforme/articulo.html) y el [lector de tablillas](https://dariodemh.github.io/protocuneiforme/).
 
-## Resultados en una página
+**¿Lees proto-cuneiforme?** Nos falta una lectura humana de varias fotos. La [página de lectura](https://dariodemh.github.io/protocuneiforme/lector/) empieza con diez tablillas. Es mejor usarla antes de seguir leyendo, porque aquí abajo se habla de algunas de ellas.
 
-| Pregunta | Protocolo | Resultado | Nivel |
-|---|---|---|---|
-| ¿Cierra la tabla metrológica publicada más cuentas que otras tablas? | P01 → P01c → P01d → **P01e** (v2.5) | **274** ecuaciones exactas no triviales; ninguna de 10.000 tablas aleatorias llega (media 146, máx. 248; p = 0,0001). Sin las 116 que cierran con cualquier tabla: **158 frente a unas 30**, cinco veces más. Solo Nivel A: 176 frente a máx. 159 | bien apoyado |
-| ¿Confirma la aritmética las fracciones de ŠE publicadas? | **P09** (v2.4) | **No se puede saber**: en 15 de las 16 ecuaciones donde aparecen, el resultado no depende de sus valores (en 4 se cancelan; 11 son descuadres que ninguna asignación de esos valores cierra). Sus valores dependen solo de la literatura | no evaluable |
-| ¿Se recuperan los valores de los numerales sin tabla? | P07b | **N14 = 10, N34 = 60, N48 = 600** en el sistema S, idénticos a los publicados por Englund. Fuera de S falla: en GAN2 propone N14 = 10 (publicado: 18); ŠE no se recupera | S: bien apoyado (N48 con margen estrecho); fuera de S: no fiable |
-| ¿Hay copias y duplicados? | P04b | 4 pares; 2 ya registrados como duplicados en el CDLI. Exploratorio: **CUSAS 31, 005 copia signo por signo el anverso de la tablilla de Kish** (posible réplica moderna, copia antigua o error de datos; sin publicación que conozcamos; [esquema](paper/figuras/fig5_P006429_Kish.svg)) | apoyado |
-| ¿Hay cadenas de consolidación entre tablillas? | P02 / P02b → **P02c** (v2.5) | **No se puede saber con esta prueba**: 12 enlaces frente a 22 esperados, pero haría falta plantar 14 cadenas para detectarlas con potencia 0,80, y la prueba por pares no podía dar positivo. Sí hay una cota: como mucho 12 cadenas de este tipo entre 664 pares | no evaluable |
-| ¿Subtotales que igualan el anverso junto a líneas que no suman? | P01b | 18 tablillas frente a ~3 esperadas (p = 0,001), pero 15 son cuentas L2g que P01c ya cuenta como exactas | subsumido en P01c |
-| ¿Redes de signos "antes/después del numeral"? | P03 | Artefacto de la convención del ATF | retirado |
-| ¿Pueden lectores automáticos ciegos separar erratas de errores de escriba? | **P08c** (v2.3) | **No todavía**: compuerta de validez no superada (exactitud 0,82 y 0,79 frente a 0,90). No fuerzan sumas (0/12 sham) y sin foto se abstienen; κ = 0,81 entre ellos | negativo informativo |
-| ¿Errata candidata? | P08 piloto + 5c + P08c | **P387744** (CUSAS 31, 111): tres pares de lectores ciegos leen 1(N45) donde el ATF da 2(N45); con ello la cuenta cierra ([esquema](paper/figuras/fig4_P387744_errata.svg)) | exploratorio (lectores Claude) |
+## Resultados
 
-El ensayo interactivo largo (*Lo que suman las tablillas*) está en [`docs/ensayo.html`](docs/ensayo.html), y el informe técnico completo (con métodos, resultados y límites) en [`docs/articulo.html`](docs/articulo.html) (fuente: `paper/manuscrito.md`).
+| Pregunta | Análisis | Respuesta |
+|---|---|---|
+| ¿Los valores publicados cierran más cuentas que otros? | P01e | Sí. 274 ecuaciones exactas; ninguna de 10.000 tablas de valores al azar pasa de 248 (p = 0,0001). 116 cierran con cualquier tabla; sin ellas, 158 frente a unas 30 |
+| ¿Qué explica las 72 cuentas que no cierran? | P10 | Nada que se vea en las sumas. 17 encajan con «una cuña de más o de menos», pero por azar serían 16; 48 no encajan con ninguna explicación |
+| ¿Se pueden deducir los valores solo de las sumas? | P07b | En el sistema S, sí: N14 = 10, N34 = 60 y N48 = 600, como en Englund. En los demás sistemas, no |
+| ¿Se comprueban las fracciones pequeñas de cebada? | P09 | No se puede. En 15 de las 16 ecuaciones que las contienen, el resultado no depende de su valor |
+| ¿Hay copias y duplicados? | P04b | Cuatro pares; el CDLI ya tenía anotados dos. En una búsqueda exploratoria, CUSAS 31, 005 repite el anverso de la tablilla de Kish. Puede ser una réplica moderna, una copia antigua o un error de datos ([esquema](paper/figuras/fig5_P006429_Kish.svg)) |
+| ¿Unas tablillas resumen a otras? | P02c | No lo sabemos. La prueba necesitaría 14 casos para detectarlos y hay 12 posibles como mucho |
+| ¿Pueden los modelos de IA leer las fotos? | P08c | Todavía no. Aciertan el 82 % y el 79 % en los controles y pedíamos el 90 % |
+| ¿Hay algún error en la transliteración? | P08 | Quizá en P387744 (CUSAS 31, 111). Los lectores de IA ven 1(N45) donde el ATF da 2(N45), y así la cuenta cierra ([esquema](paper/figuras/fig4_P387744_errata.svg)). Falta una lectura humana |
 
-## Cómo creerle a este repositorio (o no)
+P01b quedó incluido en P01c, y P03 se retiró porque medía la forma de escribir las transliteraciones.
 
-Todo lo que sigue se puede comprobar sin confiar en el texto:
+## Cómo comprobarlo
 
 ```bash
-pip install -r requirements.lock   # versiones exactas verificadas (Python 3.13)
-python -m pytest -q                # 60 tests: controles sintéticos positivos y negativos de cada protocolo
-python run_pipeline.py --step fetch && python run_pipeline.py --step parse   # descarga el corpus del CDLI (~60 MB)
-python -m src.verify               # sellos SHA-256, código congelado, orden congelar → ejecutar en git
-python -m src.verify --rerun       # re-ejecuta los análisis sellados y compara byte a byte (requiere el corpus)
+pip install -r requirements.lock
+python -m pytest -q
+python run_pipeline.py --step fetch    # descarga el corpus del CDLI (~60 MB)
+python run_pipeline.py --step parse
+python -m src.verify                   # sellos y orden de los commits
+python -m src.verify --rerun           # repite los análisis y compara byte a byte (unos diez minutos)
 ```
 
-1. **Pre-registro.** Cada hipótesis se congela en `protocolos/` antes de ejecutarla sobre el corpus. Desde v2.1 el sello incluye el SHA-256 de cada script. `src/verify.py` comprueba que el commit del sello sea anterior al de los resultados. La única excepción, v2.2 (sellada y ejecutada en el mismo commit), está declarada (D12), y sus resultados se reproducen byte a byte. **Límite (D27):** en v2.0–v2.4 el sello y los resultados llegaron a GitHub en el mismo push, así que su orden descansa en commits locales. En v2.5 el sello se publicó ocho minutos antes que los resultados, y el código se niega a ejecutarse si no está publicado (`protocolos/evidencia_externa.json`). Además, las tablas de P01 se habían ajustado con este mismo corpus en la Ronda 1 (D28): lo que las respalda es que coinciden con Englund.
-2. **Modelos nulos.** Ningún positivo se informa sin compararlo con un nulo: tablas metrológicas aleatorias que preservan el orden de los signos, permutaciones, nulos emparejados por tamaño y BH.
-3. **Jueces externos.** Una **réplica en sala limpia** reimplementó P01 a partir del texto del protocolo y encontró un error de implementación que ningún test había visto (`analisis/10_replicacion_sala_limpia/`). Un **cotejo bibliográfico** confirmó los valores principales con Englund 2004a y mostró que las fracciones finas provisionales de ŠE no coinciden (D22) (`analisis/13_literatura/`). Un **verificador de hechos** contrastó cada cifra del manuscrito con los archivos. **Revisiones adversariales** precedieron a los congelamientos de v2.1, v2.3, v2.4 y v2.5 (`analisis/11_p08c_confirmatorio/revision_adversarial.md`; v2.4 y v2.5: campo `revision_adversarial` de su protocolo).
-4. **Lectura ciega.** Las afirmaciones sobre la arcilla se someten a lectores aislados (sin herramientas, sin contexto, sin la transliteración) con la verdad sellada por hash antes de leer.
+- Cada análisis tiene un protocolo en `protocolos/`, escrito y sellado con SHA-256 antes de ejecutarlo. La v2.2 se selló y se ejecutó en el mismo commit (D12).
+- Hasta la v2.4, el sello y los resultados llegaron a GitHub en el mismo push, así que el orden solo consta en commits locales (D27). Desde la v2.5 el sello se publica antes y el programa no se ejecuta si no lo está. Las fechas están en `protocolos/evidencia_externa.json`.
+- Las tablas de valores de P01 se ajustaron con este mismo corpus antes del primer protocolo (D28). Las respalda que coinciden con las de Englund (2004a).
+- Un agente que no vio nuestro código programó P01 por su cuenta (`analisis/10_replicacion_sala_limpia/`) y encontró un error en el nuestro. Otro cotejó los valores con la bibliografía (`analisis/13_literatura/`).
 
-## Lo que salió mal, y cómo se corrigió
+## Correcciones
 
-| Afirmación original | Qué pasó |
+| Lo que dijimos | Lo que pasó |
 |---|---|
-| Tabla del sistema S "de Englund" escrita de memoria (N45 = 600) | Los datos la contradijeron; la literatura confirma N48 = 600, N45 = 3 600 |
-| "Validación externa del 100 %" de P04 | Era 2 de 8 pares (D3) |
-| P03 "bien apoyado" | Artefacto de la convención del ATF (`numeral , signo`) |
-| P006250: "8 cuñas vistas en la arcilla" | Lectura no ciega; un lector ciego contó 6 = ATF (D11) |
-| Kushim: "re-copia exacta de 4 partidas" | Coinciden los números, no las etiquetas: eco numérico |
-| v2.2: sello, umbral, BH y experimento "ciego" | Mismo commit (D12), umbral post hoc (D13), BH sobre 19 pares preseleccionados (D14), manifiesto con P-numbers (D15–D17) |
-| P01: estructura L2 | Implementada a medias desde v2.0; la réplica en sala limpia lo detectó (D18). El colapso de subcasos se dispara con igualdades casuales (D20; corregido en P01d) |
-| "Todos los valores metrológicos coinciden con lo publicado" | Falso para las fracciones finas provisionales de ŠE (D22); lo detectó el verificador de hechos. Corregidas en v2.4: no cambian ninguna tablilla completa |
-| P08c: 18 lecturas | Cortadas por un límite de uso sin salida del modelo; completadas con una enmienda previa a la revelación (D21); misma conclusión sin ellas |
-| Cifras del verificador de hechos ("8 exactas y 22 discrepancias" con fracciones; "32" ecuaciones informativas) | No se reproducen: 5 y 13; 38. Las detectó el recálculo de v2.4 |
-| Criterio de P01 "en Nivel A" | El código siempre calculó Niveles A y H juntos (D24). Solo Nivel A, la conclusión es la misma |
-| P02: "no hay cadenas; 0 pares tras BH" | La prueba por pares exigía 309 pares significativos a la vez: no podía dar otra cosa (D26). P02c mide la potencia global y tampoco alcanza. Pasa a no evaluable |
-| Ensayo, figura 2: "200 tablas nulas" | Era una campana simulada, no los datos (D25). El nulo real tiene dos jorobas: las tablas que aciertan N14 = 10 y las que no |
-| "Se reproduce byte a byte" | Solo en Windows: los sellos dependían de los finales de línea (D29). Corregido y comprobado en Linux con una descarga nueva |
+| N45 = 600 y N48 = 3 600 en el sistema S | Era al revés. La tabla se escribió de memoria |
+| Los duplicados de P04 estaban todos publicados | Lo estaban 2 de 8 (D3) |
+| Hay signos que van siempre después del numeral (P03) | Es la forma en que el CDLI escribe el ATF |
+| En P006250 se ven 8 cuñas | Quien lo leyó sabía lo que buscaba. A ciegas se leyeron 6 y 5 (D11) |
+| Una cuenta de Kushim copia cuatro partidas de otra | Coinciden los números, pero en dos cambian los signos |
+| La prueba ciega de la v2.2 era ciega | La lista llevaba el número de cada tablilla. No se llegó a hacer (D13–D17) |
+| 23 cuentas no cerraban | El programa no reconocía los reversos con subtotales y total (D18, D20) |
+| Todos los valores coincidían con los publicados | Las fracciones pequeñas de cebada, no (D22). Corregirlas no cambió ninguna tablilla completa |
+| El criterio de P01 usaba solo tablillas intactas | Incluía las que tienen daños leves (D24). Solo con las intactas sale lo mismo |
+| No hay cadenas entre tablillas (P02) | La prueba no podía detectarlas (D26) |
+| 25 de las 72 cuentas que no cierran tienen un error pequeño | Por azar saldrían casi las mismas (D33) |
+| La figura 2 del ensayo mostraba las 200 tablas al azar | Los datos de la figura eran simulados (D25) |
+| Todo se reproduce byte a byte | Solo en Windows (D29). Ya funciona también en Linux |
 
-Detalle en `analisis/SINTESIS.md` y en la sección 6 del manuscrito (`paper/manuscrito.md`).
+La lista completa, con sus fechas, está en `analisis/SINTESIS.md`.
 
 ## Estructura
 
 | Ruta | Contenido |
 |---|---|
-| `protocolos/` | Protocolos v2.0–v2.5, sus sellos SHA-256 y cuándo los recibió GitHub (`HASHES_NOTA.md`, `evidencia_externa.json`) |
-| `src/` | Parser ATF, metrología, P01 (`arithmetic_audit.py`), P01c (`p01c.py`), P01d (`p01d.py`), P01e (`p01e.py`), P09 (`p09.py`), P02c (`p02c.py`), P02–P04, verificador (`verify.py`) |
+| `protocolos/` | Protocolos v2.0–v2.6, sus sellos SHA-256 y cuándo los recibió GitHub (`HASHES_NOTA.md`, `evidencia_externa.json`) |
+| `src/` | Parser ATF, metrología, P01 (`arithmetic_audit.py`), P01c (`p01c.py`), P01d (`p01d.py`), P01e (`p01e.py`), P09 (`p09.py`), P02c (`p02c.py`), P08d (`p08d.py`), P10 (`p10.py`), P02–P04, verificador (`verify.py`) |
 | `analisis/` | Una carpeta por ronda, con su script, resultados e informe; `SINTESIS.md` es la bitácora |
 | `paper/` | Manuscrito (`manuscrito.md`), figuras (`figuras.py`) y esquemas de tablillas dibujados desde el ATF (`tablillas.py`) |
 | `docs/` | Lector web sin servidor (`index.html`), desplegable tal cual |

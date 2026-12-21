@@ -7,7 +7,7 @@ authors:
     given-names: Dario
 repository-code: "https://github.com/dariodemh/protocuneiforme"
 license: MIT
-version: "2.5.0"
+version: "2.6.0"
 keywords:
   - proto-cuneiform
   - Uruk
@@ -19,7 +19,7 @@ keywords:
 abstract: >-
   Auditoría con aritmética racional exacta de las 6.642 tablillas administrativas proto-cuneiformes de Uruk V–III
   transliteradas en el CDLI, con protocolos congelados, modelos nulos, una réplica independiente y lectura ciega
-  de fotografías. Informa sus resultados negativos y sus correcciones.
+  de fotografías. Hecha en gran parte por agentes de IA; sin revisión de especialistas.
 references:
   - type: database
     title: "Cuneiform Digital Library Initiative (CDLI)"

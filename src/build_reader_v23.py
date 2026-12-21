@@ -1,5 +1,5 @@
 """Datos de la pestaña v2.3–v2.4 del lector web (`docs/data/v2_3.json`): integridad, jueces externos, P01c, P08c,
-v2.4 (P01d y P09) y v2.5 (P01e y P02c).
+v2.4 (P01d y P09), v2.5 (P01e y P02c) y v2.6 (P10).
 
 Uso: python -m src.build_reader_v23
 Lee solo resultados versionados; si P08c aún no se evaluó, la sección queda como pendiente.
@@ -92,7 +92,8 @@ def deviations() -> list[dict[str, str]]:
     out = []
     for rel, key in (("protocolos/protocolos_v2_3.json", "desviaciones_documentadas_de_v2_2"),
                      ("protocolos/protocolos_v2_4.json", "desviaciones_documentadas_de_v2_3"),
-                     ("protocolos/protocolos_v2_5.json", "desviaciones_documentadas_de_v2_4")):
+                     ("protocolos/protocolos_v2_5.json", "desviaciones_documentadas_de_v2_4"),
+                     ("protocolos/protocolos_v2_6.json", "desviaciones_documentadas_de_v2_5")):
         proto = _load(rel) or {}
         out += [{"id": d["id"], "protocolo": d["protocolo"], "hecho": d["hecho"]} for d in proto.get(key, [])]
     return out
@@ -135,6 +136,15 @@ def v2_5() -> dict[str, Any] | None:
     }
 
 
+def v2_6() -> dict[str, Any] | None:
+    r = _load("analisis/18_v2_6/p10/resultados.json")
+    if not r:
+        return None
+    keys = ("regla", "explicadas", "esperadas_por_azar", "p", "veredicto")
+    return {"sello": (_load("protocolos/SHA256SUMS_v2_6.json") or {})["sha256"], "tablillas": r["tablillas"],
+            "pruebas": [{k: r["pruebas"][x][k] for k in keys} for x in ("E1", "E2", "N", "L")], "sin_ninguna_regla": r["sin_ninguna_regla"]}
+
+
 def main() -> None:
     seal = _load("protocolos/SHA256SUMS_v2_3.json") or {}
     payload = {
@@ -142,6 +152,7 @@ def main() -> None:
         "sello_v2_3": seal.get("sha256"),
         "v2_4": v2_4(),
         "v2_5": v2_5(),
+        "v2_6": v2_6(),
         "integridad": integrity(),
         "p01c": p01c(),
         "replicacion": replication(),

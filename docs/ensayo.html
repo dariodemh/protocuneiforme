@@ -590,7 +590,7 @@
       <span class="hero-tag">P005379 · MSVO 3, 68 (c. 3100 a. C.)</span>
     </div>
   </div>
-  <figcaption>Dos cuentas administrativas en arcilla del periodo Uruk III (hacia 3200–3000 a. C.), cargadas directamente desde el <a href="https://cdli.earth" target="_blank" rel="noopener">Cuneiform Digital Library Initiative (CDLI)</a>. Las dos vuelven a salir más abajo: la de la derecha descubrió un error en nuestro programa y la de la izquierda puede tener un error en su transliteración.</figcaption>
+  <figcaption>Dos cuentas administrativas en arcilla del periodo Uruk III (hacia 3200–3000 a. C.), cargadas directamente desde el <a href="https://cdli.earth" target="_blank" rel="noopener">Cuneiform Digital Library Initiative (CDLI)</a>. Las dos vuelven a salir más abajo: la de la derecha nos hizo ver un error en nuestro programa y la de la izquierda puede tener un error en su transliteración.</figcaption>
 </figure>
 
 <main>
@@ -606,9 +606,9 @@
 
     <p>Entre los años 3350 y 3000 a. C., en Uruk, Jemdet Nasr y otras ciudades del sur de Mesopotamia, los administradores empezaron a anotar en arcilla la cebada, las ovejas, las raciones y los campos que manejaban. Casi nueve de cada diez tablillas de esa época son recibos, listas y totales.</p>
 
-    <p>El <a href="https://cdli.earth" target="_blank" rel="noopener">Cuneiform Digital Library Initiative (CDLI)</a> ofrece unas 7.400 transliteraciones abiertas. Con ellas se puede comprobar en unos segundos algo que a mano llevaría años: si las cuentas de todo el corpus suman bien, y qué pasa con las que no.</p>
+    <p>El <a href="https://cdli.earth" target="_blank" rel="noopener">Cuneiform Digital Library Initiative (CDLI)</a> ofrece unas 7.400 transliteraciones abiertas. Con ellas se puede comprobar a la vez si suman bien las cuentas de todo el corpus, y mirar qué pasa con las que no.</p>
 
-    <p>El riesgo de un trabajo así es encontrar lo que uno busca. Si miras una foto sabiendo que falta una cuña, la ves. Para protegernos de eso escribimos seis versiones del protocolo (de la v2.0 a la v2.5) antes de ejecutar cada una, comparamos los resultados con tablas de valores inventadas al azar y pedimos a otros agentes que intentaran tumbarlos. La mitad de las correcciones importantes vinieron de ahí.</p>
+    <p>El riesgo de un trabajo así es encontrar lo que uno busca. Si miras una foto sabiendo que falta una cuña, la ves. Para protegernos de eso escribimos siete versiones del protocolo (de la v2.0 a la v2.6) antes de ejecutar cada una, comparamos los resultados con tablas de valores inventadas al azar y pedimos a otros agentes que intentaran tumbarlos. La mitad de las correcciones importantes vinieron de ahí.</p>
 
     <p>Estos son los resultados. Cada tarjeta lleva a su sección.</p>
 
@@ -655,9 +655,9 @@
         <span class="cifra">En 15 de 16 ecuaciones da igual cuánto valgan</span>
       </a>
       <a class="tarjeta" href="#errores">
-        <span class="n">P03 + D1–D31</span>
+        <span class="n">Correcciones</span>
         <span class="ev ev-p">Autocrítica</span>
-        <span class="t">Dieciséis cosas que tuvimos que corregir</span>
+        <span class="t">Diecisiete cosas que tuvimos que corregir</span>
         <span class="cifra">La lista completa está al final</span>
       </a>
     </div>
@@ -741,9 +741,9 @@
 
   <section class="col">
     <h3>Escribir el análisis antes de hacerlo</h3>
-    <p>Cada versión guarda en <code>protocolos/</code> su texto y las huellas SHA-256 de sus programas, y <code>python -m src.verify</code> comprueba en el historial de git que el sello es anterior a los resultados. La v2.2 es la excepción: se selló y se ejecutó en el mismo commit (D12). Las versiones 2.1, 2.3, 2.4 y 2.5 pasaron antes por un revisor que tenía el encargo de encontrarles fallos, y en todas los encontró.</p>
+    <p>Cada versión guarda en <code>protocolos/</code> su texto y las huellas SHA-256 de sus programas, y <code>python -m src.verify</code> comprueba en el historial de git que el sello es anterior a los resultados. La v2.2 es la excepción: se selló y se ejecutó en el mismo commit (D12). Todas menos la 2.0 y la 2.2 pasaron antes por un revisor que tenía el encargo de encontrarles fallos, y en todas los encontró.</p>
 
-    <p>Esa comprobación tiene dos límites. Las fechas de los commits las pone nuestra propia máquina, y hasta la v2.4 el sello y los resultados llegaron a GitHub en el mismo envío, así que nadie de fuera puede confirmar el orden (D27). En la v2.5 el sello se publicó ocho minutos antes que los resultados. Además, las tablas de valores se habían ajustado con este mismo corpus en la primera ronda (D28). Su respaldo es que coinciden con las que Englund publicó en 2004.</p>
+    <p>Esa comprobación tiene dos límites. Las fechas de los commits las pone nuestra propia máquina, y hasta la v2.4 el sello y los resultados llegaron a GitHub en el mismo envío, así que nadie de fuera puede confirmar el orden (D27). Desde la v2.5 el sello se publica antes. Además, las tablas de valores se habían ajustado con este mismo corpus en la primera ronda (D28). Su respaldo es que coinciden con las que Englund publicó en 2004.</p>
   </section>
 
   <hr>
@@ -757,7 +757,7 @@
 
     <p class="parte"><span class="etq">El error que no vieron los tests.</span> La v2.0 tenía 11 tests en verde y 108 tablillas exactas. Entonces pedimos a otro agente que programara la misma auditoría a partir del texto del protocolo, sin ver nuestro código. Coincidió con nosotros en el estado de conservación de las 201 tablillas, pero en 23 que nosotros dábamos por erróneas la cuenta le cerraba. En P005379 se ve por qué: el reverso anota dos subtotales (48 y 24) y también el total (72), y nuestro programa sumaba los tres y obtenía 144, el doble del anverso. Habíamos programado solo una parte de esa estructura (D18). Los tests no podían detectarlo porque los escribió quien había cometido el error.</p>
 
-    <p class="parte"><span class="etq">Qué falta.</span> Las 72 discrepancias restantes no son 72 errores de escriba: 27 son reversos que continúan la lista sin totalizar y solo 25 tienen pinta de error pequeño. Falta modelar convenciones contables descritas por Monaco (2005), como las entradas <code>BA KI</code> o valores de referencia fraccionarios que quedan fuera del total, antes de calcular una tasa real de «error humano» del escriba.</p>
+    <p class="parte"><span class="etq">Las 72 que no cierran.</span> Durante un tiempo dijimos que 25 parecían errores pequeños del escriba. En la v2.6 hicimos la cuenta que faltaba: a cuántas les pasaría por casualidad. Hay 17 que cerrarían con una cuña más o una menos, y por azar esperaríamos 16. Hay 15 que cerrarían quitando una línea, y esperaríamos 14. A las otras 48 no les encaja ninguna de las explicaciones que probamos. En muchas, lo más sencillo es que el reverso no sea el total del anverso. Con las sumas solas no se puede distinguir.</p>
   </section>
 
   <figure class="ancho tablilla" id="fig-p005379">
@@ -923,7 +923,7 @@
   <section class="col" id="errores">
     <h2>Correcciones</h2>
 
-    <p>Estas son las dieciséis afirmaciones que tuvimos que corregir o retirar. La mitad las encontró alguien que no había participado en el análisis. Los tests automáticos no encontraron ninguna.</p>
+    <p>Estas son las diecisiete afirmaciones que tuvimos que corregir o retirar. La mitad las encontró alguien que no había participado en el análisis. Los tests automáticos no encontraron ninguna.</p>
   </section>
 
   <div class="ancho tabla-wrap">
@@ -1016,6 +1016,11 @@
           <td>Revisión completa por otra IA (D29)</td>
           <td>Solo funcionaba en Windows. Ya funciona también en Linux.</td>
         </tr>
+        <tr>
+          <td>25 de las 72 cuentas que no cierran tienen un error pequeño</td>
+          <td>P10 (D33)</td>
+          <td>Por azar saldrían casi las mismas. No sabemos cuántas son errores.</td>
+        </tr>
       </tbody>
     </table>
   </div>
@@ -1030,7 +1035,7 @@
     <div class="fila-num">
       pip install -r requirements.lock<br>
       python run_pipeline.py --step fetch &amp;&amp; python run_pipeline.py --step parse &nbsp;# descarga el corpus del CDLI<br>
-      python -m pytest -q &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# 60 tests: controles positivos, negativos y figuras<br>
+      python -m pytest -q &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# 70 tests: controles positivos, negativos y figuras<br>
       python -m src.verify &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# sellos SHA-256, código congelado y orden en git<br>
       python -m src.verify --rerun &nbsp;&nbsp;# re-ejecuta los análisis sellados byte a byte
     </div>
@@ -1038,7 +1043,6 @@
     <p>Lo que haríamos a continuación:</p>
     <ol>
       <li>Conseguir lecturas de especialistas. El primer bloque de la página de lectura son diez tablillas.</li>
-      <li><strong>Modelar convenciones de Monaco (2005):</strong> distinguir entradas <code>BA KI</code> y valores de referencia fraccionarios dentro de las 72 discrepancias antes de estimar la frecuencia real de errores de cálculo del escriba mesopotámico.</li>
       <li>Que el CDLI examine la pareja P005476 y P006429, la segunda línea de P387744 y el canto derecho de P006250.</li>
     </ol>
   </section>
@@ -1057,7 +1061,7 @@
     </ol>
 
     <div class="pie">
-      <span>Lo que suman las tablillas · protocolo v2.5 · código MIT</span>
+      <span>Lo que suman las tablillas · protocolo v2.6 · código MIT</span>
       <span><a href="index.html">Lector interactivo</a> · <a href="articulo.html">Informe técnico</a> · <a href="https://github.com/dariodemh/protocuneiforme">GitHub</a></span>
     </div>
   </section>

@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-21T21:18:39.424787+00:00",
+ "generado_utc": "2026-12-21T22:12:43.380428+00:00",
  "sello_v2_3": "790bb74b2d11426394676de6eaed08b3dd1be5d6f58e9e888ea59afa0d9cd604",
  "v2_4": {
   "sello": "0286cf330fc38de395f494780f0f36de2b1b32465894cc60ec711aaff8fa4f50",
@@ -220,10 +220,45 @@
    ]
   }
  },
+ "v2_6": {
+  "sello": "8da143ea9df15c51a48d61b070da735f496acb1898337c71a69ba7b880620fa3",
+  "tablillas": 72,
+  "pruebas": [
+   {
+    "regla": "una cuña de más o de menos",
+    "explicadas": 17,
+    "esperadas_por_azar": 15.74,
+    "p": 0.25557,
+    "veredicto": "sin_exceso"
+   },
+   {
+    "regla": "una línea de más o de menos",
+    "explicadas": 15,
+    "esperadas_por_azar": 13.68,
+    "p": 0.33947,
+    "veredicto": "sin_exceso"
+   },
+   {
+    "regla": "niveles de desglose",
+    "explicadas": 2,
+    "esperadas_por_azar": 0.69,
+    "p": 0.13099,
+    "veredicto": "sin_exceso"
+   },
+   {
+    "regla": "totales parciales por signo o columna",
+    "explicadas": 2,
+    "esperadas_por_azar": 0.86,
+    "p": 0.12994,
+    "veredicto": "no_evaluable_potencia"
+   }
+  ],
+  "sin_ninguna_regla": 48
+ },
  "integridad": {
   "conteos": {
-   "OK": 90,
-   "ADVERTENCIA": 10,
+   "OK": 109,
+   "ADVERTENCIA": 12,
    "FALLO": 0,
    "OMITIDO": 0
   },
@@ -231,6 +266,8 @@
    "v2.3 src/verify.py: modificado después del sello; el código sellado es recuperable en 37ec4c8a",
    "v2.4 src/verify.py: modificado después del sello; el código sellado es recuperable en 7f49e63a",
    "v2.4 src/protocol_lock.py: modificado después del sello; el código sellado es recuperable en 7f49e63a",
+   "v2.5 src/verify.py: modificado después del sello; el código sellado es recuperable en 60c59533",
+   "v2.5 src/protocol_lock.py: modificado después del sello; el código sellado es recuperable en 60c59533",
    "v2.2 analisis/09_v2_2/p04b_resultados.json: sello y resultado en el MISMO commit a940db84: el orden no es verificable desde git",
    "v2.2 analisis/09_v2_2/p07b_resultados.json: sello y resultado en el MISMO commit a940db84: el orden no es verificable desde git",
    "v2.0: sello y resultados llegaron a GitHub en el mismo push (2026-12-09T16:55:16Z): el orden descansa en las fechas de los commits locales",
@@ -1200,6 +1237,21 @@
    "id": "D31",
    "protocolo": "src/verify.py y src/protocol_lock.py (sellados en v2.4)",
    "hecho": "Registrar v2.5 obliga a modificarlos, como en D23."
+  },
+  {
+   "id": "D32",
+   "protocolo": "manuscrito (límites) y ensayo",
+   "hecho": "Los textos señalaban las entradas BA KI de Monaco (2005) como una causa pendiente de modelar de las discrepancias. Ninguna de las 72 contiene BA KI."
+  },
+  {
+   "id": "D33",
+   "protocolo": "taxonomía de discrepancias de P01 (v2.0–v2.5)",
+   "hecho": "Las categorías 'una cuña', 'unidad pequeña', etc. se informaban como descripción de los errores, sin calcular a cuántas tablillas les tocaría la misma etiqueta por azar."
+  },
+  {
+   "id": "D34",
+   "protocolo": "src/verify.py y src/protocol_lock.py (sellados en v2.5)",
+   "hecho": "Registrar v2.6 obliga a modificarlos, como en D23 y D31."
   }
  ]
 }

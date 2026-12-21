@@ -141,10 +141,11 @@
         <span class="badge ok" id="badge-proto-v23">v2.3.0 · SHA-256: cargando…</span>
         <span class="badge ok" id="badge-proto-v24">v2.4.0 · SHA-256: cargando…</span>
         <span class="badge ok" id="badge-proto-v25">v2.5.0 · SHA-256: cargando…</span>
+        <span class="badge ok" id="badge-proto-v26">v2.6.0 · SHA-256: cargando…</span>
       </div>
       <h1>Auditoría Contable Computacional del Proto-Cuneiforme</h1>
       <p class="subtitle">
-        Protocolos congelados v2.0–v2.5, metrología verificada en el corpus y en la literatura, modelos nulos, una réplica independiente en sala limpia y lectura ciega de la arcilla. Los resultados negativos y las autocorrecciones se informan con la misma prominencia que los hallazgos. <a href="ensayo.html" style="color:var(--accent);font-weight:600;">Leer el ensayo interactivo &rarr;</a> · <a href="articulo.html" style="color:var(--accent);">Informe técnico &rarr;</a>
+        Las sumas de las 6.642 tablillas administrativas proto-cuneiformes del CDLI, comprobadas una por una. <a href="ensayo.html" style="color:var(--accent);font-weight:600;">Ensayo</a> · <a href="articulo.html" style="color:var(--accent);">Informe técnico</a><br>¿Lees proto-cuneiforme? <a href="lector/" style="color:var(--accent);font-weight:600;">Ayúdanos a leer diez tablillas</a> antes de mirar los resultados.
       </p>
     </div>
   </header>
@@ -179,16 +180,12 @@
     </section>
 
     <div class="honesty-banner" id="honesty-banner">
-      <strong>Nota de honestidad científica (v2.0–v2.5):</strong>
-      <strong>P01</strong> estaba implementado a medias (estructura L2, D18): lo detectó una réplica independiente; corregido en <strong>P01c</strong> y <strong>P01d</strong>, sigue bien apoyado, y ninguna de las 10.000 tablas aleatorias de <strong>P01e</strong> (v2.5) lo alcanza. Las fracciones finas provisionales de ŠE no coincidían con Englund 2004a (<strong>D22</strong>); con las publicadas (v2.4) ninguna tablilla completa cambia, y <strong>P09</strong> muestra que la aritmética del corpus no puede verificarlas (en 15 de 16 ecuaciones el resultado no depende de sus valores).
-      <strong>P02</strong> pasa de negativo a <strong>NO EVALUABLE</strong> (v2.5): la prueba por pares no podía dar positivo y la global necesitaría 14 cadenas para verlas; hay como mucho 12 (<code>P02b</code> también quedó <code>no_evaluable</code>).
-      <strong>P03</strong> fue <strong>RETIRADO</strong> en v2.1 por artefacto editorial del ATF (<code>numeral , signo</code>).
-      <strong>P006250</strong> bajó a <em>sin resolver</em> tras doble lectura ciega, y <strong>P387744</strong> (<code>CUSAS 31, 111</code>) es una errata <em>candidata</em> (tres pares de lectores ciegos, todos modelos Claude, leen <code>1 N45</code> en <code>obv 2</code> → <code>227 = 227</code>); el experimento confirmatorio v2.3 se informa en su pestaña. <span id="banner-p08c"></span>
+      <strong>Antes de usar estos datos.</strong> Que una cuenta aparezca como discrepancia no significa que el escriba se equivocara: el reverso puede no ser el total del anverso, y las sumas no permiten distinguirlo (P10). Los valores de los signos son los de Englund (2004a). Las lecturas de fotografías las hicieron modelos de IA que no pasaron nuestra propia prueba, y ningún asiriólogo ha revisado el trabajo.
     </div>
 
     <div class="tabs" role="tablist" aria-label="Secciones">
       <button class="tab-btn active" role="tab" id="tab-reader" aria-controls="panel-reader" aria-selected="true" data-tab="reader">Lector de Tablillas (P01)</button>
-      <button class="tab-btn" role="tab" id="tab-v23" aria-controls="panel-v23" aria-selected="false" data-tab="v23">v2.3–v2.5 · Integridad, lectura ciega y potencia</button>
+      <button class="tab-btn" role="tab" id="tab-v23" aria-controls="panel-v23" aria-selected="false" data-tab="v23">v2.3–v2.6 · Resultados recientes</button>
       <button class="tab-btn" role="tab" id="tab-v22" aria-controls="panel-v22" aria-selected="false" data-tab="v22">Auditoría v2.1 / v2.2 &amp; Dossier</button>
       <button class="tab-btn" role="tab" id="tab-copies" aria-controls="panel-copies" aria-selected="false" data-tab="copies">Copias y Duplicados (P04 / P04b)</button>
       <button class="tab-btn" role="tab" id="tab-chains" aria-controls="panel-chains" aria-selected="false" data-tab="chains">Enlaces P02 (No evaluable)</button>
@@ -226,7 +223,7 @@
     </section>
 
     <section class="panel card" id="panel-v23" role="tabpanel" aria-labelledby="tab-v23">
-      <h3 style="margin-top:0;color:var(--accent);">Protocolos v2.3 a v2.5: jueces externos, P01c–P01e, lectura ciega confirmatoria (P08c), fracciones de ŠE (P09) y potencia de P02 (P02c)</h3>
+      <h3 style="margin-top:0;color:var(--accent);">Protocolos v2.3 a v2.6</h3>
       <p style="color:var(--muted);margin-top:0;">Todo lo de esta pestaña se genera de archivos versionados con <code>python -m src.build_reader_v23</code>, y se puede comprobar con <code>python -m src.verify</code>.</p>
       <div id="v23-root"><p style="color:var(--muted);">Cargando v2.3…</p></div>
     </section>
@@ -561,6 +558,16 @@
       try { d = await (await fetch("data/v2_3.json")).json(); } catch (e) { return; }
       if (d.sello_v2_3) document.getElementById("badge-proto-v23").textContent = `v2.3.0 · SHA-256: ${d.sello_v2_3.slice(0, 16)}…`;
       const parts = [];
+      const v6 = d.v2_6;
+      if (v6) {
+        document.getElementById("badge-proto-v26").textContent = `v2.6.0 · SHA-256: ${v6.sello.slice(0, 16)}…`;
+        const tag = { sin_exceso: "sin exceso sobre el azar", no_evaluable_potencia: "no evaluable", exceso_sobre_el_azar: "más que por azar" };
+        parts.push(`<h4>v2.6: las ${fmt(v6.tablillas)} cuentas que no cierran (P10)</h4>
+          <table><thead><tr><th>Explicación</th><th>Encajan</th><th>Por azar</th><th>p</th><th></th></tr></thead><tbody>
+          ${v6.pruebas.map(x => `<tr><td>${esc(x.regla)}</td><td class="mono">${fmt(x.explicadas)}</td><td class="mono">${fmt(x.esperadas_por_azar, 1)}</td><td class="mono">${fmt(x.p, 2)}</td><td>${esc(tag[x.veredicto])}</td></tr>`).join("")}
+          </tbody></table>
+          <p style="color:var(--muted)">${fmt(v6.sin_ninguna_regla)} no encajan con ninguna. Ninguna de las ${fmt(v6.tablillas)} contiene BA KI, la convención de Monaco (2005) para partidas que quedan fuera del total.</p>`);
+      }
       const v5 = d.v2_5;
       if (v5) {
         document.getElementById("badge-proto-v25").textContent = `v2.5.0 · SHA-256: ${v5.sello.slice(0, 16)}…`;
@@ -619,7 +626,6 @@
       } else {
         const g = p8.compuerta || {}, e3 = p8.E3_prueba_primaria || {};
         const verdict = e3.veredicto;
-        document.getElementById("banner-p08c").innerHTML = `<strong>P08c:</strong> compuerta de validez ${g.pasa ? "superada" : "NO superada"}; prueba primaria <strong>${esc(verdict)}</strong>.`;
         const e1 = p8.E1_exactitud_en_controles || {};
         parts.push(`<h4>P08c: lectura ciega confirmatoria (lectores aislados, sin herramientas)</h4>
           <p>Prueba primaria: <strong class="${verdict === "apoyado" ? "pill-ok" : "pill-warn"}">${esc(verdict)}</strong>. Discrepancias frescas positivas ${esc(e3.frescas_positivas)} frente a pseudo-discrepancias ${esc(e3.pseudo_positivas)} (Fisher unilateral p = ${fmt(e3.p_fisher_unilateral)}).</p>
@@ -634,7 +640,7 @@
           ${(p8.discrepancias || []).map(r => `<tr><td class="mono"><a href="https://cdli.earth/artifacts/${String(r.p_number).replace(/^P0*/, "")}" target="_blank" rel="noopener">${esc(r.p_number)}</a></td><td class="mono">${esc(r.arm)}</td><td class="mono ${r.clase === "errata_candidata" ? "pill-ok" : ""}">${esc(r.clase)}</td><td class="mono" style="font-size:.8rem">${(r.dc || []).map(x => `${esc(x.donde || "línea " + x.line)} ${esc(x.sign)}: ATF ${x.atf} → ${x.lectores}`).join("; ") || "—"}</td></tr>`).join("")}
           </tbody></table>`);
       }
-      parts.push(`<h4>Desviaciones documentadas en v2.3, v2.4 y v2.5</h4><ul>${(d.desviaciones || []).map(x => `<li><strong>${esc(x.id)}</strong> (${esc(x.protocolo)}): ${esc(x.hecho)}</li>`).join("")}</ul>`);
+      parts.push(`<h4>Desviaciones documentadas</h4><ul>${(d.desviaciones || []).map(x => `<li><strong>${esc(x.id)}</strong> (${esc(x.protocolo)}): ${esc(x.hecho)}</li>`).join("")}</ul>`);
       document.getElementById("v23-root").innerHTML = parts.join("");
       if (d.v2_4 || d.p01c) {
         const n = d.v2_4 ? d.v2_4.p01d : d.p01c.p01c;

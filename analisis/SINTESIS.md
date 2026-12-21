@@ -189,9 +189,17 @@ Una revisión completa del repositorio, hecha por otro agente de IA, encontró d
 - **Reproducción:** una descarga nueva del corpus (2026-12-21) da el mismo hash, y `verify --rerun` funciona en Linux (antes fallaban cinco análisis por los finales de línea).
 - **Web:** la figura 2 del ensayo mostraba una campana simulada (D25); el conversor usaba las fracciones de ŠE anteriores a D22; el lector daba como discrepancia 21 tablillas ya resueltas.
 
+## Ronda 10: protocolo v2.6 (`analisis/18_v2_6/informe.md`)
+
+Protocolo `protocolos/protocolos_v2_6.json` (`8da143ea…`, commit `310b095`), publicado antes de ejecutar.
+
+- **P10:** ninguna explicación da cuenta de las 72 discrepancias más que el azar. Una cuña: 17 frente a 15,7 (p = 0,26). Una línea: 15 frente a 13,7 (p = 0,34). Niveles: 2 frente a 0,7. Totales parciales: 2 frente a 0,9 (no evaluable). `BA KI`: ninguna de las 72 lo contiene. 48 no encajan con ninguna regla.
+- Se retira la frase «25 tienen la forma de un error pequeño» (D33). Los «errores de escriba» de las Rondas 2b y 4 quedan como casos que hay que mirar en la tablilla.
+- **P08d:** página de lectura para personas en `docs/lector/`. Sin lecturas todavía.
+- Ensayo, README y portada reescritos en lenguaje más llano. El ensayo invita a la lectura antes de contar resultados.
+
 ### Pendiente
-- Lector humano experto con el mismo protocolo P08c (esqueletos, verdad sellada, controles y sham ya construidos).
+- Encontrar personas que lean la página de P08d.
 - Colación del dossier por el CDLI (requiere decisión del responsable del proyecto).
-- Modelar las convenciones de Monaco 2005 (BA KI, valores de referencia) antes de cualquier estadística de errores de escriba.
 - Los 12 enlaces de P02 (`outputs/consolidation_chains.json`): lectura por un especialista. Es lo único que puede decir si alguno es una cadena.
 - Depositar el snapshot del corpus en un archivo con DOI, si las condiciones del CDLI lo permiten: si cambian las transliteraciones, nadie podrá obtener el mismo hash.

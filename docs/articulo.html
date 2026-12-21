@@ -42,9 +42,8 @@ Introducción</a></li>
 <li><a href="#métodos" id="toc-métodos">3. Métodos</a></li>
 <li><a href="#resultados" id="toc-resultados">4. Resultados</a></li>
 <li><a href="#discusión" id="toc-discusión">5. Discusión</a></li>
-<li><a href="#lo-que-salió-mal-y-cómo-se-corrigió"
-id="toc-lo-que-salió-mal-y-cómo-se-corrigió">6. Lo que salió mal, y cómo
-se corrigió</a></li>
+<li><a href="#correcciones" id="toc-correcciones">6.
+Correcciones</a></li>
 <li><a href="#límites" id="toc-límites">7. Límites</a></li>
 <li><a href="#disponibilidad-y-reproducción"
 id="toc-disponibilidad-y-reproducción">8. Disponibilidad y
@@ -61,30 +60,31 @@ declarada), con modelos nulos y jueces externos. (1) La tabla
 metrológica publicada cierra 274 ecuaciones exactas no triviales, más
 que cualquiera de 10.000 tablas aleatorias con el mismo orden de signos
 (media 146, máximo 248; p = 0,0001). Sin las 116 que cierran con
-cualquier tabla, son 158 frente a unas 30. (2) Sin ninguna tabla de
-valores, la aritmética del corpus recupera el núcleo del sistema
-sexagesimal (N14 = 10, N34 = 60, N48 = 600), que coincide con los
-valores publicados por Englund; en otros sistemas el mismo método falla
-o no es evaluable. (3) Los escaneos de similitud entre pares recuperan
-sin supervisión dos parejas que el CDLI ya registra como duplicados, y
-muestran que una tablilla de colección privada (CUSAS 31, 005) reproduce
-signo por signo el anverso de la tablilla de Kish publicada en 1924, una
-posible señal de falsificación sobre la que no hemos encontrado
-publicación. (4) No podemos decir si hay cadenas de consolidación entre
-tablillas: la prueba que usamos no tenía potencia para verlas. Sí hay
-una cota: como mucho 12 cadenas del tipo buscado entre 664 pares
-compatibles. (5) Un experimento ciego confirmatorio con dos lectores
-automáticos aislados no superó su compuerta de validez (exactitud ~0,8
-frente a 0,90): los lectores no fuerzan sumas, pero aún no sirven para
-distinguir erratas de errores de escriba. Una réplica en sala limpia
-detectó un error de implementación (la estructura L2) que ningún test
-había visto, y el cotejo bibliográfico, que las fracciones finas
-provisionales de ŠE no coinciden con las publicadas. Con las publicadas
-(protocolo v2.4) ningún resultado cambia, y una prueba exacta muestra
-que la aritmética del corpus no puede verificar esas fracciones: en 15
-de las 16 ecuaciones donde aparecen, el resultado no depende de sus
-valores. Informamos todas las correcciones y los resultados
-negativos.</p>
+cualquier tabla, son 158 frente a unas 30. Las 72 tablillas que no
+cierran no se dejan explicar por errores de una cuña o de una línea más
+de lo que daría el azar. (2) Sin ninguna tabla de valores, la aritmética
+del corpus recupera el núcleo del sistema sexagesimal (N14 = 10, N34 =
+60, N48 = 600), que coincide con los valores publicados por Englund; en
+otros sistemas el mismo método falla o no es evaluable. (3) Los escaneos
+de similitud entre pares recuperan sin supervisión dos parejas que el
+CDLI ya registra como duplicados, y muestran que una tablilla de
+colección privada (CUSAS 31, 005) reproduce signo por signo el anverso
+de la tablilla de Kish publicada en 1924, una posible señal de
+falsificación sobre la que no hemos encontrado publicación. (4) No
+podemos decir si hay cadenas de consolidación entre tablillas: la prueba
+que usamos no tenía potencia para verlas. Sí hay una cota: como mucho 12
+cadenas del tipo buscado entre 664 pares compatibles. (5) Un experimento
+ciego confirmatorio con dos lectores automáticos aislados no superó su
+compuerta de validez (exactitud ~0,8 frente a 0,90): los lectores no
+fuerzan sumas, pero aún no sirven para distinguir erratas de errores de
+escriba. Una réplica en sala limpia detectó un error de implementación
+(la estructura L2) que ningún test había visto, y el cotejo
+bibliográfico, que las fracciones finas provisionales de ŠE no coinciden
+con las publicadas. Con las publicadas (protocolo v2.4) ningún resultado
+cambia, y una prueba exacta muestra que la aritmética del corpus no
+puede verificar esas fracciones: en 15 de las 16 ecuaciones donde
+aparecen, el resultado no depende de sus valores. La sección 6 recoge
+las correcciones. Ningún asiriólogo ha revisado el trabajo.</p>
 <p><strong>Abstract.</strong> We audit, with exact rational arithmetic,
 the CDLI transliterations of all 6,642 proto-cuneiform administrative
 tablets from Uruk V–III (almost all Uruk IV–III, c. 3350–3000 BCE),
@@ -93,28 +93,30 @@ exception), with null models and external judges. (1) The published
 metrological table balances 274 exact non-trivial equations, more than
 any of 10,000 random tables with the same sign order (mean 146, max 248;
 p = 0.0001). Leaving out the 116 that balance under any table, the
-comparison is 158 versus about 30. (2) With no value table at all, the
-corpus arithmetic recovers the core of the sexagesimal system (N14 = 10,
-N34 = 60, N48 = 600), matching Englund’s published values; in other
-systems the same method fails or cannot be evaluated. (3) Pairwise
-similarity scans recover, unsupervised, two pairs already recorded as
-duplicates in the CDLI, and show that a privately held tablet (CUSAS 31,
-005) reproduces the obverse of the Kish tablet published in 1924 sign
-for sign, a possible forgery signal for which we found no publication.
-(4) We cannot tell whether there are inter-tablet consolidation chains:
-our test lacked the power to detect them. There is an upper bound of 12
-chains of the type sought among 664 compatible pairs. (5) A confirmatory
-blind experiment with two isolated AI vision readers failed its
-pre-registered validity gate (token accuracy ~0.8 vs 0.90): readers do
-not force sums, but cannot yet separate transliteration errors from
-scribal errors. A clean-room replication exposed an implementation error
-(the L2 account structure) that no test had caught, and the literature
-check showed that the provisional fine ŠE fractions differ from the
-published ones. With the published values (protocol v2.4) no result
-changes, and an exact test shows that the corpus arithmetic cannot
-verify those fractions: in 15 of the 16 equations where they occur, the
-outcome does not depend on their values. All corrections and negative
-results are reported.</p>
+comparison is 158 versus about 30. The 72 tablets that do not balance
+fit one-impression or one-line errors no more often than chance would
+give. (2) With no value table at all, the corpus arithmetic recovers the
+core of the sexagesimal system (N14 = 10, N34 = 60, N48 = 600), matching
+Englund’s published values; in other systems the same method fails or
+cannot be evaluated. (3) Pairwise similarity scans recover,
+unsupervised, two pairs already recorded as duplicates in the CDLI, and
+show that a privately held tablet (CUSAS 31, 005) reproduces the obverse
+of the Kish tablet published in 1924 sign for sign, a possible forgery
+signal for which we found no publication. (4) We cannot tell whether
+there are inter-tablet consolidation chains: our test lacked the power
+to detect them. There is an upper bound of 12 chains of the type sought
+among 664 compatible pairs. (5) A confirmatory blind experiment with two
+isolated AI vision readers failed its pre-registered validity gate
+(token accuracy ~0.8 vs 0.90): readers do not force sums, but cannot yet
+separate transliteration errors from scribal errors. A clean-room
+replication exposed an implementation error (the L2 account structure)
+that no test had caught, and the literature check showed that the
+provisional fine ŠE fractions differ from the published ones. With the
+published values (protocol v2.4) no result changes, and an exact test
+shows that the corpus arithmetic cannot verify those fractions: in 15 of
+the 16 equations where they occur, the outcome does not depend on their
+values. Section 6 lists our corrections. No Assyriologist has reviewed
+this work.</p>
 <h2 id="introducción">1. Introducción</h2>
 <p>Las tablillas proto-cuneiformes de Uruk IV–III (c. 3350–3000 a. C.)
 son el registro contable más antiguo que se conserva. Casi todas son
@@ -133,15 +135,11 @@ transliteración?; (2) ¿pueden los valores de los signos numéricos
 recuperarse a partir de la aritmética sola, sin tabla previa?; (3) ¿hay
 copias, borradores y duplicados detectables?; y (4) ¿hay cadenas de
 consolidación contable entre tablillas?</p>
-<p>El aporte metodológico es tan importante como los resultados. Cada
-protocolo se congeló con un hash SHA-256 antes de ejecutarlo (con una
-excepción, v2.2, sellada y ejecutada en el mismo commit; D12, y con los
-límites de la sección 7); cada resultado positivo se enfrentó a un
-modelo nulo; los resultados negativos se informan con la misma
-prominencia que los positivos; y varias afirmaciones de rondas tempranas
-se corrigieron después, cuando una prueba ciega o una réplica
-independiente las contradijo. La sección 6 recoge esas correcciones en
-detalle, porque son parte del resultado.</p>
+<p>Cada protocolo se congeló con un hash SHA-256 antes de ejecutarlo
+(con una excepción, v2.2, sellada y ejecutada en el mismo commit; D12, y
+con los límites de la sección 7); cada resultado positivo se enfrentó a
+un modelo nulo. Varias afirmaciones de las primeras rondas se
+corrigieron después; la sección 6 las recoge.</p>
 <h2 id="datos">2. Datos</h2>
 <ul>
 <li><strong>Fuente.</strong> Exportación JSON del CDLI para los periodos
@@ -173,11 +171,12 @@ v0.1 marcaba el 84 % de las tablillas; el daño numérico real afecta al
 hipótesis, criterio de éxito, modelo nulo y, desde v2.1, el SHA-256 de
 cada script que lo ejecuta. Se congela antes de correr sobre el corpus.
 Cuando un resultado revela un defecto de diseño, el protocolo anterior
-no se edita: se documenta una desviación (D1–D31) y se congela una
-versión nueva. Hay seis versiones: v2.0 (P01–P04), v2.1 (P07, P01b,
+no se edita: se documenta una desviación (D1–D34) y se congela una
+versión nueva. Hay siete versiones: v2.0 (P01–P04), v2.1 (P07, P01b,
 P02b, piloto P08), v2.2 (P07b, P04b, P08b), v2.3 (P01c, P08c), v2.4
-(P01d, P09) y v2.5 (P01e, P02c). Las versiones v2.1, v2.3, v2.4 y v2.5
-pasaron antes del sello por una revisión adversarial independiente.</p>
+(P01d, P09), v2.5 (P01e, P02c) y v2.6 (P10, P08d). Las versiones v2.1,
+v2.3, v2.4, v2.5 y v2.6 pasaron antes del sello por una revisión
+adversarial independiente.</p>
 <p><code>python -m src.verify</code> comprueba, sin confiar en lo que el
 repositorio dice de sí mismo: los hashes del corpus; cada sello de
 protocolo; que el código sellado siga intacto o sea recuperable en el
@@ -286,10 +285,10 @@ triviales cerrarían por azar. El estadístico y el nulo usan los Niveles
 A y H juntos; el texto de v2.0 decía “Nivel A”, y el código nunca lo
 hizo así (D24). Desde v2.4 se informa también el Nivel A con su propio
 nulo. Una ecuación es trivial si es una tautología 1 a 1.</p>
-<p><strong>P01c (v2.3).</strong> Una réplica independiente (sección 3.9)
-mostró que la implementación de L2 en v2.0 solo detectaba una variante
-(una línea del reverso = Σ anverso y otra = Σ del resto), no la forma
-canónica en que el gran total es a la vez Σ anverso y Σ de los
+<p><strong>P01c (v2.3).</strong> Una réplica independiente (sección
+3.10) mostró que la implementación de L2 en v2.0 solo detectaba una
+variante (una línea del reverso = Σ anverso y otra = Σ del resto), no la
+forma canónica en que el gran total es a la vez Σ anverso y Σ de los
 subtotales (L2g). P01c añade L2g y aplica a ambas variantes la misma
 regla de trivialidad.</p>
 <p><strong>P01d (v2.4).</strong> Usa las fracciones de ŠE publicadas
@@ -398,7 +397,21 @@ tasa se compara con la de pseudo-discrepancias (controles con un
 descuadre ficticio, cuyos aciertos solo pueden ser errores del lector).
 Fisher exacta unilateral, α = 0,05.</li>
 </ul>
-<h3 id="replicación-en-sala-limpia">3.9 Replicación en sala limpia</h3>
+<h3 id="p10-y-p08d-v2.6">3.9 P10 y P08d (v2.6)</h3>
+<p>P10 prueba seis explicaciones de las tablillas que no cierran:
+partidas <code>BA KI</code> y fracciones de referencia fuera del total,
+y niveles de desglose (las tres, de Monaco 2005); totales parciales por
+signo o por columna; una impresión de más o de menos; y una línea de más
+o de menos. Para las tres que dependen del tamaño del descuadre, el nulo
+intercambia los descuadres entre tablillas del mismo sistema, la misma
+clase de unidades y tamaño parecido (10.000 permutaciones). Para los
+totales parciales baraja los valores del anverso.</p>
+<p>P08d repite P08c con personas en lugar de modelos. La página muestra
+la foto y los tipos de numeral de cada casilla, sin cuentas y sin decir
+que hay controles ni trampas. Como la verdad de P08c ya es pública, la
+ceguera depende de la buena fe de quien lee. Todavía no hay
+lecturas.</p>
+<h3 id="replicación-en-sala-limpia">3.10 Replicación en sala limpia</h3>
 <p>Un agente sin contexto reimplementó P01 a partir de solo el texto del
 protocolo congelado, la tabla metrológica y el ATF crudo, sin acceso al
 código, los resultados ni los tests. Se compararon ambas
@@ -454,12 +467,59 @@ v2.0 no veía.</p>
 </div>
 <figcaption><strong>Figura 1.</strong> P005379 (MSVO 3, 68): el reverso da dos subtotales (48 y 24) y un gran total (72) que es a la vez la suma del anverso y la de los subtotales (L2g). v2.0 lo contaba como discrepancia (Σ reverso = 2 × Σ anverso). Izquierda: fotografía cargada directamente desde el <a href="https://cdli.earth/artifacts/5379" target="_blank" rel="noopener">CDLI</a> (no redistribuida). Derecha: esquema dibujado a partir del ATF con los signos de Englund (CC BY); no es un facsímil.</figcaption>
 </figure>
-<p>Las 72 discrepancias de tablilla completa no son 72 errores. La
-categoría más frecuente (27) es un reverso que no totaliza el anverso,
-sino que sigue la lista o lleva otra cuenta, y 20 quedan sin explicación
-aritmética simple. Solo 25 tienen la forma de un error pequeño: una cuña
-de más o de menos, una unidad pequeña, una partida omitida. Dentro de
-los casos, 134 subcasos no cuadran con su total.</p>
+<p>Las 72 tablillas que no cierran no son necesariamente 72 errores:
+muchas pueden tener un reverso que no totaliza el anverso. Hasta v2.5
+las repartíamos en categorías («una cuña», «una partida omitida»…) sin
+calcular a cuántas les correspondería cada una por azar. P10 (v2.6) hace
+ese cálculo intercambiando los descuadres entre tablillas parecidas:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Explicación</th>
+<th>Encajan</th>
+<th>Esperadas por azar</th>
+<th>p</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Una cuña de más o de menos</td>
+<td>17</td>
+<td>15,7</td>
+<td>0,26</td>
+</tr>
+<tr class="even">
+<td>Una línea de más o de menos</td>
+<td>15</td>
+<td>13,7</td>
+<td>0,34</td>
+</tr>
+<tr class="odd">
+<td>Niveles de desglose (X.a, X.b…)</td>
+<td>2</td>
+<td>0,7</td>
+<td>0,13</td>
+</tr>
+<tr class="even">
+<td>Totales parciales por signo o columna</td>
+<td>2</td>
+<td>0,9</td>
+<td>0,13 (no evaluable)</td>
+</tr>
+</tbody>
+</table>
+<p>Ninguna supera al azar, y 48 tablillas no encajan con ninguna. En
+simulaciones hechas antes del sello, la prueba detectaba el 90 % de las
+veces diez líneas omitidas de verdad, pero no detectaba errores de una
+cuña ni con veinte casos. Por tanto, las sumas no permiten estimar
+cuántos errores cometieron los escribas. Dentro de los casos, 134
+subcasos no cuadran con su total.</p>
 <h3
 id="los-valores-de-los-numerales-se-recuperan-sin-tabla-p07-p07b">4.2
 Los valores de los numerales se recuperan sin tabla (P07, P07b)</h3>
@@ -527,14 +587,13 @@ experto.</p>
 </div>
 <figcaption><strong>Figura 3.</strong> Anverso de la tablilla de Kish (P005476) y de P006429 (CUSAS 31, 005). Arriba: fotografías cargadas directamente desde el CDLI (no redistribuidas), que muestran dos soportes físicos distintos (superficie pulida frente a arcilla clara agrietada). Abajo: esquemas dibujados a partir del ATF con los signos de Englund (CC BY): mismos signos y numerales en cada casilla; la única diferencia en el ATF es el orden de dos signos en la col. 2, l. 2, y P006429 marca además daños (trama) y una restitución (tenue).</figcaption>
 </figure>
-<h3
-id="no-evaluable-la-prueba-de-cadenas-de-consolidación-no-tenía-potencia-p02-p02b-p02c">4.4
-No evaluable: la prueba de cadenas de consolidación no tenía potencia
-(P02, P02b, P02c)</h3>
+<h3 id="cadenas-de-consolidación-entre-tablillas-p02-p02b-p02c">4.4
+Cadenas de consolidación entre tablillas (P02, P02b, P02c)</h3>
 <p>Con signos compartidos a nivel de entrada, 664 pares compatibles
 producen 12 enlaces “total → partida” frente a 21,96 esperados por azar
 (puntaje ponderado p = 0,99); ningún par sobrevive a BH. Hasta v2.4 lo
-informamos como un negativo. P02c muestra que no lo es:</p>
+informamos como un negativo. P02c mostró que la prueba no podía
+responder:</p>
 <ul>
 <li><strong>Por pares, la prueba no podía dar positivo.</strong> El
 suelo que P02 impone a la p de cada par (1/50 en el mejor estrato)
@@ -580,8 +639,8 @@ replicó la parte intra-caso (152 de las 274 ecuaciones) ni el nulo.</li>
 coinciden con los publicados; las fracciones finas provisionales de ŠE,
 no (D22). Corregidas en v2.4, no cambian ninguna tablilla completa
 (sección 4.8).</li>
-<li><strong>Reproducción.</strong> Los diez análisis sellados
-re-ejecutables (de v2.1 a v2.5) reproducen sus resultados byte a byte,
+<li><strong>Reproducción.</strong> Los once análisis sellados
+re-ejecutables (de v2.1 a v2.6) reproducen sus resultados byte a byte,
 en Windows y en Linux, a partir de una descarga nueva del corpus. Hasta
 v2.4 cinco de ellos solo se podían ejecutar en Windows, porque sus
 sellos dependían de los finales de línea (D29).</li>
@@ -717,61 +776,41 @@ aritmética del corpus no puede verificarlos ni refutarlos. Un resultado
 ilustra lo poco que pesan: sustituir los valores provisionales por los
 publicados no cambió el estado de ninguna tablilla completa.</p>
 <h2 id="discusión">5. Discusión</h2>
-<p><strong>La aritmética es un instrumento de lectura.</strong> Que la
-tabla publicada cierre 274 ecuaciones, y ninguna de 10.000 tablas
-aleatorias más de 248, no es noticia para un asiriólogo: las cuentas
-proto-cuneiformes suman. El valor está en el instrumento. Una auditoría
-exhaustiva convierte la consistencia interna en una herramienta para
-tres tareas: recuperar valores metrológicos sin tabla (P07), localizar
-dónde una transliteración o un escriba se apartan de la cuenta (P01,
-P08) y encontrar duplicados y anomalías de catálogo (P04). La
-recuperación sin tabla de N14 = 10, N34 = 60 y N48 = 600, idéntica a la
-publicada, muestra que el corpus contiene información suficiente para
-reconstruir el núcleo de su propia notación. Que en GAN2 y ŠE el método
-falle o se abstenga delimita qué partes de esa reconstrucción
-dependieron de conocimiento externo, y recuerda que un método sin
-control positivo puede devolver valores falsos con q pequeño.</p>
-<p><strong>Los negativos importan.</strong> Las redes de signos de P03
-eran un artefacto de la convención editorial. Y un negativo solo importa
-si la prueba podía dar positivo: P02 se informó como negativo durante
-cuatro versiones sin que nadie calculara su potencia, aunque P09 ya
-aplicaba esa misma comprobación. Al calcularla (P02c), la conclusión
-pasó de «no hay cadenas» a «esta prueba no puede saberlo, y son como
-mucho 12».</p>
-<p><strong>Lo que P08c sí establece.</strong> La pregunta “¿errata o
-escriba?” no puede responderse hoy con lectores automáticos sobre las
-fotos del CDLI: su exactitud (~0,8 por token) está por debajo de lo
-necesario y sus errores se correlacionan. El negativo es útil y está
-acotado: los lectores no fuerzan las sumas, sin foto se abstienen y su
-acuerdo mutuo es alto. Falta resolución y familiaridad con los signos
-derivados, no honestidad. El siguiente paso razonable no es un modelo
-mayor, sino un lector humano experto con el mismo protocolo (esqueletos
-sin cuentas, verdad sellada, controles y sham), que ya está construido y
-puede reutilizarse tal cual.</p>
-<p><strong>Trabajo relacionado.</strong> Hasta donde sabemos, no hay una
-auditoría aritmética sistemática de todo el corpus proto-cuneiforme. Lo
-más cercano es el análisis de <em>subset-sum</em> sobre líneas de
-resumen en el corpus proto-elamita (Born et al. 2023), y el precedente
-directo de las redes de signos son las coocurrencias de Born y Kelley
-(2021). El aporte aquí es de método (pre-registro, nulos, jueces
-externos), no de concepto.</p>
-<p><strong>El método detectó muchos de sus errores, no todos.</strong>
-Una revisión del repositorio completo, posterior a v2.4 y hecha por otro
-agente de IA, encontró seis más (D25–D30), entre ellos una figura del
-ensayo web que no mostraba los datos que decía mostrar. La mitad de las
-correcciones de la sección 6 las encontró un juez que no compartía las
-interpretaciones del autor: una lectura ciega, una réplica en sala
-limpia, un revisor adversarial, la bibliografía. Ninguna la encontraron
-los tests, que codificaban las mismas suposiciones que el código. Para
-el trabajo computacional en humanidades, donde las “verdades de terreno”
-escasean, la lección práctica es organizar la verificación en torno a
-jueces independientes y a pre-registros que se puedan comprobar
-mecánicamente, no en torno a la confianza en el autor.</p>
-<h2 id="lo-que-salió-mal-y-cómo-se-corrigió">6. Lo que salió mal, y cómo
-se corrigió</h2>
-<p>Un proyecto que solo informa sus aciertos no permite calibrar cuánto
-creerle. Estas son las afirmaciones que el propio proyecto hizo y
-después tuvo que retirar o rebajar, en orden cronológico.</p>
+<p>Que las cuentas proto-cuneiformes sumen no sorprenderá a ningún
+asiriólogo. Sumarlas todas a la vez sirve para tres cosas: comprobar los
+valores de los signos, localizar las cuentas donde el escriba o la
+transliteración se apartan del total y encontrar tablillas repetidas. En
+el sistema S las sumas bastan para deducir N14 = 10, N34 = 60 y N48 =
+600. En GAN2 y en ŠE no bastan, y en GAN2 el método llegó a dar un valor
+falso con una q pequeña. Sin un control que lo valide, un valor deducido
+así no es fiable.</p>
+<p><strong>Resultados negativos.</strong> P02 figuró como negativo en
+cuatro versiones del protocolo sin que nadie calculara su potencia,
+aunque P09 ya hacía ese cálculo. Cuando se hizo (P02c), resultó que la
+prueba no podía responder. Las redes de signos de P03 reflejaban la
+forma de escribir el ATF.</p>
+<p><strong>Lectura de fotografías.</strong> Los modelos de P08c aciertan
+alrededor del 80 % de las cuentas y se equivocan juntos, así que hoy no
+sirven para decidir si un descuadre es del escriba o de la
+transliteración. No ajustaron los números en las tablillas trampa y sin
+foto se abstuvieron. Lo que falta es una lectura humana. P08d (v2.6) la
+prepara con las mismas tablillas, controles y trampas, en una página web
+(<code>docs/lector/</code>).</p>
+<p><strong>Trabajo relacionado.</strong> No conocemos otra auditoría
+aritmética de todo el corpus proto-cuneiforme. Lo más cercano es el
+análisis de <em>subset-sum</em> de Born et al. (2023) sobre líneas de
+resumen proto-elamitas. Para las redes de signos, el precedente es Born
+y Kelley (2021).</p>
+<p><strong>Quién encontró los errores.</strong> Cerca de la mitad de las
+correcciones de la sección 6 vinieron de alguien que no había hecho el
+análisis: un lector ciego, la réplica de P01, un revisor, la
+bibliografía. Los tests no encontraron ninguna, porque repetían las
+suposiciones del código. Una revisión completa posterior a v2.4, hecha
+por otro agente de IA, encontró seis defectos más (D25–D30), entre ellos
+una figura del ensayo que mostraba datos simulados.</p>
+<h2 id="correcciones">6. Correcciones</h2>
+<p>Afirmaciones que hicimos y después retiramos o rebajamos, en orden
+cronológico.</p>
 <ol type="1">
 <li><strong>La tabla “de Englund” de memoria estaba invertida (Ronda
 1).</strong> La hipótesis inicial para el sistema S (N45 = 600, N48 =
@@ -813,11 +852,11 @@ igualdades casuales (D20). Ningún test lo detectó, porque los tests
 compartían la interpretación del autor. Lo detectó la réplica en sala
 limpia.</li>
 <li><strong>“Todos los valores coinciden con lo publicado” (borrador de
-este manuscrito).</strong> Un verificador externo contrastó cada cifra
-con los archivos y encontró que las fracciones finas provisionales de ŠE
-no coinciden con Englund (D22), que 15 de los 18 casos de P01b son L2g,
-que la recuperación sin tabla falla fuera de S y que el control de
-memoria era poco informativo. Este texto ya está corregido.</li>
+este manuscrito).</strong> Otro agente contrastó cada cifra con los
+archivos y encontró que las fracciones finas provisionales de ŠE no
+coinciden con Englund (D22), que 15 de los 18 casos de P01b son L2g, que
+la recuperación sin tabla falla fuera de S y que el control de memoria
+era poco informativo. Este texto ya está corregido.</li>
 <li><strong>Un límite de uso cortó 18 lecturas de P08c (D21).</strong>
 El ejecutor sellado reintentaba sin esperar. Las lecturas perdidas no
 habían producido ninguna salida; se completaron con una enmienda fijada
@@ -855,6 +894,11 @@ push.</li>
 <li><strong>La reproducción byte a byte solo funcionaba en Windows
 (D29).</strong> Los hashes del corpus y de varios sellos se calcularon
 con finales de línea CRLF.</li>
+<li><strong>«Solo 25 tienen la forma de un error pequeño»
+(D33).</strong> Se publicó sin comparar con el azar. P10 muestra que
+saldrían casi las mismas por casualidad. También señalábamos las
+partidas <code>BA KI</code> como causa posible, y ninguna de las 72 las
+tiene (D32).</li>
 </ol>
 <h2 id="límites">7. Límites</h2>
 <ul>
@@ -874,10 +918,12 @@ tiene prueba externa desde v2.5 (D27).</li>
 transliteraciones modernas, con sus convenciones y restauraciones. Los
 controles exactos de P08c pueden contener restauraciones guiadas por la
 propia aritmética.</li>
-<li><strong>Convenciones contables no modeladas.</strong> Entradas fuera
-del total (BA KI, valores de referencia; Monaco 2005) y documentos que
-no totalizan producen “discrepancias” que no son errores. P01 las cuenta
-como discrepancias.</li>
+<li><strong>Discrepancia no es error.</strong> P01 cuenta como
+discrepancia cualquier reverso que no iguala al anverso, también los que
+no son un total. Las convenciones de Monaco (2005) que pudimos
+formalizar no explican ninguna de las 72: ninguna contiene
+<code>BA KI</code> y la regla de la fracción de referencia no cierra
+ninguna (P10).</li>
 <li><strong>Estructuras.</strong> La regla de colapso de subcasos de
 v2.0 se dispara también ante igualdades casuales (D20). P01d lo corrige
 suponiendo que los pares <code>X.a</code>/<code>X.b</code> de una sola
