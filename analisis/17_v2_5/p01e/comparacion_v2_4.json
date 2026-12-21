@@ -1,0 +1,17 @@
+{
+ "campos_comparados": [
+  "estado",
+  "estructura",
+  "sistema_primario",
+  "no_trivial"
+ ],
+ "no_trivial_v24_a_trivial_v25": [],
+ "trivial_v24_a_no_trivial_v25": [],
+ "disc_v24_a_exacta_v25": [],
+ "exacta_v24_a_disc_v25": [],
+ "auditable_v24_no_auditable_v25": [],
+ "no_auditable_v24_auditable_v25": [],
+ "cambios_de_tablilla": {},
+ "cambios_intra_caso": {},
+ "tablillas_con_grupos_distintos_por_D30": 0
+}
