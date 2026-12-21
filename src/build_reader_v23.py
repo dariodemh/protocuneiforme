@@ -1,5 +1,5 @@
 """Datos de la pestaña v2.3–v2.4 del lector web (`docs/data/v2_3.json`): integridad, jueces externos, P01c, P08c,
-y v2.4 (P01d y P09).
+v2.4 (P01d y P09) y v2.5 (P01e y P02c).
 
 Uso: python -m src.build_reader_v23
 Lee solo resultados versionados; si P08c aún no se evaluó, la sección queda como pendiente.
@@ -91,7 +91,8 @@ def p08c() -> dict[str, Any]:
 def deviations() -> list[dict[str, str]]:
     out = []
     for rel, key in (("protocolos/protocolos_v2_3.json", "desviaciones_documentadas_de_v2_2"),
-                     ("protocolos/protocolos_v2_4.json", "desviaciones_documentadas_de_v2_3")):
+                     ("protocolos/protocolos_v2_4.json", "desviaciones_documentadas_de_v2_3"),
+                     ("protocolos/protocolos_v2_5.json", "desviaciones_documentadas_de_v2_4")):
         proto = _load(rel) or {}
         out += [{"id": d["id"], "protocolo": d["protocolo"], "hecho": d["hecho"]} for d in proto.get(key, [])]
     return out
@@ -118,12 +119,29 @@ def v2_4() -> dict[str, Any] | None:
     }
 
 
+def v2_5() -> dict[str, Any] | None:
+    null, p02c = _load("analisis/17_v2_5/p01e/nulo_10000.json"), _load("analisis/17_v2_5/p02c/resultados.json")
+    if not null or not p02c:
+        return None
+    push = next(e for e in (_load("protocolos/evidencia_externa.json") or {})["versiones"] if e["version"] == "2.5")
+    gate, power = p02c["A_compuerta_pares"], p02c["B_potencia"]
+    return {
+        "sello": (_load("protocolos/SHA256SUMS_v2_5.json") or {})["sha256"],
+        "push": {"sello": push["push_del_sello_utc"], "resultados": push["push_de_resultados_utc"]},
+        "nulo": {k: {a: b for a, b in null[k].items() if a != "histograma"} for k in ("A_y_H", "Nivel_A")},
+        "p02c": {"pares": gate["veredicto"], "pares_minimos": gate["minimo_de_pares_simultaneos"],
+                 "cota": p02c["cota_por_recuento"]["cadenas_maximas"], "global": power["veredicto_del_negativo_global"],
+                 "K80": power["nula"]["K80"], "curva": [{"k": r["k"], "potencia": r["potencia"], "ic95": r["ic95"]} for r in power["nula"]["curva"]]},
+    }
+
+
 def main() -> None:
     seal = _load("protocolos/SHA256SUMS_v2_3.json") or {}
     payload = {
         "generado_utc": datetime.now(timezone.utc).isoformat(),
         "sello_v2_3": seal.get("sha256"),
         "v2_4": v2_4(),
+        "v2_5": v2_5(),
         "integridad": integrity(),
         "p01c": p01c(),
         "replicacion": replication(),

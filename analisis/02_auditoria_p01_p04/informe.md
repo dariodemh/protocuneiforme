@@ -49,6 +49,8 @@ P01 clasificó `P006198` como `off_by_one_wedge` (`obv = 3984`, `rev = 3985`, `�
 
 ## 2. Protocolo P02 — Cadenas de Consolidación Entre Tablillas (`negativa`)
 
+> **Nota de v2.5 (D26):** esta lectura está superada. La prueba por pares no podía dar positivo y la global no tenía potencia suficiente: P02 es `no_evaluable_potencia`. Ver `analisis/17_v2_5/informe.md`.
+
 Salida completa: `outputs/consolidation_chains.json`.
 
 - **Universo probado:** `664` pares compatibles de tablillas `(fuente → destino)` dentro del mismo estrato `(proveniencia, periodo, sistema)` con magnitud ≥ 10 y ≥ 1 signo compartido a **nivel de entrada** (sin fallback de tablilla).

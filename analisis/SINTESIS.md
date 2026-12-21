@@ -179,7 +179,19 @@ Resultados:
 - **D23:** `src/verify.py` se amplió para registrar v2.4; su versión sellada en v2.3 es recuperable en git.
 - **D21:** la espera entre reintentos queda como requisito de cualquier lectura futura (v2.4 no hace lecturas).
 
+## Ronda 9: revisión completa y protocolo v2.5 (`analisis/17_v2_5/informe.md`)
+
+Una revisión completa del repositorio, hecha por otro agente de IA, encontró defectos que ninguna ronda anterior había visto (D25–D31). Protocolo `protocolos/protocolos_v2_5.json` (`fefd2e2b…`, commit `60c5953`), sellado tras dos rondas de revisión adversarial y **publicado en GitHub antes de ejecutar** (21:07:15 UTC frente a 21:15:10 de los resultados).
+
+- **P01e:** 0 de 10.000 tablas aleatorias alcanzan las 274 ecuaciones (media 146,1; máximo 248; p = 0,0001). En Nivel A, 0 de 10.000 (176 frente a un máximo de 159). La corrección D30 del parser no altera ningún grupo.
+- **Nulo de P01d** (`analisis/16_nulo_p01d/`): es bimodal. Las 56 tablas con N14 = 10 en S o en ŠE dan 190–226; las otras 144, 116–160. Sin las 116 ecuaciones que cierran siempre: 158 frente a 31.
+- **P02c:** P02 pasa de negativo a **no evaluable por potencia**. Por pares, BH exigía 309 pares a la vez. En la prueba global, K80 = 14 cadenas (con 12, potencia 0,685). Cota por recuento: como mucho 12 cadenas. El déficit de enlaces sigue sin explicación (p = 0,68).
+- **Reproducción:** una descarga nueva del corpus (2026-12-21) da el mismo hash, y `verify --rerun` funciona en Linux (antes fallaban cinco análisis por los finales de línea).
+- **Web:** la figura 2 del ensayo mostraba una campana simulada (D25); el conversor usaba las fracciones de ŠE anteriores a D22; el lector daba como discrepancia 21 tablillas ya resueltas.
+
 ### Pendiente
 - Lector humano experto con el mismo protocolo P08c (esqueletos, verdad sellada, controles y sham ya construidos).
 - Colación del dossier por el CDLI (requiere decisión del responsable del proyecto).
 - Modelar las convenciones de Monaco 2005 (BA KI, valores de referencia) antes de cualquier estadística de errores de escriba.
+- Los 12 enlaces de P02 (`outputs/consolidation_chains.json`): lectura por un especialista. Es lo único que puede decir si alguno es una cadena.
+- Depositar el snapshot del corpus en un archivo con DOI, si las condiciones del CDLI lo permiten: si cambian las transliteraciones, nadie podrá obtener el mismo hash.

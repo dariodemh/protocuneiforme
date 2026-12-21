@@ -1,5 +1,5 @@
 {
- "generado_utc": "2026-12-10T15:06:06.732834+00:00",
+ "generado_utc": "2026-12-21T21:18:39.424787+00:00",
  "sello_v2_3": "790bb74b2d11426394676de6eaed08b3dd1be5d6f58e9e888ea59afa0d9cd604",
  "v2_4": {
   "sello": "0286cf330fc38de395f494780f0f36de2b1b32465894cc60ec711aaff8fa4f50",
@@ -86,17 +86,158 @@
    "veredicto": "no_evaluable_potencia"
   }
  },
+ "v2_5": {
+  "sello": "fefd2e2b68755d2039e9bc040e3eb43e66433cbd8c29275cdc1117d5e6563479",
+  "push": {
+   "sello": "2026-12-21T21:07:15Z",
+   "resultados": "2026-12-21T21:15:10Z"
+  },
+  "nulo": {
+   "A_y_H": {
+    "observado": 274,
+    "tablas": 10000,
+    "nulo_media": 146.116,
+    "nulo_minimo": 116,
+    "nulo_maximo": 248,
+    "tablas_que_alcanzan_lo_observado": 0,
+    "p": 0.0001,
+    "pasa": true
+   },
+   "Nivel_A": {
+    "observado": 176,
+    "tablas": 10000,
+    "nulo_media": 97.53,
+    "nulo_minimo": 79,
+    "nulo_maximo": 159,
+    "tablas_que_alcanzan_lo_observado": 0,
+    "p": 0.0001,
+    "pasa": true
+   }
+  },
+  "p02c": {
+   "pares": "no_evaluable_potencia",
+   "pares_minimos": 309,
+   "cota": 12,
+   "global": "no_evaluable_potencia",
+   "K80": 14,
+   "curva": [
+    {
+     "k": 0,
+     "potencia": 0.045,
+     "ic95": [
+      0.0239,
+      0.0833
+     ]
+    },
+    {
+     "k": 2,
+     "potencia": 0.1,
+     "ic95": [
+      0.0657,
+      0.1494
+     ]
+    },
+    {
+     "k": 5,
+     "potencia": 0.265,
+     "ic95": [
+      0.2087,
+      0.3302
+     ]
+    },
+    {
+     "k": 8,
+     "potencia": 0.455,
+     "ic95": [
+      0.3875,
+      0.5242
+     ]
+    },
+    {
+     "k": 10,
+     "potencia": 0.57,
+     "ic95": [
+      0.5007,
+      0.6367
+     ]
+    },
+    {
+     "k": 12,
+     "potencia": 0.685,
+     "ic95": [
+      0.6177,
+      0.7454
+     ]
+    },
+    {
+     "k": 14,
+     "potencia": 0.805,
+     "ic95": [
+      0.7446,
+      0.8539
+     ]
+    },
+    {
+     "k": 16,
+     "potencia": 0.85,
+     "ic95": [
+      0.7939,
+      0.8929
+     ]
+    },
+    {
+     "k": 20,
+     "potencia": 0.965,
+     "ic95": [
+      0.9295,
+      0.9829
+     ]
+    },
+    {
+     "k": 30,
+     "potencia": 1.0,
+     "ic95": [
+      0.9812,
+      1.0
+     ]
+    },
+    {
+     "k": 40,
+     "potencia": 1.0,
+     "ic95": [
+      0.9812,
+      1.0
+     ]
+    },
+    {
+     "k": 60,
+     "potencia": 1.0,
+     "ic95": [
+      0.9812,
+      1.0
+     ]
+    }
+   ]
+  }
+ },
  "integridad": {
   "conteos": {
-   "OK": 72,
-   "ADVERTENCIA": 3,
+   "OK": 90,
+   "ADVERTENCIA": 10,
    "FALLO": 0,
    "OMITIDO": 0
   },
   "advertencias": [
    "v2.3 src/verify.py: modificado después del sello; el código sellado es recuperable en 37ec4c8a",
+   "v2.4 src/verify.py: modificado después del sello; el código sellado es recuperable en 7f49e63a",
+   "v2.4 src/protocol_lock.py: modificado después del sello; el código sellado es recuperable en 7f49e63a",
    "v2.2 analisis/09_v2_2/p04b_resultados.json: sello y resultado en el MISMO commit a940db84: el orden no es verificable desde git",
-   "v2.2 analisis/09_v2_2/p07b_resultados.json: sello y resultado en el MISMO commit a940db84: el orden no es verificable desde git"
+   "v2.2 analisis/09_v2_2/p07b_resultados.json: sello y resultado en el MISMO commit a940db84: el orden no es verificable desde git",
+   "v2.0: sello y resultados llegaron a GitHub en el mismo push (2026-12-09T16:55:16Z): el orden descansa en las fechas de los commits locales",
+   "v2.1: sello y resultados llegaron a GitHub en el mismo push (2026-12-09T16:55:16Z): el orden descansa en las fechas de los commits locales",
+   "v2.2: sello y resultados llegaron a GitHub en el mismo push (2026-12-09T17:48:46Z): el orden descansa en las fechas de los commits locales",
+   "v2.3: sello y resultados llegaron a GitHub en el mismo push (2026-12-17T05:46:52Z): el orden descansa en las fechas de los commits locales",
+   "v2.4: sello y resultados llegaron a GitHub en el mismo push (2026-12-17T05:46:52Z): el orden descansa en las fechas de los commits locales"
   ],
   "reproduccion": "Los análisis sellados re-ejecutables reproducen sus resultados byte a byte (python -m src.verify --rerun)."
  },
@@ -1024,6 +1165,41 @@
    "id": "D24",
    "protocolo": "P01 (v2.0), P01c (v2.3): criterio de aceptación",
    "hecho": "El texto congelado de v2.0 y v2.3 dice 'ecuaciones exactas no triviales en Nivel A por encima del percentil 99 del nulo', pero el código siempre calculó el estadístico y el nulo con los Niveles A y H juntos (src/arithmetic_audit.py, total_nontrivial_equations y _evaluate_null_specificity). Todas las p publicadas de P01 y P01c (0,004975) son de A+H. Lo detectó la revisión adversarial de v2.4."
+  },
+  {
+   "id": "D25",
+   "protocolo": "docs/ensayo.html, figura 2",
+   "hecho": "El histograma de «200 tablas nulas» y su botón «Resimular» no mostraban el nulo de P01d: dibujaban números normales con la media y el máximo publicados y una desviación (19,5 y 13,5) que no salía de ningún resultado; el piso de Nivel A (74) tampoco (es 79). La distribución real es bimodal."
+  },
+  {
+   "id": "D26",
+   "protocolo": "P02 (v2.0), resultado por pares",
+   "hecho": "La p de cada par tiene un suelo de 1/n (n = reversos del estrato, 50 como máximo). Con 664 pares, BH exige 309 pares simultáneos en el suelo para declarar alguno; hubo 12 enlaces. Salvo en ese caso extremo, «0 pares tras BH» era el único resultado posible."
+  },
+  {
+   "id": "D27",
+   "protocolo": "v2.0–v2.4, cronología",
+   "hecho": "En las cinco versiones, el sello y los resultados llegaron a GitHub en el mismo push (protocolos/evidencia_externa.json). El orden sello → resultado descansa solo en commits locales, cuyas fechas pone la máquina que los crea."
+  },
+  {
+   "id": "D28",
+   "protocolo": "P01 (v2.0)",
+   "hecho": "La Ronda 1 ajustó las tablas de valores con el mismo corpus y ya las comparó con 200 tablas nulas (166 ecuaciones frente a una media de 30,8) antes de congelar P01. P01 no se pre-registró a ciegas: repite, con otras reglas, una comparación ya vista."
+  },
+  {
+   "id": "D29",
+   "protocolo": "reproducción",
+   "hecho": "El snapshot y varios sellos se calcularon sobre archivos con finales CRLF. En Linux o macOS, la misma descarga daba otro hash y cinco análisis sellados se negaban a ejecutarse."
+  },
+  {
+   "id": "D30",
+   "protocolo": "src/atf_parser.py, extract_subcase_groups (v2.0)",
+   "hecho": "Un subcaso se descarta como 'padre' si su identificador es prefijo textual de otro: b1 desaparece por culpa de b10, y b3 por culpa de b3' (dos líneas distintas), aunque el grupo tenga pocas partidas."
+  },
+  {
+   "id": "D31",
+   "protocolo": "src/verify.py y src/protocol_lock.py (sellados en v2.4)",
+   "hecho": "Registrar v2.5 obliga a modificarlos, como en D23."
   }
  ]
 }

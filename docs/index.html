@@ -54,7 +54,8 @@
     .badge.ok { color: var(--ok); border-color: rgba(95, 184, 120, 0.35); }
     .badge.neg { color: var(--warn); border-color: rgba(224, 108, 85, 0.45); }
     .badge.info { color: var(--info); border-color: rgba(106, 168, 214, 0.35); }
-    main { padding: 1.75rem 0 4rem; }
+    main.container { padding-top: 1.75rem; padding-bottom: 4rem; }
+    @media (max-width: 720px) { #v23-root table { display: block; overflow-x: auto; } #v23-root { overflow-wrap: anywhere; } }
     .grid-kpi {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
@@ -139,10 +140,11 @@
         <span class="badge info" id="badge-proto-v22">v2.2.0 · SHA-256: cargando…</span>
         <span class="badge ok" id="badge-proto-v23">v2.3.0 · SHA-256: cargando…</span>
         <span class="badge ok" id="badge-proto-v24">v2.4.0 · SHA-256: cargando…</span>
+        <span class="badge ok" id="badge-proto-v25">v2.5.0 · SHA-256: cargando…</span>
       </div>
       <h1>Auditoría Contable Computacional del Proto-Cuneiforme</h1>
       <p class="subtitle">
-        Protocolos congelados v2.0–v2.4, metrología verificada en el corpus y en la literatura, modelos nulos, una réplica independiente en sala limpia y lectura ciega de la arcilla. Los resultados negativos y las autocorrecciones se informan con la misma prominencia que los hallazgos. <a href="ensayo.html" style="color:var(--accent);font-weight:600;">Leer el ensayo interactivo &rarr;</a> · <a href="articulo.html" style="color:var(--accent);">Informe técnico &rarr;</a>
+        Protocolos congelados v2.0–v2.5, metrología verificada en el corpus y en la literatura, modelos nulos, una réplica independiente en sala limpia y lectura ciega de la arcilla. Los resultados negativos y las autocorrecciones se informan con la misma prominencia que los hallazgos. <a href="ensayo.html" style="color:var(--accent);font-weight:600;">Leer el ensayo interactivo &rarr;</a> · <a href="articulo.html" style="color:var(--accent);">Informe técnico &rarr;</a>
       </p>
     </div>
   </header>
@@ -162,7 +164,7 @@
       <div class="card">
         <div class="kpi-label">P02 · Consolidación Entre Tablillas</div>
         <div class="kpi-val neg" id="kpi-p02">—</div>
-        <div class="kpi-sub" id="kpi-p02-sub">FDR a nivel de par (resultado negativo)</div>
+        <div class="kpi-sub" id="kpi-p02-sub">Prueba sin potencia suficiente (P02c)</div>
       </div>
       <div class="card">
         <div class="kpi-label">P03 · Estructura de Signos</div>
@@ -177,19 +179,19 @@
     </section>
 
     <div class="honesty-banner" id="honesty-banner">
-      <strong>Nota de honestidad científica (v2.0–v2.4):</strong>
-      <strong>P01</strong> estaba implementado a medias (estructura L2, D18): lo detectó una réplica independiente; corregido en <strong>P01c</strong> y <strong>P01d</strong>, sigue bien apoyado. Las fracciones finas provisionales de ŠE no coincidían con Englund 2004a (<strong>D22</strong>); con las publicadas (v2.4) ninguna tablilla completa cambia, y <strong>P09</strong> muestra que la aritmética del corpus no puede verificarlas (en 15 de 16 ecuaciones el resultado no depende de sus valores).
-      <strong>P02</strong> es <strong>NEGATIVO</strong> (<code>0</code> pares sobreviven BH FDR; <code>P02b</code> quedó <code>no_evaluable</code> porque el par Kushim cambia 2/4 etiquetas).
+      <strong>Nota de honestidad científica (v2.0–v2.5):</strong>
+      <strong>P01</strong> estaba implementado a medias (estructura L2, D18): lo detectó una réplica independiente; corregido en <strong>P01c</strong> y <strong>P01d</strong>, sigue bien apoyado, y ninguna de las 10.000 tablas aleatorias de <strong>P01e</strong> (v2.5) lo alcanza. Las fracciones finas provisionales de ŠE no coincidían con Englund 2004a (<strong>D22</strong>); con las publicadas (v2.4) ninguna tablilla completa cambia, y <strong>P09</strong> muestra que la aritmética del corpus no puede verificarlas (en 15 de 16 ecuaciones el resultado no depende de sus valores).
+      <strong>P02</strong> pasa de negativo a <strong>NO EVALUABLE</strong> (v2.5): la prueba por pares no podía dar positivo y la global necesitaría 14 cadenas para verlas; hay como mucho 12 (<code>P02b</code> también quedó <code>no_evaluable</code>).
       <strong>P03</strong> fue <strong>RETIRADO</strong> en v2.1 por artefacto editorial del ATF (<code>numeral , signo</code>).
       <strong>P006250</strong> bajó a <em>sin resolver</em> tras doble lectura ciega, y <strong>P387744</strong> (<code>CUSAS 31, 111</code>) es una errata <em>candidata</em> (tres pares de lectores ciegos, todos modelos Claude, leen <code>1 N45</code> en <code>obv 2</code> → <code>227 = 227</code>); el experimento confirmatorio v2.3 se informa en su pestaña. <span id="banner-p08c"></span>
     </div>
 
     <div class="tabs" role="tablist" aria-label="Secciones">
       <button class="tab-btn active" role="tab" id="tab-reader" aria-controls="panel-reader" aria-selected="true" data-tab="reader">Lector de Tablillas (P01)</button>
-      <button class="tab-btn" role="tab" id="tab-v23" aria-controls="panel-v23" aria-selected="false" data-tab="v23">v2.3–v2.4 · Integridad, lectura ciega y fracciones</button>
+      <button class="tab-btn" role="tab" id="tab-v23" aria-controls="panel-v23" aria-selected="false" data-tab="v23">v2.3–v2.5 · Integridad, lectura ciega y potencia</button>
       <button class="tab-btn" role="tab" id="tab-v22" aria-controls="panel-v22" aria-selected="false" data-tab="v22">Auditoría v2.1 / v2.2 &amp; Dossier</button>
       <button class="tab-btn" role="tab" id="tab-copies" aria-controls="panel-copies" aria-selected="false" data-tab="copies">Copias y Duplicados (P04 / P04b)</button>
-      <button class="tab-btn" role="tab" id="tab-chains" aria-controls="panel-chains" aria-selected="false" data-tab="chains">Cadenas P02 (Negativo)</button>
+      <button class="tab-btn" role="tab" id="tab-chains" aria-controls="panel-chains" aria-selected="false" data-tab="chains">Enlaces P02 (No evaluable)</button>
       <button class="tab-btn" role="tab" id="tab-converter" aria-controls="panel-converter" aria-selected="false" data-tab="converter">Conversor Metrológico</button>
     </div>
 
@@ -224,7 +226,7 @@
     </section>
 
     <section class="panel card" id="panel-v23" role="tabpanel" aria-labelledby="tab-v23">
-      <h3 style="margin-top:0;color:var(--accent);">Protocolos v2.3 y v2.4: jueces externos, P01c/P01d, lectura ciega confirmatoria (P08c) y fracciones de ŠE (P09)</h3>
+      <h3 style="margin-top:0;color:var(--accent);">Protocolos v2.3 a v2.5: jueces externos, P01c–P01e, lectura ciega confirmatoria (P08c), fracciones de ŠE (P09) y potencia de P02 (P02c)</h3>
       <p style="color:var(--muted);margin-top:0;">Todo lo de esta pestaña se genera de archivos versionados con <code>python -m src.build_reader_v23</code>, y se puede comprobar con <code>python -m src.verify</code>.</p>
       <div id="v23-root"><p style="color:var(--muted);">Cargando v2.3…</p></div>
     </section>
@@ -284,8 +286,8 @@
 
     <section class="panel card" id="panel-chains" role="tabpanel" aria-labelledby="tab-chains">
       <p style="margin-top:0;color:var(--muted);">
-        <strong>Resultado negativo bajo protocolo congelado v2.0:</strong> ninguno de estos 12 enlaces candidatos supera BH FDR a nivel de par (<code>q = 1.0</code>),
-        y el puntaje global ponderado por rareza es inferior a la media del modelo nulo (<code>p = 0.991</code>). Se muestran por transparencia metodológica.
+        <strong>No evaluable por potencia (P02c, v2.5).</strong> Ninguno de estos 12 enlaces candidatos supera BH a nivel de par (<code>q = 1.0</code>), pero ninguno podía: harían falta 309 pares significativos a la vez;
+        y el puntaje global ponderado por rareza es inferior a la media del modelo nulo (<code>p = 0.991</code>). Son también la cota: toda cadena de este tipo estaría en esta lista, así que hay como mucho 12. Decidir cuáles lo son, si alguna, exige leer las tablillas.
       </p>
       <div style="overflow-x:auto;">
         <table>
@@ -488,8 +490,8 @@
           }
           v22Body.innerHTML = rows.join("");
         }
-        document.getElementById("kpi-total").textContent = (summary.total_tablets ?? 0).toLocaleString();
-        document.getElementById("kpi-updated").textContent = `${(summary.administrative_tablets ?? 0).toLocaleString()} administrativas · ${(summary.generated_at_utc || "").slice(0, 10)}`;
+        document.getElementById("kpi-total").textContent = (summary.total_tablets ?? 0).toLocaleString("es", { useGrouping: "always" });
+        document.getElementById("kpi-updated").textContent = `${(summary.administrative_tablets ?? 0).toLocaleString("es", { useGrouping: "always" })} administrativas · corpus del 2026-12-09`;
 
         const p01 = summary.p01_audit || {};
         document.getElementById("kpi-p01").textContent = `${p01.total_nontrivial_equations || 0} ec.`;
@@ -559,6 +561,21 @@
       try { d = await (await fetch("data/v2_3.json")).json(); } catch (e) { return; }
       if (d.sello_v2_3) document.getElementById("badge-proto-v23").textContent = `v2.3.0 · SHA-256: ${d.sello_v2_3.slice(0, 16)}…`;
       const parts = [];
+      const v5 = d.v2_5;
+      if (v5) {
+        document.getElementById("badge-proto-v25").textContent = `v2.5.0 · SHA-256: ${v5.sello.slice(0, 16)}…`;
+        const h = v5.nulo.A_y_H, na = v5.nulo.Nivel_A, c = v5.p02c;
+        parts.push(`<h4>v2.5: cuánto podían ver P01 y P02 (P01e, P02c)</h4>
+          <p>Primer protocolo cuyo sello llegó a GitHub antes que los resultados (${esc(v5.push.sello)} frente a ${esc(v5.push.resultados)}).</p>
+          <table><thead><tr><th>P01e: 10.000 tablas aleatorias</th><th>Niveles A + H</th><th>Solo Nivel A</th></tr></thead><tbody>
+          <tr><td>Observado</td><td class="mono">${fmt(h.observado)}</td><td class="mono">${fmt(na.observado)}</td></tr>
+          <tr><td>Nulo: media / máx.</td><td class="mono">${fmt(h.nulo_media, 1)} / ${fmt(h.nulo_maximo)}</td><td class="mono">${fmt(na.nulo_media, 1)} / ${fmt(na.nulo_maximo)}</td></tr>
+          <tr><td>Tablas que alcanzan lo observado</td><td class="mono">${fmt(h.tablas_que_alcanzan_lo_observado)}</td><td class="mono">${fmt(na.tablas_que_alcanzan_lo_observado)}</td></tr>
+          <tr><td>p</td><td class="mono">${fmt(h.p, 4)}</td><td class="mono">${fmt(na.p, 4)}</td></tr></tbody></table>
+          <p><strong>P02c</strong>: <span class="pill-warn">${esc(c.global)}</span>. Potencia de la prueba global de P02 según las cadenas plantadas:</p>
+          <div style="overflow-x:auto"><table><thead><tr><th>Cadenas</th>${c.curva.map(x => `<th>${fmt(x.k)}</th>`).join("")}</tr></thead><tbody><tr><td>Potencia</td>${c.curva.map(x => `<td class="mono">${fmt(x.potencia, 2)}</td>`).join("")}</tr></tbody></table></div>
+          <p style="color:var(--muted)">Hacen falta ${fmt(c.K80)} cadenas para detectarlas con potencia 0,80, y hay como mucho ${fmt(c.cota)}. Por pares, ${esc(c.pares)}: exigía ${fmt(c.pares_minimos)} pares significativos a la vez.</p>`);
+      }
       const v4 = d.v2_4;
       if (v4) {
         if (v4.sello) document.getElementById("badge-proto-v24").textContent = `v2.4.0 · SHA-256: ${v4.sello.slice(0, 16)}…`;
@@ -617,10 +634,18 @@
           ${(p8.discrepancias || []).map(r => `<tr><td class="mono"><a href="https://cdli.earth/artifacts/${String(r.p_number).replace(/^P0*/, "")}" target="_blank" rel="noopener">${esc(r.p_number)}</a></td><td class="mono">${esc(r.arm)}</td><td class="mono ${r.clase === "errata_candidata" ? "pill-ok" : ""}">${esc(r.clase)}</td><td class="mono" style="font-size:.8rem">${(r.dc || []).map(x => `${esc(x.donde || "línea " + x.line)} ${esc(x.sign)}: ATF ${x.atf} → ${x.lectores}`).join("; ") || "—"}</td></tr>`).join("")}
           </tbody></table>`);
       }
-      parts.push(`<h4>Desviaciones documentadas en v2.3 y v2.4</h4><ul>${(d.desviaciones || []).map(x => `<li><strong>${esc(x.id)}</strong> (${esc(x.protocolo)}): ${esc(x.hecho)}</li>`).join("")}</ul>`);
+      parts.push(`<h4>Desviaciones documentadas en v2.3, v2.4 y v2.5</h4><ul>${(d.desviaciones || []).map(x => `<li><strong>${esc(x.id)}</strong> (${esc(x.protocolo)}): ${esc(x.hecho)}</li>`).join("")}</ul>`);
       document.getElementById("v23-root").innerHTML = parts.join("");
       if (d.v2_4 || d.p01c) {
         const n = d.v2_4 ? d.v2_4.p01d : d.p01c.p01c;
+        if (d.v2_5) {
+          const h = d.v2_5.nulo.A_y_H;
+          document.getElementById("kpi-p01").textContent = `${h.observado} ec.`;
+          document.getElementById("kpi-p01-sub").textContent = `P01e · 10.000 tablas nulas: media ${fmt(h.nulo_media, 1)}, máx. ${h.nulo_maximo} · p=${fmt(h.p, 4)}`;
+          document.getElementById("kpi-p02").textContent = "≤ 12";
+          document.getElementById("kpi-p02-sub").textContent = `cadenas posibles · no evaluable por potencia (K80 = ${d.v2_5.p02c.K80})`;
+          return;
+        }
         document.getElementById("kpi-p01").textContent = `${n.total_nontrivial_equations} ec.`;
         document.getElementById("kpi-p01-sub").textContent = `${d.v2_4 ? "P01d" : "P01c"} · nulo ${fmt(n.null_mean_equations, 1)} (máx. ${n.null_max_equations}) · p=${fmt(n.p_value)}`;
       }

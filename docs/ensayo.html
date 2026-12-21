@@ -606,17 +606,17 @@
 
     <p>Las ~7.400 transliteraciones abiertas del <a href="https://cdli.earth" target="_blank" rel="noopener">Cuneiform Digital Library Initiative (CDLI)</a> permiten hacer hoy algo que en papel era impracticable: comprobar, con aritmética racional exacta y en segundos, si las cuentas de todo el corpus cierran — y qué nos dicen las que no cierran.</p>
 
-    <p>Pero un corpus antiguo es una máquina de espejismos. Si uno busca sumas, encuentra sumas; si busca erratas mirando una foto sabiendo qué cifra quiere ver, la ve. Por eso este proyecto se construyó al revés: congelamos cinco versiones sucesivas de protocolos (<span class="num">v2.0</span> a <span class="num">v2.4</span>) antes de correr el código, medimos cada positivo contra tablas metrológicas aleatorias y sometimos nuestros propios resultados a jueces externos. La mitad de las correcciones importantes del trabajo salieron de ahí.</p>
+    <p>Pero un corpus antiguo es una máquina de espejismos. Si uno busca sumas, encuentra sumas; si busca erratas mirando una foto sabiendo qué cifra quiere ver, la ve. Por eso este proyecto se construyó al revés: congelamos seis versiones sucesivas de protocolos (<span class="num">v2.0</span> a <span class="num">v2.5</span>) antes de correr el código, medimos cada positivo contra tablas metrológicas aleatorias y sometimos nuestros propios resultados a jueces externos. La mitad de las correcciones importantes del trabajo salieron de ahí.</p>
 
     <p>Estos son los resultados, positivos y negativos. Cada tarjeta lleva a su sección.</p>
 
     <div class="indice">
       <div class="grupo">Aritmética y metrología</div>
       <a class="tarjeta grande" href="#h1">
-        <span class="n">P01d · v2.4</span>
+        <span class="n">P01e · v2.5</span>
         <span class="ev ev-d">Indicio fuerte</span>
-        <span class="t">Las cuentas cierran mucho más allá del azar</span>
-        <span class="cifra">274 exactas vs. máx. nulo 226 (p ≤ 0,005)</span>
+        <span class="t">Ninguna tabla aleatoria cierra tantas cuentas como la publicada</span>
+        <span class="cifra">274 exactas vs. máx. 248 en 10.000 tablas (p = 0,0001)</span>
       </a>
       <a class="tarjeta" href="#h2">
         <span class="n">P07b · v2.2</span>
@@ -641,10 +641,10 @@
 
       <div class="grupo">Resultados negativos y límites</div>
       <a class="tarjeta" href="#h5">
-        <span class="n">P02 / P02b</span>
-        <span class="ev ev-n">Negativo</span>
-        <span class="t">No hay cadenas de consolidación detectables</span>
-        <span class="cifra">12 enlaces vs. 22 esperados · 0 tras BH</span>
+        <span class="n">P02c · v2.5</span>
+        <span class="ev ev-n">No evaluable</span>
+        <span class="t">La prueba de cadenas entre tablillas no tenía potencia</span>
+        <span class="cifra">Como mucho 12 cadenas · harían falta 14 para verlas</span>
       </a>
       <a class="tarjeta" href="#h5">
         <span class="n">P09 · v2.4</span>
@@ -653,9 +653,9 @@
         <span class="cifra">15/16 ecuaciones no dependen de sus valores</span>
       </a>
       <a class="tarjeta" href="#errores">
-        <span class="n">P03 + D1–D24</span>
+        <span class="n">P03 + D1–D31</span>
         <span class="ev ev-p">Autocrítica</span>
-        <span class="t">Doce afirmaciones propias corregidas o retiradas</span>
+        <span class="t">Dieciséis afirmaciones propias corregidas o retiradas</span>
         <span class="cifra">P03 retirado · bug L2g · P006250 rebajada</span>
       </a>
     </div>
@@ -720,6 +720,8 @@
 
     <p>La distribución no es una campana: tiene <strong>dos jorobas</strong>. Las 56 tablas que sortean por azar <code>N14 = 10</code> en S o en ŠE cierran entre 190 y 226 ecuaciones; las otras 144, entre 116 y 160. Los máximos del nulo no son ruido, sino tablas que aciertan el factor más usado del corpus. Y aun acertándolo, se quedan lejos de las 274 (observación hecha después de ver los datos).</p>
 
+    <p>¿Y si 200 tablas eran pocas? En v2.5 repetimos la prueba con <strong>10.000</strong>. Ninguna alcanza las 274: la que más se acerca cierra 248, y lo hace porque acierta cinco de los factores publicados por Englund. La <span class="num">p</span> pasa de ≤ 0,005 a <strong>0,0001</strong>, que vuelve a ser el mínimo posible.</p>
+
     <p>El recuento bruto, además, esconde el tamaño del efecto. Las 116 ecuaciones que cierran con cualquier tabla suman lo mismo a los dos lados. Si se restan, quedan <strong>158 ecuaciones frente a una media de 31</strong> (máximo 110): unas cinco veces más.</p>
   </section>
 
@@ -737,13 +739,15 @@
 
   <section class="col">
     <h3>La disciplina de congelar antes de mirar</h3>
-    <p>Ninguna hipótesis se ajustó en silencio después de ver los números. Cada ronda selló su protocolo y los hashes SHA-256 de sus scripts en <code>protocolos/</code> antes de correr sobre el corpus, y <code>python -m src.verify</code> comprueba mecánicamente en el historial de git que el commit del sello precede al commit de los resultados (la única excepción, v2.2, está declarada como desviación D12 y se reproduce byte a byte). Tres versiones (<span class="num">v2.1</span>, <span class="num">v2.3</span> y <span class="num">v2.4</span>) pasaron además por revisiones adversariales que frenaron el congelamiento hasta corregir bloqueantes reales.</p>
+    <p>Cada ronda selló su protocolo y los hashes SHA-256 de sus scripts en <code>protocolos/</code> antes de correr sobre el corpus, y <code>python -m src.verify</code> comprueba mecánicamente en el historial de git que el commit del sello precede al commit de los resultados (la única excepción, v2.2, está declarada como desviación D12 y se reproduce byte a byte). Cuatro versiones (<span class="num">v2.1</span>, <span class="num">v2.3</span> y <span class="num">v2.4</span>, y ahora también <span class="num">v2.5</span>) pasaron además por revisiones adversariales que frenaron el congelamiento hasta corregir bloqueantes reales.</p>
+
+    <p>Esa disciplina tenía dos agujeros que no habíamos contado. Primero, el orden de los commits lo escribe nuestra propia máquina, y en las cinco primeras versiones el sello y los resultados llegaron a GitHub <strong>en el mismo envío</strong>: nadie de fuera puede comprobar que congelamos antes (D27). En v2.5 el sello se publicó ocho minutos antes que los resultados, y el código se niega a ejecutarse si no está publicado. Segundo, las tablas de valores de P01 se ajustaron en la Ronda 1 con este mismo corpus, y ya entonces las comparamos con tablas aleatorias (D28): P01 no era una prueba a ciegas. Lo que la sostiene es que esas tablas coinciden con las que Englund publicó en 2004.</p>
   </section>
 
   <hr>
 
   <section class="col" id="h1">
-    <span class="h-num">Hallazgo 1 · P01 → P01c → P01d (v2.4)</span>
+    <span class="h-num">Hallazgo 1 · P01 → P01c → P01d → P01e (v2.5)</span>
     <h2>Las cuentas cierran — y una réplica en sala limpia nos descubrió un bug</h2>
     <p><span class="ev ev-d">Indicio fuerte</span></p>
 
@@ -899,14 +903,14 @@
   <hr>
 
   <section class="col" id="h5">
-    <span class="h-num">Hallazgo 5 · P02, P02b, P03 y P09</span>
+    <span class="h-num">Hallazgo 5 · P02, P02c, P03 y P09</span>
     <h2>Lo que no encontramos (y por qué vale tanto como lo positivo)</h2>
     <p><span class="ev ev-n">Resultados negativos y límites</span></p>
 
     <p>Un proyecto que solo cuenta sus aciertos oculta el tamaño del colador. Tres preguntas importantes dieron negativo o resultaron no evaluables con este corpus:</p>
 
     <ul>
-      <li><strong>No hay cadenas estadísticas de consolidación entre tablillas (P02 / P02b).</strong> Buscamos totales de reverso que reaparecieran como partida en otra tablilla con los mismos signos de producto o institución. Sobre 664 pares compatibles aparecieron <strong>12 enlaces frente a 22 esperados por azar</strong> (<span class="num">p = 0,99</span>; <strong>0 pares</strong> sobreviven a Benjamini-Hochberg). Esto encaja con Englund (2004a, 2011), que señala que los documentos primarios que sobreviven junto a su resumen son raros en el corpus. Incluso el célebre par de Kushim (<code>P005375 / P005374</code>), que en la Ronda 3 nos ilusionó como «recopia de 4 partidas», resultó compartir los números pero cambiar las etiquetas en 2 de las 4 partidas: un eco numérico, no una consolidación probada.</li>
+      <li><strong>No sabemos si hay cadenas de consolidación entre tablillas (P02 / P02c).</strong> Buscamos totales de reverso que reaparecieran como partida en otra tablilla con los mismos signos de producto o institución. Entre 664 pares compatibles aparecieron <strong>12 enlaces, frente a 22 esperados por azar</strong>. Hasta v2.4 lo contamos como un negativo limpio, y no lo era. La prueba por pares solo podía dar positivo si 309 pares resultaban significativos a la vez. Y al plantar cadenas falsas para medir la prueba global (P02c, v2.5), hicieron falta <strong>14</strong> para detectarlas cuatro de cada cinco veces; con 12 se ven en el 68 % de los casos. Lo que sí queda es una cota: hay <strong>como mucho 12 cadenas</strong> de este tipo, porque toda cadena sería uno de esos enlaces. Por qué hay menos coincidencias que las esperadas sigue sin explicación. Englund (2004a, 2011) señala que los documentos primarios que sobreviven junto a su resumen son raros. Incluso el célebre par de Kushim (<code>P005375 / P005374</code>), que en la Ronda 3 nos ilusionó como «recopia de 4 partidas», resultó compartir los números pero cambiar las etiquetas en 2 de las 4 partidas: un eco numérico, no una consolidación probada.</li>
       <li><strong>Las fracciones finas de cebada no se pueden verificar aquí (P09, v2.4).</strong> En la Ronda 7f descubrimos que nuestras fracciones provisionales de <code>ŠE</code> (<code>N26–N30</code>) no coincidían con Englund (2004a, fig. 7). Al sustituirlas por las publicadas en v2.4, <strong>no cambió el estado de ninguna tablilla completa</strong>. Y la prueba exacta de permutación (360 asignaciones) demostró por qué: solo hay 16 ecuaciones auditables con alguna fracción fina, y en <strong>15 de las 16 el resultado no depende de sus valores</strong> (en 4 se cancelan a ambos lados; en 11 ninguna asignación las cierra). Sus valores descansan por completo en la literatura publicada.</li>
       <li><strong>Las redes de signos «antes/después del numeral» eran un artefacto (P03, retirado).</strong> Parecía un hallazgo rotundo (193 signos replicados, todos «después del numeral»), hasta que advertimos que simplemente estábamos redescubriendo la convención tipográfica del formato ATF (<code>numeral , signo</code>) y los paréntesis partidos por espacio. Se retiró por completo.</li>
     </ul>
@@ -917,7 +921,7 @@
   <section class="col" id="errores">
     <h2>Lo que salió mal, y cómo lo corregimos</h2>
 
-    <p>Si un ensayo computacional no enseña sus cicatrices, no permite calibrar cuánto creerle. La tabla siguiente resume las doce correcciones y rectificaciones documentadas en la bitácora del proyecto (<span class="num">D1–D24</span>). La mitad las encontró un juez externo que no compartía nuestras suposiciones; ninguna la encontraron los tests unitarios originales.</p>
+    <p>Si un ensayo computacional no enseña sus cicatrices, no permite calibrar cuánto creerle. La tabla siguiente resume las dieciséis correcciones y rectificaciones documentadas en la bitácora del proyecto (<span class="num">D1–D31</span>). La mitad las encontró un juez externo que no compartía nuestras suposiciones; ninguna la encontraron los tests unitarios originales.</p>
   </section>
 
   <div class="ancho tabla-wrap">
@@ -990,6 +994,26 @@
           <td>Revisión adversarial v2.4 (D24)</td>
           <td>El código siempre calculó A + H juntos. Declarado y añadido Nivel A puro (176 vs. máx. 152): misma conclusión.</td>
         </tr>
+        <tr>
+          <td>«No hay cadenas entre tablillas: 0 pares tras BH» (P02)</td>
+          <td>Revisión completa por otra IA + P02c (D26)</td>
+          <td>La prueba por pares exigía 309 pares significativos a la vez: no podía dar otra cosa. La global tampoco tenía potencia. Pasa a no evaluable.</td>
+        </tr>
+        <tr>
+          <td>Figura 2 de este ensayo: «200 tablas nulas»</td>
+          <td>Revisión completa por otra IA (D25)</td>
+          <td>Dibujaba una campana simulada en tu navegador, no los datos. En la figura 4, dos cifras de GAN2 tampoco eran las del archivo. Corregidas las dos.</td>
+        </tr>
+        <tr>
+          <td>«Congelado antes de mirar», comprobable por cualquiera</td>
+          <td>Revisión completa por otra IA (D27, D28)</td>
+          <td>Sello y resultados se publicaron a la vez hasta v2.4, y las tablas de P01 ya se habían ajustado con el mismo corpus.</td>
+        </tr>
+        <tr>
+          <td>«Se reproduce byte a byte»</td>
+          <td>Revisión completa por otra IA (D29)</td>
+          <td>Solo en Windows, por los finales de línea. Corregido: una descarga nueva del corpus, en Linux, da el mismo hash y los mismos resultados.</td>
+        </tr>
       </tbody>
     </table>
   </div>
@@ -1002,8 +1026,9 @@
     <p>Lo más valioso que deja este repositorio no es una verdad cerrada, sino una base reproducible donde cualquiera puede verificar cada número en su computadora o continuar donde nosotros paramos:</p>
 
     <div class="fila-num">
-      pip install -r requirements.txt<br>
-      python -m pytest -q &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# 45 tests: controles positivos, negativos y figuras<br>
+      pip install -r requirements.lock<br>
+      python run_pipeline.py --step fetch &amp;&amp; python run_pipeline.py --step parse &nbsp;# descarga el corpus del CDLI<br>
+      python -m pytest -q &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# 60 tests: controles positivos, negativos y figuras<br>
       python -m src.verify &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# sellos SHA-256, código congelado y orden en git<br>
       python -m src.verify --rerun &nbsp;&nbsp;# re-ejecuta los análisis sellados byte a byte
     </div>
@@ -1030,7 +1055,7 @@
     </ol>
 
     <div class="pie">
-      <span>Lo que suman las tablillas · protocolo v2.4 · código MIT</span>
+      <span>Lo que suman las tablillas · protocolo v2.5 · código MIT</span>
       <span><a href="index.html">Lector interactivo</a> · <a href="articulo.html">Informe técnico</a> · <a href="https://github.com/dariodemh/protocuneiforme">GitHub</a></span>
     </div>
   </section>

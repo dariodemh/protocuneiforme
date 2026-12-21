@@ -27,6 +27,11 @@
    "version": "2.4",
    "push_del_sello_utc": "2026-12-17T05:46:52Z",
    "push_de_resultados_utc": "2026-12-17T05:46:52Z"
+  },
+  {
+   "version": "2.5",
+   "push_del_sello_utc": "2026-12-21T21:07:15Z",
+   "push_de_resultados_utc": "2026-12-21T21:15:10Z"
   }
  ]
 }
