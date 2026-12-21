@@ -1,0 +1,175 @@
+{
+  "version": "2.5.0",
+  "project": "proto_cuneiforme_audit",
+  "base_protocols": [
+    {
+      "file": "protocolos_congelados.json",
+      "version": "2.0.0",
+      "sha256": "7d5959a17be8dcfe2184a56778aa591c883078ad5162a0d4eee664037efa523a"
+    },
+    {
+      "file": "protocolos_v2_1.json",
+      "version": "2.1.0",
+      "sha256": "e91156ad605d043872b1ca74e20bfe799a1dc7571964568a061dc959c2a4b3d5"
+    },
+    {
+      "file": "protocolos_v2_2.json",
+      "version": "2.2.0",
+      "sha256": "4007092142e2b5d7a37b1b4170058021965f176ab5e4b5ea34809a0d0b70d3dd"
+    },
+    {
+      "file": "protocolos_v2_3.json",
+      "version": "2.3.0",
+      "sha256": "790bb74b2d11426394676de6eaed08b3dd1be5d6f58e9e888ea59afa0d9cd604"
+    },
+    {
+      "file": "protocolos_v2_4.json",
+      "version": "2.4.0",
+      "sha256": "0286cf330fc38de395f494780f0f36de2b1b32465894cc60ec711aaff8fa4f50"
+    }
+  ],
+  "corpus_snapshot_sha256": "6d39080fff8e72365f5173e52d33603186da763b31e4bcb426b8a32a10416873",
+  "random_seed": 20261208,
+  "regla": "v2.0 a v2.4 permanecen congelados e intactos. v2.5 no prueba ninguna hipótesis nueva sobre las tablillas: mide lo que las pruebas anteriores podían ver. P01e sustituye un suelo de p (200 tablas) por una medida (10.000) y corrige un defecto latente del parser (D30). P02c calcula qué habría podido detectar P02. Este archivo se sella en un commit propio que se sube a GitHub ANTES de ejecutar nada; src/protocol_lock.py (verify_v2_5) impide ejecutar P01e o P02c si el sello no está en una rama remota.",
+  "conocimiento_previo_declarado": [
+    "Todos los resultados publicados de v2.0 a v2.4, incluidos P01d (274 frente a un nulo con media 147,26 y máximo 226) y P02 (12 enlaces frente a 21,96; p superior 0,994; 7 estratos con pares compatibles, 664 pares; p por par mínima observada 0,02).",
+    "Antes de este sello se volvió a ejecutar el código sellado de P01d para obtener sus 200 recuentos nulos (analisis/16_nulo_p01d): la distribución es bimodal; las 56 tablas que sortean N14 = 10 en S o en ŠE dan 190–226 y las otras 144 dan 116–160. 116 de las 274 ecuaciones cierran con las 200 tablas.",
+    "El defecto D30 se encontró leyendo el código. Para el caso b1 / b10: en P01d solo hay tres grupos intra-caso con 9 o más hojas (P006307, P006380, P325234), los tres con más partidas que total, así que añadir una partida no puede cerrarlos. El caso de las primas (b3 / b3') no se ha contado en el corpus.",
+    "La compuerta de pares de P02c se calculó a mano con los tamaños de estrato publicados en outputs/consolidation_chains.json: hacen falta 309 pares simultáneos de 664. Su veredicto (no_evaluable_potencia) se conoce de antemano; la parte A es una deducción, no una prueba.",
+    "Se ejecutó P02 v2.0 sobre la muestra pública de 350 tablillas (docs/data/tablets_sample.json): 5 enlaces frente a 8,2. Allí se probó y se descartó una explicación del déficit: que el reverso repita partidas de su propio anverso (solo 5 de 173 valores).",
+    "El revisor adversarial simuló P02c sobre estratos sintéticos con los tamaños y las medias nulas publicados, nunca sobre el corpus. Con el diseño final, la potencia en la base nula fue 0,745 con K = 12 y 0,845 con K = 14 (K80 = 14).",
+    "Ni P01e ni P02c se han ejecutado sobre el corpus ni sobre la muestra: solo autopruebas sintéticas y tests/test_v2_5.py."
+  ],
+  "desviaciones_documentadas_de_v2_4": [
+    {
+      "id": "D25",
+      "protocolo": "docs/ensayo.html, figura 2",
+      "hecho": "El histograma de «200 tablas nulas» y su botón «Resimular» no mostraban el nulo de P01d: dibujaban números normales con la media y el máximo publicados y una desviación (19,5 y 13,5) que no salía de ningún resultado; el piso de Nivel A (74) tampoco (es 79). La distribución real es bimodal.",
+      "consecuencia": "La figura se dibuja con los 200 valores reales (analisis/16_nulo_p01d/resultados.json). El botón se retira. La figura 4 daba para GAN2 4 unidades y máximo nulo 1; el archivo de resultados dice 3 y 2: corregido."
+    },
+    {
+      "id": "D26",
+      "protocolo": "P02 (v2.0), resultado por pares",
+      "hecho": "La p de cada par tiene un suelo de 1/n (n = reversos del estrato, 50 como máximo). Con 664 pares, BH exige 309 pares simultáneos en el suelo para declarar alguno; hubo 12 enlaces. Salvo en ese caso extremo, «0 pares tras BH» era el único resultado posible.",
+      "consecuencia": "La parte por pares de P02 pasa a no_evaluable_potencia. La parte global se conserva como negativo, con la potencia que mida P02c."
+    },
+    {
+      "id": "D27",
+      "protocolo": "v2.0–v2.4, cronología",
+      "hecho": "En las cinco versiones, el sello y los resultados llegaron a GitHub en el mismo push (protocolos/evidencia_externa.json). El orden sello → resultado descansa solo en commits locales, cuyas fechas pone la máquina que los crea.",
+      "consecuencia": "Declarado en README, manuscrito y src/verify.py (ADVERTENCIA por versión). Desde v2.5 el sello se publica antes de ejecutar y el código lo exige."
+    },
+    {
+      "id": "D28",
+      "protocolo": "P01 (v2.0)",
+      "hecho": "La Ronda 1 ajustó las tablas de valores con el mismo corpus y ya las comparó con 200 tablas nulas (166 ecuaciones frente a una media de 30,8) antes de congelar P01. P01 no se pre-registró a ciegas: repite, con otras reglas, una comparación ya vista.",
+      "consecuencia": "Declarado en los límites. Lo que sostiene la lectura de P01d es que su tabla es la publicada por Englund (2004a) para los signos principales, una fuente que no depende de este ajuste. De las fracciones finas, N28~b es una analogía, N28~c una inferencia y N29~b lleva '?' en Englund (v2.4)."
+    },
+    {
+      "id": "D29",
+      "protocolo": "reproducción",
+      "hecho": "El snapshot y varios sellos se calcularon sobre archivos con finales CRLF. En Linux o macOS, la misma descarga daba otro hash y cinco análisis sellados se negaban a ejecutarse.",
+      "consecuencia": "src/cdli_ingest.py escribe CRLF siempre y .gitattributes fija los finales de los archivos sellados. Una descarga nueva del 2026-12-21 da el mismo hash combinado (6d39080f…) y verify --rerun reproduce todo en Linux."
+    },
+    {
+      "id": "D30",
+      "protocolo": "src/atf_parser.py, extract_subcase_groups (v2.0)",
+      "hecho": "Un subcaso se descarta como 'padre' si su identificador es prefijo textual de otro: b1 desaparece por culpa de b10, y b3 por culpa de b3' (dos líneas distintas), aunque el grupo tenga pocas partidas.",
+      "consecuencia": "P01e corrige la jerarquía sin tocar el archivo sellado."
+    },
+    {
+      "id": "D31",
+      "protocolo": "src/verify.py y src/protocol_lock.py (sellados en v2.4)",
+      "hecho": "Registrar v2.5 obliga a modificarlos, como en D23.",
+      "consecuencia": "verify.py informa una ADVERTENCIA en v2.4; el código sellado es recuperable en git."
+    }
+  ],
+  "protocols": [
+    {
+      "id": "P01e",
+      "name": "Auditoria_Aritmetica_Nulo_10000_v2_5",
+      "script": "src/p01e.py",
+      "tipo": "medida más precisa de P01d y corrección de implementación",
+      "cambio": [
+        "D30: un subcaso solo es padre de otro si lo que sigue a su identificador empieza un nivel nuevo (ni dígito tras dígito, ni prima).",
+        "Nulo: 10.000 tablas del generador de P01d, misma semilla; las 200 primeras son las de P01d. Se evalúan con el evaluador sellado (_evaluate_null_specificity).",
+        "Todo lo demás es P01d."
+      ],
+      "estadistico": "El de P01d: ecuaciones exactas no triviales, Niveles A y H juntos (primario); solo Nivel A (secundario).",
+      "p": "(tablas con recuento >= observado + 1) / 10.001",
+      "pass_criterion": "p <= 0,01 en el primario. El secundario se informa con el mismo umbral.",
+      "prediccion_declarada": "(1) D30 no cambia el estado de ningún grupo con 9 o más hojas; para las primas no hay predicción. (2) p <= 0,005 en los dos niveles. (3) p puede ser mayor que el mínimo 1/10.001: algunas tablas nulas sortean a la vez los factores publicados principales y son, en la práctica, la tabla publicada. Las que alcancen lo observado se listan con sus factores.",
+      "informe_obligatorio": [
+        "Las tablas nulas que alcanzan lo observado, con sus factores y cuáles coinciden con los publicados.",
+        "Si la p sube respecto de 1/201, se dice y se sustituye en todos los textos."
+      ],
+      "limites_declarados": [
+        "Es la misma comparación que P01d sobre el mismo corpus: afina la p, no la confirma de forma independiente.",
+        "P01 mide si la tabla publicada cierra más cuentas que tablas con otros factores. No mide si las cuentas de este corpus suman 'más que el azar' en general: 116 ecuaciones cierran con las 200 tablas de P01d (con 10.000 pueden ser algunas menos)."
+      ],
+      "outputs": [
+        "analisis/17_v2_5/p01e/arithmetic_audit.json",
+        "analisis/17_v2_5/p01e/errata_cdli.csv",
+        "analisis/17_v2_5/p01e/comparacion_v2_4.json",
+        "analisis/17_v2_5/p01e/nulo_10000.json"
+      ],
+      "p_oficial": "La de nulo_10000.json. arithmetic_audit.json conserva la de las 200 primeras tablas (1/201 como mínimo) porque lo escribe el código sellado de P01."
+    },
+    {
+      "id": "P02c",
+      "name": "Potencia_y_Calibracion_de_P02_v2_5",
+      "script": "src/p02c.py",
+      "tipo": "análisis de potencia de una prueba ya ejecutada",
+      "pregunta": "¿Cuántas cadenas verdaderas tendría que haber en el corpus para que P02, tal como se congeló, las detectara?",
+      "partes": {
+        "A_compuerta_pares": "Mínimo k de pares simultáneamente significativos que BH permite, dado el suelo 1/n de cada estrato y los pares que caben en los estratos con ese suelo. Veredicto no_evaluable_potencia si k no existe o supera el 10 % de los pares compatibles.",
+        "B_potencia": "Se plantan K cadenas (K = 0, 2, 5, 8, 10, 12, 14, 16, 20, 30, 40, 60) copiando el valor de un reverso en una partida de anverso compatible (otra tablilla, mismo estrato, al menos un signo compartido, valores distintos antes de plantar); pares y partidas de destino sin repetir. 200 réplicas por K y base. Se aplica el criterio congelado completo de P02 (exceso global, por estrato o por pares) con sus 1.000 permutaciones. Decide la base nula (reversos barajados dentro del estrato). La base observada se informa solo como descripción: ya contiene las cadenas que haya y su déficit de enlaces, y sería potencia post hoc. Si algún K no cabe en los estratos, se marca como no alcanzable y no cuenta para K80.",
+        "K80": "Menor K con potencia >= 0,80 en él y en todos los mayores de la rejilla.",
+        "C_calibracion": "Descriptiva. Nulo de P02 con 5.000 permutaciones. Estadístico: enlaces esperados si los valores se barajan solo dentro de cuatro clases por estrato (reversos sin partidas compatibles y terciles de los demás por número de partidas compatibles), calculado directamente. Referencia: permutaciones del nulo de P02 que dan exactamente los enlaces observados (hasta 1.999, con un tope de 400.000 sorteos). p = (referencias con estadístico <= el del corpus + 1) / (referencias + 1). Menos de 100 referencias: no_evaluable.",
+        "cota_por_recuento": "Toda cadena del tipo que busca P02 (total idéntico, signo compartido) es un enlace de P02. Con 12 enlaces, hay como mucho 12 cadenas de ese tipo. Es una deducción, no una prueba."
+      },
+      "lectura_fijada": {
+        "B": "Si K80 en la base nula es <= 12 (los enlaces observados), 'negativo_informativo': P02 habría detectado con probabilidad >= 0,80 doce cadenas añadidas al fondo de coincidencias que predice su nulo (unos 22 enlaces). No excluye que algunos de los 12 enlaces observados sean cadenas: el corpus tiene menos coincidencias que ese fondo, y P02 no puede distinguirlas. Si K80 es mayor o no se alcanza, 'no_evaluable_potencia': P02 no añade nada a la cota por recuento y deja de presentarse como evidencia de ausencia. Se informa la curva entera con sus IC, no solo la etiqueta.",
+        "falsos_positivos": "Potencia con K = 0 en la base nula, con IC de Wilson. El criterio congelado de P02 combina dos vías (global y por estrato), así que se espera entre 0,05 y 0,10.",
+        "C": "p <= 0,05: 'compatible con' una asociación entre valor y conectividad. Si no: 'sin explicación'. Nunca 'explica'."
+      },
+      "prediccion_declarada": "A: no_evaluable_potencia (conocido). B: K80 = 14 o 16 y etiqueta no_evaluable_potencia, por poco margen, según las simulaciones del revisor. K80 mayor en la base observada que en la nula (casi una deducción de la p superior 0,994 publicada). C: sin predicción.",
+      "limites_declarados": [
+        "La potencia es para cadenas escalares perfectas (el total reaparece idéntico, con signo compartido). Una consolidación con errores, sumas parciales o etiquetas distintas es más difícil de ver.",
+        "Las cadenas se plantan al azar entre los pares compatibles; cadenas concentradas en un solo archivo se detectarían con otra potencia."
+      ],
+      "outputs": [
+        "analisis/17_v2_5/p02c/resultados.json"
+      ]
+    }
+  ],
+  "orden_de_ejecucion": [
+    "1. Commit propio con este archivo, su sello y el código sellado.",
+    "2. git push. La fecha del servidor queda en el registro de actividad de GitHub.",
+    "3. python -m src.p01e",
+    "4. python -m src.p02c",
+    "5. Commit y push de los resultados sin modificar; después, informe, evidencia_externa.json y correcciones de los textos.",
+    "6. python -m src.verify --rerun reproduce los resultados byte a byte."
+  ],
+  "revision_adversarial": "Primera ronda (subagente revisor independiente, solo datos sintéticos): cálculo correcto y determinista (12 ejecuciones con distinto número de procesos, método de arranque y PYTHONHASHSEED). 2 bloqueantes, incorporados: (1) la regla de B decidía con la base observada y un umbral de 20 que la cota de 12 enlaces ya hacía superfluo, y en simulación daba casi un cara o cruz → decide la base nula contra los enlaces observados, con rejilla más fina; (2) la regla de C declaraba 'explicado' un déficit casual en 57 de 92 simulaciones → fracción del déficit frente a particiones placebo, y solo 'compatible con'. No bloqueantes incorporados: 1.000 permutaciones como en P02; la inyección informa en vez de abortar; se comprueban los hashes de las entradas y los 664 pares y 12 enlaces publicados; el guardián exige solo el código que calcula, para no romper la repetición al registrar versiones futuras; tiempo límite de verify; criterio estricto q < 0,05 en la compuerta; precisiones de D26, D28, D30 y límites de P01e. Segunda ronda (mismo revisor, solo datos sintéticos): 2 bloqueantes, incorporados. (1) La parte C seguía diciendo 'compatible' en el 73 % de los déficits casuales, porque seleccionar un corpus con déficit ya selecciona ese patrón y las particiones al azar no lo reproducen → la referencia son permutaciones con los mismos enlaces que el corpus; en su simulación la tasa baja al 4,7 % (IC 2,5–8,6 %). (2) La lectura de B afirmaba que P02 habría detectado las 12 coincidencias si fueran cadenas, y es falso → texto corregido. Veredicto: sellar con esos cambios, sin necesidad de tercera ronda.",
+  "code_sha256": {
+    "src/p01e.py": "416876c1e9144cac451643da1cbc9c16f5b7d35431e66d890dcb29bdf67b5bda",
+    "src/p02c.py": "17c36d19a96b184eb9696a506471c5db7a3948e224d852695ba5afd79b9ee04b",
+    "src/p01d.py": "8e3068e1a5d9363b5d9db741fa8757db966a27e9f40e671138c6bc35c77fee57",
+    "src/p01c.py": "cdbd4aa97e61e8e75a1d20071a7884b1dff5684bba1661554053469aba402d5c",
+    "src/consolidation.py": "22b08f6121698fd5c62ffff1e2c3b5adbc2a59fbbc551c82fdc1c85464aab42c",
+    "src/arithmetic_audit.py": "3bda411e645b786a29e2a60dbc4e1899d15a47068ba23b4da463a4b1611780f7",
+    "src/atf_parser.py": "3474cef8ae219848dbf10378c74c61ddbaeaa4b91be94cd7e4a36997ca29cbb2",
+    "src/metrology.py": "fb8a9ed423174df25e015b062c2d7b9e5ebc135f8212f1632325250da9dd218a",
+    "src/verify.py": "e1323d6b565329281da6a0c0333de5abacbb280bac79990d1e7ed04bd3d176be",
+    "src/protocol_lock.py": "f5430ae2e95135c612dd4d7a31b62f1af9b7bdfe9b359b68f482def3412c53a2",
+    "run_pipeline.py": "e0b4b6b43f106e9b794c1360eff7feef1804e182e2efc0717f7a47f6ec2b19dd",
+    "config.py": "93d53b959ff6ff6cf7f26af64ae978a941bcedbd7ce2547e3c513a168e136611",
+    "tests/test_v2_5.py": "c8e5df3ff42e28b3cd396e6b37dbb8b046af7ef68bb26b6a205f686792d39567"
+  },
+  "inputs_sha256": {
+    "outputs/parsed_tablets.json": "92add35c43ccbab8837c209b7c0176371d0e68c8b77a8cc8fcf77dd9b15415a8",
+    "outputs/consolidation_chains.json": "86d465fe2438cd35dc463a033d01c42eccaac3ac54d26a7f39985d26a2daf588",
+    "analisis/14_v2_4/p01d/arithmetic_audit.json": "45d67726661c2c055c326f38da2d7bc43c258d7c63a2a0ce40bf0c3b1ff37565"
+  }
+}

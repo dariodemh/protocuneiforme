@@ -1,0 +1,32 @@
+{
+ "que_es": "Momento en que GitHub recibió cada sello y cada resultado, según el registro de actividad del repositorio (fecha del servidor).",
+ "como_comprobarlo": "gh api 'repos/dariodemh/protocuneiforme/activity?per_page=100'",
+ "consultado_utc": "2026-12-21",
+ "versiones": [
+  {
+   "version": "2.0",
+   "push_del_sello_utc": "2026-12-09T16:55:16Z",
+   "push_de_resultados_utc": "2026-12-09T16:55:16Z"
+  },
+  {
+   "version": "2.1",
+   "push_del_sello_utc": "2026-12-09T16:55:16Z",
+   "push_de_resultados_utc": "2026-12-09T16:55:16Z"
+  },
+  {
+   "version": "2.2",
+   "push_del_sello_utc": "2026-12-09T17:48:46Z",
+   "push_de_resultados_utc": "2026-12-09T17:48:46Z"
+  },
+  {
+   "version": "2.3",
+   "push_del_sello_utc": "2026-12-17T05:46:52Z",
+   "push_de_resultados_utc": "2026-12-17T05:46:52Z"
+  },
+  {
+   "version": "2.4",
+   "push_del_sello_utc": "2026-12-17T05:46:52Z",
+   "push_de_resultados_utc": "2026-12-17T05:46:52Z"
+  }
+ ]
+}

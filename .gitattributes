@@ -26,3 +26,4 @@ analisis/11_p08c_confirmatorio/*.py text eol=crlf
 src/p01c.py text eol=crlf
 src/p01d.py text eol=crlf
 src/p09.py text eol=crlf
+protocolos/protocolos_v2_5.json text eol=lf

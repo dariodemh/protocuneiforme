@@ -14,6 +14,9 @@ Comprueba, sin confiar en nada de lo que el repositorio afirma de sí mismo:
    revelación de la verdad. Si ambos están en el mismo commit, el orden no es verificable desde git
    (se informa como ADVERTENCIA, no como fallo: la afirmación descansa en marcas de tiempo internas).
 5. **Registros ciegos**: hashes de predicciones selladas antes de leer fotos.
+   **Evidencia externa**: git solo prueba el orden de los commits, y sus fechas las pone la máquina local.
+   Lo que un tercero puede comprobar es cuándo recibió GitHub cada push (`protocolos/evidencia_externa.json`).
+   Si sello y resultados llegaron en el mismo push, se informa como ADVERTENCIA.
 
 6. **Reproducción** (`--rerun`): re-ejecuta los análisis sellados y compara byte a byte con HEAD.
 
@@ -94,7 +97,23 @@ VERSIONS: list[dict] = [
         ],
         "optional": True,
     },
+    {
+        "version": "2.5",
+        "protocol": "protocolos/protocolos_v2_5.json",
+        "seal": "protocolos/SHA256SUMS_v2_5.json",
+        "results": [
+            "analisis/17_v2_5/p01e/arithmetic_audit.json",
+            "analisis/17_v2_5/p01e/errata_cdli.csv",
+            "analisis/17_v2_5/p01e/comparacion_v2_4.json",
+            "analisis/17_v2_5/p01e/nulo_10000.json",
+            "analisis/17_v2_5/p02c/resultados.json",
+        ],
+        "optional": True,
+    },
 ]
+
+# Cuándo llegó a GitHub cada sello y cada resultado (fechas del servidor, no de los commits locales).
+EXTERNAL_EVIDENCE = "protocolos/evidencia_externa.json"
 
 # Orden interno exigido dentro de una versión: (antes, después). Se comprueba con el primer commit que
 # añade cada ruta (archivo o carpeta).
@@ -402,6 +421,26 @@ def check_blind_registries() -> list[Check]:
     return out
 
 
+def check_external_evidence() -> list[Check]:
+    p = ROOT / EXTERNAL_EVIDENCE
+    if not p.exists():
+        return []
+    out = []
+    entries = json.loads(p.read_text(encoding="utf-8"))["versiones"]
+    known = {e["version"] for e in entries}
+    for v in VERSIONS:
+        if (ROOT / v["seal"]).exists() and v["version"] not in known:
+            out.append(Check("externo", f"v{v['version']}", WARN, f"sin registro en {EXTERNAL_EVIDENCE}"))
+    for e in entries:
+        seal, res = e["push_del_sello_utc"], e["push_de_resultados_utc"]
+        if seal and res and seal < res:
+            out.append(Check("externo", f"v{e['version']}", OK, f"GitHub recibió el sello {seal} y los resultados {res}"))
+        else:
+            out.append(Check("externo", f"v{e['version']}", WARN, f"sello y resultados llegaron a GitHub en el mismo push ({res}): "
+                                                                  "el orden descansa en las fechas de los commits locales"))
+    return out
+
+
 # Análisis sellados que se pueden re-ejecutar sobre el corpus: (script, archivos de resultado).
 RERUNNABLE: list[tuple[list[str], list[str]]] = [
     (["analisis/05_metrologia_ciega/metrologia_ciega.py", "--run"], ["analisis/05_metrologia_ciega/resultados.json"]),
@@ -412,6 +451,8 @@ RERUNNABLE: list[tuple[list[str], list[str]]] = [
     (["-m", "src.p01c"], ["analisis/12_p01c/arithmetic_audit.json", "analisis/12_p01c/errata_cdli.csv", "analisis/12_p01c/comparacion_v2_0.json"]),
     (["-m", "src.p01d"], ["analisis/14_v2_4/p01d/arithmetic_audit.json", "analisis/14_v2_4/p01d/errata_cdli.csv", "analisis/14_v2_4/p01d/comparacion_v2_3.json", "analisis/14_v2_4/p01d/nivel_A.json"]),
     (["-m", "src.p09"], ["analisis/14_v2_4/p09/resultados.json"]),
+    (["-m", "src.p01e"], ["analisis/17_v2_5/p01e/arithmetic_audit.json", "analisis/17_v2_5/p01e/errata_cdli.csv", "analisis/17_v2_5/p01e/comparacion_v2_4.json", "analisis/17_v2_5/p01e/nulo_10000.json"]),
+    (["-m", "src.p02c"], ["analisis/17_v2_5/p02c/resultados.json"]),
 ]
 
 
@@ -427,7 +468,7 @@ def check_rerun() -> list[Check]:
         if not all((ROOT / r).exists() for r in results):
             continue
         try:
-            proc = subprocess.run([sys.executable, *argv], cwd=ROOT, capture_output=True, timeout=1800, env=env)
+            proc = subprocess.run([sys.executable, *argv], cwd=ROOT, capture_output=True, timeout=7200, env=env)
         except subprocess.TimeoutExpired:
             out.append(Check("reproduccion", script, FAIL, "tiempo agotado"))
             continue
@@ -447,7 +488,7 @@ def check_rerun() -> list[Check]:
 
 def run_all(rerun: bool = False) -> list[Check]:
     checks: list[Check] = []
-    for fn in (check_corpus, check_seals, check_sealed_code, check_chronology, check_blind_registries):
+    for fn in (check_corpus, check_seals, check_sealed_code, check_chronology, check_external_evidence, check_blind_registries):
         checks.extend(fn())
     if rerun:
         checks.extend(check_rerun())
@@ -457,7 +498,7 @@ def run_all(rerun: bool = False) -> list[Check]:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--json", type=Path, help="escribe el informe completo en JSON")
-    ap.add_argument("--rerun", action="store_true", help="re-ejecuta los análisis sellados (~1 min) y compara con HEAD")
+    ap.add_argument("--rerun", action="store_true", help="re-ejecuta los análisis sellados (varios minutos) y compara con HEAD")
     args = ap.parse_args(argv)
 
     checks = run_all(rerun=args.rerun)
