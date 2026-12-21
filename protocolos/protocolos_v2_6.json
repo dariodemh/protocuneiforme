@@ -1,0 +1,140 @@
+{
+  "version": "2.6.0",
+  "project": "proto_cuneiforme_audit",
+  "base_protocols": [
+    {
+      "file": "protocolos_congelados.json",
+      "version": "2.0.0",
+      "sha256": "7d5959a17be8dcfe2184a56778aa591c883078ad5162a0d4eee664037efa523a"
+    },
+    {
+      "file": "protocolos_v2_1.json",
+      "version": "2.1.0",
+      "sha256": "e91156ad605d043872b1ca74e20bfe799a1dc7571964568a061dc959c2a4b3d5"
+    },
+    {
+      "file": "protocolos_v2_2.json",
+      "version": "2.2.0",
+      "sha256": "4007092142e2b5d7a37b1b4170058021965f176ab5e4b5ea34809a0d0b70d3dd"
+    },
+    {
+      "file": "protocolos_v2_3.json",
+      "version": "2.3.0",
+      "sha256": "790bb74b2d11426394676de6eaed08b3dd1be5d6f58e9e888ea59afa0d9cd604"
+    },
+    {
+      "file": "protocolos_v2_4.json",
+      "version": "2.4.0",
+      "sha256": "0286cf330fc38de395f494780f0f36de2b1b32465894cc60ec711aaff8fa4f50"
+    },
+    {
+      "file": "protocolos_v2_5.json",
+      "version": "2.5.0",
+      "sha256": "fefd2e2b68755d2039e9bc040e3eb43e66433cbd8c29275cdc1117d5e6563479"
+    }
+  ],
+  "corpus_snapshot_sha256": "6d39080fff8e72365f5173e52d33603186da763b31e4bcb426b8a32a10416873",
+  "random_seed": 20261222,
+  "regla": "v2.0 a v2.5 permanecen congelados e intactos. v2.6 añade P10 (qué explica las 72 cuentas que no cierran) y P08d (lectura ciega por personas). El sello se publica en GitHub antes de ejecutar P10 y antes de recibir ninguna lectura humana.",
+  "conocimiento_previo_declarado": [
+    "Todos los resultados de v2.0 a v2.5, incluidas las 72 discrepancias de P01e, sus descuadres y su taxonomía sin nulo: 27 'multi_account_or_non_summing_reverse', 20 'unexplained', 15 'off_by_one_wedge', 5 'small_unit_error', 5 'missing_or_extra_entry'. 50 están en ŠE, 21 en S y 1 en GAN2. Esa taxonomía ya fija mínimos: 15 'off_by_one_wedge' implican que E1 explicará unas 15 o más, y 5 'missing_or_extra_entry', que E2 explicará unas 5 o más.",
+    "Para diseñar P10 se contaron rasgos de las 72, sin evaluar ninguna ecuación: 0 tienen BA y KI en la misma casilla (19 tablillas en todo el corpus administrativo); entre 6 y 8 tienen fracciones de ŠE, y 6 tienen una casilla de ŠE con parte entera y fracción; 15 tienen subcasos con varias letras en el anverso y 9 en el reverso.",
+    "La regla F sale de Monaco (2005, §8), que la dedujo de MSVO 3, 75 (P005386), una de las 72: queda fuera de su prueba.",
+    "Varias de las 72 se inspeccionaron a mano en las Rondas 2b, 4 y 5 (P006279, P003706, P003504, P387744, P006250, entre otras), y se propusieron como errores de una cuña o de una línea. Las reglas E1 y E2 formalizan esas propuestas.",
+    "P08d usa las 53 tablillas de P08c, cuyas lecturas automáticas y cuya verdad ya son públicas. En P387744, anverso 2, tres pares de lectores Claude y un lector DeepSeek leyeron 1(N45).",
+    "El revisor adversarial leyó tamaños, descuadres y sumas publicados de P01e para calibrar datos sintéticos. Vio que algunos reversos parecen llevar subtotales y total (383 → 767, 251 → 753). No evaluó ninguna regla sobre el corpus.",
+    "P10 no se ha ejecutado sobre el corpus: solo su autoprueba sintética. P08d no tiene ninguna lectura humana."
+  ],
+  "desviaciones_documentadas_de_v2_5": [
+    {
+      "id": "D32",
+      "protocolo": "manuscrito (límites) y ensayo",
+      "hecho": "Los textos señalaban las entradas BA KI de Monaco (2005) como una causa pendiente de modelar de las discrepancias. Ninguna de las 72 contiene BA KI.",
+      "consecuencia": "Se corrige. P10 lo informa como recuento (regla K)."
+    },
+    {
+      "id": "D33",
+      "protocolo": "taxonomía de discrepancias de P01 (v2.0–v2.5)",
+      "hecho": "Las categorías 'una cuña', 'unidad pequeña', etc. se informaban como descripción de los errores, sin calcular a cuántas tablillas les tocaría la misma etiqueta por azar.",
+      "consecuencia": "P10 da ese nulo. Los textos citan el exceso, no el recuento."
+    },
+    {
+      "id": "D34",
+      "protocolo": "src/verify.py y src/protocol_lock.py (sellados en v2.5)",
+      "hecho": "Registrar v2.6 obliga a modificarlos, como en D23 y D31.",
+      "consecuencia": "ADVERTENCIA en v2.5; el código sellado es recuperable en git."
+    }
+  ],
+  "protocols": [
+    {
+      "id": "P10",
+      "name": "Que_explica_las_cuentas_que_no_cierran_v2_6",
+      "script": "src/p10.py",
+      "pregunta": "¿Qué tipos de explicación dan cuenta de las 72 discrepancias de P01e más a menudo que por azar?",
+      "reglas": "K (partida BA KI fuera del total), F (fracción de referencia), N (niveles de desglose), L (totales parciales por signo o columna), E1 (una cuña), E2 (una línea). Definición exacta en la cabecera de src/p10.py. El sistema es el primary_system de P01e; el descuadre se recalcula sobre las listas que usa P10.",
+      "nulos": "N, E1, E2: intercambio de los descuadres entre tablillas del mismo sistema, clase de unidades y tercil de tamaño, aplicados a la suma del anverso sin tocar el reverso (10.000 permutaciones). L: barajado de los valores entre las partidas del anverso, con signos y columnas fijos (2.000 por tablilla). K y F: recuentos sin prueba; F, con su tasa por azar.",
+      "p": "(permutaciones con recuento >= observado + 1) / (n + 1). BH sobre las reglas evaluables. Una regla es evaluable si su p mínima alcanzable es <= 0,05, con el máximo alcanzable por emparejamiento (cada descuadre sirve a una sola tablilla).",
+      "lectura_fijada": "q <= 0,05: 'exceso_sobre_el_azar'. Se informa el exceso (explicadas − esperadas) como estimación baja de cuántas tablillas explica la regla, sin afirmar cuáles. q > 0,05: 'sin_exceso'. No evaluable: 'no_evaluable_potencia'. En los dos últimos casos la regla no se cita como causa, pero tampoco se descarta. Los recuentos de tablillas compatibles con una regla no se publican como recuentos de causas.",
+      "prediccion_declarada": "K: 0. E1: no evaluable o sin exceso. E2, N y L: sin dirección declarada.",
+      "limites_declarados": [
+        "Una tablilla puede cumplir varias reglas; los excesos no se suman.",
+        "La regla F es más estrecha que Monaco (2005, §8.2 y n. 22), que también trata como referencia algún 1(N04). Puede no explicar ni la tablilla de la que él la dedujo.",
+        "El sistema metrológico se toma de P01e, que elige el de menor descuadre; el nulo usa el mismo."
+      ],
+      "outputs": [
+        "analisis/18_v2_6/p10/resultados.json"
+      ],
+      "potencia_en_simulacion": "Con 72 tablillas sintéticas y la versión final: E2 se detecta el 90 % de las veces con 10 casos reales y el 20 % con 5; L, el 80 % con 6. E1 no se detecta ni con 20 casos: esta prueba no puede decir casi nada sobre los errores de una cuña. N no tuvo casos alcanzables en los datos sintéticos. Hallazgos falsos: 0 de 180 corpus simulados.",
+      "sensibilidad": "N, E1 y E2 sin las cinco tablillas ya inspeccionadas y propuestas como errores (P006279, P003706, P003504, P387744, P006250)."
+    },
+    {
+      "id": "P08d",
+      "name": "Lectura_ciega_por_personas_v2_6",
+      "script": "src/p08d.py",
+      "pagina": "docs/lector/index.html",
+      "participantes": "Personas que sepan leer numerales proto-cuneiformes o cuneiforme. No hay número mínimo ni fecha límite. Cada archivo recibido se añade a analisis/18_v2_6/p08d/lecturas/ y se evalúan todos juntos; de una misma persona cuenta el más reciente. Los que no pasan la compuerta y los que no se pueden leer se informan. Se publica cada evaluación, no solo la última.",
+      "diseno": "Las 53 tablillas de P08c en cuatro bloques fijos. El primero lleva P387744, P006250 y P004248, cinco controles y dos trampas. La página muestra la foto del CDLI, la posición y los signos de cada casilla y los tipos de numeral que contar, sin cuentas, sin número P y sin decir que hay controles o trampas. La página avisa de que la numeración de las líneas a veces tiene saltos.",
+      "compuerta_por_lector": "Sobre tablillas terminadas y no reconocidas: >= 30 tokens de control evaluables, exactitud >= 0,90, cobertura >= 0,50 y como mucho 1 trampa con cierre forzado. Con las dos trampas del bloque 1 el último criterio dice poco.",
+      "afirmacion_confirmatoria": "P387744, anverso 2, N45, tomada de la respuesta con confianza alta o media, sin filtros que dependan del ATF. 'apoyada': al menos dos lectores válidos leen 1 y ninguno lee otra cosa; 'refutada': al menos dos leen 2 y ninguno otra cosa; con uno solo, '…_por_un_lector'; 'en_disputa' si no coinciden o leen otro número; 'sin_decidir' si nadie la lee con confianza. Se informa cuántos lectores válidos la dieron como conjetura, ilegible o no localizada.",
+      "exploratorio": "Las demás discrepancias, por lector válido: cierra_con_su_lectura, confirma_el_descuadre o no_decide. Se da junto a las trampas que cerró el mismo lector, porque con descuadres de una unidad una lectura equivocada puede cerrar la cuenta por azar. El cierre usa las tablas de P01c; ninguna de las 53 tablillas contiene las fracciones que cambió la v2.4.",
+      "ceguera": "Depende de la buena fe: la verdad es pública y la dirección de la foto contiene el número P. La página pregunta si se han leído los resultados del proyecto y solo enlaza el ensayo al terminar un bloque. Para la afirmación confirmatoria cuentan solo quienes responden que no y no reconocen la tablilla. Las trampas podrían distinguirse por un salto en la numeración (9 de 12, frente a 1 de 20 controles).",
+      "alcance": "Una lectura sobre fotografía web, aunque sea de un especialista, no sustituye la colación de la pieza.",
+      "datos_personales": "El alias es opcional. Antes de publicar un archivo en el repositorio se pide permiso a quien lo envió y se borra el alias si lo prefiere.",
+      "outputs": [
+        "analisis/18_v2_6/p08d/evaluacion.json"
+      ]
+    }
+  ],
+  "orden_de_ejecucion": [
+    "1. Commit con este archivo, su sello, el código y la página; git push.",
+    "2. python -m src.p10; commit y push de los resultados sin modificar.",
+    "3. Cuando lleguen lecturas: guardarlas en analisis/18_v2_6/p08d/lecturas/, python -m src.p08d --evaluar, commit y push."
+  ],
+  "revision_adversarial": "Una ronda (subagente revisor independiente, solo datos sintéticos). 5 bloqueantes, incorporados: (1) aplicar el descuadre ajeno al reverso rompía los reversos con subtotales y total y daba hallazgos falsos de 'una cuña' en el 72–100 % de los corpus simulados → se aplica al anverso; (2) el descuadre de P01e no era el de las listas de P10, y se perdía la corrección D30 → se recalcula; (3) la compuerta de potencia contaba un mismo descuadre varias veces y daba por evaluable una prueba (E1) sin potencia → emparejamiento, y se declara; (4) la regla L del código era más estricta que la del texto → corregida; (5) la única vía pública hacia la página de lectura contaba antes la respuesta de P387744 → invitación al principio, pregunta sobre lo leído y enlace al ensayo solo al final. No bloqueantes incorporados: lectura de N45 sin filtros asimétricos, dos lectores para el veredicto pleno, una persona un voto, archivos rotos informados, clase de unidades en los estratos, F como recuento, sensibilidad sin las inspeccionadas, versión de la página en las respuestas y precisiones de los textos. Comprobado después con las simulaciones del revisor sobre el código final.",
+  "code_sha256": {
+    "src/p10.py": "2e1a2f49240b9feb167084f1ad68ec9036f6a10bc251e4b9df70456fa274a8b4",
+    "src/p08d.py": "a6ff0394624fc130ad15818e356d8c8bf107b5f52bd9c1e8f0816beea75a2ef1",
+    "src/p01e.py": "416876c1e9144cac451643da1cbc9c16f5b7d35431e66d890dcb29bdf67b5bda",
+    "src/p01d.py": "8e3068e1a5d9363b5d9db741fa8757db966a27e9f40e671138c6bc35c77fee57",
+    "src/p01c.py": "cdbd4aa97e61e8e75a1d20071a7884b1dff5684bba1661554053469aba402d5c",
+    "src/arithmetic_audit.py": "3bda411e645b786a29e2a60dbc4e1899d15a47068ba23b4da463a4b1611780f7",
+    "src/atf_parser.py": "3474cef8ae219848dbf10378c74c61ddbaeaa4b91be94cd7e4a36997ca29cbb2",
+    "src/metrology.py": "fb8a9ed423174df25e015b062c2d7b9e5ebc135f8212f1632325250da9dd218a",
+    "src/consolidation.py": "22b08f6121698fd5c62ffff1e2c3b5adbc2a59fbbc551c82fdc1c85464aab42c",
+    "analisis/11_p08c_confirmatorio/p08c_evaluar.py": "55593ad766548cc33e5f9a1554f1309b8129c11cec85ffed4674d1f99163d34e",
+    "analisis/11_p08c_confirmatorio/p08c_preparar.py": "8ba28a0a1c92a303f00f17bc72f7f58d355c6a0350a6845fc313d1c7b96b35cb",
+    "docs/lector/index.html": "5f6b1ea80070380a7fd631966295d9966ae17ba6cde1b2d5675939a06766b62d",
+    "docs/lector/signos": "ec93580c802e46ac820160bc303a7db6a5e44536850b581b170993e562a7ba94",
+    "src/verify.py": "0a0c308228af2a7bde2204e567b6572b121acd98ff74124c821780b8382afe7d",
+    "src/protocol_lock.py": "44a6a9a42aaae9299e3ec18c7ac605414f2fb8e2f17727f48b8fd7f7dff5c451",
+    "run_pipeline.py": "e0b4b6b43f106e9b794c1360eff7feef1804e182e2efc0717f7a47f6ec2b19dd",
+    "config.py": "93d53b959ff6ff6cf7f26af64ae978a941bcedbd7ce2547e3c513a168e136611",
+    "tests/test_v2_6.py": "bd74e981aa5a9dbbaf89e4f11b2633418bb1c483299e6aef30fea48febe86c62"
+  },
+  "inputs_sha256": {
+    "outputs/parsed_tablets.json": "92add35c43ccbab8837c209b7c0176371d0e68c8b77a8cc8fcf77dd9b15415a8",
+    "analisis/17_v2_5/p01e/arithmetic_audit.json": "45d67726661c2c055c326f38da2d7bc43c258d7c63a2a0ce40bf0c3b1ff37565",
+    "analisis/11_p08c_confirmatorio/verdad_sellada.json": "d0cc5024cda11dc90590c291eaefd672d462893820e7f353a10c0897bee1dd5a",
+    "docs/lector/datos.json": "f9a50fa1f6423753e015511aaffd9831b9c98d2a276668cf1cf58e531388c686"
+  }
+}

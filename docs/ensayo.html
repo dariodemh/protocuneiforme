@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lo que suman las tablillas</title>
-<meta name="description" content="Una auditoría aritmética con protocolos congelados, modelos nulos y lectura ciega de las 6.642 tablillas contables proto-cuneiformes de Uruk V–III.">
+<meta name="description" content="Comprobamos las sumas de las 6.642 tablillas administrativas proto-cuneiformes del CDLI: qué cuentas cierran, cuáles no y qué no pudimos averiguar.">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Lo que suman las tablillas">
-<meta property="og:description" content="Una auditoría aritmética con protocolos congelados, modelos nulos y lectura ciega de las 6.642 tablillas contables proto-cuneiformes de Uruk V–III.">
+<meta property="og:description" content="Comprobamos las sumas de las 6.642 tablillas administrativas proto-cuneiformes del CDLI: qué cuentas cierran, cuáles no y qué no pudimos averiguar.">
 <meta property="og:image" content="https://cdli.earth/dl/photo/P387744.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='2' width='24' height='28' rx='6' fill='%23e8dcc8' stroke='%238a5a14' stroke-width='2'/%3E%3Cline x1='6' y1='14' x2='26' y2='14' stroke='%238a5a14' stroke-width='1.4'/%3E%3Ccircle cx='12' cy='8' r='3' fill='%235c3a12'/%3E%3Ccircle cx='19' cy='8' r='1.8' fill='%235c3a12'/%3E%3Cpath d='M10 19l4 2-4 2zM16 19l4 2-4 2z' fill='%235c3a12'/%3E%3C/svg%3E">
@@ -125,6 +125,7 @@
     color: var(--gris);
     margin: 52px 0 16px;
   }
+  .invita { border: 1px solid var(--lapiz); border-radius: 8px; padding: .7rem .9rem; margin: 1rem 0; font-family: var(--sans); font-size: 1rem; line-height: 1.5; }
   .subtitulo {
     font-size: 24px;
     line-height: 1.35;
@@ -561,14 +562,15 @@
 <header class="col">
   <div class="kicker">Ensayo · abierto a revisión especializada · diciembre de 2026</div>
   <h1>Lo que suman las tablillas</h1>
-  <p class="subtitulo">Una auditoría aritmética, protocolos congelados y lectura ciega de las 6.642 cuentas más antiguas que se conservan</p>
+  <p class="subtitulo">Repaso de las cuentas de 6.642 tablillas de Uruk, de hace más de cinco mil años</p>
+  <p class="invita"><b>¿Lees proto-cuneiforme?</b> Nos falta una lectura humana de varias fotos. <a href="lector/">Haz primero la lectura</a>, antes de seguir: aquí abajo contamos lo que creemos ver en algunas.</p>
   <div class="meta">
     <span><b>dario</b>, con agentes de IA</span>
-    <span>Unos 25 minutos de lectura</span>
+    <span>Unos 15 minutos de lectura</span>
     <a href="index.html">Lector en navegador</a>
     <a href="articulo.html">Informe técnico</a>
     <a href="https://github.com/dariodemh/protocuneiforme">Código y datos</a>
-    <a href="#errores">Lo que salió mal ↓</a>
+    <a href="#errores">Correcciones ↓</a>
     <button type="button" class="tema-btn" id="tema-btn" aria-label="Cambiar tema de color" aria-pressed="false">Tema oscuro</button>
   </div>
 </header>
@@ -588,83 +590,83 @@
       <span class="hero-tag">P005379 · MSVO 3, 68 (c. 3100 a. C.)</span>
     </div>
   </div>
-  <figcaption>Dos cuentas administrativas en arcilla del periodo Uruk III (hacia 3200–3000 a. C.), cargadas directamente desde el <a href="https://cdli.earth" target="_blank" rel="noopener">Cuneiform Digital Library Initiative (CDLI)</a>. Ambas reaparecen más abajo: en la derecha, una réplica independiente destapó un error de nuestro propio código; en la izquierda, la aritmética señaló una posible errata moderna en la segunda línea del anverso.</figcaption>
+  <figcaption>Dos cuentas administrativas en arcilla del periodo Uruk III (hacia 3200–3000 a. C.), cargadas directamente desde el <a href="https://cdli.earth" target="_blank" rel="noopener">Cuneiform Digital Library Initiative (CDLI)</a>. Las dos vuelven a salir más abajo: la de la derecha descubrió un error en nuestro programa y la de la izquierda puede tener un error en su transliteración.</figcaption>
 </figure>
 
 <main>
   <aside class="col resumen-rapido" aria-label="Resumen">
     <div class="etq-res">Resumen</div>
-    <p class="gancho">Antes de que hubiera literatura, leyes o poesía escrita, hubo hojas de cálculo en barro. Auditamos con aritmética racional exacta las 6.642 tablillas administrativas proto-cuneiformes de Uruk V–III transliteradas en el CDLI.</p>
-    <p>Cada hipótesis se congeló con su huella SHA-256 antes de tocar el corpus, se enfrentó a modelos nulos y pasó por jueces externos que no compartían nuestras suposiciones: una réplica en sala limpia, un cotejo bibliográfico contra los PDFs originales de Englund y Monaco, lectores ciegos aislados sobre fotografías y dos rondas de verificación numérica.</p>
-    <p>Si prefieres explorar los datos directamente, puedes abrir el <a href="index.html">lector interactivo de tablillas</a>, leer el <a href="articulo.html">informe técnico completo</a> o revisar el <a href="https://github.com/dariodemh/protocuneiforme/blob/main/analisis/08_dossier_colacion/dossier.md">dossier de colación para el CDLI</a>.</p>
+    <p>Sumamos con aritmética exacta las cuentas de las 6.642 tablillas administrativas proto-cuneiformes de Uruk V–III que el CDLI tiene transliteradas. Son de los documentos escritos más antiguos que se conservan, y casi todos son contabilidad.</p>
+    <p>Cada análisis se fijó por escrito antes de ejecutarlo y se comparó con lo que daría el azar. Otros agentes de IA repitieron parte del trabajo sin ver el nuestro, cotejaron los valores con los artículos de Englund y Monaco y leyeron fotografías sin saber qué buscábamos. Ningún asiriólogo lo ha revisado todavía.</p>
+    <p>También puedes ir directamente al <a href="index.html">lector de tablillas</a>, al <a href="articulo.html">informe técnico</a> o al <a href="https://github.com/dariodemh/protocuneiforme/blob/main/analisis/08_dossier_colacion/dossier.md">dossier para el CDLI</a>.</p>
   </aside>
 
   <section class="col" id="version-corta">
-    <h2>La versión corta</h2>
+    <h2>En pocas palabras</h2>
 
-    <p>En el sur de Mesopotamia, entre los años 3350 y 3000 antes de nuestra era, los administradores de los templos de Uruk, Jemdet Nasr y Kish inventaron la escritura para no perder el hilo de la cebada, las ovejas, las raciones de cerveza y los campos de cultivo. Casi nueve de cada diez tablillas de esa época no cuentan mitos ni hazañas de reyes: son recibos, listas y totales impresos en arcilla húmeda con dos estiletes de caña.</p>
+    <p>Entre los años 3350 y 3000 a. C., en Uruk, Jemdet Nasr y otras ciudades del sur de Mesopotamia, los administradores empezaron a anotar en arcilla la cebada, las ovejas, las raciones y los campos que manejaban. Casi nueve de cada diez tablillas de esa época son recibos, listas y totales.</p>
 
-    <p>Las ~7.400 transliteraciones abiertas del <a href="https://cdli.earth" target="_blank" rel="noopener">Cuneiform Digital Library Initiative (CDLI)</a> permiten hacer hoy algo que en papel era impracticable: comprobar, con aritmética racional exacta y en segundos, si las cuentas de todo el corpus cierran — y qué nos dicen las que no cierran.</p>
+    <p>El <a href="https://cdli.earth" target="_blank" rel="noopener">Cuneiform Digital Library Initiative (CDLI)</a> ofrece unas 7.400 transliteraciones abiertas. Con ellas se puede comprobar en unos segundos algo que a mano llevaría años: si las cuentas de todo el corpus suman bien, y qué pasa con las que no.</p>
 
-    <p>Pero un corpus antiguo es una máquina de espejismos. Si uno busca sumas, encuentra sumas; si busca erratas mirando una foto sabiendo qué cifra quiere ver, la ve. Por eso este proyecto se construyó al revés: congelamos seis versiones sucesivas de protocolos (<span class="num">v2.0</span> a <span class="num">v2.5</span>) antes de correr el código, medimos cada positivo contra tablas metrológicas aleatorias y sometimos nuestros propios resultados a jueces externos. La mitad de las correcciones importantes del trabajo salieron de ahí.</p>
+    <p>El riesgo de un trabajo así es encontrar lo que uno busca. Si miras una foto sabiendo que falta una cuña, la ves. Para protegernos de eso escribimos seis versiones del protocolo (de la v2.0 a la v2.5) antes de ejecutar cada una, comparamos los resultados con tablas de valores inventadas al azar y pedimos a otros agentes que intentaran tumbarlos. La mitad de las correcciones importantes vinieron de ahí.</p>
 
-    <p>Estos son los resultados, positivos y negativos. Cada tarjeta lleva a su sección.</p>
+    <p>Estos son los resultados. Cada tarjeta lleva a su sección.</p>
 
     <div class="indice">
       <div class="grupo">Aritmética y metrología</div>
       <a class="tarjeta grande" href="#h1">
         <span class="n">P01e · v2.5</span>
         <span class="ev ev-d">Indicio fuerte</span>
-        <span class="t">Ninguna tabla aleatoria cierra tantas cuentas como la publicada</span>
-        <span class="cifra">274 exactas vs. máx. 248 en 10.000 tablas (p = 0,0001)</span>
+        <span class="t">Los valores de Englund cierran más cuentas que cualquier tabla inventada</span>
+        <span class="cifra">274 frente a 248 como mucho, en 10.000 tablas</span>
       </a>
       <a class="tarjeta" href="#h2">
         <span class="n">P07b · v2.2</span>
         <span class="ev ev-d">Indicio fuerte en S</span>
-        <span class="t">El corpus recupera sus propios números sin tabla</span>
-        <span class="cifra">N14=10 · N34=60 · N48=600 (falla fuera de S)</span>
+        <span class="t">Tres valores se deducen solo de las sumas</span>
+        <span class="cifra">N14 = 10, N34 = 60, N48 = 600. Fuera del sistema S no funciona</span>
       </a>
 
       <div class="grupo">Copias, catálogo y arcilla</div>
       <a class="tarjeta grande" href="#h3">
         <span class="n">P04b + 22M pares</span>
         <span class="ev ev-a">Indicio / Curaduría</span>
-        <span class="t">La tablilla de Kish reaparece en una colección privada</span>
-        <span class="cifra">P006429 copia signo por signo a P005476 (1924)</span>
+        <span class="t">Una tablilla de colección privada repite el texto de la de Kish</span>
+        <span class="cifra">P006429 y P005476</span>
       </a>
       <a class="tarjeta" href="#h4">
         <span class="n">P08c + P387744</span>
         <span class="ev ev-n">Negativo informativo</span>
-        <span class="t">Los lectores ciegos aún no pasan el umbral de 0,90</span>
-        <span class="cifra">Opus 0,82 · Sonnet 0,79 · 0/12 sham · P387744 candidata</span>
+        <span class="t">Los modelos de IA todavía no leen bien las fotos</span>
+        <span class="cifra">82 % y 79 % de aciertos; pedíamos 90 %</span>
       </a>
 
       <div class="grupo">Resultados negativos y límites</div>
       <a class="tarjeta" href="#h5">
         <span class="n">P02c · v2.5</span>
         <span class="ev ev-n">No evaluable</span>
-        <span class="t">La prueba de cadenas entre tablillas no tenía potencia</span>
-        <span class="cifra">Como mucho 12 cadenas · harían falta 14 para verlas</span>
+        <span class="t">No sabemos si unas tablillas resumen a otras</span>
+        <span class="cifra">Hay 12 casos posibles como mucho</span>
       </a>
       <a class="tarjeta" href="#h5">
         <span class="n">P09 · v2.4</span>
         <span class="ev ev-n">No evaluable</span>
-        <span class="t">Las fracciones finas de cebada no se verifican aquí</span>
-        <span class="cifra">15/16 ecuaciones no dependen de sus valores</span>
+        <span class="t">Las fracciones pequeñas de cebada no se pueden comprobar</span>
+        <span class="cifra">En 15 de 16 ecuaciones da igual cuánto valgan</span>
       </a>
       <a class="tarjeta" href="#errores">
         <span class="n">P03 + D1–D31</span>
         <span class="ev ev-p">Autocrítica</span>
-        <span class="t">Dieciséis afirmaciones propias corregidas o retiradas</span>
-        <span class="cifra">P03 retirado · bug L2g · P006250 rebajada</span>
+        <span class="t">Dieciséis cosas que tuvimos que corregir</span>
+        <span class="cifra">La lista completa está al final</span>
       </a>
     </div>
 
     <div class="leyenda" aria-label="Escala de evidencia">
-      <div><span class="ev ev-d">Indicio fuerte</span><br>Supera el modelo nulo bajo protocolo congelado por SHA-256 y se sostiene tras revisión externa o réplica.</div>
-      <div><span class="ev ev-a">Indicio</span><br>Señal robusta sobre los datos que requiere comprobación física o editorial externa.</div>
-      <div><span class="ev ev-p">Exploratorio</span><br>Observación fuera de protocolo confirmatorio o sujeta a compuerta no superada.</div>
-      <div><span class="ev ev-n">Negativo</span><br>Ausencia de señal estadística, límite de potencia o instrumento que aún no supera su calibración.</div>
+      <div><span class="ev ev-d">Indicio fuerte</span><br>Supera a los datos barajados con un protocolo fijado de antemano, y otra revisión independiente lo confirma.</div>
+      <div><span class="ev ev-a">Indicio</span><br>Se ve en los datos, pero hay que comprobarlo en la tablilla o en la edición.</div>
+      <div><span class="ev ev-p">Exploratorio</span><br>Observación que no estaba prevista en el protocolo, o cuya prueba no salió bien.</div>
+      <div><span class="ev ev-n">Negativo</span><br>No se encontró nada, o la prueba no podía responder.</div>
     </div>
   </section>
 
@@ -673,19 +675,19 @@
   <section class="col" id="como-funciona">
     <h2>Cómo se escribía un número en el 3200 a. C.</h2>
 
-    <p>Si uno está acostumbrado al sistema decimal moderno, el proto-cuneiforme da un golpe de realidad en el primer minuto: <strong>no tenía un solo sistema de números, sino más de una docena</strong>. El mismo signo físico cambiaba de valor según lo que se estuviera contando.</p>
+    <p>El proto-cuneiforme no tenía un sistema de números, tenía más de una docena. El mismo signo cambiaba de valor según lo que se contara.</p>
 
-    <p>Los escribas no dibujaban los numerales con la punta fina del estilete: los <em>imprimían</em> en la arcilla con el extremo redondo. Con un estilete pequeño y otro grande, y dos ángulos de la mano (oblicuo para dejar una cuña en forma de «D», vertical para dejar un círculo), formaban casi toda la aritmética del templo:</p>
+    <p>Los numerales se imprimían en la arcilla húmeda con el extremo redondo del estilete. Con un estilete pequeño y otro grande, y dos posiciones de la mano (inclinada, que deja una cuña en forma de «D», o vertical, que deja un círculo), se escribía casi todo:</p>
 
     <ul>
-      <li><code>N01</code> — cuña oblicua pequeña (siempre vale <strong>1</strong> unidad base).</li>
-      <li><code>N14</code> — círculo pequeño: vale <strong>10</strong> si cuentas ovejas (sistema <b>S</b>), <strong>6</strong> si cuentas cebada (sistema <b>ŠE</b>) y <strong>18</strong> si mides campos (sistema <b>GAN2</b>).</li>
-      <li><code>N34</code> — cuña oblicua grande: vale <strong>60</strong> en S, pero <strong>180</strong> en ŠE.</li>
-      <li><code>N45</code> — círculo grande: vale <strong>3.600</strong> en S, apenas <strong>60</strong> en ŠE y <strong>1.080</strong> iku en GAN2.</li>
-      <li><code>N48</code> — cuña grande con un círculo pequeño impreso dentro: <strong>600</strong> en S y <strong>1.800</strong> en ŠE.</li>
+      <li><code>N01</code>: cuña oblicua pequeña (siempre vale <strong>1</strong> unidad base).</li>
+      <li><code>N14</code>: círculo pequeño: vale <strong>10</strong> si cuentas ovejas (sistema <b>S</b>), <strong>6</strong> si cuentas cebada (sistema <b>ŠE</b>) y <strong>18</strong> si mides campos (sistema <b>GAN2</b>).</li>
+      <li><code>N34</code>: cuña oblicua grande: vale <strong>60</strong> en S, <strong>180</strong> en ŠE.</li>
+      <li><code>N45</code>: círculo grande: vale <strong>3.600</strong> en S, <strong>60</strong> en ŠE y <strong>1.080</strong> iku en GAN2.</li>
+      <li><code>N48</code>: cuña grande con un círculo pequeño impreso dentro: <strong>600</strong> en S y <strong>1.800</strong> en ŠE.</li>
     </ul>
 
-    <p>Ese detalle explica por qué un programa ingenuo se equivoca de inmediato: antes de sumar una tablilla, hay que saber en qué sistema metrológico vive. Prueba abajo cómo cambia el valor de exactamente las mismas impresiones al cambiar de sistema — o carga el anverso real de la tablilla <code>P387744</code>.</p>
+    <p>Por eso, antes de sumar una tablilla hay que saber qué se está contando. Aquí abajo puedes ver cómo cambian de valor las mismas impresiones al cambiar de sistema, o cargar una línea real de la tablilla P387744.</p>
   </section>
 
   <figure class="ancho" id="fig-metro">
@@ -706,23 +708,23 @@
   <hr>
 
   <section class="col" id="metodo">
-    <h2>Los datos, el parser perdido y el problema del azar</h2>
+    <h2>Los datos</h2>
 
-    <p>Partimos de la exportación completa del CDLI para los periodos Uruk V, IV y III (descargada el 9 de diciembre de 2026; huella combinada <code>6d39080f…</code>): <strong>8.026 artefactos</strong>, de los cuales <strong>7.417</strong> tienen transliteración ATF y <strong>6.642</strong> son tablillas administrativas reales (4.677 de Uruk III, 1.823 de Uruk IV y 142 de Uruk V; se excluyen listas léxicas, sellos y enlaces compuestos <code>&gt;&gt;Q</code>).</p>
+    <p>Partimos de todo lo que el CDLI tiene para los periodos Uruk V, IV y III, descargado el 9 de diciembre de 2026 (huella <code>6d39080f…</code>). Son <span class="num">8.026</span> objetos; <span class="num">7.417</span> tienen transliteración y <span class="num">6.642</span> son tablillas administrativas: 4.677 de Uruk III, 1.823 de Uruk IV y 142 de Uruk V. Quedan fuera las listas léxicas, los sellos y los enlaces a textos compuestos.</p>
 
-    <p>El primer golpe de humildad ocurrió antes de formular ninguna hipótesis. Al auditar el texto crudo en la Ronda 0, descubrimos que nuestro parser inicial descartaba en silencio el <strong>20,2 % de las líneas</strong> (8.520 de 42.109) y el <strong>25,6 % de los numerales</strong> porque no reconocía subcasos (<code>1.a</code>, <code>1.b1</code>), variantes de signo (<code>~a</code>, <code>@f</code>) ni compuestos. Además, marcaba como «rota» al 84 % del corpus mezclando daño textual con daño numérico real (55 %). La reescritura v2.0 bajó la pérdida a <strong>0,0 %</strong> (42.109 / 42.109 líneas).</p>
+    <p>El primer error lo encontramos antes de empezar. Nuestro programa de lectura descartaba sin avisar el <span class="num">20,2 %</span> de las líneas (8.520 de 42.109), porque no reconocía los subcasos (<code>1.a</code>, <code>1.b1</code>), las variantes de signo ni los signos compuestos. Además daba por rotas el 84 % de las tablillas, cuando las que tienen daño en los números son el 55 %. La versión 2.0 ya no pierde ninguna línea.</p>
 
-    <h3>Cómo evitar engañarse con 200 tablas falsas</h3>
+    <h3>La comparación con tablas inventadas</h3>
 
-    <p>Que muchas tablillas sumen bien no basta: si una cuenta tiene solo cuñas <code>N01</code> (por ejemplo, <code>2 + 3 = 5</code>), cerrará con <em>cualquier</em> tabla metrológica del universo. De hecho, <strong>116 de nuestras 274 ecuaciones exactas</strong> cierran con el 100 % de las tablas aleatorias. Solo <strong>38 ecuaciones</strong> cierran en un 5 % de las tablas nulas o menos: ahí vive casi toda la información metrológica real.</p>
+    <p>Que muchas tablillas sumen bien dice poco por sí solo. Una cuenta hecha solo con cuñas <code>N01</code>, como 2 + 3 = 5, cierra con cualquier tabla de valores. De nuestras 274 ecuaciones exactas, 116 son así. Las que de verdad informan sobre los valores son 38, que casi nunca cierran con una tabla inventada.</p>
 
-    <p>Para no atribuir mérito a coincidencias triviales, enfrentamos la tabla real a <strong>200 tablas metrológicas aleatorias</strong> que respetan el orden creciente de los signos (un círculo grande siempre vale más que uno pequeño), y contamos cuántas ecuaciones no triviales cierran por pura suerte. Estos son los 200 recuentos.</p>
+    <p>La comparación consiste en inventar 200 tablas de valores que respetan el orden de los signos (un círculo grande siempre vale más que uno pequeño) y contar cuántas ecuaciones cierra cada una. Estos son los 200 recuentos.</p>
 
-    <p>La distribución no es una campana: tiene <strong>dos jorobas</strong>. Las 56 tablas que sortean por azar <code>N14 = 10</code> en S o en ŠE cierran entre 190 y 226 ecuaciones; las otras 144, entre 116 y 160. Los máximos del nulo no son ruido, sino tablas que aciertan el factor más usado del corpus. Y aun acertándolo, se quedan lejos de las 274 (observación hecha después de ver los datos).</p>
+    <p>Las tablas inventadas forman dos grupos. Las 56 a las que les tocó <code>N14 = 10</code> en S o en ŠE cierran entre 190 y 226 ecuaciones; las otras 144, entre 116 y 160. Ese valor es el correcto en el sistema S y es el que más se usa en el corpus, así que acertarlo sube mucho la cuenta. Ni siquiera esas llegan a 274. Esto lo vimos después de tener los datos.</p>
 
-    <p>¿Y si 200 tablas eran pocas? En v2.5 repetimos la prueba con <strong>10.000</strong>. Ninguna alcanza las 274: la que más se acerca cierra 248, y lo hace porque acierta cinco de los factores publicados por Englund. La <span class="num">p</span> pasa de ≤ 0,005 a <strong>0,0001</strong>, que vuelve a ser el mínimo posible.</p>
+    <p>En la v2.5 repetimos la prueba con 10.000 tablas. La que más se acerca cierra 248 ecuaciones, y acierta cinco de los valores publicados por Englund. Con ninguna por encima de 274, la <span class="num">p</span> es <span class="num">0,0001</span>, la más baja que esa cantidad de tablas permite.</p>
 
-    <p>El recuento bruto, además, esconde el tamaño del efecto. Las 116 ecuaciones que cierran con cualquier tabla suman lo mismo a los dos lados. Si se restan, quedan <strong>158 ecuaciones frente a una media de 31</strong> (máximo 110): unas cinco veces más.</p>
+    <p>Las 116 ecuaciones que cierran siempre suman lo mismo en los dos lados de la comparación. Sin ellas quedan 158 frente a una media de 31, unas cinco veces más.</p>
   </section>
 
   <figure class="ancho" id="fig-azar">
@@ -734,26 +736,26 @@
       </div>
       <svg id="svg-azar" viewBox="0 0 880 280" role="img" aria-label="Distribución de ecuaciones exactas en 200 tablas metrológicas aleatorias frente al valor observado con la tabla de Englund."></svg>
     </div>
-    <figcaption><b>Figura 2 (interactiva).</b> Ecuaciones exactas no triviales en P01d (protocolo v2.4). Cada barra cuenta tablas nulas reales: son los 200 recuentos de la prueba (<code>analisis/16_nulo_p01d</code>), con orden creciente de signos (en A+H: media <span class="num">147,3</span>, máximo <span class="num">226</span>; en Nivel A: media <span class="num">98,2</span>, máximo <span class="num">152</span>). La zona sombreada son las ecuaciones que cierran con cualquier tabla (116 y 79). En color, las tablas que sortearon <code>N14 = 10</code>. La línea vertical azul marca el valor real con las tablas publicadas (<span class="num">274</span> y <span class="num">176</span>). Ninguna de las 200 lo alcanza: <span class="num">p = 0,004975</span>, el límite inferior con 200 permutaciones. Hasta el 21 de diciembre de 2026 esta figura mostraba una campana simulada que no correspondía al nulo real (D25).</figcaption>
+    <figcaption><b>Figura 2 (interactiva).</b> Ecuaciones exactas no triviales en P01d (protocolo v2.4). Cada barra es el número de tablas inventadas que cierran esa cantidad de ecuaciones; en color, las que tienen <code>N14 = 10</code>. La zona sombreada son las ecuaciones que cierran siempre y la línea azul, el resultado con los valores publicados. Hasta el 21 de diciembre de 2026 esta figura mostraba una distribución simulada que no era la real (D25).</figcaption>
   </figure>
 
   <section class="col">
-    <h3>La disciplina de congelar antes de mirar</h3>
-    <p>Cada ronda selló su protocolo y los hashes SHA-256 de sus scripts en <code>protocolos/</code> antes de correr sobre el corpus, y <code>python -m src.verify</code> comprueba mecánicamente en el historial de git que el commit del sello precede al commit de los resultados (la única excepción, v2.2, está declarada como desviación D12 y se reproduce byte a byte). Cuatro versiones (<span class="num">v2.1</span>, <span class="num">v2.3</span> y <span class="num">v2.4</span>, y ahora también <span class="num">v2.5</span>) pasaron además por revisiones adversariales que frenaron el congelamiento hasta corregir bloqueantes reales.</p>
+    <h3>Escribir el análisis antes de hacerlo</h3>
+    <p>Cada versión guarda en <code>protocolos/</code> su texto y las huellas SHA-256 de sus programas, y <code>python -m src.verify</code> comprueba en el historial de git que el sello es anterior a los resultados. La v2.2 es la excepción: se selló y se ejecutó en el mismo commit (D12). Las versiones 2.1, 2.3, 2.4 y 2.5 pasaron antes por un revisor que tenía el encargo de encontrarles fallos, y en todas los encontró.</p>
 
-    <p>Esa disciplina tenía dos agujeros que no habíamos contado. Primero, el orden de los commits lo escribe nuestra propia máquina, y en las cinco primeras versiones el sello y los resultados llegaron a GitHub <strong>en el mismo envío</strong>: nadie de fuera puede comprobar que congelamos antes (D27). En v2.5 el sello se publicó ocho minutos antes que los resultados, y el código se niega a ejecutarse si no está publicado. Segundo, las tablas de valores de P01 se ajustaron en la Ronda 1 con este mismo corpus, y ya entonces las comparamos con tablas aleatorias (D28): P01 no era una prueba a ciegas. Lo que la sostiene es que esas tablas coinciden con las que Englund publicó en 2004.</p>
+    <p>Esa comprobación tiene dos límites. Las fechas de los commits las pone nuestra propia máquina, y hasta la v2.4 el sello y los resultados llegaron a GitHub en el mismo envío, así que nadie de fuera puede confirmar el orden (D27). En la v2.5 el sello se publicó ocho minutos antes que los resultados. Además, las tablas de valores se habían ajustado con este mismo corpus en la primera ronda (D28). Su respaldo es que coinciden con las que Englund publicó en 2004.</p>
   </section>
 
   <hr>
 
   <section class="col" id="h1">
     <span class="h-num">Hallazgo 1 · P01 → P01c → P01d → P01e (v2.5)</span>
-    <h2>Las cuentas cierran — y una réplica en sala limpia nos descubrió un bug</h2>
+    <h2>Qué cuentas cierran</h2>
     <p><span class="ev ev-d">Indicio fuerte</span></p>
 
-    <p class="parte"><span class="etq">Qué encontramos.</span> De las 6.642 tablillas administrativas, 201 permiten comparar anverso y reverso sin daño numérico duro (115 en Nivel A, completamente intactas en sus cifras). Con aritmética racional exacta (<code>fractions.Fraction</code>), <strong>129 cierran exactas</strong> (78 en Nivel A) y 72 no. Sumando las ecuaciones dentro de cada casilla (total de subcaso <code>X.a = Σ X.b…</code>; 150 exactas), resultan <strong>274 ecuaciones exactas no triviales</strong> frente a una media nula de 147,3 y un máximo de 226 (<span class="num">p ≤ 0,005</span>).</p>
+    <p class="parte"><span class="etq">Qué encontramos.</span> De las 6.642 tablillas, 201 conservan los números del anverso y del reverso lo bastante bien para compararlos (115 están intactas). En 129 la cuenta cierra exactamente y en 72 no. Si se añaden las sumas dentro de cada casilla, hay 274 ecuaciones exactas, sin contar las triviales. Con tablas de valores inventadas la media es 146.</p>
 
-    <p class="parte"><span class="etq">El error que ningún test vio.</span> En nuestra versión v2.0 teníamos 11 tests en verde y 108 tablillas exactas. Entonces encargamos una <strong>réplica en sala limpia</strong>: un agente sin acceso a <code>src/</code>, a los resultados ni a los tests reimplementó P01 leyendo solo el texto congelado del protocolo. Coincidió en 201/201 niveles de daño, pero <strong>23 tablillas que nosotros llamábamos «errores» cerraron exactas en la réplica</strong>. El motivo era evidente en cuanto se miró <code>P005379</code>: el reverso tenía dos subtotales (48 y 24) y además un gran total (72) igual al anverso, de modo que la suma bruta del reverso era el doble del anverso (144 vs. 72). Nuestro código v2.0 solo había programado una variante parcial de esa estructura (D18); los tests no lo detectaron porque compartían exactamente la misma suposición que el autor.</p>
+    <p class="parte"><span class="etq">El error que no vieron los tests.</span> La v2.0 tenía 11 tests en verde y 108 tablillas exactas. Entonces pedimos a otro agente que programara la misma auditoría a partir del texto del protocolo, sin ver nuestro código. Coincidió con nosotros en el estado de conservación de las 201 tablillas, pero en 23 que nosotros dábamos por erróneas la cuenta le cerraba. En P005379 se ve por qué: el reverso anota dos subtotales (48 y 24) y también el total (72), y nuestro programa sumaba los tres y obtenía 144, el doble del anverso. Habíamos programado solo una parte de esa estructura (D18). Los tests no podían detectarlo porque los escribió quien había cometido el error.</p>
 
     <p class="parte"><span class="etq">Qué falta.</span> Las 72 discrepancias restantes no son 72 errores de escriba: 27 son reversos que continúan la lista sin totalizar y solo 25 tienen pinta de error pequeño. Falta modelar convenciones contables descritas por Monaco (2005), como las entradas <code>BA KI</code> o valores de referencia fraccionarios que quedan fuera del total, antes de calcular una tasa real de «error humano» del escriba.</p>
   </section>
@@ -775,21 +777,21 @@
         </div>
       </div>
     </div>
-    <figcaption><b>Figura 3.</b> <code>P005379</code> (MSVO 3, 68): el ejemplo canónico de la estructura <code>L2g</code> que rescató la réplica en sala limpia. El anverso suma 72; el reverso anota dos subtotales (<span class="num">48</span> y <span class="num">24</span>) y un gran total (<span class="num">72</span>). En v2.0 aparecía como descuadre; en P01c y P01d cierra exacta. Derecha: esquema generado automáticamente desde el ATF con los glifos de Englund (CC BY).</figcaption>
+    <figcaption><b>Figura 3.</b> <code>P005379</code> (MSVO 3, 68): la cuenta que mostró nuestro error. El anverso suma 72; el reverso anota dos subtotales (<span class="num">48</span> y <span class="num">24</span>) y un gran total (<span class="num">72</span>). En v2.0 aparecía como descuadre; en P01c y P01d cierra exacta. Derecha: esquema generado automáticamente desde el ATF con los glifos de Englund (CC BY).</figcaption>
   </figure>
 
   <hr>
 
   <section class="col" id="h2">
     <span class="h-num">Hallazgo 2 · P07 → P07b (v2.2)</span>
-    <h2>Descifrar los valores de los signos sin tabla previa — y ver dónde falla</h2>
+    <h2>Deducir los valores a partir de las sumas</h2>
     <p><span class="ev ev-d">Indicio fuerte en S</span> <span class="ev ev-n">No fiable fuera de S</span></p>
 
-    <p class="parte"><span class="etq">Qué encontramos.</span> Si escondemos por completo las tablas de Englund y dejamos que cada ecuación con un solo signo desconocido «vote» por su valor (contando votos por clúster independiente de copias, no por tablilla repetida), la aritmética del corpus recupera sola el núcleo del sistema sexagesimal <b>S</b>: <strong>N14 = 10</strong> (56 unidades independientes vs. máx. nulo 11), <strong>N34 = 60</strong> (15 vs. máx. 6) y <strong>N48 = 600</strong> (3 vs. máx. 2), todos con <span class="num">p &lt; 10⁻⁴</span>. Son idénticos a los publicados por Englund (2004a).</p>
+    <p class="parte"><span class="etq">Qué encontramos.</span> Escondimos las tablas de Englund y dejamos que cada ecuación con un solo signo desconocido votara por su valor. Las copias de una misma cuenta cuentan como un voto. Así salen los tres primeros valores del sistema S: <span class="num">N14 = 10</span> con 56 votos independientes, <span class="num">N34 = 60</span> con 15 y <span class="num">N48 = 600</span> con 3. Barajando los datos, los máximos fueron 11, 6 y 2. Son los valores que publicó Englund (2004a).</p>
 
-    <p class="parte"><span class="etq">Cuando los datos corrigen la memoria.</span> En la Ronda 1, antes de acceder a los PDFs de Englund, nuestra tabla «de memoria» había invertido <code>N45 = 600</code> y <code>N48 = 3.600</code>. Tres sumas reales del corpus (<code>P003199</code>, <code>P002821</code>, <code>P003499</code>) y la votación ciega de P07 nos obligaron a darles la vuelta: <code>N48 = 600</code> y <code>N45 = 3.600</code>. Cuando en la Ronda 7b el juez de literatura renderizó las figuras 4a y 4b de Englund (2004a), confirmó que los datos tenían razón y nuestra memoria estaba al revés.</p>
+    <p class="parte"><span class="etq">Una tabla mal recordada.</span> En la primera ronda no teníamos la bibliografía a mano y escribimos la tabla de memoria, con <code>N45 = 600</code> y <code>N48 = 3.600</code>. Tres tablillas (<code>P003199</code>, <code>P002821</code> y <code>P003499</code>) solo sumaban bien al revés. Le dimos la vuelta, y más tarde las figuras 4a y 4b de Englund (2004a) confirmaron que era <code>N48 = 600</code> y <code>N45 = 3.600</code>.</p>
 
-    <p class="parte"><span class="etq">Dónde falla el método (y por qué importa contarlo).</span> Un algoritmo sin controles positivos ni negativos es peligroso. En la primera versión (v2.1), el control negativo <b>EN</b> (cuyo reverso no es un total) falló porque 8 tablillas de un mismo lote tenían una equivalencia <code>1 N07~a ↔ 1 N08</code> que el algoritmo confundió con valor 1; al excluir sustituciones 1 a 1 en P07b, el control EN quedó limpio (0 falsos positivos). Pero fuera de <b>S</b> el método sigue sin ser fiable: en <b>GAN2</b> propone <code>N14 = 10</code> (<span class="num">q = 0,003</span>) cuando el valor publicado es <strong>18</strong> (por mezcla de conteos discretos en tablillas de tierras), y en <b>ŠE</b> los pocos votos favorecen 10 sobre el 6 publicado. Moraleja: la recuperación sin tabla solo merece confianza donde un control la valida.</p>
+    <p class="parte"><span class="etq">Dónde falla.</span> Fuera del sistema S el método no sirve. En los campos (GAN2) propone N14 = 10, y el valor publicado es 18; probablemente se mezclan conteos de objetos en tablillas de tierras. En la cebada (ŠE) hay tres votos en total, dos por 10 y uno por 6, que es el correcto. En la v2.1 también falló el control negativo, porque ocho tablillas de un mismo lote usaban un signo por otro y el programa lo leyó como una equivalencia. Eso se corrigió en la v2.2.</p>
   </section>
 
   <figure class="ancho" id="fig-p07">
@@ -802,7 +804,7 @@
       </div>
       <svg id="svg-p07" viewBox="0 0 880 250" role="img" aria-label="Comparación de votos por unidades independientes frente al nulo en P07b."></svg>
     </div>
-    <figcaption><b>Figura 4 (interactiva).</b> Resultado de P07b (metrología sin valores) por sistema. En <b>S</b>, las unidades independientes que votan por <span class="num">10</span>, <span class="num">60</span> y <span class="num">600</span> superan el máximo de 10.000 sorteos nulos. Al cambiar a <b>GAN2</b> o <b>ŠE</b> se ve sin maquillaje dónde el método produce un falso valor o se queda sin potencia.</figcaption>
+    <figcaption><b>Figura 4 (interactiva).</b> Votos independientes por cada valor, comparados con el máximo de 10.000 sorteos con los datos barajados. En S los tres valores lo superan. En GAN2 sale un valor equivocado y en ŠE hay muy pocos votos.</figcaption>
   </figure>
 
   <hr>
@@ -812,13 +814,13 @@
     <h2>La tablilla de Kish en una colección privada</h2>
     <p><span class="ev ev-a">Indicio / Señal curatorial</span></p>
 
-    <p class="parte"><span class="etq">Qué encontramos.</span> Sobre los 803.266 pares de tablillas del mismo periodo con al menos tres líneas numéricas, P04b recupera sin supervisión cuatro pares que sobreviven a la corrección hipergeométrica (<span class="num">log₁₀ q</span> de −4,6 a −1,8): <code>P325217 / P325487</code> (texto idéntico; ya anotado como duplicado en el CDLI, aunque con grosores distintos de 11 y 22 mm), <code>P003531 / P003587</code> (borrador y copia de Uruk, figurados juntos en Englund 1998, fig. 57) y dos pares de un trío de plantillas de Jemdet Nasr.</p>
+    <p class="parte"><span class="etq">Qué encontramos.</span> Comparamos 803.266 pares de tablillas del mismo periodo. Cuatro se parecen más de lo que explica el azar. P325217 y P325487 tienen el mismo texto y el CDLI ya las tenía anotadas como duplicadas, aunque una mide 11 mm de grosor y la otra 22. P003531 y P003587 son un borrador y su copia, y Englund las publicó juntas en 1998. Los otros dos pares son de un trío de Jemdet Nasr con el mismo formato.</p>
 
-    <p class="parte"><span class="etq">La sorpresa del puesto #2 entre 22 millones.</span> Cuando extendimos la búsqueda en la Ronda 3 (exploratoria) a los <strong>22.054.761 pares</strong> posibles de las 6.642 tablillas en 0,59 segundos, saltó en el segundo lugar global (<span class="num">coseno de signos = 0,974</span>) un emparejamiento que no hemos visto citado en ninguna publicación: <strong>P006429</strong> (<em>CUSAS 31, 005</em>, colección privada «Anonymous», procedencia incierta «Umma») y <strong>P005476</strong> (<em>MSVO 4, 74</em>), la famosísima <strong>tablilla de Kish</strong> excavada y publicada por Stephen Langdon en 1924.</p>
+    <p class="parte"><span class="etq">Un parecido inesperado.</span> En una búsqueda exploratoria sobre los 22 millones de pares posibles, el segundo más parecido fue uno que no hemos visto citado en ninguna publicación: P006429 (<em>CUSAS 31, 005</em>), de una colección privada anónima y atribuida a Umma con dudas, y P005476 (<em>MSVO 4, 74</em>), la tablilla de Kish que Stephen Langdon publicó en 1924.</p>
 
-    <p class="parte"><span class="etq">Por qué llama la atención.</span> El anverso transliterado de <code>P006429</code> reproduce <strong>signo por signo y casilla por casilla</strong> el anverso completo de la tablilla de Kish, incluidos signos raros como <code>|ZATU651xEN~a|</code> y <code>ZATU697~a?</code> (la única diferencia textual es el orden de dos signos dentro de la casilla col. 2, l. 2, un orden no fijado en proto-cuneiforme, además de marcas editoriales de daño y restitución). Y basta mirar las dos fotografías juntas: la tablilla de Kish es una pieza pulida y nítida (descrita en fuentes secundarias como piedra caliza), mientras que <code>P006429</code> es un trozo de arcilla clara agrietada, de trazos toscos y sin reverso, donde hasta las grietas caen sobre la zona erosionada del original.</p>
+    <p class="parte"><span class="etq">En qué se parecen.</span> El anverso de P006429 tiene los mismos signos y los mismos números que el de la tablilla de Kish, casilla por casilla, incluidos signos raros como <code>|ZATU651xEN~a|</code> y <code>ZATU697~a?</code>. La única diferencia es el orden de dos signos dentro de una casilla, y en esta escritura ese orden no estaba fijado. En las fotos se ven dos objetos distintos: la de Kish está pulida (varias fuentes dicen que es de caliza) y la otra es de arcilla clara, agrietada, con trazos más toscos y sin reverso.</p>
 
-    <p class="parte"><span class="etq">Qué falta.</span> Una pieza del mercado de antigüedades, sin excavación documentada, que copia exactamente el texto de un icono publicado en 1924 es una señal clásica de <strong>posible réplica moderna</strong>. Las alternativas honestas son una copia antigua (escolar o de archivo) o un cruce de datos en la edición. No pudimos leer la reseña de <em>CUSAS 31</em> de Lecompte (2023); el caso queda documentado en el dossier para que la curaduría del CDLI y los editores de <em>CUSAS 31</em> lo examinen directamente.</p>
+    <p class="parte"><span class="etq">Qué falta.</span> Una pieza sin excavación conocida que repite el texto de otra publicada en 1924 puede ser una réplica moderna. También puede ser una copia antigua o un error al cargar los datos. No lo sabemos, y no pudimos leer la reseña de CUSAS 31 de Lecompte (2023). El caso está en el dossier para que lo examinen el CDLI y los editores del volumen.</p>
   </section>
 
   <figure class="ancho" id="fig-kish">
@@ -844,23 +846,23 @@
         <span class="rotulo-esquema"><a href="figuras/fig5_P006429_Kish.svg" target="_blank" rel="noopener">Abrir esquema a tamaño completo ↗</a></span>
       </div>
     </div>
-    <figcaption><b>Figura 5.</b> La tablilla de Kish (izquierda) frente a <code>P006429</code> (derecha), cargadas directamente desde el CDLI. Nótese la misma mano <code>SZU</code> arriba a la derecha, el mismo signo compuesto en el centro derecha, el mismo pie <code>DU</code> abajo a la derecha y la misma cabeza + marco arriba a la izquierda. Abajo: esquemas ATF generados automáticamente con los glifos de Englund (CC BY).</figcaption>
+    <figcaption><b>Figura 5.</b> La tablilla de Kish (izquierda) frente a <code>P006429</code> (derecha), cargadas directamente desde el CDLI. Abajo, los signos de cada casilla según la transliteración, con los dibujos de Englund (CC BY).</figcaption>
   </figure>
 
   <hr>
 
   <section class="col" id="h4">
     <span class="h-num">Hallazgo 4 · P08c (v2.3) + caso P387744 y P006250</span>
-    <h2>¿Error de hace 5.000 años o errata de hoy? La lectura ciega de la arcilla</h2>
+    <h2>¿Se equivocó el escriba o la transliteración?</h2>
     <p><span class="ev ev-n">Negativo informativo (P08c)</span> <span class="ev ev-p">Errata candidata (P387744)</span></p>
 
-    <p class="parte"><span class="etq">Por qué la lectura no ciega miente.</span> Cuando una cuenta no cierra por 2 unidades, como en <code>P006250</code> (<span class="num">11.738</span> frente a <span class="num">11.740</span>), la tentación de abrir la foto y «ver» las dos cuñas que faltan es enorme. Nos pasó en la Ronda 4: un modelo que sabía que buscaba 8 cuñas en <code>obv 1.3</code> vio «7 claras + una 8.ª somera». Cuando después mostramos esa misma foto a lectores ciegos que no conocían las cifras ni el descuadre, contaron <strong>6 cuñas</strong> (igual que el ATF) y señalaron el lugar verdaderamente ambiguo: <code>obv 2.1</code>, cuyas cuñas giran hacia el canto derecho de la tablilla. Esa lección nos obligó a construir un experimento ciego en serio.</p>
+    <p class="parte"><span class="etq">Por qué hay que leer a ciegas.</span> En P006250 el anverso suma 11.738 y el reverso dice 11.740. Un modelo que sabía que faltaban dos cuñas miró la foto y las vio: «7 claras y una octava somera» donde la transliteración da 6. Dos lectores que no conocían ninguna cifra contaron 6 y 5, y señalaron otra casilla, <code>obv 2.1</code>, cuyas cuñas doblan hacia el canto. Retiramos la primera lectura.</p>
 
-    <p class="parte"><span class="etq">El experimento P08c (v2.3).</span> Tras tres rondas de revisión adversarial —que detectaron, entre otras cosas, que un subagente lanzado dentro del repositorio recibe <code>AGENTS.md</code> y deja de ser ciego—, diseñamos <strong>P08c</strong>: 53 tablillas anonimizadas (6 discrepancias frescas nunca vistas, 15 previas, 20 controles exactos y 12 tablillas trampa <em>sham</em> donde ocultamos una línea de 1–2 unidades para cazar a cualquier lector que forzara sumas). Dos modelos aislados (Claude Opus 5.5 y Claude Sonnet 5.5) recibieron cada foto en una carpeta vacía, sin herramientas, sin MCP y sin saber si la cuenta sumaba. La correspondencia código → tablilla quedó sellada con su SHA-256 antes de la primera lectura.</p>
+    <p class="parte"><span class="etq">El experimento.</span> Después preparamos una prueba con 53 tablillas anónimas: 21 cuentas que no cierran, 20 que sí y 12 trampas, en las que ocultamos una línea para detectar a quien ajuste los números hasta que sumen. Leyeron dos modelos, Claude Opus 5.5 y Claude Sonnet 5.5, cada foto por separado, sin herramientas y sin saber si la cuenta cerraba. La lista de qué tablilla era cada una se selló antes de la primera lectura.</p>
 
-    <p class="parte"><span class="etq">El veredicto honesto: todavía no sirven.</span> La compuerta pre-registrada exigía exactitud ≥ 0,90 en los 20 controles. <strong>No se superó</strong>: Opus logró <strong>0,82</strong> (105/128) y Sonnet <strong>0,79</strong> (56/71, con solo 35 % de cobertura), y en 3 de 20 controles ambos se equivocaron en el mismo sitio (límite: ≤ 2). Por eso la prueba primaria quedó <code>no_interpretable</code>. Pero el negativo está acotado: <strong>0 de 12 tablillas <em>sham</em> tuvieron cierres forzados</strong> (los lectores Claude no inventan números para que cuadre) y su acuerdo mutuo fue alto (<span class="num">κ = 0,81</span>). Un benchmark exploratorio posterior con <strong>DeepSeek V4.1 Flash</strong> (vía OpenCode Go CLI, aislado en 43/53 tablillas) mostró por qué el brazo <em>sham</em> era imprescindible: declaró confianza alta/media en el <strong>86 %</strong> de los tokens de control (17/20), pero su exactitud cayó a <strong>0,54</strong> (79/146) y, por sí solo, <strong>forzó el cierre en 3 de 11 tablillas <em>sham</em></strong> (además de leer 9 donde el reverso intacto de <code>P006279</code> tiene 8).</p>
+    <p class="parte"><span class="etq">El resultado.</span> Habíamos exigido un 90 % de aciertos en las 20 cuentas de control. Opus llegó al 82 % y Sonnet al 79 %, y en tres controles los dos fallaron en el mismo sitio, así que la prueba no se puede interpretar. Ninguno ajustó los números en las trampas. Un tercer modelo, DeepSeek V4.1 Flash, que probamos después, acertó el 54 % y sí los ajustó en 3 de 11 trampas.</p>
 
-    <p class="parte"><span class="etq">La excepción que merece lupa: P387744 (CUSAS 31, 111).</span> En esta tablilla de cebada, el ATF suma <strong>287</strong> en el anverso y <strong>227</strong> en el reverso: sobra exactamente un círculo grande <code>N45</code> (<span class="num">60</span>). Antes de ver ninguna foto, la aritmética predijo que cambiar <code>2(N45)</code> por <code>1(N45)</code> en <code>obv 1</code> o <code>obv 2</code> cerraba la cuenta. En <code>obv 2</code>, los tres pares de lectores ciegos de Claude, el lector aislado de otra familia (DeepSeek V4.1 Flash, confianza <code>alta</code>) y nuestra inspección visual directa (no ciega, declarada explícitamente) ven exactamente lo mismo sobre arcilla prístina: <strong>un solo círculo grande <code>1(N45)</code></strong>, con la espiga <code>SZE~a</code> ocupando limpiamente el espacio donde habría ido un segundo círculo. Con esa lectura, la cuenta de hace 5.100 años cierra al centímetro:</p>
+    <p class="parte"><span class="etq">P387744.</span> En esta cuenta de cebada el anverso suma 287 y el reverso dice 227. La diferencia, 60, es justo un círculo grande (<code>N45</code>). Antes de ver la foto calculamos que la cuenta cerraría si en la primera o en la segunda línea hubiera un <code>N45</code> menos. En la segunda, los tres pares de lectores de Claude y el modelo de DeepSeek ven uno solo, donde la transliteración pone dos. Nosotros también, aunque ya sabíamos qué buscar. Con ese cambio:</p>
 
     <div class="fila-num">
       obv 1: 2(N45) 1(N14) 3(N01) = 129<br>
@@ -870,7 +872,7 @@
       Σ anverso = <span class="ok">129 + 84 + 14 = 227</span> &nbsp;|&nbsp; rev 1: 1(N34) 7(N14) 5(N01) = <span class="ok">227</span>
     </div>
 
-    <p class="parte"><span class="etq">Qué falta.</span> Incluso cuando la foto parece cristalina, una lectura sobre imagen web no sustituye la colación humana sobre fotografía de alta resolución o RTI. El siguiente paso ya tiene toda la infraestructura construida: pasar exactamente los mismos esqueletos anónimos, controles y <em>sham</em> de P08c a un asiriólogo humano.</p>
+    <p class="parte"><span class="etq">Qué falta.</span> Todos esos lectores son programas que no pasaron nuestra propia prueba. Hace falta que mire la tablilla una persona que sepa leerla. La página de lectura enlazada al principio sirve para eso.</p>
   </section>
 
   <figure class="ancho tablilla" id="fig-p387744">
@@ -880,7 +882,7 @@
           <a href="https://cdli.earth/artifacts/387744" target="_blank" rel="noopener">
             <img src="https://cdli.earth/dl/photo/P387744.jpg" alt="Fotografía CDLI de P387744 (CUSAS 31, 111)" loading="lazy">
           </a>
-          <span class="rotulo">Mira la 2.ª fila del anverso (arriba): 1 círculo grande + 4 pequeños · <a href="https://cdli.earth/artifacts/387744" target="_blank" rel="noopener">CDLI P387744</a></span>
+          <span class="rotulo">La línea en cuestión es la segunda del anverso, arriba · <a href="https://cdli.earth/artifacts/387744" target="_blank" rel="noopener">CDLI P387744</a></span>
         </div>
         <div class="esquema-caja">
           <a href="figuras/fig4_P387744_errata.svg" target="_blank" rel="noopener">
@@ -890,38 +892,38 @@
         </div>
       </div>
     </div>
-    <figcaption><b>Figura 6.</b> <code>P387744</code> (CUSAS 31, 111). En la segunda banda del anverso (izquierda) se aprecia un único círculo grande <code>N45</code> encima de la espiga de cebada <code>SZE~a</code>, seguido de cuatro círculos pequeños <code>N14</code> en 2×2. El ATF actual translitera <code>2(N45)</code> (resaltado a la derecha), lo que produce un descuadre exacto de −60. Caso exploratorio incluido en el dossier para colación humana.</figcaption>
+    <figcaption><b>Figura 6.</b> <code>P387744</code> (CUSAS 31, 111). La transliteración da <code>2(N45)</code> en la segunda línea del anverso (resaltada a la derecha). En la foto vemos un círculo grande y cuatro pequeños. Falta que lo confirme un especialista.</figcaption>
   </figure>
 
   <figure class="texto" id="fig-p08c-barras">
     <div class="lienzo">
       <img src="figuras/fig2_p08c_exactitud_lectores.png" alt="Gráfico de exactitud en controles de los lectores de P08c frente a la compuerta de 0,90." style="width:100%;height:auto;display:block;border-radius:6px;">
     </div>
-    <figcaption><b>Figura 7.</b> Exactitud por token en los 20 controles exactos de P08c (Opus 5.5 y Sonnet 5.5) frente al umbral pre-registrado de <span class="num">0,90</span>. Ambos quedaron por debajo, con intervalos de confianza de Wilson que no alcanzan la compuerta.</figcaption>
+    <figcaption><b>Figura 7.</b> Aciertos de los dos modelos en las 20 cuentas de control. Pedíamos <span class="num">0,90</span>. Las barras son intervalos de confianza del 95 %.</figcaption>
   </figure>
 
   <hr>
 
   <section class="col" id="h5">
     <span class="h-num">Hallazgo 5 · P02, P02c, P03 y P09</span>
-    <h2>Lo que no encontramos (y por qué vale tanto como lo positivo)</h2>
+    <h2>Lo que no pudimos averiguar</h2>
     <p><span class="ev ev-n">Resultados negativos y límites</span></p>
 
-    <p>Un proyecto que solo cuenta sus aciertos oculta el tamaño del colador. Tres preguntas importantes dieron negativo o resultaron no evaluables con este corpus:</p>
+    <p>Tres preguntas quedaron sin respuesta o tuvieron una respuesta negativa:</p>
 
     <ul>
-      <li><strong>No sabemos si hay cadenas de consolidación entre tablillas (P02 / P02c).</strong> Buscamos totales de reverso que reaparecieran como partida en otra tablilla con los mismos signos de producto o institución. Entre 664 pares compatibles aparecieron <strong>12 enlaces, frente a 22 esperados por azar</strong>. Hasta v2.4 lo contamos como un negativo limpio, y no lo era. La prueba por pares solo podía dar positivo si 309 pares resultaban significativos a la vez. Y al plantar cadenas falsas para medir la prueba global (P02c, v2.5), hicieron falta <strong>14</strong> para detectarlas cuatro de cada cinco veces; con 12 se ven en el 68 % de los casos. Lo que sí queda es una cota: hay <strong>como mucho 12 cadenas</strong> de este tipo, porque toda cadena sería uno de esos enlaces. Por qué hay menos coincidencias que las esperadas sigue sin explicación. Englund (2004a, 2011) señala que los documentos primarios que sobreviven junto a su resumen son raros. Incluso el célebre par de Kushim (<code>P005375 / P005374</code>), que en la Ronda 3 nos ilusionó como «recopia de 4 partidas», resultó compartir los números pero cambiar las etiquetas en 2 de las 4 partidas: un eco numérico, no una consolidación probada.</li>
-      <li><strong>Las fracciones finas de cebada no se pueden verificar aquí (P09, v2.4).</strong> En la Ronda 7f descubrimos que nuestras fracciones provisionales de <code>ŠE</code> (<code>N26–N30</code>) no coincidían con Englund (2004a, fig. 7). Al sustituirlas por las publicadas en v2.4, <strong>no cambió el estado de ninguna tablilla completa</strong>. Y la prueba exacta de permutación (360 asignaciones) demostró por qué: solo hay 16 ecuaciones auditables con alguna fracción fina, y en <strong>15 de las 16 el resultado no depende de sus valores</strong> (en 4 se cancelan a ambos lados; en 11 ninguna asignación las cierra). Sus valores descansan por completo en la literatura publicada.</li>
-      <li><strong>Las redes de signos «antes/después del numeral» eran un artefacto (P03, retirado).</strong> Parecía un hallazgo rotundo (193 signos replicados, todos «después del numeral»), hasta que advertimos que simplemente estábamos redescubriendo la convención tipográfica del formato ATF (<code>numeral , signo</code>) y los paréntesis partidos por espacio. Se retiró por completo.</li>
+      <li><strong>Cadenas entre tablillas (P02).</strong> Buscamos totales que reaparecieran como partida en otra tablilla con los mismos signos. Entre 664 pares posibles hay 12 coincidencias, y por azar esperaríamos 22. Hasta la v2.4 lo contamos como un «no hay cadenas». Después medimos la prueba y vimos que no podía saberlo: para detectar cadenas cuatro de cada cinco veces harían falta 14. Como cualquier cadena de este tipo sería una de esas 12 coincidencias, hay 12 como mucho. No sabemos por qué salen menos coincidencias que las esperadas. Las dos cuentas de Kushim, que en la ronda 3 tomamos por una copia de cuatro partidas, comparten los números, pero en dos de las cuatro cambian los signos.</li>
+      <li><strong>Fracciones pequeñas de cebada (P09).</strong> Nuestros valores provisionales no coincidían con los de Englund (2004a, fig. 7). Los cambiamos en la v2.4 y ninguna tablilla completa cambió de estado. Solo 16 ecuaciones contienen esas fracciones, y en 15 el resultado es el mismo valgan lo que valgan. Este corpus no permite comprobarlas.</li>
+      <li><strong>Signos antes y después del número (P03).</strong> Encontramos 193 signos que aparecían siempre después del numeral. Era la forma en que el CDLI escribe las transliteraciones, que pone el número primero. Lo retiramos.</li>
     </ul>
   </section>
 
   <hr>
 
   <section class="col" id="errores">
-    <h2>Lo que salió mal, y cómo lo corregimos</h2>
+    <h2>Correcciones</h2>
 
-    <p>Si un ensayo computacional no enseña sus cicatrices, no permite calibrar cuánto creerle. La tabla siguiente resume las dieciséis correcciones y rectificaciones documentadas en la bitácora del proyecto (<span class="num">D1–D31</span>). La mitad las encontró un juez externo que no compartía nuestras suposiciones; ninguna la encontraron los tests unitarios originales.</p>
+    <p>Estas son las dieciséis afirmaciones que tuvimos que corregir o retirar. La mitad las encontró alguien que no había participado en el análisis. Los tests automáticos no encontraron ninguna.</p>
   </section>
 
   <div class="ancho tabla-wrap">
@@ -937,82 +939,82 @@
         <tr>
           <td>Tabla del sistema S «de Englund» escrita de memoria (<code>N45=600</code>)</td>
           <td>Datos (Ronda 1) + Englund 2004a</td>
-          <td>Estaba invertida: <code>N48 = 600</code> y <code>N45 = 3.600</code>. Los datos lo impusieron antes de abrir la bibliografía.</td>
+          <td>Era al revés. Lo mostraron tres tablillas antes de que leyéramos a Englund.</td>
         </tr>
         <tr>
           <td>«Validación externa del 100 %» en P04</td>
           <td>Auditoría v2.1 (D2, D3, D9)</td>
-          <td>Eran 2 de 8 pares; los <code>p = 0</code> eran redondeos numéricos sobre los que se había aplicado BH.</td>
+          <td>Solo 2 de los 8 pares estaban publicados.</td>
         </tr>
         <tr>
           <td>P03 «bien apoyado» (193 signos post-numerales)</td>
           <td>Revisión crítica (Ronda 2)</td>
-          <td>Artefacto puro de la sintaxis ATF (<code>numeral , signo</code>). Retirado.</td>
+          <td>Era la forma en que el CDLI escribe las transliteraciones. Retirado.</td>
         </tr>
         <tr>
           <td><code>P006250</code>: «8 cuñas vistas en la arcilla»</td>
           <td>Lector ciego (Ronda 5, D11)</td>
-          <td>Sesgo de confirmación no ciego; lectores ciegos contaron 6 (= ATF). Bajó a «sin resolver».</td>
+          <td>Quien lo leyó sabía lo que buscaba. A ciegas se leyeron 6 y 5. Queda sin resolver.</td>
         </tr>
         <tr>
           <td>Kushim: «recopia exacta de 4 partidas»</td>
           <td>P02b (Ronda 5)</td>
-          <td>Coinciden los números, pero 2 de 4 partidas cambian de signo acompañante: eco numérico.</td>
+          <td>Coinciden los números, pero en dos de las cuatro cambian los signos.</td>
         </tr>
         <tr>
           <td>v2.2: sello, umbral, BH y manifiesto «ciego» P08b</td>
           <td>Auditoría de integridad (D12–D17)</td>
-          <td>Mismo commit (D12), umbral post hoc (D13), BH sobre 19 preseleccionados (D14), y el manifiesto «ciego» incluía P-numbers y URLs (D15). P08b nunca se ejecutó.</td>
+          <td>Se selló a la vez que se ejecutó, un umbral se eligió después de ver los datos y la lista «anónima» llevaba el número de cada tablilla. Esa prueba no llegó a hacerse.</td>
         </tr>
         <tr>
           <td>Implementación de L2 en P01 (v2.0)</td>
           <td>Réplica en sala limpia (D18)</td>
-          <td>Faltaba la estructura canónica <code>L2g</code> (subtotales + gran total = anverso). 19 «discrepancias» cerraban exactas.</td>
+          <td>No reconocía los reversos con subtotales y total. Diecinueve cuentas dadas por erróneas estaban bien.</td>
         </tr>
         <tr>
           <td>Colapso de subcasos en pares de 1 hoja</td>
           <td>Réplica + P01d (D20)</td>
-          <td>Falsas fusiones por igualdades casuales (1 = 1). Corregido en v2.4: convirtió en exactas exactamente las dos tablillas predichas (<code>P387747</code>, <code>P464156</code>).</td>
+          <td>Tomaba por total y partida dos cantidades que eran iguales por casualidad. Afectaba a P387747 y P464156, que están bien.</td>
         </tr>
         <tr>
           <td>«Todos los valores coinciden con lo publicado»</td>
           <td>Verificador de hechos 7f (D22)</td>
-          <td>Falso para las fracciones finas provisionales de <code>ŠE</code>. Corregidas en v2.4; no mueven ninguna tablilla completa.</td>
+          <td>Las fracciones pequeñas de cebada no coincidían. Corregirlas no cambió ninguna tablilla completa.</td>
         </tr>
         <tr>
           <td>18 lecturas de P08c cortadas por HTTP 429</td>
           <td>Enmienda D21 (pre-revelación)</td>
-          <td>Completadas sin reintentar ninguna lectura válida; la sensibilidad sin ellas da idéntica conclusión.</td>
+          <td>Se completaron antes de ver las respuestas correctas. Sin ellas la conclusión es la misma.</td>
         </tr>
         <tr>
           <td>Cifras del propio verificador de hechos (8 y 22; 32)</td>
           <td>Recálculo v2.4 + 2.º verificador</td>
-          <td>No se reproducen: son 5 y 13 (fracciones finas) y 38 (≤ 5 % nulo). Además se corrigió «cancelan en 15/16» → se cancelan en 4.</td>
+          <td>Son 5 y 13, y 38. Quien revisaba las cifras también se equivocó.</td>
         </tr>
         <tr>
           <td>Criterio P01 «en Nivel A»</td>
           <td>Revisión adversarial v2.4 (D24)</td>
-          <td>El código siempre calculó A + H juntos. Declarado y añadido Nivel A puro (176 vs. máx. 152): misma conclusión.</td>
+          <td>El programa incluía también las que tienen daños leves. Solo con las intactas sale lo mismo.</td>
         </tr>
         <tr>
           <td>«No hay cadenas entre tablillas: 0 pares tras BH» (P02)</td>
           <td>Revisión completa por otra IA + P02c (D26)</td>
-          <td>La prueba por pares exigía 309 pares significativos a la vez: no podía dar otra cosa. La global tampoco tenía potencia. Pasa a no evaluable.</td>
+          <td>La prueba no podía detectarlas. Ahora decimos que no lo sabemos.</td>
         </tr>
         <tr>
           <td>Figura 2 de este ensayo: «200 tablas nulas»</td>
           <td>Revisión completa por otra IA (D25)</td>
-          <td>Dibujaba una campana simulada en tu navegador, no los datos. En la figura 4, dos cifras de GAN2 tampoco eran las del archivo. Corregidas las dos.</td>
+          <td>Los datos de la figura eran simulados. En la figura 4 había además dos cifras equivocadas.</td>
         </tr>
         <tr>
           <td>«Congelado antes de mirar», comprobable por cualquiera</td>
           <td>Revisión completa por otra IA (D27, D28)</td>
-          <td>Sello y resultados se publicaron a la vez hasta v2.4, y las tablas de P01 ya se habían ajustado con el mismo corpus.</td>
+          <td>Hasta la v2.4 el sello y los resultados se publicaron juntos, y las tablas ya se habían ajustado con el mismo corpus.</td>
         </tr>
         <tr>
           <td>«Se reproduce byte a byte»</td>
           <td>Revisión completa por otra IA (D29)</td>
-          <td>Solo en Windows, por los finales de línea. Corregido: una descarga nueva del corpus, en Linux, da el mismo hash y los mismos resultados.</td>
+          <td>Solo funcionaba en Windows. Ya funciona también en Linux.</td>
         </tr>
       </tbody>
     </table>
@@ -1021,9 +1023,9 @@
   <hr>
 
   <section class="col" id="futuro">
-    <h2>Qué falta y cómo comprobarlo sin creer una palabra</h2>
+    <h2>Cómo repetirlo y qué falta</h2>
 
-    <p>Lo más valioso que deja este repositorio no es una verdad cerrada, sino una base reproducible donde cualquiera puede verificar cada número en su computadora o continuar donde nosotros paramos:</p>
+    <p>Los programas, los protocolos y los resultados están en el repositorio. Para repetirlo todo:</p>
 
     <div class="fila-num">
       pip install -r requirements.lock<br>
@@ -1033,11 +1035,11 @@
       python -m src.verify --rerun &nbsp;&nbsp;# re-ejecuta los análisis sellados byte a byte
     </div>
 
-    <p>Tres caminos concretos siguen abiertos para una siguiente fase:</p>
+    <p>Lo que haríamos a continuación:</p>
     <ol>
-      <li><strong>Colación humana ciega:</strong> los esqueletos sin cuentas, los 20 controles y las 12 tablillas <em>sham</em> de P08c ya existen. Envolverlos en una página ligera permitiría que un asiriólogo los responda en diez minutos desde el navegador, cerrando con rigor lo que la visión automática todavía no alcanza.</li>
+      <li>Conseguir lecturas de especialistas. El primer bloque de la página de lectura son diez tablillas.</li>
       <li><strong>Modelar convenciones de Monaco (2005):</strong> distinguir entradas <code>BA KI</code> y valores de referencia fraccionarios dentro de las 72 discrepancias antes de estimar la frecuencia real de errores de cálculo del escriba mesopotámico.</li>
-      <li><strong>Respuesta curatorial del CDLI:</strong> sobre el par <code>P005476 / P006429</code> (Kish vs. <em>CUSAS 31, 005</em>), sobre <code>P387744</code> (<code>1(N45)</code> en <code>obv 2</code>) y sobre el canto derecho de <code>P006250</code> en RTI.</li>
+      <li>Que el CDLI examine la pareja P005476 y P006429, la segunda línea de P387744 y el canto derecho de P006250.</li>
     </ol>
   </section>
 
@@ -1257,7 +1259,7 @@
   // ---- Figura 4: P07b interactivo ----
   const P07_DATA = {
     S: {
-      note: 'Sistema S: recupera N14=10, N34=60 y N48=600 — idénticos a Englund (2004a).',
+      note: 'Sistema S: N14 = 10, N34 = 60 y N48 = 600, los valores de Englund (2004a).',
       rows: [
         { name: 'N14 → 10 (pub. 10)', obs: 56, nul: 11, ok: true },
         { name: 'N34 → 60 (pub. 60)', obs: 15, nul: 6, ok: true },

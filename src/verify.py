@@ -110,6 +110,16 @@ VERSIONS: list[dict] = [
         ],
         "optional": True,
     },
+    {
+        "version": "2.6",
+        "protocol": "protocolos/protocolos_v2_6.json",
+        "seal": "protocolos/SHA256SUMS_v2_6.json",
+        "results": [
+            "analisis/18_v2_6/p10/resultados.json",
+            "analisis/18_v2_6/p08d/evaluacion.json",
+        ],
+        "optional": True,
+    },
 ]
 
 # Cuándo llegó a GitHub cada sello y cada resultado (fechas del servidor, no de los commits locales).
@@ -453,6 +463,8 @@ RERUNNABLE: list[tuple[list[str], list[str]]] = [
     (["-m", "src.p09"], ["analisis/14_v2_4/p09/resultados.json"]),
     (["-m", "src.p01e"], ["analisis/17_v2_5/p01e/arithmetic_audit.json", "analisis/17_v2_5/p01e/errata_cdli.csv", "analisis/17_v2_5/p01e/comparacion_v2_4.json", "analisis/17_v2_5/p01e/nulo_10000.json"]),
     (["-m", "src.p02c"], ["analisis/17_v2_5/p02c/resultados.json"]),
+    (["-m", "src.p10"], ["analisis/18_v2_6/p10/resultados.json"]),
+    (["-m", "src.p08d", "--evaluar"], ["analisis/18_v2_6/p08d/evaluacion.json"]),
 ]
 
 
