@@ -16,6 +16,7 @@ from config import RAW_DIR, TARGET_PERIODS
 
 CDLI_SEARCH_URL = "https://cdli.earth/search"
 DEFAULT_API_PERIODS: tuple[str, ...] = ("Uruk V", "Uruk IV", "Uruk III")
+SNAPSHOT_NEWLINE = "\r\n"
 
 
 def _extract_str(obj: Any, *keys: str) -> str:
@@ -69,9 +70,11 @@ def fetch_cdli_api(
     cat_path = out_dir / "cdli_uruk_cat.csv"
 
     with_atf = 0
+    # El snapshot sellado se escribió en Windows (finales CRLF) y su SHA-256 se calculó sobre esos bytes.
+    # Se fija newline="\r\n" para que la misma descarga dé el mismo hash en cualquier sistema.
     with (
-        jsonl_path.open("w", encoding="utf-8") as fj,
-        atf_path.open("w", encoding="utf-8") as fa,
+        jsonl_path.open("w", encoding="utf-8", newline=SNAPSHOT_NEWLINE) as fj,
+        atf_path.open("w", encoding="utf-8", newline=SNAPSHOT_NEWLINE) as fa,
         cat_path.open("w", encoding="utf-8", newline="") as fc,
     ):
         writer = csv.DictWriter(

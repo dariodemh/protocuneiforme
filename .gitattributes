@@ -1,2 +1,28 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Archivos sellados: el SHA-256 se calculó sobre estos bytes exactos (ver protocolos/HASHES_NOTA.md).
+# Fijar el final de línea hace que el sello se compruebe igual en Windows, Linux y macOS.
+protocolos/protocolos_congelados.json text eol=lf
+protocolos/protocolos_v2_1.json text eol=crlf
+protocolos/protocolos_v2_2.json text eol=crlf
+protocolos/protocolos_v2_3.json text eol=crlf
+protocolos/protocolos_v2_4.json text eol=crlf
+analisis/04_prediccion_ciega/predicciones_registradas.json text eol=crlf
+analisis/11_p08c_confirmatorio/verdad_sellada.json text eol=crlf
+
+# Código sellado: los scripts de v2.1 comparan sus propios bytes con el sello antes de ejecutarse.
+config.py text eol=lf
+run_pipeline.py text eol=lf
+src/metrology.py text eol=lf
+src/arithmetic_audit.py text eol=lf
+src/atf_parser.py text eol=lf
+analisis/04_prediccion_ciega/*.py text eol=lf
+analisis/05_metrologia_ciega/*.py text eol=lf
+analisis/09_v2_2/*.py text eol=lf
+analisis/06_consolidacion_items/*.py text eol=crlf
+analisis/07_p01b_l2b/*.py text eol=crlf
+analisis/11_p08c_confirmatorio/*.py text eol=crlf
+src/p01c.py text eol=crlf
+src/p01d.py text eol=crlf
+src/p09.py text eol=crlf
