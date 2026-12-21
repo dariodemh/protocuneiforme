@@ -1,0 +1,1478 @@
+{
+ "protocolo": "P10 (v2.6)",
+ "tablillas": 72,
+ "recuentos": {
+  "K": {
+   "regla": "partida BA KI fuera del total",
+   "con_BA_KI": 0,
+   "explicadas": 0
+  },
+  "F": {
+   "regla": "fracción de referencia",
+   "explicadas": 0,
+   "esperadas_por_azar": 0.0,
+   "tablilla_de_origen": {
+    "p_number": "P005386",
+    "incluida": true,
+    "explicada": false
+   }
+  }
+ },
+ "pruebas": {
+  "N": {
+   "explicadas": 2,
+   "esperadas_por_azar": 0.69,
+   "nulo_ic95": [
+    0,
+    2
+   ],
+   "exceso": 1.31,
+   "maximo_alcanzable": 4,
+   "p": 0.13099,
+   "p_minima": 0.0006,
+   "evaluable": true,
+   "q_bh": 0.33947,
+   "regla": "niveles de desglose",
+   "veredicto": "sin_exceso"
+  },
+  "E1": {
+   "explicadas": 17,
+   "esperadas_por_azar": 15.74,
+   "nulo_ic95": [
+    14,
+    18
+   ],
+   "exceso": 1.26,
+   "maximo_alcanzable": 25,
+   "p": 0.25557,
+   "p_minima": 0.0001,
+   "evaluable": true,
+   "q_bh": 0.33947,
+   "regla": "una cuña de más o de menos",
+   "veredicto": "sin_exceso"
+  },
+  "E2": {
+   "explicadas": 15,
+   "esperadas_por_azar": 13.68,
+   "nulo_ic95": [
+    10,
+    18
+   ],
+   "exceso": 1.32,
+   "maximo_alcanzable": 34,
+   "p": 0.33947,
+   "p_minima": 0.0001,
+   "evaluable": true,
+   "q_bh": 0.33947,
+   "regla": "una línea de más o de menos",
+   "veredicto": "sin_exceso"
+  },
+  "L": {
+   "explicadas": 2,
+   "esperadas_por_azar": 0.86,
+   "nulo_ic95": [
+    0,
+    2
+   ],
+   "exceso": 1.14,
+   "maximo_alcanzable": 2,
+   "p": 0.12994,
+   "p_minima": 0.12994,
+   "evaluable": false,
+   "regla": "totales parciales por signo o columna",
+   "veredicto": "no_evaluable_potencia"
+  }
+ },
+ "sensibilidad_sin_inspeccionadas": {
+  "excluidas": [
+   "P003504",
+   "P003706",
+   "P006250",
+   "P006279",
+   "P387744"
+  ],
+  "pruebas": {
+   "N": {
+    "explicadas": 2,
+    "esperadas_por_azar": 0.69,
+    "nulo_ic95": [
+     0,
+     2
+    ],
+    "exceso": 1.31,
+    "maximo_alcanzable": 4,
+    "p": 0.13459,
+    "p_minima": 0.0006,
+    "evaluable": true
+   },
+   "E1": {
+    "explicadas": 13,
+    "esperadas_por_azar": 13.69,
+    "nulo_ic95": [
+     11,
+     17
+    ],
+    "exceso": -0.69,
+    "maximo_alcanzable": 25,
+    "p": 0.79722,
+    "p_minima": 0.0001,
+    "evaluable": true
+   },
+   "E2": {
+    "explicadas": 12,
+    "esperadas_por_azar": 12.04,
+    "nulo_ic95": [
+     8,
+     16
+    ],
+    "exceso": -0.04,
+    "maximo_alcanzable": 32,
+    "p": 0.59484,
+    "p_minima": 0.0001,
+    "evaluable": true
+   }
+  }
+ },
+ "estratos": [
+  1,
+  6,
+  6,
+  7,
+  2,
+  8,
+  13,
+  14,
+  14,
+  1
+ ],
+ "sin_ninguna_regla": 48,
+ "tablas": [
+  {
+   "p_number": "P000734",
+   "designation": "ATU 5, pl. 001, W 5233,a",
+   "cdli_url": "https://cdli.earth/artifacts/734",
+   "sistema": "SE",
+   "anverso": "23",
+   "reverso": [
+    "29/15"
+   ],
+   "descuadre": "-316/15",
+   "diff_de_P01e": "-316/15",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P000735",
+   "designation": "ATU 5, pl. 002, W 5233,b",
+   "cdli_url": "https://cdli.earth/artifacts/735",
+   "sistema": "SE",
+   "anverso": "36",
+   "reverso": [
+    "2/5",
+    "217/100"
+   ],
+   "descuadre": "-3343/100",
+   "diff_de_P01e": "-3343/100",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P000753",
+   "designation": "ATU 5, pl. 004, W 6245,c",
+   "cdli_url": "https://cdli.earth/artifacts/753",
+   "sistema": "SE",
+   "anverso": "23",
+   "reverso": [
+    "6",
+    "5"
+   ],
+   "descuadre": "-12",
+   "diff_de_P01e": "-12",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P000817",
+   "designation": "ATU 5, pl. 013, W 6710,e",
+   "cdli_url": "https://cdli.earth/artifacts/817",
+   "sistema": "SE",
+   "anverso": "15",
+   "reverso": [
+    "4"
+   ],
+   "descuadre": "-11",
+   "diff_de_P01e": "-11",
+   "compatible_con": [
+    "L"
+   ],
+   "tasa_por_azar": {
+    "L": 0.193
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P000852",
+   "designation": "ATU 5, pl. 017, W 6881,b",
+   "cdli_url": "https://cdli.earth/artifacts/852",
+   "sistema": "S",
+   "anverso": "74",
+   "reverso": [
+    "9"
+   ],
+   "descuadre": "-65",
+   "diff_de_P01e": "-65",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P000867",
+   "designation": "ATU 5, pl. 018, W 6881,o2+",
+   "cdli_url": "https://cdli.earth/artifacts/867",
+   "sistema": "S",
+   "anverso": "9",
+   "reverso": [
+    "65"
+   ],
+   "descuadre": "56",
+   "diff_de_P01e": "56",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P000928",
+   "designation": "ATU 5, pl. 023, W 7024",
+   "cdli_url": "https://cdli.earth/artifacts/928",
+   "sistema": "SE",
+   "anverso": "39",
+   "reverso": [
+    "26",
+    "1",
+    "1",
+    "2",
+    "2",
+    "1",
+    "6",
+    "1",
+    "2",
+    "1"
+   ],
+   "descuadre": "4",
+   "diff_de_P01e": "4",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P001050",
+   "designation": "ATU 5, pl. 038, W 9123,ac",
+   "cdli_url": "https://cdli.earth/artifacts/1050",
+   "sistema": "SE",
+   "anverso": "5",
+   "reverso": [
+    "3"
+   ],
+   "descuadre": "-2",
+   "diff_de_P01e": "-2",
+   "compatible_con": [
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "E2": 0.6154
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P001226",
+   "designation": "ATU 5, pl. 056, W 9393,a",
+   "cdli_url": "https://cdli.earth/artifacts/1226",
+   "sistema": "S",
+   "anverso": "185",
+   "reverso": [
+    "15",
+    "1"
+   ],
+   "descuadre": "-169",
+   "diff_de_P01e": "-169",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P001235",
+   "designation": "ATU 5, pl. 058, W 9578,c",
+   "cdli_url": "https://cdli.earth/artifacts/1235",
+   "sistema": "S",
+   "anverso": "406",
+   "reverso": [
+    "65",
+    "74",
+    "7",
+    "10",
+    "5"
+   ],
+   "descuadre": "-245",
+   "diff_de_P01e": "-245",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P001240",
+   "designation": "ATU 5, pl. 059, W 9578,h",
+   "cdli_url": "https://cdli.earth/artifacts/1240",
+   "sistema": "S",
+   "anverso": "337",
+   "reverso": [
+    "42",
+    "42",
+    "2"
+   ],
+   "descuadre": "-251",
+   "diff_de_P01e": "-251",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P001343",
+   "designation": "ATU 5, pl. 073, W 9579,cu",
+   "cdli_url": "https://cdli.earth/artifacts/1343",
+   "sistema": "SE",
+   "anverso": "16",
+   "reverso": [
+    "2"
+   ],
+   "descuadre": "-14",
+   "diff_de_P01e": "-14",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P001372",
+   "designation": "ATU 5, pl. 077, W 9579,dy",
+   "cdli_url": "https://cdli.earth/artifacts/1372",
+   "sistema": "S",
+   "anverso": "85",
+   "reverso": [
+    "15"
+   ],
+   "descuadre": "-70",
+   "diff_de_P01e": "-70",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P001373",
+   "designation": "ATU 5, pl. 078, W 9579,dz",
+   "cdli_url": "https://cdli.earth/artifacts/1373",
+   "sistema": "SE",
+   "anverso": "8",
+   "reverso": [
+    "6"
+   ],
+   "descuadre": "-2",
+   "diff_de_P01e": "-2",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P001387",
+   "designation": "ATU 5, pl. 080, W 9655,o",
+   "cdli_url": "https://cdli.earth/artifacts/1387",
+   "sistema": "SE",
+   "anverso": "6",
+   "reverso": [
+    "1",
+    "1"
+   ],
+   "descuadre": "-4",
+   "diff_de_P01e": "-4",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P001391",
+   "designation": "ATU 5, pl. 081, W 9655,s",
+   "cdli_url": "https://cdli.earth/artifacts/1391",
+   "sistema": "SE",
+   "anverso": "2",
+   "reverso": [
+    "1"
+   ],
+   "descuadre": "-1",
+   "diff_de_P01e": "-1",
+   "compatible_con": [
+    "E1",
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "E1": 0.4615,
+    "E2": 0.3846
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P001922",
+   "designation": "ATU 6, pl. 028, W 13946,d",
+   "cdli_url": "https://cdli.earth/artifacts/1922",
+   "sistema": "SE",
+   "anverso": "18",
+   "reverso": [
+    "13"
+   ],
+   "descuadre": "-5",
+   "diff_de_P01e": "-5",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P002052",
+   "designation": "ATU 6, pl. 043, W 14341",
+   "cdli_url": "https://cdli.earth/artifacts/2052",
+   "sistema": "SE",
+   "anverso": "23",
+   "reverso": [
+    "6"
+   ],
+   "descuadre": "-17",
+   "diff_de_P01e": "-17",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P002457",
+   "designation": "IM 023445,08",
+   "cdli_url": "https://cdli.earth/artifacts/2457",
+   "sistema": "S",
+   "anverso": "10",
+   "reverso": [
+    "90"
+   ],
+   "descuadre": "80",
+   "diff_de_P01e": "80",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P003137",
+   "designation": "IM 133656",
+   "cdli_url": "https://cdli.earth/artifacts/3137",
+   "sistema": "SE",
+   "anverso": "4",
+   "reverso": [
+    "8",
+    "6"
+   ],
+   "descuadre": "-2",
+   "diff_de_P01e": "10",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P003250",
+   "designation": "IM 064850",
+   "cdli_url": "https://cdli.earth/artifacts/3250",
+   "sistema": "SE",
+   "anverso": "17",
+   "reverso": [
+    "1"
+   ],
+   "descuadre": "-16",
+   "diff_de_P01e": "-16",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P003504",
+   "designation": "W 20274,006",
+   "cdli_url": "https://cdli.earth/artifacts/3504",
+   "sistema": "S",
+   "anverso": "18",
+   "reverso": [
+    "17"
+   ],
+   "descuadre": "-1",
+   "diff_de_P01e": "-1",
+   "compatible_con": [
+    "E1",
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "E1": 0.6667,
+    "E2": 0.5
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P003530",
+   "designation": "W 20274,032",
+   "cdli_url": "https://cdli.earth/artifacts/3530",
+   "sistema": "SE",
+   "anverso": "16",
+   "reverso": [
+    "5",
+    "2",
+    "4",
+    "3",
+    "10"
+   ],
+   "descuadre": "8",
+   "diff_de_P01e": "8",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P003531",
+   "designation": "W 20274,033",
+   "cdli_url": "https://cdli.earth/artifacts/3531",
+   "sistema": "SE",
+   "anverso": "16",
+   "reverso": [
+    "2",
+    "3",
+    "2",
+    "1",
+    "1",
+    "1",
+    "1",
+    "9"
+   ],
+   "descuadre": "4",
+   "diff_de_P01e": "-1",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P003567",
+   "designation": "ATU 7, pl. 049, W 20274,69",
+   "cdli_url": "https://cdli.earth/artifacts/3567",
+   "sistema": "SE",
+   "anverso": "5",
+   "reverso": [
+    "7"
+   ],
+   "descuadre": "2",
+   "diff_de_P01e": "2",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P003679",
+   "designation": "W 20367,03",
+   "cdli_url": "https://cdli.earth/artifacts/3679",
+   "sistema": "S",
+   "anverso": "54",
+   "reverso": [
+    "60"
+   ],
+   "descuadre": "6",
+   "diff_de_P01e": "6",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P003706",
+   "designation": "W 20423",
+   "cdli_url": "https://cdli.earth/artifacts/3706",
+   "sistema": "SE",
+   "anverso": "8",
+   "reverso": [
+    "7"
+   ],
+   "descuadre": "-1",
+   "diff_de_P01e": "-1",
+   "compatible_con": [
+    "L",
+    "E1",
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "L": 0.663,
+    "E1": 0.4615,
+    "E2": 0.6154
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P003909",
+   "designation": "IM 073463",
+   "cdli_url": "https://cdli.earth/artifacts/3909",
+   "sistema": "S",
+   "anverso": "510",
+   "reverso": [
+    "30"
+   ],
+   "descuadre": "-480",
+   "diff_de_P01e": "-480",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P004234",
+   "designation": "IM 074343",
+   "cdli_url": "https://cdli.earth/artifacts/4234",
+   "sistema": "S",
+   "anverso": "180",
+   "reverso": [
+    "20",
+    "20",
+    "16"
+   ],
+   "descuadre": "-124",
+   "diff_de_P01e": "-124",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P004248",
+   "designation": "IM 074292",
+   "cdli_url": "https://cdli.earth/artifacts/4248",
+   "sistema": "SE",
+   "anverso": "24",
+   "reverso": [
+    "1",
+    "4",
+    "1",
+    "16"
+   ],
+   "descuadre": "-2",
+   "diff_de_P01e": "-2",
+   "compatible_con": [
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "E2": 0.4286
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P004333",
+   "designation": "IM 074311",
+   "cdli_url": "https://cdli.earth/artifacts/4333",
+   "sistema": "SE",
+   "anverso": "8",
+   "reverso": [
+    "7"
+   ],
+   "descuadre": "-1",
+   "diff_de_P01e": "-1",
+   "compatible_con": [
+    "E1",
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "E1": 0.4615,
+    "E2": 0.3846
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P004359",
+   "designation": "IM 081243",
+   "cdli_url": "https://cdli.earth/artifacts/4359",
+   "sistema": "S",
+   "anverso": "12",
+   "reverso": [
+    "1",
+    "1",
+    "1",
+    "2",
+    "270",
+    "4",
+    "2"
+   ],
+   "descuadre": "247",
+   "diff_de_P01e": "269",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P004360",
+   "designation": "IM 074314",
+   "cdli_url": "https://cdli.earth/artifacts/4360",
+   "sistema": "S",
+   "anverso": "46",
+   "reverso": [
+    "51"
+   ],
+   "descuadre": "5",
+   "diff_de_P01e": "5",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P005077",
+   "designation": "MSVO 1, 010",
+   "cdli_url": "https://cdli.earth/artifacts/5077",
+   "sistema": "GAN2",
+   "anverso": "2250",
+   "reverso": [
+    "180"
+   ],
+   "descuadre": "-2070",
+   "diff_de_P01e": "-2070",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P005078",
+   "designation": "MSVO 1, 011",
+   "cdli_url": "https://cdli.earth/artifacts/5078",
+   "sistema": "SE",
+   "anverso": "163",
+   "reverso": [
+    "223"
+   ],
+   "descuadre": "60",
+   "diff_de_P01e": "60",
+   "compatible_con": [
+    "E1"
+   ],
+   "tasa_por_azar": {
+    "E1": 0.2143
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P005272",
+   "designation": "MSVO 1, 205",
+   "cdli_url": "https://cdli.earth/artifacts/5272",
+   "sistema": "SE",
+   "anverso": "4",
+   "reverso": [
+    "6",
+    "1"
+   ],
+   "descuadre": "1",
+   "diff_de_P01e": "3",
+   "compatible_con": [
+    "E1"
+   ],
+   "tasa_por_azar": {
+    "E1": 0.4615
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P005346",
+   "designation": "MSVO 3, 35",
+   "cdli_url": "https://cdli.earth/artifacts/5346",
+   "sistema": "SE",
+   "anverso": "49/10",
+   "reverso": [
+    "1"
+   ],
+   "descuadre": "-39/10",
+   "diff_de_P01e": "-39/10",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P005358",
+   "designation": "MSVO 3, 47",
+   "cdli_url": "https://cdli.earth/artifacts/5358",
+   "sistema": "SE",
+   "anverso": "121/5",
+   "reverso": [
+    "41/5"
+   ],
+   "descuadre": "-16",
+   "diff_de_P01e": "-16",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P005369",
+   "designation": "MSVO 3, 58",
+   "cdli_url": "https://cdli.earth/artifacts/5369",
+   "sistema": "SE",
+   "anverso": "782",
+   "reverso": [
+    "779"
+   ],
+   "descuadre": "-3",
+   "diff_de_P01e": "-3",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P005386",
+   "designation": "MSVO 3, 75",
+   "cdli_url": "https://cdli.earth/artifacts/5386",
+   "sistema": "SE",
+   "anverso": "702/5",
+   "reverso": [
+    "138",
+    "697/5"
+   ],
+   "descuadre": "137",
+   "diff_de_P01e": "137",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P005422",
+   "designation": "MSVO 4, 20",
+   "cdli_url": "https://cdli.earth/artifacts/5422",
+   "sistema": "S",
+   "anverso": "17",
+   "reverso": [
+    "16"
+   ],
+   "descuadre": "-1",
+   "diff_de_P01e": "-1",
+   "compatible_con": [
+    "E1"
+   ],
+   "tasa_por_azar": {
+    "E1": 0.6667
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P005446",
+   "designation": "MSVO 4, 44",
+   "cdli_url": "https://cdli.earth/artifacts/5446",
+   "sistema": "SE",
+   "anverso": "912",
+   "reverso": [
+    "852"
+   ],
+   "descuadre": "-60",
+   "diff_de_P01e": "-60",
+   "compatible_con": [
+    "E1",
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "E1": 1.0,
+    "E2": 1.0
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P005447",
+   "designation": "MSVO 4, 45",
+   "cdli_url": "https://cdli.earth/artifacts/5447",
+   "sistema": "SE",
+   "anverso": "251",
+   "reverso": [
+    "235",
+    "16",
+    "167",
+    "84",
+    "251"
+   ],
+   "descuadre": "502",
+   "diff_de_P01e": "502",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P005481",
+   "designation": "MSVO 4, 79",
+   "cdli_url": "https://cdli.earth/artifacts/5481",
+   "sistema": "SE",
+   "anverso": "7",
+   "reverso": [
+    "6"
+   ],
+   "descuadre": "-1",
+   "diff_de_P01e": "-1",
+   "compatible_con": [
+    "E1"
+   ],
+   "tasa_por_azar": {
+    "E1": 0.4615
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P006023",
+   "designation": "MS 2355",
+   "cdli_url": "https://cdli.earth/artifacts/6023",
+   "sistema": "SE",
+   "anverso": "1266",
+   "reverso": [
+    "1279"
+   ],
+   "descuadre": "13",
+   "diff_de_P01e": "13",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P006026",
+   "designation": "MS 2358",
+   "cdli_url": "https://cdli.earth/artifacts/6026",
+   "sistema": "SE",
+   "anverso": "6",
+   "reverso": [
+    "18"
+   ],
+   "descuadre": "12",
+   "diff_de_P01e": "12",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P006055",
+   "designation": "MS 2438",
+   "cdli_url": "https://cdli.earth/artifacts/6055",
+   "sistema": "S",
+   "anverso": "91",
+   "reverso": [
+    "91",
+    "257"
+   ],
+   "descuadre": "75",
+   "diff_de_P01e": "257",
+   "compatible_con": [
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "E2": 0.1667
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P006058",
+   "designation": "MS 2441",
+   "cdli_url": "https://cdli.earth/artifacts/6058",
+   "sistema": "SE",
+   "anverso": "15",
+   "reverso": [
+    "4",
+    "3",
+    "6",
+    "1",
+    "2",
+    "12"
+   ],
+   "descuadre": "13",
+   "diff_de_P01e": "13",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P006061",
+   "designation": "MS 2444",
+   "cdli_url": "https://cdli.earth/artifacts/6061",
+   "sistema": "SE",
+   "anverso": "18",
+   "reverso": [
+    "2",
+    "5",
+    "4",
+    "2",
+    "1",
+    "2",
+    "1",
+    "1",
+    "1",
+    "15"
+   ],
+   "descuadre": "16",
+   "diff_de_P01e": "16",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P006117",
+   "designation": "MS 2696",
+   "cdli_url": "https://cdli.earth/artifacts/6117",
+   "sistema": "SE",
+   "anverso": "618",
+   "reverso": [
+    "543"
+   ],
+   "descuadre": "-75",
+   "diff_de_P01e": "-75",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P006144",
+   "designation": "MS 2842",
+   "cdli_url": "https://cdli.earth/artifacts/6144",
+   "sistema": "SE",
+   "anverso": "50",
+   "reverso": [
+    "24",
+    "14",
+    "8"
+   ],
+   "descuadre": "-4",
+   "diff_de_P01e": "-4",
+   "compatible_con": [
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "E2": 0.2143
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P006198",
+   "designation": "MS 2868",
+   "cdli_url": "https://cdli.earth/artifacts/6198",
+   "sistema": "SE",
+   "anverso": "3984",
+   "reverso": [
+    "1",
+    "3984"
+   ],
+   "descuadre": "-1",
+   "diff_de_P01e": "1",
+   "compatible_con": [
+    "E1",
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "E1": 0.1429,
+    "E2": 0.0714
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P006250",
+   "designation": "MS 2964",
+   "cdli_url": "https://cdli.earth/artifacts/6250",
+   "sistema": "S",
+   "anverso": "11738",
+   "reverso": [
+    "11740"
+   ],
+   "descuadre": "2",
+   "diff_de_P01e": "2",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P006251",
+   "designation": "MS 2965",
+   "cdli_url": "https://cdli.earth/artifacts/6251",
+   "sistema": "S",
+   "anverso": "145",
+   "reverso": [
+    "123"
+   ],
+   "descuadre": "-22",
+   "diff_de_P01e": "-22",
+   "compatible_con": [
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "E2": 0.1429
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P006279",
+   "designation": "MS 3887",
+   "cdli_url": "https://cdli.earth/artifacts/6279",
+   "sistema": "S",
+   "anverso": "19",
+   "reverso": [
+    "18"
+   ],
+   "descuadre": "-1",
+   "diff_de_P01e": "-1",
+   "compatible_con": [
+    "E1",
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "E1": 0.6667,
+    "E2": 0.5
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P006352",
+   "designation": "CUSAS 31, 049",
+   "cdli_url": "https://cdli.earth/artifacts/6352",
+   "sistema": "SE",
+   "anverso": "26",
+   "reverso": [
+    "1",
+    "1",
+    "1",
+    "20"
+   ],
+   "descuadre": "-3",
+   "diff_de_P01e": "-3",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P006378",
+   "designation": "CUSAS 01, 114",
+   "cdli_url": "https://cdli.earth/artifacts/6378",
+   "sistema": "SE",
+   "anverso": "171/20",
+   "reverso": [
+    "22/5",
+    "11/25",
+    "37/2",
+    "3/5",
+    "9",
+    "3/10"
+   ],
+   "descuadre": "-479/100",
+   "diff_de_P01e": "2209/100",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P006386",
+   "designation": "CUSAS 31, 117",
+   "cdli_url": "https://cdli.earth/artifacts/6386",
+   "sistema": "S",
+   "anverso": "61",
+   "reverso": [
+    "60",
+    "42",
+    "18"
+   ],
+   "descuadre": "-1",
+   "diff_de_P01e": "59",
+   "compatible_con": [
+    "N",
+    "E1",
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "N": 0.1667,
+    "E1": 0.3333,
+    "E2": 0.1667
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P009452",
+   "designation": "Iran 13, 009 06",
+   "cdli_url": "https://cdli.earth/artifacts/9452",
+   "sistema": "SE",
+   "anverso": "10",
+   "reverso": [
+    "9"
+   ],
+   "descuadre": "-1",
+   "diff_de_P01e": "-1",
+   "compatible_con": [
+    "E1"
+   ],
+   "tasa_por_azar": {
+    "E1": 0.4615
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P009453",
+   "designation": "Iran 13, 010 01",
+   "cdli_url": "https://cdli.earth/artifacts/9453",
+   "sistema": "SE",
+   "anverso": "15",
+   "reverso": [
+    "54"
+   ],
+   "descuadre": "39",
+   "diff_de_P01e": "39",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P325068",
+   "designation": "CUSAS 01, 157",
+   "cdli_url": "https://cdli.earth/artifacts/325068",
+   "sistema": "SE",
+   "anverso": "8",
+   "reverso": [
+    "2"
+   ],
+   "descuadre": "-6",
+   "diff_de_P01e": "-6",
+   "compatible_con": [
+    "E1",
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "E1": 0.125,
+    "E2": 0.125
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P325234",
+   "designation": "CUSAS 01, 140",
+   "cdli_url": "https://cdli.earth/artifacts/325234",
+   "sistema": "SE",
+   "anverso": "5513/100",
+   "reverso": [
+    "17/15",
+    "2/5",
+    "11/15",
+    "5",
+    "1/5",
+    "1/15",
+    "1/25",
+    "2",
+    "1/15",
+    "8",
+    "8",
+    "1/15",
+    "11",
+    "3/10",
+    "2",
+    "5",
+    "6"
+   ],
+   "descuadre": "-1537/300",
+   "diff_de_P01e": "-1537/300",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P325346",
+   "designation": "CUSAS 01, 167",
+   "cdli_url": "https://cdli.earth/artifacts/325346",
+   "sistema": "SE",
+   "anverso": "1920",
+   "reverso": [
+    "6",
+    "6",
+    "5"
+   ],
+   "descuadre": "-1903",
+   "diff_de_P01e": "-1903",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P325350",
+   "designation": "CUSAS 01, 040",
+   "cdli_url": "https://cdli.earth/artifacts/325350",
+   "sistema": "SE",
+   "anverso": "42",
+   "reverso": [
+    "23",
+    "6",
+    "17",
+    "6",
+    "14",
+    "7"
+   ],
+   "descuadre": "31",
+   "diff_de_P01e": "31",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P325352",
+   "designation": "CUSAS 01, 047",
+   "cdli_url": "https://cdli.earth/artifacts/325352",
+   "sistema": "SE",
+   "anverso": "41",
+   "reverso": [
+    "27",
+    "12",
+    "6",
+    "13",
+    "9",
+    "7",
+    "6",
+    "8",
+    "9"
+   ],
+   "descuadre": "56",
+   "diff_de_P01e": "56",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P325452",
+   "designation": "CUSAS 01, 168",
+   "cdli_url": "https://cdli.earth/artifacts/325452",
+   "sistema": "SE",
+   "anverso": "24",
+   "reverso": [
+    "7",
+    "9"
+   ],
+   "descuadre": "-8",
+   "diff_de_P01e": "-8",
+   "compatible_con": [
+    "N"
+   ],
+   "tasa_por_azar": {
+    "N": 0.1429
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P387736",
+   "designation": "CUSAS 31, 022",
+   "cdli_url": "https://cdli.earth/artifacts/387736",
+   "sistema": "S",
+   "anverso": "9",
+   "reverso": [
+    "10"
+   ],
+   "descuadre": "1",
+   "diff_de_P01e": "1",
+   "compatible_con": [
+    "E1"
+   ],
+   "tasa_por_azar": {
+    "E1": 0.6667
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P387744",
+   "designation": "CUSAS 31, 111",
+   "cdli_url": "https://cdli.earth/artifacts/387744",
+   "sistema": "SE",
+   "anverso": "287",
+   "reverso": [
+    "227"
+   ],
+   "descuadre": "-60",
+   "diff_de_P01e": "-60",
+   "compatible_con": [
+    "E1"
+   ],
+   "tasa_por_azar": {
+    "E1": 0.2143
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P429582",
+   "designation": "CUSAS 31, 147",
+   "cdli_url": "https://cdli.earth/artifacts/429582",
+   "sistema": "SE",
+   "anverso": "383",
+   "reverso": [
+    "197",
+    "186",
+    "384"
+   ],
+   "descuadre": "-382",
+   "diff_de_P01e": "384",
+   "compatible_con": [
+    "E1",
+    "E2"
+   ],
+   "tasa_por_azar": {
+    "E1": 0.2857,
+    "E2": 0.0714
+   },
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P464173",
+   "designation": "CUSAS 31, 134",
+   "cdli_url": "https://cdli.earth/artifacts/464173",
+   "sistema": "SE",
+   "anverso": "48",
+   "reverso": [
+    "36"
+   ],
+   "descuadre": "-12",
+   "diff_de_P01e": "-12",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P464182",
+   "designation": "CUSAS 31, 143",
+   "cdli_url": "https://cdli.earth/artifacts/464182",
+   "sistema": "SE",
+   "anverso": "156",
+   "reverso": [
+    "32",
+    "75",
+    "66",
+    "30",
+    "45",
+    "18",
+    "48",
+    "84",
+    "89",
+    "173"
+   ],
+   "descuadre": "504",
+   "diff_de_P01e": "504",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  },
+  {
+   "p_number": "P469727",
+   "designation": "CUSAS 31, add198",
+   "cdli_url": "https://cdli.earth/artifacts/469727",
+   "sistema": "S",
+   "anverso": "100",
+   "reverso": [
+    "60",
+    "38",
+    "98"
+   ],
+   "descuadre": "-2",
+   "diff_de_P01e": "96",
+   "compatible_con": [],
+   "tasa_por_azar": {},
+   "compatible_con_regla_con_exceso": []
+  }
+ ],
+ "parametros": {
+  "permutaciones_delta": 10000,
+  "permutaciones_etiquetas": 2000,
+  "semilla": 20261222,
+  "alfa": 0.05
+ }
+}
