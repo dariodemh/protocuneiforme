@@ -4,7 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231b1714'/><text x='16' y='23' text-anchor='middle' font-size='18' fill='%23d99b43'>𒁹</text></svg>" />
-  <title>Auditoría contable del proto-cuneiforme v2.3 · Uruk V–III</title>
+  <title>Auditoría contable del proto-cuneiforme · Uruk V–III</title>
+  <meta name="description" content="Lector interactivo de las cuentas proto-cuneiformes del CDLI: auditoría aritmética exacta, protocolos congelados, modelos nulos y resultados negativos." />
+  <meta property="og:title" content="Auditoría contable del proto-cuneiforme" />
+  <meta property="og:description" content="Aritmética exacta sobre las 6.642 tablillas administrativas de Uruk V–III, con sus resultados negativos y sus correcciones." />
+  <meta property="og:type" content="website" />
   <style>
     :root {
       --bg: #12100e;
@@ -177,22 +181,22 @@
       <strong>P01</strong> estaba implementado a medias (estructura L2, D18): lo detectó una réplica independiente; corregido en <strong>P01c</strong> y <strong>P01d</strong>, sigue bien apoyado. Las fracciones finas provisionales de ŠE no coincidían con Englund 2004a (<strong>D22</strong>); con las publicadas (v2.4) ninguna tablilla completa cambia, y <strong>P09</strong> muestra que la aritmética del corpus no puede verificarlas (en 15 de 16 ecuaciones el resultado no depende de sus valores).
       <strong>P02</strong> es <strong>NEGATIVO</strong> (<code>0</code> pares sobreviven BH FDR; <code>P02b</code> quedó <code>no_evaluable</code> porque el par Kushim cambia 2/4 etiquetas).
       <strong>P03</strong> fue <strong>RETIRADO</strong> en v2.1 por artefacto editorial del ATF (<code>numeral , signo</code>).
-      <strong>P006250</strong> bajó a <em>sin resolver</em> tras doble lectura ciega, y <strong>P387744</strong> (<code>CUSAS 31, 111</code>) es una errata <em>candidata</em> (dos lectores ciegos, ambos modelos Claude, leen <code>1 N45</code> en <code>obv 2</code> → <code>227 = 227</code>); el experimento confirmatorio v2.3 se informa en su pestaña. <span id="banner-p08c"></span>
+      <strong>P006250</strong> bajó a <em>sin resolver</em> tras doble lectura ciega, y <strong>P387744</strong> (<code>CUSAS 31, 111</code>) es una errata <em>candidata</em> (tres pares de lectores ciegos, todos modelos Claude, leen <code>1 N45</code> en <code>obv 2</code> → <code>227 = 227</code>); el experimento confirmatorio v2.3 se informa en su pestaña. <span id="banner-p08c"></span>
     </div>
 
-    <div class="tabs">
-      <button class="tab-btn active" data-tab="reader">Lector de Tablillas (P01)</button>
-      <button class="tab-btn" data-tab="v23">v2.3–v2.4 · Integridad, lectura ciega y fracciones</button>
-      <button class="tab-btn" data-tab="v22">Auditoría v2.1 / v2.2 &amp; Dossier</button>
-      <button class="tab-btn" data-tab="copies">Copias y Duplicados (P04 / P04b)</button>
-      <button class="tab-btn" data-tab="chains">Cadenas P02 (Negativo)</button>
-      <button class="tab-btn" data-tab="converter">Conversor Metrológico</button>
+    <div class="tabs" role="tablist" aria-label="Secciones">
+      <button class="tab-btn active" role="tab" id="tab-reader" aria-controls="panel-reader" aria-selected="true" data-tab="reader">Lector de Tablillas (P01)</button>
+      <button class="tab-btn" role="tab" id="tab-v23" aria-controls="panel-v23" aria-selected="false" data-tab="v23">v2.3–v2.4 · Integridad, lectura ciega y fracciones</button>
+      <button class="tab-btn" role="tab" id="tab-v22" aria-controls="panel-v22" aria-selected="false" data-tab="v22">Auditoría v2.1 / v2.2 &amp; Dossier</button>
+      <button class="tab-btn" role="tab" id="tab-copies" aria-controls="panel-copies" aria-selected="false" data-tab="copies">Copias y Duplicados (P04 / P04b)</button>
+      <button class="tab-btn" role="tab" id="tab-chains" aria-controls="panel-chains" aria-selected="false" data-tab="chains">Cadenas P02 (Negativo)</button>
+      <button class="tab-btn" role="tab" id="tab-converter" aria-controls="panel-converter" aria-selected="false" data-tab="converter">Conversor Metrológico</button>
     </div>
 
-    <section class="panel active card" id="panel-reader">
+    <section class="panel active card" id="panel-reader" role="tabpanel" aria-labelledby="tab-reader">
       <div class="controls">
-        <input id="search-input" type="text" placeholder="Buscar P-number (ej. P005375, P006198) o signo..." style="min-width: 300px;" />
-        <select id="status-filter">
+        <input id="search-input" aria-label="Buscar tablilla o signo" type="text" placeholder="Buscar P-number (ej. P005375, P006198) o signo..." style="min-width: 300px;" />
+        <select id="status-filter" aria-label="Filtrar por estado">
           <option value="all">Todos los estados</option>
           <option value="exact_match">Exact Match (P01)</option>
           <option value="discrepancy">Discrepancia / Errata</option>
@@ -219,13 +223,13 @@
       <div id="tablet-inspector" class="tablet-detail" style="display:none;"></div>
     </section>
 
-    <section class="panel card" id="panel-v23">
+    <section class="panel card" id="panel-v23" role="tabpanel" aria-labelledby="tab-v23">
       <h3 style="margin-top:0;color:var(--accent);">Protocolos v2.3 y v2.4: jueces externos, P01c/P01d, lectura ciega confirmatoria (P08c) y fracciones de ŠE (P09)</h3>
       <p style="color:var(--muted);margin-top:0;">Todo lo de esta pestaña se genera de archivos versionados con <code>python -m src.build_reader_v23</code>, y se puede comprobar con <code>python -m src.verify</code>.</p>
       <div id="v23-root"><p style="color:var(--muted);">Cargando v2.3…</p></div>
     </section>
 
-    <section class="panel card" id="panel-v22">
+    <section class="panel card" id="panel-v22" role="tabpanel" aria-labelledby="tab-v22">
       <h3 style="margin-top:0;color:var(--accent);">Resultados Congelados v2.1 y v2.2 (Correcciones Adversariales)</h3>
       <div style="overflow-x:auto;margin-bottom:1.25rem;">
         <table>
@@ -242,19 +246,19 @@
         <div class="face-box">
           <div class="face-title">P387744 (CUSAS 31, 111) · Errata Candidata (Pre-registrada)</div>
           <div class="entry-line"><strong>Aritmética (ŠE):</strong> Anverso <code>287</code> vs. Reverso <code>227</code> (<code>Δ = −60</code>, exacto <code>1 N45</code>).</div>
-          <div class="entry-line"><strong>Doble lectura ciega:</strong> Dos modelos independientes coinciden con confianza <em>alta</em> en <code>obv 2 = 1(N45) 4(N14)</code> (ATF: <code>2(N45)</code>) → cierra <code>227 = 227</code>.</div>
+          <div class="entry-line"><strong>Lectura ciega por IA:</strong> tres pares de lectores, todos modelos Claude (sus errores pueden estar correlacionados), coinciden en <code>obv 2 = 1(N45) 4(N14)</code> (ATF: <code>2(N45)</code>) → cierra <code>227 = 227</code>.</div>
           <div class="entry-line"><a href="https://cdli.earth/artifacts/387744" target="_blank" rel="noopener">Abrir P387744 en CDLI &rarr;</a></div>
         </div>
         <div class="face-box">
           <div class="face-title">P006250 (MS 2964) · Sin Resolver (Colación en Canto Derecho)</div>
           <div class="entry-line"><strong>Aritmética (S):</strong> Anverso <code>11 738</code> vs. Reverso <code>11 740</code> (<code>Δ = +2 N01</code>).</div>
-          <div class="entry-line"><strong>Doble lectura ciega:</strong> Descarta <code>8 N01</code> en <code>obv 1.3</code> (cuentan <code>6</code> y <code>5</code>); ambos lectores señalan marcas en el canto derecho junto a <code>obv 2.1</code>.</div>
+          <div class="entry-line"><strong>Doble lectura ciega por IA:</strong> no apoya <code>8 N01</code> en <code>obv 1.3</code> (cuentan <code>6</code> y <code>5</code>); ambos lectores señalan marcas en el canto derecho junto a <code>obv 2.1</code>.</div>
           <div class="entry-line"><a href="https://cdli.earth/artifacts/6250" target="_blank" rel="noopener">Abrir P006250 en CDLI &rarr;</a></div>
         </div>
       </div>
     </section>
 
-    <section class="panel card" id="panel-copies">
+    <section class="panel card" id="panel-copies" role="tabpanel" aria-labelledby="tab-copies">
       <p style="margin-top:0;color:var(--muted);">
         Pares de tablillas administrativas (≥3 entradas numéricas) que sobreviven corrección Benjamini-Hochberg FDR (<code>q &lt; 0.05</code>) sobre todo el universo de pares del mismo periodo.
         Incluye candidatos a duplicado exacto, borradores de archivo (p.ej. lote <code>W 20274</code> en Uruk) y plantillas paralelas.
@@ -278,7 +282,7 @@
       </div>
     </section>
 
-    <section class="panel card" id="panel-chains">
+    <section class="panel card" id="panel-chains" role="tabpanel" aria-labelledby="tab-chains">
       <p style="margin-top:0;color:var(--muted);">
         <strong>Resultado negativo bajo protocolo congelado v2.0:</strong> ninguno de estos 12 enlaces candidatos supera BH FDR a nivel de par (<code>q = 1.0</code>),
         y el puntaje global ponderado por rareza es inferior a la media del modelo nulo (<code>p = 0.991</code>). Se muestran por transparencia metodológica.
@@ -295,14 +299,14 @@
       </div>
     </section>
 
-    <section class="panel card" id="panel-converter">
+    <section class="panel card" id="panel-converter" role="tabpanel" aria-labelledby="tab-converter">
       <p style="margin-top:0;color:var(--muted);">
-        Tablas verificadas empíricamente en Ronda 1 (<code>166</code> ecuaciones exactas, <code>p &le; 0.005</code>).
+        Valores publicados por Englund (2004a), incluidas las fracciones finas de ŠE corregidas en v2.4 (D22). <code>N16</code> y <code>N29~c</code> no tienen valor publicado y se excluyen.
         Ejemplo: <code>2(N48) 2(N34) 4(N14)</code> (= 3984 en SE) o <code>1(N34) 2(N14) 3(N01)</code> (= 83 en S).
         <code>U4</code> y <code>GAN2:N08</code> están excluidos de sumas aritméticas.
       </p>
       <div class="controls">
-        <input id="conv-input" type="text" value="2(N48) 2(N34) 4(N14)" style="min-width:340px;" />
+        <input id="conv-input" aria-label="Notación ATF que convertir" type="text" value="2(N48) 2(N34) 4(N14)" style="min-width:340px;" />
       </div>
       <table>
         <thead>
@@ -321,40 +325,25 @@
   </footer>
 
   <script>
-    // Tablas exactas verificadas en Ronda 1 (src/metrology.py v2.0) como [numerador, denominador]
-    const SYSTEMS = {
-      SE: {
-        label: "Capacidad / Cebada (SE unificado: ŠE + ŠE′ + ŠE″ + ŠE*)",
-        map: {
-          "N16":[1,120], "N30~a":[1,120], "N30~c":[1,120],
-          "N26":[1,60], "N27":[1,60], "N29~a":[1,60], "N29~b":[1,60], "N29~c":[1,60],
-          "N28":[1,30], "N28~b":[1,30], "N28~c":[1,30],
-          "N24":[1,10], "N24~a":[1,10], "N24~b":[1,10], "N25":[1,10],
-          "N39~a":[1,5], "N39~b":[1,5], "N39B":[1,5], "N40":[1,5], "N41":[1,5], "N42~a":[1,5], "N42~b":[1,5],
-          "N01":[1,1], "N03":[1,1], "N04":[1,1], "N05":[1,1],
-          "N14":[6,1], "N18":[6,1], "N19":[6,1], "N20":[6,1],
-          "N45":[60,1], "N46":[60,1], "N47":[60,1],
-          "N34":[180,1], "N36":[180,1], "N37":[180,1],
-          "N48":[1800,1], "N49":[1800,1]
-        }
-      },
-      S: {
-        label: "Sexagesimal (S: conteo discreto)",
-        map: { "N01":[1,1], "N14":[10,1], "N34":[60,1], "N48":[600,1], "N45":[3600,1], "N50":[36000,1] }
-      },
-      B: {
-        label: "Bisexagesimal (B: raciones; sin verificación por sumas)",
-        map: { "N01":[1,1], "N14":[10,1], "N34":[60,1], "N51":[120,1], "N54":[1200,1], "N56":[7200,1] }
-      },
-      GAN2: {
-        label: "Área / Campos (GAN2 en iku; N08 no resuelto excluido)",
-        map: { "N01":[1,1], "N22":[6,1], "N14":[18,1], "N50":[180,1], "N45":[1080,1] }
-      },
-      "S'": {
-        label: "Sexagesimal derivado (S′)",
-        map: { "N02":[1,1], "N15":[10,1], "N35":[60,1] }
-      }
+    // Los valores vienen de data/corpus_summary.json, generado de src/metrology.py y src/p01d.py (una sola fuente).
+    const SYSTEM_LABELS = {
+      SE: "Capacidad / Cebada (ŠE + ŠE′ + ŠE″ + ŠE*; fracciones finas de Englund 2004a)",
+      S: "Sexagesimal (S: conteo discreto)",
+      B: "Bisexagesimal (B: raciones; sin verificación por sumas)",
+      GAN2: "Área / Campos (GAN2 en iku; N08 no resuelto excluido)",
+      "S'": "Sexagesimal derivado (S′)"
     };
+    let SYSTEMS = {};
+    // Signos cuya variante (~a, ~b…) cambia el valor o el subsistema: src/metrology.py, KEEP_VARIANT_SIGNS
+    const KEEP_VARIANT = new Set(["N07", "N24", "N28", "N29", "N30", "N39", "N42"]);
+
+    // Misma normalización que src/metrology.py: N39A → N39~a, N01@f → N01, N14~b → N14
+    function normalizeSign(raw) {
+      const m = raw.trim().match(/^(N\d+)([A-Za-z])?'*(~[a-z]\d*)?'*(@[a-z])?$/);
+      if (!m) return raw.trim();
+      const variant = m[3] || (m[2] ? "~" + m[2].toLowerCase() : "");
+      return KEEP_VARIANT.has(m[1]) ? m[1] + variant.replace(/\d+$/, "") : m[1];
+    }
 
     function gcd(a, b) { return b === 0 ? Math.abs(a) : gcd(b, a % b); }
     function addFrac([n1, d1], [n2, d2]) {
@@ -364,30 +353,32 @@
 
     function updateConverter() {
       const raw = document.getElementById("conv-input").value.trim();
-      const tokens = [...raw.matchAll(/(\d+)\(([^()\s]+)\)/g)].map(m => ({ count: parseInt(m[1], 10), sign: m[2] }));
+      const tokens = [...raw.matchAll(/(\d+)\(([^()\s]+)\)/g)].map(m => ({ count: parseInt(m[1], 10), sign: normalizeSign(m[2]) }));
       const tbody = document.getElementById("conv-tbody");
       tbody.innerHTML = "";
-      for (const [code, info] of Object.entries(SYSTEMS)) {
+      for (const [code, label] of Object.entries(SYSTEM_LABELS)) {
+        const map = SYSTEMS[code] || {};
         let valid = tokens.length > 0;
         let acc = [0, 1];
         for (const t of tokens) {
-          if (!info.map[t.sign]) { valid = false; break; }
-          const [n, d] = info.map[t.sign];
+          if (!map[t.sign]) { valid = false; break; }
+          const [n, d] = map[t.sign];
           acc = addFrac(acc, [n * t.count, d]);
         }
         const tr = document.createElement("tr");
         const exactStr = valid ? (acc[1] === 1 ? `${acc[0]}` : `${acc[0]}/${acc[1]}`) : "Incompatible";
         const decStr = valid ? (acc[0] / acc[1]).toFixed(4).replace(/\.?0+$/, "") : "—";
-        tr.innerHTML = `<td class="mono"><strong>${code}</strong></td><td>${info.label}</td><td class="mono">${exactStr}</td><td class="mono">${decStr}</td>`;
+        tr.innerHTML = `<td class="mono"><strong>${code}</strong></td><td>${label}</td><td class="mono">${exactStr}</td><td class="mono">${decStr}</td>`;
         tbody.appendChild(tr);
       }
     }
 
     document.querySelectorAll(".tab-btn").forEach(btn => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-btn").forEach(b => { b.classList.remove("active"); b.setAttribute("aria-selected", "false"); });
         document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
         btn.classList.add("active");
+        btn.setAttribute("aria-selected", "true");
         document.getElementById(`panel-${btn.dataset.tab}`).classList.add("active");
         history.replaceState(null, "", `#${btn.dataset.tab}`);
       });
@@ -404,8 +395,8 @@
     function renderTabletInspector(tab) {
       const box = document.getElementById("tablet-inspector");
       box.style.display = "grid";
-      const obvHtml = (tab.obverse || []).map(e => `<div class="entry-line"><strong>${e.line_id}.</strong> ${e.raw_text}</div>`).join("") || "<div class='entry-line'>Sin entradas</div>";
-      const revHtml = (tab.reverse || []).map(e => `<div class="entry-line"><strong>${e.line_id}.</strong> ${e.raw_text}</div>`).join("") || "<div class='entry-line'>Sin entradas</div>";
+      const obvHtml = (tab.obverse || []).map(e => `<div class="entry-line"><strong>${e.line_id}.</strong> ${esc(e.raw_text)}</div>`).join("") || "<div class='entry-line'>Sin entradas</div>";
+      const revHtml = (tab.reverse || []).map(e => `<div class="entry-line"><strong>${e.line_id}.</strong> ${esc(e.raw_text)}</div>`).join("") || "<div class='entry-line'>Sin entradas</div>";
       box.innerHTML = `
         <div class="face-box">
           <div class="face-title">ANVERSO · ${tab.p_number} (${tab.designation || "CDLI"})</div>
@@ -449,7 +440,9 @@
           <td class="mono ${cls}">${stLabel}</td>
           <td class="mono">${tab.primary_system || "—"}</td>
           <td class="mono">${tab.obverse_sum || "—"} / ${tab.reverse_sum || "—"}${diffStr}</td>`;
+        tr.tabIndex = 0;
         tr.addEventListener("click", () => renderTabletInspector(tab));
+        tr.addEventListener("keydown", ev => { if (ev.key === "Enter" && ev.target === tr) renderTabletInspector(tab); });
         tbody.appendChild(tr);
       }
     }
@@ -460,6 +453,8 @@
     async function loadData() {
       try {
         const summary = await (await fetch("data/corpus_summary.json")).json();
+        SYSTEMS = summary.metrology || {};
+        updateConverter();
         const lock = summary.protocol_lock || {};
         if (lock.sha256) {
           document.getElementById("badge-proto").textContent = `PROTOCOLO v${lock.version || "2.0.0"} · SHA-256: ${lock.sha256.slice(0, 16)}…`;
@@ -489,7 +484,7 @@
           }
           if (v.p08b_prereg) {
             const p = v.p08b_prereg;
-            rows.push(`<tr><td class="mono"><strong>P08b</strong> · Pre-registro "ciego" (v2.2)</td><td class="mono pill-warn">sustituido, nunca ejecutado</td><td>Su manifiesto daba el P-number y la URL de cada tablilla (D15), incluía una tablilla sin foto y 11 ya inspeccionadas (D16). Lo sustituye P08c (v2.3).</td></tr>`);
+            rows.push(`<tr><td class="mono"><strong>P08b</strong> · Pre-registro "ciego" (v2.2)</td><td class="mono pill-warn">sustituido, nunca ejecutado</td><td>Su manifiesto daba el P-number y la URL de cada tablilla (D15), incluía una tablilla sin foto y 16 ya inspeccionadas (D16). Lo sustituye P08c (v2.3).</td></tr>`);
           }
           v22Body.innerHTML = rows.join("");
         }

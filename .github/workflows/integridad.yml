@@ -15,7 +15,7 @@ jobs:
         with:
           python-version: "3.13"
           cache: pip
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.lock
       - name: Tests (los que requieren el corpus CDLI se omiten solos)
         run: python -m pytest -q
       - name: Sellos, código congelado y cronología congelar → resultados

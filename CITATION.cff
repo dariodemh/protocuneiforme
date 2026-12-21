@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Si usas este trabajo, cítalo así."
+title: "proto_cuneiforme: auditoría computacional de la contabilidad proto-cuneiforme"
+type: software
+authors:
+  - family-names: Morales
+    given-names: Dario
+repository-code: "https://github.com/dariodemh/protocuneiforme"
+license: MIT
+version: "2.5.0"
+keywords:
+  - proto-cuneiform
+  - Uruk
+  - CDLI
+  - ancient accounting
+  - metrology
+  - preregistration
+  - digital humanities
+abstract: >-
+  Auditoría con aritmética racional exacta de las 6.642 tablillas administrativas proto-cuneiformes de Uruk V–III
+  transliteradas en el CDLI, con protocolos congelados, modelos nulos, una réplica independiente y lectura ciega
+  de fotografías. Informa sus resultados negativos y sus correcciones.
+references:
+  - type: database
+    title: "Cuneiform Digital Library Initiative (CDLI)"
+    authors:
+      - name: "Cuneiform Digital Library Initiative"
+    url: "https://cdli.earth"

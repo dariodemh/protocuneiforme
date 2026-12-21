@@ -1,0 +1,30 @@
+name: reproduccion
+
+# Descarga el corpus del CDLI y re-ejecuta todos los análisis sellados. Solo a mano (pestaña Actions), para no
+# cargar el servidor del CDLI en cada push. Si el CDLI edita alguna transliteración, el hash del snapshot dejará de
+# coincidir y este trabajo fallará en [corpus]: es información, no un error del código.
+on:
+  workflow_dispatch:
+
+jobs:
+  rerun:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.lock
+      - run: python run_pipeline.py --step fetch
+      - run: python run_pipeline.py --step parse
+      - run: python -m pytest -q
+      - run: python -m src.verify --rerun --json verificacion.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verificacion-completa
+          path: verificacion.json

@@ -87,6 +87,15 @@ def _load_v2_1_v2_2_summary() -> dict[str, Any]:
     return out
 
 
+# Auditoría P01 vigente para el lector de tablillas: la más reciente que exista. `outputs/` es v2.0, que daba como
+# discrepancia cuentas que P01c y P01d resolvieron (D18, D20).
+CURRENT_AUDIT = ("analisis/17_v2_5/p01e/arithmetic_audit.json", "analisis/14_v2_4/p01d/arithmetic_audit.json")
+
+
+def current_audit(root: Path = PROTO_DIR.parent) -> dict[str, Any] | None:
+    return next((d for rel in CURRENT_AUDIT if (d := load_json_if_exists(root / rel))), None)
+
+
 def export_web_data(
     tablets: list[Tablet],
     audit_summary: dict[str, Any] | None = None,
@@ -170,12 +179,14 @@ def export_web_data(
             "passes_protocol": cp.get("passes_protocol", False),
         },
         "v2_1_v2_2": _load_v2_1_v2_2_summary(),
+        "metrology": web_metrology(),
     }
 
+    reader_audit = current_audit() or a
     audit_index: dict[str, dict[str, Any]] = {}
-    for rec in a.get("exact_records", []):
+    for rec in reader_audit.get("exact_records", []):
         audit_index[rec["p_number"]] = rec
-    for rec in a.get("discrepancy_records", []):
+    for rec in reader_audit.get("discrepancy_records", []):
         audit_index[rec["p_number"]] = rec
 
     ordered_tabs = sorted(
@@ -231,6 +242,15 @@ def export_web_data(
     p_copies.write_text(json.dumps(copies_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     return {"summary": p_summary, "sample": p_sample, "chains": p_chains, "copies": p_copies}
+
+
+def web_metrology() -> dict[str, dict[str, list[int]]]:
+    """Tablas del conversor web, generadas de las del código (ŠE con las fracciones publicadas, v2.4) para que no diverjan."""
+    from src.metrology import METROLOGY_SYSTEMS
+    from src.p01d import se_table_v24
+
+    tables = {k: METROLOGY_SYSTEMS[k] for k in ("S", "B", "GAN2", "S'")}
+    return {k: {s: [v.numerator, v.denominator] for s, v in t.items()} for k, t in {"SE": se_table_v24(), **tables}.items()}
 
 
 def load_json_if_exists(path: Path) -> dict[str, Any] | None:
