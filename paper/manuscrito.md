@@ -292,7 +292,7 @@ Afirmaciones que hicimos y después retiramos o rebajamos, en orden cronológico
 
 ## 8. Disponibilidad y reproducción
 
-Código, protocolos sellados, resultados y este manuscrito: repositorio `proto_cuneiforme`. El corpus no se redistribuye. Se descarga del CDLI y se verifica contra los hashes publicados. Pasos:
+Código, protocolos sellados, resultados y este manuscrito: <https://github.com/dariodemh/protocuneiforme>, con copia en Zenodo (<https://doi.org/10.5281/zenodo.25510442>). El corpus no se redistribuye. Se descarga del CDLI y se verifica contra los hashes publicados. Pasos:
 
 ```
 pip install -r requirements.lock

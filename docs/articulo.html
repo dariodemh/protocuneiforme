@@ -955,10 +955,13 @@ selectivas.</li>
 </ul>
 <h2 id="disponibilidad-y-reproducción">8. Disponibilidad y
 reproducción</h2>
-<p>Código, protocolos sellados, resultados y este manuscrito:
-repositorio <code>proto_cuneiforme</code>. El corpus no se redistribuye.
-Se descarga del CDLI y se verifica contra los hashes publicados.
-Pasos:</p>
+<p>Código, protocolos sellados, resultados y este manuscrito: <a
+href="https://github.com/dariodemh/protocuneiforme"
+class="uri">https://github.com/dariodemh/protocuneiforme</a>, con copia
+en Zenodo (<a href="https://doi.org/10.5281/zenodo.25510442"
+class="uri">https://doi.org/10.5281/zenodo.25510442</a>). El corpus no
+se redistribuye. Se descarga del CDLI y se verifica contra los hashes
+publicados. Pasos:</p>
 <pre><code>pip install -r requirements.lock
 python -m pytest -q
 python run_pipeline.py --step fetch

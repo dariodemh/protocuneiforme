@@ -36,6 +36,6 @@ The last command recomputes the seals, checks the order of seals and results in 
 ## Read more
 
 - [Interactive essay](https://dariodemh.github.io/protocuneiforme/ensayo.html), [technical report](https://dariodemh.github.io/protocuneiforme/articulo.html) (with an English abstract) and [tablet reader](https://dariodemh.github.io/protocuneiforme/), all in Spanish.
-- To cite: `CITATION.cff`.
+- To cite: Morales, Dario. 2026. *proto_cuneiforme*. Zenodo. https://doi.org/10.5281/zenodo.25510442 (always the latest version; v2.6.0 is https://doi.org/10.5281/zenodo.25510443).
 - Code under the MIT licence. The CDLI corpus is not redistributed. Sign drawings by R. K. Englund, CC BY.
 

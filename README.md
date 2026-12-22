@@ -1,6 +1,6 @@
 # proto_cuneiforme
 
-[English summary](README.en.md)
+[English summary](README.en.md) · DOI [10.5281/zenodo.25510442](https://doi.org/10.5281/zenodo.25510442)
 
 Comprobamos las sumas de las 6.642 tablillas administrativas proto-cuneiformes (Uruk V–III, c. 3350–3000 a. C.) que tiene transliteradas el [CDLI](https://cdli.earth). El trabajo lo hicieron en gran parte agentes de IA y todavía no lo ha revisado ningún asiriólogo.
 
@@ -84,7 +84,9 @@ El corpus no se redistribuye. `python run_pipeline.py --step fetch` lo descarga 
 
 ## Citar
 
-`CITATION.cff` (GitHub muestra el botón «Cite this repository»).
+Morales, Dario. 2026. *proto_cuneiforme: auditoría computacional de la contabilidad proto-cuneiforme*. Zenodo. https://doi.org/10.5281/zenodo.25510442
+
+Ese DOI lleva siempre a la versión más reciente. Para citar exactamente la 2.6.0: https://doi.org/10.5281/zenodo.25510443. Los datos están también en `CITATION.cff`.
 
 ## Licencia
 
